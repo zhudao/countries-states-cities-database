@@ -160,7 +160,11 @@ checking evidence only. No ONEI population is imported.
 ### Greece
 
 In `GR.json`, `municipality` is a municipal territory (e.g. Lake Plastiras, Pangaio), not a town, and Mount
-Athos's monasteries are `religious`. To list only settlements in Greece, leave out `municipality`.
+Athos's monasteries are `religious`. The retained Lesbos regional-unit row (cities 154255) is
+`administrative district / περιφερειακή ενότητα`, level 2, under North Aegean. Counties 5093 is its
+county-table counterpart; both IDs remain and the city-table row has no city parent. To list only
+settlements in Greece, leave out `municipality` and `administrative district`; see the
+[correction ledger](.github/fixes-docs/ledgers/triage_small_v6x.jsonl).
 
 ### Netherlands
 
@@ -402,11 +406,39 @@ under its level-1 municipality, bound by its own MOI township code. Mountain ind
 own councils, are not covered by this rule. #1935 typed the first 163 city districts this way. The settlement filter
 includes both `district` and `section`, so its result is unchanged.
 
-### United Kingdom (Scotland)
+### United Kingdom
 
 A Scottish NRS locality (own S19 code) sits at level 3: Scotland (level 1), council area (level 2), locality
 (level 3). Historic parishes are not a current tier, so they do not add a level. Only the level changes; type and
 links are kept, and village status is not inferred from the locality code.
+
+For England, Wales and Northern Ireland, the merged
+[gb_tld_v6x](.github/fixes-docs/ledgers/gb_tld_v6x.jsonl),
+[gb_city_v6x](.github/fixes-docs/ledgers/gb_city_v6x.jsonl) and
+[gb_city2_v6x](.github/fixes-docs/ledgers/gb_city2_v6x.jsonl) packages apply these mappings:
+
+- England and Wales: an own ONS built-up area is `town / built-up area` or
+  `village / built-up area`; the reviewed ONS Minor size class maps to village and the other
+  admitted sizes to town. A bound 2011 ONS built-up area sub-division has
+  `type_local: built-up area sub-division`; its independently proved town, village or section
+  type is retained. A 2011 sub-division is not 2022 built-up-area geography.
+- A proved own English civil parish or Welsh community keeps its legal scope. The reviewed
+  town council style maps to `town / town`; the other admitted parish/community rows map to
+  `village / civil parish` in England or `village / community` in Wales.
+- Northern Ireland: a proved own NISRA statistical settlement is `town / settlement` for
+  published bands A–E and `village / settlement` for F–H. Official UK city status maps to
+  `city / city`. A settlement band alone does not establish legal city status.
+- The later own-item corrections map town or market town to `town`, village to `village`,
+  and suburb, area of London, neighbourhood or central business district to `section`.
+  Generic settlement, administrative or resort classes alone do not decide the type.
+  These type-only corrections do not supply a local designation or level.
+
+Depth follows the proved current district/state chain: level 4 below an English two-tier
+county and district, and level 3 below a single-tier English authority, Welsh principal area
+or Northern Ireland district. Legal parish/community and statistical settlement scopes
+remain distinct. A local designation, level, county or city parent is set only where its
+own binding is proved; an unavailable binding stays held.
+
 
 ### Italy
 
@@ -463,6 +495,7 @@ historical_capital
 ```
 
 In Cuba, Mexico, Greece and the United States, also exclude `municipality` (the municipal territory; see [Cuba](#cuba), [Mexico](#mexico), [Greece](#greece), [United States](#united-states)).
+In Greece, also exclude `administrative district` (a regional unit).
 Romanian comune and Polish gminy stay in until v7 reviews their seats, because many seats have no row of their own yet; see [Romania](#romania) and [Poland](#poland).
 US legacy territorial towns retained as `town`, and Bethel Park, PA (112287), are explicit limitations; see the US section.
 In Vietnam, also exclude `municipality`: since the July 2025 reform it is a commune, ward or special zone (`xã`, `phường`,
@@ -493,6 +526,7 @@ WHERE (
   )
 )
 AND (country_code NOT IN ('CU', 'MX', 'GR', 'VN', 'US') OR type IS NULL OR type <> 'municipality')  -- CU/MX/GR/VN/US municipality = territory
+AND (country_code <> 'GR' OR type IS NULL OR type <> 'administrative district')  -- GR regional unit
 AND NOT (country_code = 'NL' AND name LIKE 'Gemeente %')  -- NL municipal territory beside its town
 AND latitude IS NOT NULL
 AND longitude IS NOT NULL;
@@ -516,6 +550,7 @@ const EXCLUDED_TYPES = new Set([
 const settlements = cities.filter(
   (c) => !EXCLUDED_TYPES.has(c.type)
     && !(['CU', 'MX', 'GR', 'VN', 'US'].includes(c.country_code) && c.type === 'municipality') // CU/MX/GR/VN/US municipality = territory
+    && !(c.country_code === 'GR' && c.type === 'administrative district') // GR regional unit
     && !(c.country_code === 'NL' && c.name.startsWith('Gemeente ')) // NL municipal territory beside its town
     && c.latitude != null && c.longitude != null
 );
@@ -615,3 +650,75 @@ Sources: [IBGE DTB 2025](https://geoftp.ibge.gov.br/organizacao_do_territorio/es
 [IBGE Malha Municipal 2025](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip),
 under the CC BY 4.0 compatible boundary licence stated in the [technical note, printed page 9](https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf),
 and Wikidata structured facts (CC0). The [source sidecar](.github/fixes-docs/ledgers/br_tld_v6x.sources.json) records licences and capture hashes.
+
+
+### Japan
+
+Current MIC municipalities map 市 to `city / 市 / 2`, 町 to `town / 町 / 2`,
+村 to `village / 村 / 2`, and Tokyo special wards to
+`municipality / 特別区 / 2`. Prefecture is level 1; gun is not an
+administrative tier. This restates
+[FIX_1643_SUMMARY.md, Japan: municipalities (type, local type, level)](.github/fixes-docs/FIX_1643_SUMMARY.md#japan-municipalities-type-local-type-level).
+
+The retained geographic district Rishiri Gun (`cities:64227`, `Q1134097`)
+is a one-row exception: `county / 郡 / null`. It stays in the cities file
+at its existing point, with no parent and no county-table counterpart.
+This geographic class has no administrative depth.
+
+The [jp_ident_v6x ledger](.github/fixes-docs/ledgers/jp_ident_v6x.jsonl)
+also proves this geographic class individually for 17 existing rows:
+`63217`, `63237`, `63240`, `63475`, `63634`, `63761`, `63987`, `63999`,
+`64016`, `64207`, `64224`, `64275`, `64418`, `64626`, `64726`, `64754`
+and `157043`. Each has its own geographic district item and named N03
+district at its unchanged point. These rows likewise stay in cities as
+`county / 郡 / null`, with no parent or county-table counterpart. A gun
+suffix alone proves neither this identity nor an administrative level.
+
+### Indonesia
+
+Own kota units use `city / kota / 2`. A proved regency seat with no
+administrative category of its own uses `town / ibu kota kabupaten / 3`.
+Kabupaten and kota county records are level 2. A desa, kelurahan or
+kecamatan cannot borrow its containing unit's class. These are the mappings in
+[FIX_1643_SUMMARY.md, Indonesia: kabupaten and kota as counties, kota cities, seat towns](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-kabupaten-and-kota-as-counties-kota-cities-seat-towns),
+[Indonesia pass 2: regency rows by option (c)](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-pass-2-regency-rows-by-option-c),
+and [Indonesia pass 4: regency rows by the official seat register](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-pass-4-regency-rows-by-the-official-seat-register).
+
+### Nigeria
+
+Own LGAs use `municipality / local government area / 2` and FCT area councils
+use `municipality / area council / 2`, below their state. This restates
+[FIX_1643_SUMMARY.md, Nigeria: LGAs and places typed; Wikidata ids repaired](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-lgas-and-places-typed-wikidata-ids-repaired)
+and [Nigeria pass 2: LGAs, area councils, towns and settlements](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-pass-2-lgas-area-councils-towns-and-settlements).
+
+## Indonesia: kecamatan counties and immediate parents
+
+The Indonesia model also represents a needed kecamatan (or Papuan distrik) as a
+county: `administrative district / kecamatan|distrik / 3`, with its own kabupaten
+or kota county as `parent_id`. The province is level 1 and kabupaten/kota is level
+2. Desa and kelurahan retain their own level-4 classes. Their `county_id` points
+to the deepest proved represented district; their immediate parent is in counties,
+so their city `parent_id` stays null. A proved cross-table parent is recorded in
+the ledger and is never counted as a populated city-parent link.
+
+The id_hier_v6x package adds only districts needed by proved existing children.
+Each district has its own official code chain, CC0 own item/name/point and a point
+inside its own unit. The exact codes are retained in the ledger, since county
+records have no administrative-code field. Decree and BIG boundaries are checks;
+CC0 structured claims and names supply new values. Unknown original keys are held.
+A namesake town is never reinterpreted as its district. The accepted seat rule
+remains the official seat decree, exactly one existing named town, and that town's
+own named populated-place point inside its regency, with no conflicting own item.
+
+## Russia: retained district territories
+
+Seven retained cities-table keys (97523, 97863, 98593, 99099, 99658,
+101211, 105883) represent their own district territories, not their seats.
+Their own Wikidata P31 district class (CC0) maps to `county`; the keys,
+points, items and relationships stay unchanged. Existing null levels and
+missing local classes remain unproved, with no depth exemption. Unlike
+Japan's geographic Rishiri Gun, Russian administrative districts do have
+an administrative tier; null here records missing evidence, not no tier.
+The existing settlement filter excludes `county`. The exact own-item
+revisions and before/after rows are in
+[ru_types_v6x.jsonl](.github/fixes-docs/ledgers/ru_types_v6x.jsonl).
