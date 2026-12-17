@@ -722,3 +722,56 @@ an administrative tier; null here records missing evidence, not no tier.
 The existing settlement filter excludes `county`. The exact own-item
 revisions and before/after rows are in
 [ru_types_v6x.jsonl](.github/fixes-docs/ledgers/ru_types_v6x.jsonl).
+
+## Democratic Republic of the Congo
+
+Organic Law 08/016 of 7 October 2008, articles 3–4, 6, 46 and 66–68, and Organic Law 10/011 of 18 May 2010, articles 2–4, 16, 23 and 30, give the civil branches below. States retain the ISO province/city categories. A health zone or health area is not a civil tier. District/cité is the superseded nomenclature; a former cité needs its own current notification.
+
+| Official category / branch | Dataset | `type / type_local / level` |
+|---|---|---|
+| Province; Kinshasa province-city | states | Preserve ISO province/city category; `province`/`ville` local term;1 |
+| Ordinary ville directly under province | cities | `city / ville /2`; basic urban identity, no duplicate county required merely from COD ADM2 |
+| Kinshasa's own province-city identity | cities, if separately retained and same scope proved | `city / ville /1`; do not insert a fictitious level2 ville between state and communes |
+| Territoire under province | counties | `administrative district / territoire /2` |
+| Commune under a ville | cities | `section / commune /3` (Kinshasa branch2); autonomy does not preclude section |
+| Rural commune; secteur; chefferie under territoire | cities | `municipality / commune`, `/ secteur`, `/ chefferie`, all3 |
+| Quartier; groupement incorporé under commune | cities | `section / quartier` or `/ groupement incorporé`, parent depth+1:usually4, Kinshasa3 |
+| Groupement under secteur/chefferie; village under groupement | cities | `section / groupement /4`; `village / village /5`. A retained physical locality needs proof it is that village; otherwise its own lower branch must be established |
+
+This package applies `city / ville / 2` to 30 independently bound existing villes, and `city / ville / 1` to the separately retained Kinshasa province-city identity. It adds the Zongo ville at level 2 and the Masina commune as `section / commune / 2` under Kinshasa city, with its immediate parent. It adds only 13 required territoires as `administrative district / territoire / 2` counties and links the 13 proved existing places. A basic ville is not duplicated as a county merely because COD-AB includes it in ADM2. The counties' own official source codes are retained in the ledger because the county schema has no code column.
+
+The other 52 existing rows keep their classification fields. A territoire row is never replaced with its seat. Bondo and Mbanza-Ngungu have unresolved territory/seat scope conflicts. Rural classes and depths are not inferred from GeoNames PPL/PPLA, population, capital status, generic Wikidata town/city classes or health-source Village/Avenue labels. No rural commune, secteur, chefferie, quartier, groupement or village class is assigned by this package. Commune autonomy does not preclude section. No absent-parent or urban-containment exception is introduced.
+
+Sources: [Organic Law 08/016](https://www.relation-parlement.gouv.cd/uploads/textes/68f8f48941e2d_Loi%20organique%20n%C2%B0%2008-016%20du%2007%20octobre%202008%20portant%20composition%2C%20organisation%20et%20fonctionnement%20des%20Entit%C3%A9s%20Territoriales%20D%C3%A9centralis%C3%A9es%20et%20leurs%20rapports%20avec%20l%27Etat%20et%20les%20Provinces%20VF.pdf), [Organic Law 10/011](https://www.leganet.be/Legislation/Droit%20Public/Administration.ter/Loi.10.011.18.05.2010.pdf), [2023 Gazette, Law 23/025, Annex I.2 and II.2](https://www.ceni.cd/sites/default/files/2023-10/J.O.%20n%C2%B0%20sp%C3%A9cial%20du%2024%20juin%202023_REPARTITION%20DES%20SIEGES.pdf), [COD-AB, 26 November 2026](https://data.humdata.org/dataset/cod-ab-cod). The unchanged 26-state ISO crosswalk and per-field evidence are retained in `.github/fixes-docs/ledgers/cd_model_v6x.jsonl` and its source registry.
+
+Named-licence value admission: own Wikidata structured claims and labels (CC0) supply each admitted civil class and the new native/parent values. Own official-city P31 Q117214267, through its explicit second-level class Q12357832, supplies ordinary ville depth. Kinshasa's own P31 Q10864048 supplies depth 1; its own largest-city class supplies city/ville. Masina's own commune class Q117209621 and P131 Kinshasa supply its class and immediate parent, hence depth 2. Each county's own territoire P31 Q7703797 supplies administrative district/territoire; its own coded COD-AB level attribute supplies depth 2. The laws and Gazette have no named open licence and serve only as agreement checks. Statutory copyright exclusions do not waive this admission rule. The 134 affected fields on 46 rows are rebound without changing any value; no affected field is held.
+
+## Poland: recall closure and published gmina parents
+
+Adds nine villages, twelve Gdańsk districts, five Wrocław osiedla and twelve distinct gminas. Links 23 existing children to their whole-gmina parents. Districts and osiedla use section at level 3 beneath their city. Gminas use municipality at level 3; villages use village at level 4. Published own points only. Twelve Gdańsk 2018 counts use Creative Commons Attribution (CC BY), version unspecified. Twelve whole-gmina GUS counts refer to 30 June 2026. Other new populations stay empty. Existing P405 and L/D70 exceptions are unchanged. Evidence: `.github/fixes-docs/ledgers/pl_close_v6x.jsonl` and `.sources.json`.
+
+## Bangladesh: identity and upazila model (16 December 2026)
+
+
+Legal sources: [Constitution,arts.59–60](https://bdlaws.minlaw.gov.bd/act-367.html); [Upazila Parishad Act1998](https://bdlaws.minlaw.gov.bd/act-details-827.html); [Local Government(Paurashava) Act2009,ss.2–6 and ward provisions](https://bdlaws.minlaw.gov.bd/act-details-1024.html); [City Corporation Act2009,s.3(7),s.3A and ward provisions](https://bdlaws.minlaw.gov.bd/act-print-1026.html?lang=bn); [Union Parishad Act2009,ss.2–4](https://bdlaws.minlaw.gov.bd/act-details-1027.html). These official texts establish administrative units and distinguish municipality, corporation, union and electoral wards. **No named open redistribution licence for these website editions was established.** Use them for legal/category facts and notifications, as the accepted Pakistan model does; get names/points/codes for bulk copying from an actual openly licensed edition. Do not call every government publication public domain or borrow the COD grant for a BBS report.
+
+| Official category / branch | Dataset | Proposed `type / type_local / level` |
+|---|---|---|
+| বিভাগ / division; জেলা / district | states | Existing ISO units, levels 1 and 2, with state parent links preserved |
+| উপজেলা / upazila, where intermediate | counties | `administrative district / উপজেলা /3`; police thana is not automatically an equivalent civil tier |
+| সিটি কর্পোরেশন / city corporation | cities | `municipality / সিটি কর্পোরেশন /3` on the direct-district branch; a separate physical city is `city` only after distinct own-place proof |
+| পৌরসভা / paurashava | cities | `municipality / পৌরসভা /3` if directly below district; level 4 **only if the applicable official administrative concordance proves an intervening upazila**, not merely point overlap. No uniform branch is admitted from current files |
+| ইউনিয়ন / union local-government unit | cities | `municipality / ইউনিয়ন /4` below upazila; use the exact national register's spelling/category |
+| Urban ward, ওয়ার্ড; named মহল্লা where separately bound | cities | `section / ওয়ার্ড` one below its corporation/paurashava; a mahalla one below its own proved immediate ward/urban parent, never from the name alone |
+| Rural গ্রাম / village, or a separately designated locality | cities | `village / গ্রাম` below its proved union/administrative branch; normally level 5 on a direct union→village chain. The Union Act's section 9 electoral wards are not, by themselves, proof of another civil tier for every village. A rural locality without its own class/chain remains held |
+
+These are proposed branch rules; the two urban municipality variants need the official jurisdictional concordance before row assignment. Do not manufacture “urban locality” as a local official term. Statistical mouzas, police thanas, reserved-seat wards and city-corporation boundaries must be distinguished from civil hierarchy. Dhaka physical city, the former corporation and Dhaka North/South corporations are different scopes; s.3A is not a direction to relabel a city key as one corporation.
+
+
+This package implements five upazila counties and five containing-county links. No city class or depth is admitted without the separate own-identity and official branch proof. District-versus-seat holds remain explicit. See [.github/fixes-docs/ledgers/bd_model_v6x.jsonl](.github/fixes-docs/ledgers/bd_model_v6x.jsonl).
+
+## China cn_classes category register
+
+The cn_classes_v6x ledger retains existing territorial identities. Exact own and parent code/name bindings are checked against MCA’s official 2023 county-and-above list. Prefecture and county city categories use `市`; statutory urban districts use `区`. Other own local categories retain their attested terms. Depth follows the China model above. Own county counterparts are permitted; otherwise the deepest proved represented county is used. Parent links require the immediate represented city-table unit and adjacent depth. Deferred components remain held.
+
+Township values and links rest on the third-party uiwjs/province-city-china mirror of MCA’s tree at a708f0df0ebdb68f09f5fcf6345367f7d5e9a7dc. The mirror alone does not supply independent own category proof. All 213 township candidates remain held in this package. No category is filled from a name suffix or a seat role.
