@@ -2867,8 +2867,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "16.57868000",
     "longitude": "82.00609000",
@@ -2900,7 +2900,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q588625",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11238
   },
   {
     "id": 57659,
@@ -6918,8 +6920,8 @@
     "state_code": "KA",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "18.25397000",
     "longitude": "77.41761000",
@@ -6951,7 +6953,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q582573",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "town panchayat",
+    "county_id": 11059
   },
   {
     "id": 57769,
@@ -17424,13 +17428,13 @@
   },
   {
     "id": 58042,
-    "name": "Bilgi",
+    "name": "Bilagi",
     "state_id": 4026,
     "state_code": "KA",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "16.34714000",
     "longitude": "75.61804000",
@@ -17438,12 +17442,12 @@
     "population": 17792,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Bilgi",
+      "br": "Bilagi",
       "ko": "빌라기",
       "pt-BR": "Bilagi",
       "pt": "Bilagi",
       "nl": "Bilgi",
-      "hr": "Bilgi",
+      "hr": "Bilagi",
       "fa": "بیلگی",
       "de": "Bilagi",
       "es": "Bilagi",
@@ -17451,10 +17455,10 @@
       "ja": "ビラギ",
       "it": "Bilgi",
       "zh-CN": "比尔吉",
-      "tr": "Bilgi",
+      "tr": "Bilagi",
       "ru": "Билаги",
       "uk": "Білгі",
-      "pl": "Bilgi",
+      "pl": "Bilagi",
       "hi": "बिल्गी",
       "ar": "بيلجي"
     },
@@ -17462,7 +17466,9 @@
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
     "wikiDataId": "Q796485",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "town panchayat",
+    "county_id": 11861
   },
   {
     "id": 58043,
@@ -18541,8 +18547,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "18.57366000",
     "longitude": "83.35925000",
@@ -18574,7 +18580,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q861841",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11859
   },
   {
     "id": 58071,
@@ -18583,8 +18591,8 @@
     "state_code": "TG",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "18.66208000",
     "longitude": "77.88581000",
@@ -18616,7 +18624,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q859167",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11052
   },
   {
     "id": 58072,
@@ -20858,8 +20868,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "15.90422000",
     "longitude": "80.46743000",
@@ -20891,7 +20901,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q633274",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11241
   },
   {
     "id": 58138,
@@ -41994,8 +42006,8 @@
     "state_code": "KA",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "13.31216000",
     "longitude": "76.94102000",
@@ -42027,7 +42039,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q559413",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "town panchayat",
+    "county_id": 11071
   },
   {
     "id": 132008,
@@ -42120,8 +42134,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "16.43547000",
     "longitude": "80.99555000",
@@ -42153,7 +42167,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2350125",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11049
   },
   {
     "id": 132011,
@@ -42702,8 +42718,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "15.17112000",
     "longitude": "77.36244000",
@@ -42735,7 +42751,9 @@
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
     "wikiDataId": "Q586397",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11854
   },
   {
     "id": 132028,
@@ -45185,8 +45203,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "13.82807000",
     "longitude": "77.49143000",
@@ -45218,7 +45236,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q760056",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11245
   },
   {
     "id": 132100,
@@ -53492,8 +53512,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "14.11168000",
     "longitude": "78.15982000",
@@ -53525,7 +53545,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2351757",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11245
   },
   {
     "id": 132329,
@@ -55281,8 +55303,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "15.21542000",
     "longitude": "79.90390000",
@@ -55314,7 +55336,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2564821",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11053
   },
   {
     "id": 132373,
@@ -59678,8 +59702,8 @@
     "state_code": "GJ",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "24.02990000",
     "longitude": "73.04632000",
@@ -59711,7 +59735,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q9461",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11006
   },
   {
     "id": 132490,
@@ -64521,8 +64547,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "17.01620000",
     "longitude": "81.72934000",
@@ -64554,7 +64580,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2235664",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11044
   },
   {
     "id": 132618,
@@ -74537,8 +74565,8 @@
     "state_code": "KA",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "12.52230000",
     "longitude": "76.89746000",
@@ -74569,7 +74597,9 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1006277"
+    "wikiDataId": "Q1006277",
+    "type_local": "city municipal council",
+    "county_id": 11068
   },
   {
     "id": 132899,
@@ -80619,8 +80649,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "16.47635000",
     "longitude": "79.43533000",
@@ -80652,7 +80682,9 @@
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
     "wikiDataId": "Q2241562",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11242
   },
   {
     "id": 133056,
@@ -82931,8 +82963,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "13.32139000",
     "longitude": "79.58557000",
@@ -82964,7 +82996,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q3869911",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11042
   },
   {
     "id": 133115,
@@ -86961,13 +86995,13 @@
   },
   {
     "id": 133214,
-    "name": "Nidadavole",
+    "name": "Nidadavolu",
     "state_id": 4017,
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "16.90572000",
     "longitude": "81.67222000",
@@ -86975,23 +87009,23 @@
     "population": 43809,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Nidadavole",
+      "br": "Nidadavolu",
       "ko": "니다다볼레",
       "pt-BR": "Nidadavole",
       "pt": "Nidadavole",
       "nl": "Nidadavole",
-      "hr": "Nidadavole",
+      "hr": "Nidadavolu",
       "fa": "نیداداولو",
-      "de": "Nidadavole",
+      "de": "Nidadavolu",
       "es": "Nidadavole",
       "fr": "Nidadavolu",
       "ja": "ニダダヴォレ",
       "it": "Nidadavole",
       "zh-CN": "尼达达沃莱",
-      "tr": "Nidadavole",
+      "tr": "Nidadavolu",
       "ru": "Нидадаволе",
       "uk": "Нідадаволе",
-      "pl": "Nidadavole",
+      "pl": "Nidadavolu",
       "hi": "निदादावोले",
       "ar": "نيدادافولي"
     },
@@ -86999,7 +87033,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2563407",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11044
   },
   {
     "id": 133215,
@@ -90081,8 +90117,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "16.78854000",
     "longitude": "80.84593000",
@@ -90114,7 +90150,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2734090",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11239
   },
   {
     "id": 133295,
@@ -98822,8 +98860,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "13.44189000",
     "longitude": "79.55314000",
@@ -98854,7 +98892,9 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1945739"
+    "wikiDataId": "Q1945739",
+    "type_local": "municipality",
+    "county_id": 11243
   },
   {
     "id": 133520,
@@ -106548,13 +106588,13 @@
   },
   {
     "id": 133729,
-    "name": "Rayachoti",
+    "name": "Rayachoty",
     "state_id": 4017,
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "14.05723000",
     "longitude": "78.75056000",
@@ -106562,12 +106602,12 @@
     "population": 91234,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Rayachoti",
+      "br": "Rayachoty",
       "ko": "라야코티",
       "pt-BR": "Rayachoti",
       "pt": "Rayachoti",
       "nl": "Rayachoti",
-      "hr": "Rayachoti",
+      "hr": "Rayachoty",
       "fa": "رایاچوتی",
       "de": "Rayachoti",
       "es": "Rayachoti",
@@ -106575,10 +106615,10 @@
       "ja": "ラヤチョッティ",
       "it": "Rayachoti",
       "zh-CN": "拉耶乔蒂",
-      "tr": "Rayachoti",
+      "tr": "Rayachoty",
       "ru": "Раячоти",
       "uk": "Раячоті",
-      "pl": "Rayachoti",
+      "pl": "Rayachoty",
       "hi": "रायचोटी",
       "ar": "راياتشوتي"
     },
@@ -106586,7 +106626,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2349951",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11244
   },
   {
     "id": 133730,
@@ -124929,8 +124971,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "17.35905000",
     "longitude": "82.54607000",
@@ -124962,7 +125004,9 @@
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
     "wikiDataId": "Q2576041",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11237
   },
   {
     "id": 134223,
@@ -134479,8 +134523,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.74000000",
     "longitude": "88.79000000",
@@ -134512,7 +134556,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q585014",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 141865,
@@ -134694,8 +134740,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.79000000",
     "longitude": "88.32000000",
@@ -134727,7 +134773,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q625394",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11809
   },
   {
     "id": 141870,
@@ -134823,8 +134871,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.65000000",
     "longitude": "88.34000000",
@@ -134856,7 +134904,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q601897",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10897
   },
   {
     "id": 141873,
@@ -135073,8 +135123,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.25000000",
     "longitude": "87.06666667",
@@ -135106,7 +135156,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1949030",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10891
   },
   {
     "id": 141879,
@@ -135115,8 +135167,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.97000000",
     "longitude": "88.40000000",
@@ -135148,7 +135200,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q622607",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11809
   },
   {
     "id": 141880,
@@ -135453,8 +135507,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.35000000",
     "longitude": "88.44000000",
@@ -135486,7 +135540,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q708616",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11807
   },
   {
     "id": 141888,
@@ -135666,8 +135722,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.93000000",
     "longitude": "88.25000000",
@@ -135699,7 +135755,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2341938",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10903
   },
   {
     "id": 141893,
@@ -135752,8 +135810,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "24.10000000",
     "longitude": "88.25000000",
@@ -135785,7 +135843,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q633530",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10903
   },
   {
     "id": 141895,
@@ -135794,8 +135854,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.82000000",
     "longitude": "88.35000000",
@@ -135827,7 +135887,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2453308",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11809
   },
   {
     "id": 141896,
@@ -136047,8 +136109,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.47000000",
     "longitude": "88.17000000",
@@ -136080,7 +136142,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q858488",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11807
   },
   {
     "id": 141903,
@@ -136257,8 +136321,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.08000000",
     "longitude": "88.52000000",
@@ -136290,7 +136354,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q857581",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10904
   },
   {
     "id": 141908,
@@ -136382,8 +136448,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.86666667",
     "longitude": "88.38333333",
@@ -136415,7 +136481,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q695591",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipal corporation",
+    "county_id": 11809
   },
   {
     "id": 141911,
@@ -136592,8 +136660,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "21.78000000",
     "longitude": "87.75000000",
@@ -136625,7 +136693,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q1192104",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10901
   },
   {
     "id": 141916,
@@ -137056,8 +137126,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "24.68000000",
     "longitude": "87.97000000",
@@ -137088,7 +137158,9 @@
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1265617"
+    "wikiDataId": "Q1265617",
+    "type_local": "municipality",
+    "county_id": 10903
   },
   {
     "id": 141928,
@@ -137097,8 +137169,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "26.60000000",
     "longitude": "89.02000000",
@@ -137130,7 +137202,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1259697",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10898
   },
   {
     "id": 141929,
@@ -137139,8 +137213,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.20000000",
     "longitude": "88.20000000",
@@ -137172,7 +137246,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1264213",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11807
   },
   {
     "id": 141930,
@@ -137222,8 +137298,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "26.13000000",
     "longitude": "89.47000000",
@@ -137255,7 +137331,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1264946",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10894
   },
   {
     "id": 141932,
@@ -137307,8 +137385,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.80000000",
     "longitude": "87.38000000",
@@ -137340,7 +137418,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q656516",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10893
   },
   {
     "id": 141934,
@@ -137349,8 +137429,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.55000000",
     "longitude": "87.32000000",
@@ -137382,7 +137462,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q5088",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipal corporation",
+    "county_id": 11200
   },
   {
     "id": 141935,
@@ -137391,8 +137473,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "21.90000000",
     "longitude": "87.53000000",
@@ -137424,7 +137506,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1525290",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10901
   },
   {
     "id": 141936,
@@ -137768,8 +137852,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.82000000",
     "longitude": "88.37000000",
@@ -137800,7 +137884,9 @@
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q515118"
+    "wikiDataId": "Q515118",
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 141945,
@@ -137809,8 +137895,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.67000000",
     "longitude": "87.72000000",
@@ -137842,7 +137928,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1707341",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10902
   },
   {
     "id": 141946,
@@ -137895,8 +137983,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.87000000",
     "longitude": "88.76000000",
@@ -137928,7 +138016,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1707370",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 141948,
@@ -138363,8 +138453,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "26.33000000",
     "longitude": "88.77000000",
@@ -138396,7 +138486,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q919568",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10894
   },
   {
     "id": 141959,
@@ -138405,8 +138497,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.95000000",
     "longitude": "88.42000000",
@@ -138438,7 +138530,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q1707695",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 141960,
@@ -138698,8 +138792,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.57688000",
     "longitude": "88.31857000",
@@ -138731,7 +138825,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q205697",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipal corporation",
+    "county_id": 10897
   },
   {
     "id": 141967,
@@ -139450,8 +139546,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "27.07059000",
     "longitude": "88.47529000",
@@ -139483,7 +139579,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q500877",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11198
   },
   {
     "id": 141985,
@@ -139492,8 +139590,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.22000000",
     "longitude": "88.37000000",
@@ -139525,7 +139623,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2733606",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10892
   },
   {
     "id": 141986,
@@ -139534,8 +139634,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.97500000",
     "longitude": "88.43444444",
@@ -139567,7 +139667,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2734589",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10904
   },
   {
     "id": 141987,
@@ -139576,8 +139678,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.67000000",
     "longitude": "88.37000000",
@@ -139608,7 +139710,9 @@
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q68953"
+    "wikiDataId": "Q68953",
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 141988,
@@ -139702,8 +139806,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.95000000",
     "longitude": "88.03000000",
@@ -139735,7 +139839,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1464395",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10903
   },
   {
     "id": 141991,
@@ -139788,8 +139894,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.65000000",
     "longitude": "88.13000000",
@@ -139821,7 +139927,9 @@
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
     "wikiDataId": "Q2138465",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10892
   },
   {
     "id": 141993,
@@ -139916,8 +140024,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.33023900",
     "longitude": "87.32365300",
@@ -139948,7 +140056,9 @@
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q588477"
+    "wikiDataId": "Q588477",
+    "type_local": "municipality",
+    "county_id": 10902
   },
   {
     "id": 141996,
@@ -139957,8 +140067,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.70000000",
     "longitude": "87.68000000",
@@ -139990,7 +140100,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2341768",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10902
   },
   {
     "id": 141997,
@@ -140043,8 +140155,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.72000000",
     "longitude": "88.38000000",
@@ -140075,7 +140187,9 @@
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2120110"
+    "wikiDataId": "Q2120110",
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 141999,
@@ -140213,8 +140327,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.70000000",
     "longitude": "88.35000000",
@@ -140245,7 +140359,9 @@
     "created_at": "2020-05-25T03:04:27",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2235942"
+    "wikiDataId": "Q2235942",
+    "type_local": "municipality",
+    "county_id": 11809
   },
   {
     "id": 142003,
@@ -140254,8 +140370,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.40584810",
     "longitude": "88.49589350",
@@ -140287,7 +140403,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1006338",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10904
   },
   {
     "id": 142004,
@@ -140508,8 +140626,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "26.88000000",
     "longitude": "88.28000000",
@@ -140541,7 +140659,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q1025634",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10895
   },
   {
     "id": 142010,
@@ -140723,8 +140843,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.70000000",
     "longitude": "88.45000000",
@@ -140756,7 +140876,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2230683",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 142015,
@@ -140980,8 +141102,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "26.34197000",
     "longitude": "89.21555000",
@@ -141013,7 +141135,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2453407",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10894
   },
   {
     "id": 142021,
@@ -141188,8 +141312,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.20000000",
     "longitude": "88.12000000",
@@ -141221,7 +141345,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2563886",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10892
   },
   {
     "id": 142026,
@@ -141397,8 +141523,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "24.18000000",
     "longitude": "88.27000000",
@@ -141430,7 +141556,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q1017175",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10903
   },
   {
     "id": 142032,
@@ -141439,8 +141567,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.40722222",
     "longitude": "88.37777778",
@@ -141472,7 +141600,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q1006330",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10904
   },
   {
     "id": 142033,
@@ -141608,8 +141738,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.90000000",
     "longitude": "88.42000000",
@@ -141641,7 +141771,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q68593",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 142038,
@@ -141693,8 +141825,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "24.30000000",
     "longitude": "87.82000000",
@@ -141726,7 +141858,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q6960882",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10893
   },
   {
     "id": 142040,
@@ -142246,8 +142380,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.69000000",
     "longitude": "88.37000000",
@@ -142278,7 +142412,9 @@
     "created_at": "2020-05-25T03:04:27",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1801463"
+    "wikiDataId": "Q1801463",
+    "type_local": "municipality",
+    "county_id": 11806
   },
   {
     "id": 142053,
@@ -142287,8 +142423,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.42000000",
     "longitude": "87.70000000",
@@ -142320,7 +142456,9 @@
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
     "wikiDataId": "Q7131588",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10901
   },
   {
     "id": 142054,
@@ -142458,8 +142596,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.47000000",
     "longitude": "88.15000000",
@@ -142491,7 +142629,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2228596",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11807
   },
   {
     "id": 142059,
@@ -142667,8 +142807,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.55000000",
     "longitude": "86.67000000",
@@ -142700,7 +142840,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q3929423",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10905
   },
   {
     "id": 142065,
@@ -142709,8 +142851,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "25.61666667",
     "longitude": "88.11666667",
@@ -142742,7 +142884,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2304045",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10896
   },
   {
     "id": 142066,
@@ -142878,8 +143022,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.83000000",
     "longitude": "87.62000000",
@@ -142911,7 +143055,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2016742",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10902
   },
   {
     "id": 142070,
@@ -142963,8 +143109,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.17381240",
     "longitude": "88.56367700",
@@ -142996,7 +143142,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2036954",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10904
   },
   {
     "id": 142072,
@@ -143089,8 +143237,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.71000000",
     "longitude": "88.35000000",
@@ -143122,7 +143270,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2453443",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11809
   },
   {
     "id": 142075,
@@ -143382,13 +143532,13 @@
   },
   {
     "id": 142081,
-    "name": "Santipur",
+    "name": "Shantipur",
     "state_id": 4853,
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.25000000",
     "longitude": "88.43000000",
@@ -143396,20 +143546,20 @@
     "population": 151777,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Santipur",
+      "br": "Shantipur",
       "ko": "산티푸르",
       "pt-BR": "Santipur",
       "pt": "Santipur",
       "nl": "Shantipur",
-      "hr": "Santipur",
+      "hr": "Shantipur",
       "fa": "سانتیپور",
       "de": "Shantipur",
       "es": "Santipur",
-      "fr": "Santipur",
+      "fr": "Shantipur",
       "ja": "サンティプル",
       "it": "Santipur",
       "zh-CN": "桑蒂普尔",
-      "tr": "Santipur",
+      "tr": "Shantipur",
       "ru": "Шантипур",
       "uk": "Сантіпур",
       "pl": "Shantipur",
@@ -143420,7 +143570,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q2035284",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10904
   },
   {
     "id": 142082,
@@ -143557,8 +143709,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.75000000",
     "longitude": "88.34000000",
@@ -143590,7 +143742,9 @@
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
     "wikiDataId": "Q1815367",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11809
   },
   {
     "id": 142086,
@@ -143893,8 +144047,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.30000000",
     "longitude": "87.42000000",
@@ -143926,7 +144080,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2560660",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10891
   },
   {
     "id": 142094,
@@ -144103,8 +144259,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "23.91666667",
     "longitude": "87.53333333",
@@ -144136,7 +144292,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2667851",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 10893
   },
   {
     "id": 142099,
@@ -144311,8 +144469,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.89000000",
     "longitude": "88.02000000",
@@ -144344,7 +144502,9 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q2453287",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11809
   },
   {
     "id": 142104,
@@ -165422,8 +165582,8 @@
     "state_code": "WB",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "22.43820000",
     "longitude": "88.43205000",
@@ -165435,7 +165595,9 @@
     "updated_at": "2026-10-05T14:45:49",
     "flag": 1,
     "wikiDataId": "Q261988",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11807
   },
   {
     "id": 164841,
@@ -165677,8 +165839,8 @@
     "state_code": "AP",
     "country_id": 101,
     "country_code": "IN",
-    "type": "city",
-    "level": null,
+    "type": "municipality",
+    "level": 3,
     "parent_id": null,
     "latitude": "13.75514000",
     "longitude": "79.70143000",
@@ -165690,7 +165852,9 @@
     "updated_at": "2026-10-05T14:45:49",
     "flag": 1,
     "wikiDataId": "Q1772763",
-    "population_year": 2011
+    "population_year": 2011,
+    "type_local": "municipality",
+    "county_id": 11243
   },
   {
     "id": 164853,
