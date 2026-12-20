@@ -158382,3 +158382,79 @@ Rollback: revert this field patch, parent additions, additive ledger, source reg
 55 populated places receive local categories and municipal levels after own-code or independently proved own administrative place identity, exact official name, subject, own point and complete current classifier chain checks. Every followed annulment branch is retained, including unresolved branches. Official documents supply individual class facts under Civil Code article 1259(6)(1). 38 county links use proved existing county codes or linked same-code siblings. 0 immediate city-table parent links are added.
 
 Names, translations, points, populations, item identifiers and all frozen recall pairings remain unchanged. The combined ru_build1_v6x ledger covers all 5269 existing rows. 1681 rows still lack a local class or municipal depth. Regional equivalence, current reform and missing-parent dependencies remain open; no new exception is adopted.
+
+## DE and PL translations
+
+I fill translations on 5 DE and 501 PL rows following the repository's #1643 translation rule: the verified own-item label, disambiguators and extra leading type words removed, checked against the record name; otherwise the name for Latin-script languages, otherwise omit the key. German names that differ match the own item's German Wikipedia title.
+
+I use 3879 labels as is, clean 284, replace 66 with the record name and leave out 35. Missing source labels remain absent. I hold Dominów (202767), Godziszów Trzeci (202384), Piszczac (213146) and Rychtal (213147). No other field or row changes.
+
+Every sweep11 numerator, denominator, residual ID, invalid-stored set, frozen recall pairing and hierarchy cohort stays unchanged.
+
+| Country | W | P | T | L | D | C | H | R | Z |
+|---|---|---|---|---|---|---|---|---|---|
+| DE | 7336/7601 | 6403/7601 | 7601/7601 | 7279/7601 | 7279/7601 | 7079/7097 | 951/1004 | 7178/7236 | 7178/7178 |
+| PL | 4983/5066 | 4429/5066 | 5066/5066 | 4986/5066 | 4986/5066 | 4888/4888 | 2701/2720 | 2484/2509 | 2484/2484 |
+
+The tr_fill_v6x ledger records 506 changes and four holds. Its source registry tr_fill_v6x.sources.json records each cited Wikidata read (URL, retrieval time, status, size, SHA-256 and licence); the evidence files themselves are kept outside this repository. Revert the patch to roll back; no IDs change.
+
+The fixed sweep11 semantic sample S remains 60/60 in both DE and PL; changed sample translations follow the same verified own-item rule. No sample is redrawn.
+
+## Russia frozen recall reconciliation
+
+Corrected 22 existing populated-place rows from their own Wikidata identities, literal official OKTMO codes, Russian names and subjects. English names follow own English article titles or own item labels. Seven Volgograd populated places receive their own settlement categories and proper names. Wrong stored points are replaced by literal active own CC0 coordinates. Translations follow the written #1643 translation rule: the own label with qualifiers and leading type words removed, checked against the name; otherwise the name for Latin-script languages, or the language is omitted. No settlement is added and no frozen population is imported.
+
+Frozen recall changes from 4402/4619 to 4423/4619, a net gain of 21. There are 0 lost pairs. 196 frozen features remain unresolved. No exception is adopted. Every frozen feature has an individual reconciliation and next route. Official current-reform, missing-identity, own containment and complete addition routes remain open. The existing population disposition and six settled timezone comparator decisions remain in force.
+
+Sources: Wikidata contributors, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ . GeoNames frozen benchmark, CC BY 4.0, https://www.geonames.org/export/ . Official OKTMO category facts, official-document exclusion under Civil Code article 1259(6)(1). No geometry or official population is imported. Evidence and migration pins are recorded in ru_recall_v6x.jsonl and its source registry.
+
+## City translations: qualifiers and type words removed
+
+I remove trailing bracket qualifiers from 1,191 city translations, replace 57 copied comma-qualified names with the bare name, remove 53 trailing comma qualifiers and remove 3,496 leading type words or disambiguation numbers that the name does not have, on 2,976 rows in 30 country files, including Nepal. I keep type words and numbers that belong to the name, descriptive labels and uncertain renderings, holding 11,940 values unchanged. No fit score or replacement label is used. The tr_clean_v6x ledger records these translation-only changes; no migration events are added.
+
+## Germany: 1990 territory proof and own-part populations
+
+The de_st_pop2_v6x ledger fills 181 Sachsen-Anhalt populations from each own ARIS unit on 30 September 2026 after checking current whole-former-municipality scope and the official since-1990 territorial-change and code-bridge tables. It holds 32 targets: 7 with unproved own scope, 17 with territorial change, and 8 without a qualified own unit. These checking sources supply no stored value. Dobien receives no Reinsdorf total. Five Wetterau counts remain the separately published 1 January 2026 cells, credited to Wetteraukreis-Der Kreisausschuss under its declared CC BY licence without a version.
+
+ARIS qualifies as an official estimate based on each unit’s own register count; only blocked residents are distributed proportionally. The publisher confirmed in writing on 16 Dec 2026. The blocked share remains unknown; exact reconciliation of all 218 municipality totals to 1,367 published units does not measure it. Only population and population_year change. No migration events are added. The source registry records URL, retrieval time, status, size, SHA-256 and licence for each cited read; evidence files stay outside the repository.
+
+## DR Congo: Businga commune
+
+Businga (17240) is `municipality / commune / 3`. Decree 13/023 article 10(11) explicitly converts its cité into a commune, with its limits in Annex 3(11). The CENI 2023 government category list identifies Businga commune in Nord-Ubangi. Organic Law 10/011 article 2 and the own settlement-to-territoire binding establish province → territoire → commune. The distinct Businga territoire remains county 14204. The `cd_finish_v6x` ledger retains the individual proof and per-row outcomes for completed named source routes. The remaining 34 recall, 47 class, 47 depth and two population obligations are held. No new exclusion or denominator change is applied. One existing row changes; no row is added. Local class and depth each rise from 37/85 to 38/85. Recall remains 84/118 and population remains 0/2 under the existing CD-P83 scope.
+
+## Bangladesh: individual municipal categories and official-name holds
+
+I classify 16 independently identified towns as paurashavas from their current LGD category entries. I assign level 4 to nine existing and two added municipalities with official upazila concordances. I correct two own GeoNames points, add four municipalities and apply seven exact 2022 municipal census cells, five existing and two added. I hold Nageswari, Morrelgonj, Gafargaon and Badarganj because their admitting LGD roster entries supply no official English name. The remaining additions retain their order. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository. Remaining scope and branch holds stay individual.
+
+## City translations: qualifiers and type words removed, follow-up
+
+I clean 2,762 city translation values on 2,448 rows in 5 country files that the first pass left: 138 bracketed gmina endings on Polish rows, 2,548 type words already removed from the same row's other languages, 56 type words on rows skipped before, and 20 qualifiers or type words on Nepal's rows added in #2506. I keep 196 uncertain or own-name values unchanged. The tr_clean2_v6x ledger records every before and after value and row hash. No migration events are added.
+
+## Pakistan: completed source actions and proved field fills
+
+I add 162 own Wikidata items using their literal GeoNames codes, own points and settlement classes. I record 22 exact 2023 municipal population observations from [UNdata](https://data.un.org/Host.aspx?Content=UNdataUse), preserving differing figures and attributing UNdata. I classify Muzaffarabad and Mirpur as city / Municipal Corporation under AJK Local Government Act section 5(1)(f).
+
+I change 182 existing rows and add two classification events. I preserve unresolved county links, levels and parents. I adopt no exception.
+W rises from 293/491 to 455/491; P rises from 0/491 to 22/491; L rises from 276/491 to 278/491. C stays 0/276, D 272/491, H 0/4 and R 419/532. UNdata supplies exact own city-proper final 2023 census observations; the both-sexes total includes transgender persons. Official urban category entries are scope checks only. No differing population is replaced. The source registry records URL, retrieval time, status, size, SHA-256 and licence; source files remain outside the repository. The remaining source and scope limitations are documented; no country exception is adopted.
+
+I hold rows 85504, 85639, 85641 and 85682 because each own item has no P31. Their wikiDataId values remain as on master.
+
+## Nigeria: remaining source routes and own values
+
+652 existing records receive independently bound own Wikidata items. GeoNames original own keys and the national external-identifier index are checked independently of English articles; literal item classes, independently checked own ancestry and separate current INEC keys distinguish LGAs from settlements. Fourteen settlement items have no class statement (for example Anchau 76772, Q49277174, and Kumo 76993, Q49277778); each is bound instead by its exact GeoNames feature code, its own name and its original point, as the ledger's own_scope_class_note records. No existing item is replaced.
+
+Seven empty LGA populations receive their own July 2020 US Census Bureau BTOTL estimates from the previously admitted CC BY 4.0 edition. A dated IOM report supplies the Tarmua/Tarmuwa identity check only. Bori and Umundugba retain their settlement categories and receive proved level-3 immediate LGA branches. Only those two classification decisions add identity events. No rows are added or removed. School location wording for Obudu and Ikom is retained as a lead; it does not prove the current legal category.
+
+GeoNames and original GRID3 2020 are CC BY 4.0; original OCHA is CC BY 3.0 IGO; OAD is CC BY 4.0; Wikidata is CC0. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. The files stay outside the repository. Unsettled rows remain held; no new denominator exception is adopted.
+
+## Nigeria: 135 own-LGA populations and two own items corrected
+
+135 proved LGA records replace inherited town counts or older figures with exact U.S. Census Bureau July 2020 Age-Sex BTOTL estimates and population_year 2020. Old values, introducing commits, complete row hashes and exact cells are in ng_tail2_v6x. Maiduguri, Port Harcourt and Shomolu remain unchanged. Dawakin Kudu and Dawakin Tofa receive their exclusive own LGA items: INEC own-office pages explicitly pair Dawaki and Dawakin spellings. No identity events are added. Existing USCB edition attribution applies. The registry records each read: URL, retrieval time, status, size, SHA-256 and licence; files stay outside the repository.
+
+## Pakistan: 36 municipal categories from AJK and Balochistan
+
+I correct type and type_local for 36 existing own settlements using the AJK Local Government notification of 14 October 2022 and the Balochistan Local Councils Election Cell district-wise category list. Original GeoNames settlement keys bind 34 places; Hub and Kohlu use their own stored settlement Wikidata keys. Utal is an explicit own alias of Uthal. The accepted Pakistan mapping makes corporations city and committees town. I add 36 classification events and no counties. I hold levels and county/parent links without a complete current branch.
+
+The [ledger](ledgers/pk_finish5_v6x.jsonl) records exact before/after values and row hashes; its source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. The source files stay outside the repository. I credit both official category sources in SOURCES.txt. Direct official-index discovery replaces blocked search-engine discovery; remaining rows and actions are reviewed separately and no exception is adopted.
+
+I fill four own Wikidata items without P31 using their exact original GeoNames P1566 codes, own names and P625 points within 5 km, with no other contribution row holding the items. The proposal changes 39 rows and 72 fields, with 36 classification events. Item fills alone add no identity events.
