@@ -158286,7 +158286,7 @@ Original OS Open Names points (OGL v3.0) or literal own Wikidata P625 (CC0 1.0) 
 
 I rename 346 existing rows and correct 354 natives. I change 3192 translation values and retain all 1305 rows. I hold 240 rows, including one outside its own city and 6 suffixed English names. District rows remain unchanged.
 
-Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `a1af33da46314fcaa34583d831881d6e7f2010cb1fb618a25b8c34484b149407`. Source registry SHA-256: `0484490e9ab3f33b2f667b49990598a49f574a1586b3f6b94fa65cec634e0fe4`.
+Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `e8c94082261d84d6f22b99e0d7a424201e36f2402cf373535b47a27c536d29f9`. Source registry SHA-256: `e466507de8042f9ac7e1500c656938202a48a3125048e9cb893481fffd8258e6`.
 
 Rollback: revert this field patch and its additive ledger and events together.
 
@@ -158458,3 +158458,105 @@ I correct type and type_local for 36 existing own settlements using the AJK Loca
 The [ledger](ledgers/pk_finish5_v6x.jsonl) records exact before/after values and row hashes; its source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. The source files stay outside the repository. I credit both official category sources in SOURCES.txt. Direct official-index discovery replaces blocked search-engine discovery; remaining rows and actions are reviewed separately and no exception is adopted.
 
 I fill four own Wikidata items without P31 using their exact original GeoNames P1566 codes, own names and P625 points within 5 km, with no other contribution row holding the items. The proposal changes 39 rows and 72 fields, with 36 classification events. Item fills alone add no identity events.
+
+## Pakistan: district counties and settlement links
+
+I add 62 administrative districts with their own GeoNames ADM2 or Wikidata P625 points and link 232 unchanged settlements. District-only scope is proved by current own administration rosters preserving frozen COD-AB district members, with named member aliases and internal Tanawal creation traced; split and transfer conflicts stay held. Districts are level 3 under province and division in Balochistan, Khyber Pakhtunkhwa, Punjab, Sindh and Azad Kashmir. No division or tehsil is added, and parent_id stays null because those county parents are not represented. I make no city depth decision.
+
+I hold 103 source records, including unproved own points, scope differences, splits and non-district placeholders. I leave every administrative city record unchanged; Gwadar, Nowshera, Sahiwal, Sukkur and Tando Allahyar retain administrative-role duplicates by their original GeoNames district code, although their own original features are settlement points. These require a decision in the next major version. I also hold 16 current-list districts absent from the frozen layer; total district holds are 117, plus two non-district placeholders excluded. Corporations without whole-area single-district proof stay unlinked.
+
+C rises from 0/276 to 166/276 and remains below 274. W, P, L, D, H and R remain open. T, Z and the frozen 60-row sample retain their passing scores. Added counties and county_id fills add no migration events. The pk_districts_v6x ledger records complete before/after rows and hashes, district codes, original containment and per-link proof. Its registry records each read's URL, retrieval time, status, size, SHA-256 and licence; source files stay outside the repository.
+
+This is a partial second-round checkpoint: 20 additional roster equivalence decisions, Mansehra with internally created Tanawal, and Tando Muhammad Khan with its own Wikidata P625 point. Bajaur stays held because its Utman Khel member also appears in Malakand's current roster with a conflicting own-article link. Other held scope/point routes remain open; no exception is adopted. IDs 17000–17039 and all 158 earlier settlement links are retained; the additional counties continue at 17040–17061.
+
+## Egypt: additional own city local terms and 13 missing places
+
+I fill the Arabic local term مدينة on 29 existing city records. Their existing city identities are unchanged; each fill is recorded as a reviewed classification identity event, as #2501 did for the same kind of fill. Each term is bound to its own official Arabic city category and code, own GeoNames identity and agreeing own item points; a missing P31 is not a hold. I add El Ibrahimiya, Sahel Selim, Kassassin, El Qanayat, Badrashin, Tunis, Sidi Ghazy, Al Zayniyyah, El Ghanayem, Abu Kebir, New Damietta, Shalateen, Sheikh Zayed City as distinct own places with licensed GeoNames points, own Arabic category labels and own English article titles. The ledger is eg_finish_v6x.jsonl. Its registry records each cited read: URL, retrieval time, status, size, SHA-256 and licence. The evidence files stay outside the repository. Complete depths, required counties and eight section parents remain unresolved. This work does not adopt a residual exception.
+
+## Indonesia: population years and own-item discovery (id_class_v6x)
+
+Bandung and Surabaya receive population year 2020 from their own city-proper complete census observations in UNdata; the amounts already match. 102 original records have their Wikidata links corrected from their own named populated-place evidence and compatible points; administrative namesakes remain distinct. Current category, depth and complete-branch holds remain explicit. Source-native code and label searches replace invalid blocked search-engine attempts. 5 proved missing legal places and 1 needed district counties complete their own recorded branches. Own English article titles and independent official local names supply same-place naming corrections. Translation repairs preserve attested master exonyms and language scripts. Only explicitly identified wrong-meaning values and renamed-place labels change; no phonetic-fit test is applied. No exception is adopted. The registry records each cited read by URL, retrieval time, status, size, SHA-256 and licence.
+
+## Ethiopia: independent statistical town categories and Sheka and Gedeo zones (et_finish3_v6x)
+
+I distinguish a statistical settlement category from municipal incorporation. The Ethiopia regional model above and the plan section “ET — proposed regional variants and county-table resolution” apply. The exact per-field bars are retained in the accompanying ledger decisions: an own legal/category record or documented official statistical/settlement class with an independent same-scope binding can prove type and local type; only an entire current official branch can prove depth.
+
+106 existing physical settlements use the ESS July2023 Town column after exact original GeoNames name/alias and independent own-place and category corroboration. Korem (38669) and Alamata (164686) lie in archived COD ADM1 ET99 (Contested), rather than their stored Tigray state; both retain their contested-state hold. They use town / ከተማ; the bilingual urban legal text supplies terminology only, not incorporation. Their levels remain unresolved. Abomsa is rejected: its stored native is generic petition text and the roster town is in a different state. The three previously reviewed territorial classifications and two own-item fills are retained without converting a territory into its seat.
+
+Sheka Zone is added in counties at administrative district / ዞን /2. Southwest Constitution articles47(1)(c),86(1) and the own current five-member roster bind the original COD-AB ET1101 extent; Tepi/town is only a descriptor variant. Its point is its own GeoNames11750820 ADM2 point strictly inside the valid original polygon. Tippi links to this county with a conservative clearance of at least2km. Gedeo county18501 uses its own GN7670732 ADM2 point and complete13-member own roster; Bule town is explicitly internal to Bule woreda. South Ethiopia Constitution English45(1)(C),46(1) and Amharic83(1) prove the full region-to-zone branch. Irgachefe links with2168.95m clearance; Dila is rejected at784.61m. The historical cities key remains unchanged in identity; no redirect or table move is performed. Wolayita, Jimma and Metekel are withheld for current scope conflicts; containment does not cure them.
+
+The city rows 38696 Sheka and 38634 Gedeo describe the same two zones as county rows 18500 Sheka Zone and 18501 Gedeo Zone. The county rows are the canonical records for these zones and take every county link. The two city rows stay, classified the same way, because no row is removed between major versions; they are disclosed duplicates to remove or redirect in the next major version.
+
+20 missing towns use their own item and linked own article names/native spellings, exact GN code, own licensed point and current state boundary, with duplicate checks. No addition needs P1705 or a complete depth chain; no population is copied. Raw H stays0/7; no absence waiver is adopted. Population and unresolved dossiers remain open.
+
+[Official regional legal index](https://fjli.gov.et/Tedocs/E83C.php); [Sheka current roster](https://en.wikipedia.org/wiki/Sheka_Zone). The source registry records URL, retrieval time, status, size, SHA-256 and licence; retained source files remain outside the repository.
+
+## Indonesia: four own-feature village categories (id_recheck_v6x)
+
+Four existing populated-place keys receive their own current village category and level 4: Besuki, Laikit, Ngoro and Terbanggi Besar. Their exact GeoNames features, own Wikidata claims and current decree rows bind the category. Laikit retains its legacy name. Ngoro's separate ADM4 feature is disclosed and does not replace its original populated-place point. The deepest proved represented parents are their regency counties; city parent_id remains null. Names, translations, population and points are unchanged.
+
+Five secondary code joins and Curug Wetan are rejected where the named evidence does not establish equal scope. Curug gets no new row or recall pairing. Four classification events record the existing-key decisions. The new ledger records before/after rows and proofs; its source registry records each read, URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository. Revert this contribution to restore the four rows and their events together.
+
+## Ledger record and registry corrections (#2453)
+
+I correct the Hubei and Liaoning hold reasons and duplicate fields, add the historical Pishin and Zhob holds with their later #2516 settlement, update the Philippines merged-event note, correct Besch’s quoted table line, pin Buseck’s own-item revision, describe Japan’s eleven duplicate holds with unchanged names, complete the two German source registries, align the DR Congo credits and category-source wording, and refresh dependent file hashes including the stale Japan population event pin. No contribution row, event decision or row hash changes.
+
+## China cn_reg official register family
+
+I fill row-bound MCA 2023 local categories independently of held linked depth components. I change 311 existing rows: 147 county_id, 306 type_local, 1 level. Row 19644 (native 淮安市) is held: its code binds 淮安区, whose suffix differs from the row's own native name. Contributor rows in the four municipality pull requests remain unchanged. The cn_reg_v6x ledger records each change and its official code/name/parent binding. All 213 pinned township-mirror rows and current county/parent obligations have an exact accepted or rejected dataset-edition outcome. Independent township category evidence and population work remain open.
+
+## Philippines: own census, items and immediate parents (ph_finish_v6x)
+
+I add 23 own 2024 POPCEN population years and change 19 population values. I set 14 own Wikidata items. I classify original municipalities and barangays through own items, PSGC codes, attested names and raw own polygons, and link barangays to their immediate adjacent parents. Sagnay and General Mariano Alvarez use their own CC0 Wikidata points inside their own raw polygons. Ambuclao and Dulian use explicit historical correspondence and literal own census cells. I admit each field independently and preserve dated observations. 27 classification events cover every changed class, depth or parent. I use own English article titles or official own names and update translations only on renamed rows. No exception is adopted. The ph_finish_v6x registry records URL, retrieval time, status, size, SHA-256 and licence; evidence files remain outside the repository.
+
+## gb_finish_v6x: original place categories, complete branches and census years
+
+I fill 40 Welsh community local categories from each own current W04 code, original valid polygon, unchanged point and the official register category. I assess the category independently of the unresolved council style and level. I retain two exact 2011 own BUASD reference-year fills and fill the empty Letchworth population and its 2021 reference year from its exact own 2022-geography BUA census cell.
+
+I fill 4 Scottish locality categories by each exact original name and unchanged point inside its original NRS S19 polygon, independently of unresolved current council branches.
+
+I finish every row query in the complete OS Open Names and July 2024 Index of Place Names products. Their named-point records do not prove a missing local category, complete territorial branch, immediate parent, county scope or independent missing identity on the accepted field bars. I retain the unresolved fields and the other route families as open work. I adopt no exception. The gb_finish_v6x ledger and source registry record the guarded rows and each cited read: URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository.
+
+Rollback: revert these field changes, ledger, source registry, credits and classification events together.
+
+I finish all 1,390 U1 register and whole-area relation actions, joining all relevant RGC sheets including W06. I admit each proved field independently. The exact ledger records 73 changed rows, 68 classification events, and the original code/name, polygon, live parish overlap and complete published branch for each additional field. I also finish every P1, P2 and P3 action against the complete PP002, 2021 BUA and KS101EW products. I admit the safe own Letchworth cell after its statistical scope is proved, and retain each unsafe or unproved-area observation. I admit every independently proved local term, complete current depth and county link in the ledger, without waiting for another field. The remaining U5, U6, U7 and own-item U8 bulk products remain open.
+
+The final package changes 73 existing rows. Field totals are county_id 3, level 51, population 1, population_year 3, type_local 68. Current May 2026 parish coverage is checked independently of original polygon scope. Live RGC records take precedence over terminated historical rows of the same official code; the histories remain in the dossiers.
+
+## India: own-code register classifications (in_reg_v6x)
+
+I update county links for 93 existing records and classify 73 of them using their own Census codes and original designations, joined to the LGD national category and hierarchy registers of 12 October 2026. Each field is admitted independently under the accepted India model. The local category does not require the original 2011 designation to equal the later LGD designation. No population or point is copied. No row is added. I retain master classification values for 20 rows with same-name ULB entries in their own districts, preserving their independently proved county links. I keep eight reviewed locality classes after complete state/district ULB name exclusion. I leave name-based ULB code binding open.
+
+The in_reg_v6x ledger records complete before and after rows and their hashes. Its source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. Source files stay outside the repository. The live national LGD export requires a CAPTCHA, so this is an explicitly dated retained-edition build. Further register and section research remains open; no national exception is adopted.
+
+## Russia: continued exact county links and bulk own identities
+
+I change 134 existing rows and add 39 settlements, with 114 county-link fields (87 existing fills and 27 links in additions). I use each settlement’s own English Wikipedia title, otherwise its own English Wikidata label, otherwise BGN/PCGN romanisation, retaining a Latin qualifier only for a same-subject bare-name collision. I preserve official Russian native names and empty translations in additions. I record 123 classification events and hold 17 rows for own-identity reconciliation at their unchanged origin/master values. I retain Manaskent. I record the before and after rows, field-level values and canonical hashes in ru_finish_v6x, with an exact cited-source registry and every event pin.
+
+## Japan: independent own-place fields (jp_finish_v6x)
+
+I preserve exact own municipal and census proofs, licensed GeoNames points and independently proved additions. I emit 19 existing-row classification events and no events for additions or pure value changes.
+
+### Japan own scopes and immediate-parent fallback
+
+I change 119 existing rows and add 158 places. I accept 250 and reject 720 of 970 own-item targets. I leave Nokan unbound because the proposed item is an elementary school; Hondomachi-hondo and Kamogatacho Kamogata remain unbound because the proposed items are whole former municipalities. I classify all 101 reviewed town areas as locality with empty type_local, level and parent_id because their immediate municipality or ward is unproved or unrepresented. I do not skip a ward. I use the own ABR romanised name for 34 additions without a proved own English article, preserving each complete Japanese native.
+
+I retranslate all eight nonempty maps among the nine renamed existing rows using fitting own-item labels without trailing qualifiers, with the current name for Latin-script keys without a fitting label and no unproved other keys. Kamogata has no own item. I romanise eight further additions from their own official ABR kana readings in title case without macrons, preserving every complete Japanese native. I drop no addition. My totals remain 119 changed existing rows, 158 additions and 277 ledger entries.
+
+## Pakistan: additional districts and completed district route review
+
+I add 11 districts with proved current district-only scope and own licensed points: six own Wikidata P625 points and five own GeoNames ADM2 points. Districts are level 3 below province/territory and division; no city depth changes. Complete own rosters preserve the frozen members under individually recorded aliases. The Daulatpur taluka rename to Qazi Ahmed is explicitly traced to 2009.
+
+I link 37 additional unchanged settlements and retain all 232 previous links. C rises from 166/276 to 196/276. The 83 own-roster, 83 split/transfer, 83 member-origin and 15 own-point actions have final accepted/rejected outcomes. Unproved individual origins, outward transfers, own points and whole-corporation scope remain held. There are 92 frozen features held, including two non-civil placeholders, and 16 additional districts absent from the frozen edition. The remaining country exceptions require an explicit yes or no; population and the invalid Jutial parent edge remain open.
+
+The new county row is canonical for each district. Administrative-role duplicate city rows 85757 Umarkot, 85640 Nawabshah are retained until the next major version. I add no identity events for county additions or county_id fills. The pk_districts3_v6x ledger records complete before/after rows, hashes and individual proofs; its registry records each read's URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository.
+
+## India: eight eponymous principal-place ULB classifications (in_ulb_v6x)
+
+I classify Banswada, Kuppam, Manthani, Peddapalli, Podili, Narsampet, Nakrekal and Kothakota as municipality at level 3. Podili retains the independently corroborated local category nagar panchayat; the other seven take municipality. Each row has its own 2011 Census code, an explicit LGD village-to-land-region and land-region-to-ULB coverage chain in its own state/district/subdistrict, and current municipal corroboration without an unresolved merger or category conflict. This applies the accepted India model to the eponymous principal place; it does not equate historical and municipal extents or a covered ward with the whole municipality.
+
+I retain the independently proved district county links and leave population scope, names, points, translations and Wikidata identity unchanged. No rows are added. Twelve of the twenty current ULB binding candidates remain held for missing or conflicting coverage, merger notices or unresolved categories. Each changed row receives one classification event. The in_ulb_v6x ledger stores before/after rows, field changes and hashes. Its registry records each read: URL, retrieval time, status, size, SHA-256 and licence; evidence files stay outside the repository. LGD evidence is the retained 12 October 2026 edition; live export requires CAPTCHA.
+
+## China own-item and population families
+
+I finish the official-code and exact Chinese-name/parent item joins and the proved-own-item population edition. I update 589 existing rows with independently admitted scalar values. The [cn_items2_v6x ledger](ledgers/cn_items2_v6x.jsonl) records each value and its own-unit proof. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. No rows are added and no classes or hierarchy links change.

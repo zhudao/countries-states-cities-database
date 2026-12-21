@@ -2824,3 +2824,675 @@ Pakistan — 27 Balochistan council category facts (pk_finish5_v6x)
 Source: Balochistan Local Government and Rural Development Department, Local Councils Election Cell, Detail of Local Councils (District-wise). https://lgrd.gob.pk/local-councels-elections-cell/ (retrieved 19 December 2026 UTC).
 Terms/source: https://lgrd.gob.pk/local-councels-elections-cell/ — individual official category facts only; no general open licence or prescribed credit wording asserted. Credit: Local Government and Rural Development Department, Government of Balochistan. Corroborating Quetta pages: https://lgrd.gob.pk/metropolitan-corporation-quetta/ and https://lgrd.gob.pk/meeting-regarding-comprehensive-planning-for-the-four-recently-established-town-municipal-corporations-and-172-urban-union-councils-in-district-quetta/ (same fact-only basis).
 Changes: type and type_local, where different, for rows 85353 Barkhan, 85360 Bela, 85385 Chaman, 85406 Dalbandin, 85416 Dera Bugti, 85432 Duki, 85442 Gadani, 85465 Harnai, 85495 Jiwani, 85507 Kalat, 85548 Khuzdar, 85584 Loralai, 85586 Mach, 85599 Mastung, 85651 Ormara, 85658 Pasni, 85672 Quetta, 85721 Sibi, 85727 Sohbatpur, 85731 Surab, 85755 Turbat, 85760 Usta Muhammad, 85761 Uthal, 85773 Ziarat, 165444 Dera Murad Jamali, 85552 Kohlu, 174118 Hub. No populations, names, points or bulk tables are copied.
+
+
+pk_districts_v6x — Pakistan district records and links
+Dataset: Pakistan administrative boundaries (COD-AB), version 01; humanitarian edition 11 September 2024, resource updated 18 December 2026.
+Data: https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/65ca8eca-f530-41c7-ba74-460881fc66eb/download/pak_admin_boundaries.geojson.zip
+Terms: https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Credit: World Food Programme (WFP CO), Pakistan administrative boundaries, distributed by OCHA / Humanitarian Data Exchange, CC BY 3.0 IGO.
+Changes: CSC selected districts, crosswalked P-codes and ISO states, checked scope and containment, and linked settlements; no endorsement implied.
+Rows/fields: county ids 17000–17061, district identity, state grouping and scope; city ids 85329, 85330, 85333, 85334, 85336, 85337, 85338, 85339, 85340, 85341, 85343, 85344, 85345, 85346, 85347, 85349, 85351, 85354, 85355, 85359, 85363, 85364, 85366, 85367, 85369, 85370, 85371, 85373, 85377, 85378, 85380, 85382, 85383, 85386, 85387, 85388, 85389, 85390, 85392, 85393, 85394, 85399, 85400, 85403, 85407, 85408, 85409, 85411, 85414, 85421, 85425, 85426, 85428, 85429, 85431, 85433, 85434, 85435, 85438, 85439, 85440, 85441, 85446, 85447, 85448, 85449, 85451, 85452, 85453, 85455, 85460, 85461, 85462, 85464, 85466, 85467, 85469, 85470, 85471, 85473, 85476, 85477, 85480, 85482, 85483, 85484, 85485, 85486, 85488, 85492, 85496, 85499, 85500, 85503, 85505, 85506, 85508, 85510, 85512, 85513, 85517, 85519, 85520, 85522, 85524, 85525, 85526, 85527, 85528, 85529, 85532, 85534, 85536, 85538, 85539, 85541, 85542, 85545, 85546, 85547, 85555, 85557, 85558, 85559, 85560, 85561, 85564, 85567, 85573, 85580, 85582, 85583, 85587, 85589, 85592, 85593, 85594, 85595, 85596, 85597, 85598, 85601, 85603, 85606, 85607, 85608, 85609, 85613, 85616, 85617, 85619, 85620, 85621, 85622, 85624, 85626, 85631, 85632, 85633, 85636, 85639, 85641, 85642, 85644, 85647, 85651, 85652, 85653, 85655, 85657, 85659, 85660, 85662, 85663, 85664, 85665, 85667, 85670, 85676, 85678, 85681, 85685, 85686, 85687, 85689, 85694, 85697, 85701, 85705, 85709, 85712, 85714, 85715, 85719, 85722, 85729, 85733, 85734, 85736, 85738, 85741, 85744, 85745, 85746, 85747, 85750, 85751, 85752, 85753, 85754, 85756, 85762, 85768, 85769, 85770, 143765, 143767, 143770, 143771, 143774, 143779, 143780, 165443, 165445, 165448, 165450, 165454, 165455, 165463, 168148, 174119, 174120, county_id. No COD polygon centroid is copied as a point.
+
+Dataset: GeoNames Pakistan daily extract, retained 19 December 2026.
+Data: https://download.geonames.org/export/dump/PK.zip
+Terms: https://creativecommons.org/licenses/by/4.0/ ; https://www.geonames.org/export/
+Credit: GeoNames (www.geonames.org), CC BY 4.0.
+Changes: CSC selected each district's own ADM2 feature and formatted its coordinates to eight decimals, without moving the point.
+Rows/fields: county ids 17000–17061 except 17059, latitude and longitude; administrative-feature identities used to verify settlement county_id.
+
+Dataset: English Wikipedia own district articles, retrieved 20 December 2026 (India time).
+Data: https://en.wikipedia.org/wiki/Districts_of_Pakistan and the own article URLs enumerated in the pk_districts_v6x source registry.
+Terms: https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors, CC BY-SA 4.0; article histories identify contributors.
+Changes: CSC retained own English district titles, removed trailing disambiguators, and compared individual administrative scope facts.
+Rows/fields: county ids 17000–17061, name; own district administrative rosters corroborate scope. No table or population is imported.
+
+Dataset: Wikidata; individual own items in pk_districts_v6x source registry.
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata contributors, CC0.
+Rows/fields: county 17059 latitude and longitude from own Q112805 P625 (CC0), bound by its exact English district sitelink; wikiDataId for this own district item or where own P1566 equals the district's GeoNames ADM2 feature; direct P131 corroborates the specifically recorded near-edge settlement link.
+
+Dataset: timezone-boundary-builder 2026e (check only); IANA zone.tab.
+Data: https://github.com/evansiroky/timezone-boundary-builder/releases/tag/2026e ; https://data.iana.org/time-zones/tzdb/zone.tab
+Terms: https://opendatacommons.org/licenses/odbl/1-0/ ; https://data.iana.org/time-zones/tzdb/LICENSE
+Credit: timezone-boundary-builder contributors and OpenStreetMap contributors; IANA time zone database.
+Rows/fields: county ids 17000–17061, timezone Asia/Karachi; each own point checked inside its timezone polygon and PK's zone.tab entry.
+
+
+Egypt eg_finish_v6x — CAPMAS; SALB, contributed through OCHA/HDX, Egypt administrative level 0-3 boundaries (COD-AB), version 01, valid 17 April 2025. Data: https://data.humdata.org/dataset/cod-ab-egy . Terms: https://creativecommons.org/licenses/by/3.0/igo/legalcode . Attribution: CAPMAS; SALB; OCHA/HDX, Egypt COD-AB. Own category labels supply type_local on cities 31755,31759,31762,31770,31773,31783,31790,31793,31800,31825,31828,31844,31852,31855,31859,31865,31871,31873,31875,164639,164645,164647,164651,164654,164655,164658,164661,164671,164676,219800,219801,219802,219803,219804,219805,219806,219807,219808,219809,219810,219811,219812; they also supply type, native and own state checks on cities 219800, 219801, 219802, 219803, 219804, 219805, 219806, 219807, 219808, 219809, 219810, 219811, 219812. Category prefixes are separated from the own place names; no boundary geometry or population is copied. Preserve attribution, licence, disclaimer and modification notices; no endorsement is implied. Original data remain under CC BY 3.0 IGO.
+GeoNames eg_finish_v6x. Data: https://download.geonames.org/export/dump/EG.zip . Terms: https://creativecommons.org/licenses/by/4.0/ . Credit: GeoNames, CC BY 4.0. Own features 361103, 359892, 360577, 360612, 361473, 347196, 348507, 359480, 361301, 362485, 421251, 12056179, 12640364 supply latitude/longitude to cities 219800, 219801, 219802, 219803, 219804, 219805, 219806, 219807, 219808, 219809, 219810, 219811, 219812, padded to eight decimals. No population is copied.
+Wikidata eg_finish_v6x. Data: https://www.wikidata.org/wiki/Special:EntityData/Q12201321.json, https://www.wikidata.org/wiki/Special:EntityData/Q5601237.json, https://www.wikidata.org/wiki/Special:EntityData/Q5601921.json, https://www.wikidata.org/wiki/Special:EntityData/Q12191485.json, https://www.wikidata.org/wiki/Special:EntityData/Q4165238.json, https://www.wikidata.org/wiki/Special:EntityData/Q12203526.json, https://www.wikidata.org/wiki/Special:EntityData/Q141758574.json, https://www.wikidata.org/wiki/Special:EntityData/Q28747894.json, https://www.wikidata.org/wiki/Special:EntityData/Q3652733.json, https://www.wikidata.org/wiki/Special:EntityData/Q335716.json, https://www.wikidata.org/wiki/Special:EntityData/Q12211943.json, https://www.wikidata.org/wiki/Special:EntityData/Q311862.json, https://www.wikidata.org/wiki/Special:EntityData/Q4165945.json . Terms: https://www.wikidata.org/wiki/Wikidata:Licensing . Credit: Wikidata contributors, CC0 1.0. Own sitelink titles and item identifiers supply name/wikiDataId on cities 219800, 219801, 219802, 219803, 219804, 219805, 219806, 219807, 219808, 219809, 219810, 219811, 219812.
+Timezone-boundary-builder/TimezoneFinder eg_finish_v6x. Data: https://github.com/evansiroky/timezone-boundary-builder . Terms: https://www.openstreetmap.org/copyright . Credit: OpenStreetMap contributors, ODbL. Own-point Africa/Cairo checks on cities 219800, 219801, 219802, 219803, 219804, 219805, 219806, 219807, 219808, 219809, 219810, 219811, 219812; no geometry is stored.
+
+Wikipedia contributors eg_finish_v6x. Dataset: Sidi Ghazy article. Data: https://en.wikipedia.org/wiki/Sidi_Ghazy . Terms: https://creativecommons.org/licenses/by-sa/4.0/ . Credit: Wikipedia contributors, CC BY-SA 4.0. Own article governorate and city scope support the independent identity review for city 219806; the stored title and item identifier come from its own CC0 Wikidata sitelink. No prose or population is copied.
+
+
+Indonesia population reference years (id_class_v6x)
+Dataset: UNdata, City population by sex, city and city type, Demographic Statistics Database; United Nations Statistics Division.
+Data: https://data.un.org/Data.aspx?d=POP&f=tableCode%3A240%3BcountryCode%3A360
+Terms: https://data.un.org/Host.aspx?Content=UNdataUse
+Credit: UNdata, United Nations Statistics Division. Data and metadata may be copied freely, duplicated and further distributed provided that UNdata is cited as the reference.
+Selection: Indonesia, 2020, Total, Both Sexes, City proper, Census - de jure - complete tabulation, Final figure complete, source year 2021.
+Rows and fields: Bandung (56196) and Surabaya (57011), population_year = 2020. Existing population totals retained; no other stored field supplied.
+
+Indonesia own settlement item identifiers (id_class_v6x)
+Dataset: Wikidata structured data.
+Data: https://www.wikidata.org/wiki/Wikidata:Database_download
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata contributors; CC0 1.0 Universal, no attribution required.
+Rows and fields: 56173 (Abepura), 56176 (Ambarawa), 56181 (Amuntai), 56184 (Atambua), 56185 (Babat), 56189 (Balapulang), 56203 (Banjarmasin), 56206 (Banyuwangi), 56212 (Baturaja), 56220 (Biak), 56225 (Blora), 56228 (Bondowoso), 56231 (Boyolangu), 56239 (Cepu), 56242 (Cibinong), 56245 (Cikarang), 56258 (Curup), 56259 (Dampit), 56262 (Demak), 56265 (Depok), 56284 (Gongdanglegi Kulon), 56289 (Gunung Kendil), 56294 (Jambi City), 56305 (Juwana), 56696 (Kalianget), 56699 (Karanganom), 56704 (Kawalu), 56708 (Kedungwaru), 56711 (Kencong), 56714 (Kertosono), 56717 (Kisaran), 56719 (Klaten), 56817 (Kotabumi), 56818 (Kraksaan), 56822 (Kuala Tungkal), 56823 (Kualakapuas), 56825 (Kuningan), 56830 (Labuan Bajo), 56833 (Lahat), 56838 (Lasem), 56849 (Luwuk), 56852 (Majalengka), 56853 (Majenang), 56854 (Majene), 56855 (Makassar), 56864 (Martapura), 56865 (Mataram), 56866 (Maumere), 56878 (Muncar), 56879 (Munduk), 56884 (Negara), 56886 (Ngawi), 56889 (Ngunut), 56890 (Nusa Dua), 56891 (Paciran), 56892 (Padalarang), 56896 (Pakisaji), 56897 (Palangkaraya), 56901 (Palu), 56906 (Panarukan), 56907 (Pandaan), 56911 (Pangkalanbuun), 56913 (Panji), 56916 (Parepare), 56922 (Pati), 56926 (Pekan Bahapal), 56928 (Pelabuhanratu), 56941 (Prigen), 56944 (Purbalingga), 56946 (Purwodadi), 56948 (Rajapolah), 56955 (Reuleuet), 56958 (Salatiga), 56960 (Sampang), 56974 (Sidareja), 56976 (Sigli), 56980 (Singaparna), 56982 (Singkil), 56983 (Singojuruh), 56984 (Singosari), 56985 (Sinjai), 56989 (Soe), 56992 (Soko), 56994 (Soreang), 56997 (Sragen), 56999 (Srono), 57000 (Stabat), 57003 (Sumber), 57004 (Sumberpucung), 57013 (Tabanan), 57016 (Tanggulangin), 57026 (Tayu), 57037 (Tondano), 57042 (Tuban), 57043 (Tuktuk Sonak), 57048 (Waingapu), 57050 (Wanaraja), 57051 (Wangon), 57058 (Wongsorejo), 166729 (Rangkasbitung), 166784 (Pandeglang), 166792 (Kajen), wikiDataId and their corrected own labels in translations. Same-place English article-title corrections: 56294, 56823, 56897, 56969, 56257, 56996. Added own-unit identifiers and CC0 points are individually identified below. No population or administrative category copied from a namesake.
+
+GeoNames Indonesia feature concordance (id_class_v6x)
+Dataset: GeoNames Indonesia country dump.
+Data: https://download.geonames.org/export/dump/ID.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, licensed under Creative Commons Attribution4.0. Unmodified feature names/points are used for identity checks.
+Rows and fields: 56173, 56176, 56181, 56184, 56185, 56189, 56206, 56212, 56220, 56225, 56228, 56231, 56239, 56242, 56245, 56258, 56259, 56262, 56284, 56289, 56294, 56305, 56696, 56699, 56704, 56708, 56711, 56714, 56717, 56719, 56817, 56818, 56822, 56823, 56825, 56830, 56833, 56838, 56849, 56852, 56853, 56854, 56864, 56866, 56878, 56879, 56884, 56889, 56890, 56891, 56892, 56896, 56906, 56907, 56911, 56913, 56922, 56926, 56928, 56941, 56944, 56946, 56948, 56955, 56960, 56974, 56976, 56980, 56982, 56983, 56984, 56985, 56989, 56992, 56994, 56997, 56999, 57000, 57003, 57004, 57013, 57016, 57026, 57037, 57042, 57048, 57050, 57051, 57058, 166729, 166784, 166792, concordance supporting wikiDataId only; no coordinate or population is replaced.
+
+Indonesia own Wikidata names, labels and additions (id_class_v6x)
+Dataset: Wikidata structured data.
+Data: https://www.wikidata.org/wiki/Wikidata:Database_download
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata contributors; CC0 1.0 Universal, no attribution required.
+Rows and fields: existing translation corrections, where supplied by the verified own label: 56173, 56181, 56184, 56196, 56203, 56242, 56257, 56262, 56265, 56289, 56294, 56717, 56823, 56830, 56854, 56855, 56865, 56866, 56884, 56890, 56891, 56897, 56916, 56928, 56958, 56969, 56976, 56980, 56989, 56996, 57000, 57011, 57037, 57042, 57043, 150092. Existing own English article-title name corrections: 56294, 56823, 56897, 56969, 56257, 56996.
+Added own item identifiers and own English article titles: counties 18000 (Q4088938), cities 219401 (Q15845), cities 219402 (Q15378), cities 219403 (Q12505961), cities 219404 (Q5789). Own P625 latitude/longitude: counties 18000, cities 219403.
+Individual added item data: https://www.wikidata.org/wiki/Special:EntityData/Q4088938.json; https://www.wikidata.org/wiki/Special:EntityData/Q15845.json; https://www.wikidata.org/wiki/Special:EntityData/Q15378.json; https://www.wikidata.org/wiki/Special:EntityData/Q12505961.json; https://www.wikidata.org/wiki/Special:EntityData/Q5789.json.
+
+Indonesia added own GeoNames points (id_class_v6x)
+Dataset: GeoNames Indonesia country dump.
+Data: https://download.geonames.org/export/dump/ID.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, licensed under Creative Commons Attribution 4.0 International.
+Rows and fields: 219400 (GeoNames 1213495), 219401 (GeoNames 1648637), 219402 (GeoNames 1649541), 219404 (GeoNames 6713355), latitude/longitude. Own published points are formatted to eight decimals; no GeoNames population is imported.
+
+Indonesia individual official name and category facts (id_class_v6x)
+Dataset: Kepmendagri 300.2.2-2138/2025, checked with amendment300.2.2-2430/2025; PP17/2018 and the accepted Indonesia tier/seat model.
+Data: https://api-pelita.kemendagri.go.id/uploads/foto/1784946104482.pdf
+Terms: https://www.dgip.go.id/unduhan/download/uu-nomor-28-tahun-2014-tentang-hak-cipta-34-2014 (Article42 official-text facts; the permission in the build rules applies to individual category facts).
+Credit: Kementerian Dalam Negeri Republik Indonesia, individual official names, categories, codes and seat entries.
+Rows and fields: counties 18000, cities 219400, cities 219401, cities 219402, cities 219403, cities 219404, type/type_local/level and official native names; official fallback names where there is no own English article. Existing own local-name corrections: 56294:name,native; 56823:name,native; 56928:name,native; 56969:name,native; 56257:name,native; 56996:name,native; 150092:native. No population, coordinate or bulk legal table is imported.
+
+Indonesia own-kota 2020 population totals (id_class_v6x)
+Dataset: U.S. Census Bureau International Programs, Indonesia Subnational Population and Housing Data Tables, Age-Sex sheet, Indonesia Long Form Population Census2020.
+Data: https://data.humdata.org/dataset/6daa36c4-9ea3-4844-958b-042d2cc3d8b7/resource/2c8fce76-8ad7-4bce-ab02-374318302383/download/indonesia_uscb_202405.xlsx
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: U.S. Census Bureau International Programs, via the Humanitarian Data Exchange (HDX), licensed under Creative Commons Attribution4.0.
+Rows and fields: 219401 (Bitung, Age-Sex M477, own NSO_CODE 7172), 219402 (Baubau, Age-Sex M463, own NSO_CODE 7472), 219404 (Subulussalam, Age-Sex M27, own NSO_CODE 1175), population and population_year2020. Exact own KOTA total BTOTL, both sexes, reference date15September2020; selected numeric totals are unchanged.
+
+Indonesia added timezone identifiers (id_class_v6x)
+Dataset: IANA Time Zone Database zone.tab; timezone-boundary-builder2026e for own-point membership checks.
+Data: https://data.iana.org/time-zones/tzdb/zone.tab
+Boundary check data: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip
+Terms: https://data.iana.org/time-zones/tzdb/LICENSE ; https://opendatacommons.org/licenses/odbl/1-0/
+Credit: IANA tz database contributors (public domain); timezone-boundary-builder and OpenStreetMap contributors, available under the Open Database License.
+Rows and fields: counties 18000, cities 219400, cities 219401, cities 219402, cities 219403, cities 219404, timezone. Only the Indonesian zone.tab identifiers are stored; no timezone boundary geometry is imported.
+
+
+Ethiopia classifications, own places and Sheka county — et_finish3_v6x
+Dataset: ESS Population Size of Towns by Sex, Region, Zone and Weredas, July2023.
+Data: https://ess.gov.et/wp-content/uploads/2023/09/Population-Size-of-Towns-by-Sex-as-of-July-2023.pdf ; category facts checked only against the archived own Town cells cited per row.
+Terms: reference-only government statistical edition, no open bulk grant asserted; category checks under the accepted factual-reference model.
+Credit: Ethiopian Statistical Service. Supplies statistical town classification only for 106 existing rows and 18 additions listed in et_finish3_v6x. No population or bulk roster copied.
+Dataset: GeoNames Ethiopia extract. Data: https://download.geonames.org/export/dump/ET.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, CC BY4.0. Supplies own GeoNames points for additions in cities219600–219619 except Injibara, and counties18500–18501; own feature bindings retained.
+Dataset: Wikidata EntityData; Wikipedia own town articles, Sheka Zone, Gedeo Zone and Bule woreda articles.
+Data: https://www.wikidata.org/wiki/Special:EntityData/ ; https://en.wikipedia.org/wiki/Sheka_Zone ; https://en.wikipedia.org/wiki/Gedeo_Zone ; https://en.wikipedia.org/wiki/Bule_(woreda)
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing (CC0); https://en.wikipedia.org/wiki/Wikipedia:Copyrights (CC BY-SA4.0).
+Credit: Wikidata contributors; Wikipedia contributors, linked article URLs and retained source hashes in et_finish3_v6x. Facts/place names only. Supplies own-item IDs, own English article names and native spellings for cities219600–219619; counties18500–18501 own article names; own-item fills cities38672,38689; own CC0 Injibara P625 point; same-entity name qualification Asosa (woreda), city38596.
+Dataset: Ethiopia COD-AB administrative boundaries, CSA and Regional BoFED, OCHA/HDX.
+Data: https://data.humdata.org/dataset/cod-ab-eth
+Terms: https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Credit: CSA, Regional Bureau of Finance and Economic Development, OCHA/HDX; CC BY3.0 IGO. Boundaries and names do not imply UN endorsement or acceptance. Supplies current state/code and containment checks, including own named statistical town-record category checks for Tarcha, Bale Hawassa and Gununo; no polygon coordinate or centroid copied.
+Dataset: South Ethiopia and Southwest Ethiopia Constitutions; Oromia urban Proclamation195/2015.
+Data: https://fjli.gov.et/Tedocs/E83C.php
+Terms: Copyright Proclamation410/2004 art5(b), https://www.wipo.int/wipolex/en/legislation/details/5306
+Credit: respective Regional States, Federal Justice and Law Institute; official legal text excluded from copyright, no prescribed credit wording. Supplies territorial categories/depth for cities38634,38696,38716 and counties18500–18501, and local town terminology; no population/names/points copied.
+
+
+Indonesia own-feature categories — id_recheck_v6x
+Dataset: Wikidata structured data (CC0 1.0).
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q12476031.json (also Q12493499, Q12500639, Q12520955).
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata contributors. Rows 56219, 56835, 56888, 57031: own wikiDataId.
+
+Dataset: Kemendagri Kepmendagri 300.2.2-2138/2025, amended by 300.2.2-2430/2025.
+Data: https://api-pelita.kemendagri.go.id/uploads/foto/1784946104482.pdf
+Terms: https://www.dgip.go.id/unduhan/download/uu-nomor-28-tahun-2014-tentang-hak-cipta-4-2014
+Credit: Kementerian Dalam Negeri Republik Indonesia. Official legal texts under Law 28/2014 Article 42. Rows 56219, 56835, 56888, 57031: own type, type_local, level and code-chain county facts only.
+
+Dataset: GeoNames Indonesia gazetteer.
+Data: https://download.geonames.org/export/dump/ID.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames (https://www.geonames.org/). CC BY 4.0. Original own-feature joins for rows 56219, 56835, 56888, 57031; existing points retained.
+
+DR Congo — cd_close_v6x
+Dataset: individual official laws, decrees, provincial confirmations, CENI category list and Kipushi order; own Wikidata identities.
+Data URL: https://www.wikidata.org/
+Terms URL: https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata structured data, CC0 1.0, for own-item identity only. Under the 16 Dec category-source rule, official laws and category lists supply class values row by row for Uvira 17290, Kasaji 153949, Kipushi 164530 and Kambove 164531; no name, point or population is supplied.
+Evidence: .github/fixes-docs/ledgers/cd_close_v6x.jsonl and cd_close_v6x.sources.json record the individual official URLs and checks.
+
+China cn_reg_v6x — Ministry of Civil Affairs, 2023 county-and-above administrative code register
+Data: https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html
+Terms: https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html
+Rights: PRC Copyright Law Article 5(1), official administrative category facts. No named open licence for unrelated values.
+Credit: Ministry of Civil Affairs of the People's Republic of China, 2023 edition.
+Rows and fields: cn_reg_v6x.jsonl lists each of the 311 existing China city rows and its changed local category, depth or own county link. No population or point values copied.
+
+
+Philippines own census and municipality classifications - ph_finish_v6x
+Dataset: Philippine Statistics Authority, 2024 Census of Population (POPCEN), reference 1 July 2024; PSGC 2Q2026.
+Data: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president
+Category data: https://psa.gov.ph/system/files/scd/PSGC-2Q-2026-Publication-Datafile.xlsx
+Terms: https://psa.gov.ph/terms-of-use (Creative Commons Attribution 4.0).
+Credit: Source: Philippine Statistics Authority. Own observations and classifications selected and mapped to CSC rows; no PSA endorsement.
+Population/year rows: 81304, 82051, 82766, 84908, 85189, 81243, 82478, 144059, 84745, 85047, 154853, 82803, 82812, 82860, 81617.
+Classification rows: 81304, 81493, 81617, 81700, 82326, 82379, 82763, 82791, 82803, 82812, 82860, 83012, 83041, 83169, 83746, 84339, 84701, 84745, 84908, 85047, 85062, 144059, 144290, 154853. Fields: type, type_local, level, parent_id as listed in the ledger. Original OCHA COD-AB/PSA/NAMRIA/ITOS polygons (CC BY 3.0 IGO) are used only to verify identity.
+
+Wikidata structured entity data - ph_finish_v6x
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q7124124.json
+Terms: https://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0).
+Credit: Wikidata contributors; CC0 requires no attribution. Own identifiers and identity evidence selected by CSC.
+Row: 144263. Field: wikiDataId. Municipal identity evidence for rows 144059, 84745, 85047, 154853, 82803, 82812, 82860, 81617.
+
+GeoNames Philippines dump - ph_finish_v6x
+Data: https://download.geonames.org/export/dump/PH.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, CC BY 4.0; name aliases checked by CSC against original own points.
+Rows: 85047, 81617. Attested names support municipality classification; coordinates are unchanged.
+
+Additional own observations - ph_finish_v6x
+Dataset: PSA POPCEN2024 and PSGC 2Q2026; Wikidata structured entity data.
+Population/year rows: 84389, 154483, 81745, 82618, 82632, 82832, 82926, 161638. Official classification rows: 154483, 81745, 82632; fields type, type_local, level and parent_id as applicable, supplied by the PSA PSGC. Data and terms as in the PSA block above. Credit: Source: Philippine Statistics Authority; CSC selected own cells.
+Own CC0 Wikidata points: Sagnay 84389 (Q208937) and General Mariano Alvarez 154483 (Q62638). Data: https://www.wikidata.org/wiki/Special:EntityData/Q208937.json and https://www.wikidata.org/wiki/Special:EntityData/Q62638.json
+Terms: https://creativecommons.org/publicdomain/zero/1.0/ Credit: Wikidata contributors; no attribution required by CC0.
+GeoNames identity checks also support the added own-item assignments; dataset URL, terms and credit are in the GeoNames block above. Fields: wikiDataId.
+Additional own item rows: 81244 (Q31465477), 81745 (Q28854838), 82201 (Q31537116), 82618 (Q28833145), 82632 (Q28921962), 82726 (Q94618538), 82832 (Q28864629), 82926 (Q28873863), 83253 (Q31812021), 83972 (Q31461798), 83994 (Q31462374), 84168 (Q31476633), 161638 (Q1017325). Data: https://www.wikidata.org/wiki/Special:EntityData/Q31465477.json for the named items. Terms: CC0 1.0 as linked above.
+
+Canonical own names - ph_finish_v6x
+Dataset: PSA PSGC 2Q2026 official own names (CC BY 4.0) and Wikidata own English articles and language labels (CC0 1.0). Data and terms URLs are in the PSA and Wikidata blocks above. Credit: Source: Philippine Statistics Authority; Wikidata contributors. CSC selects own names and removes administrative qualifiers.
+Rows and fields: 81243: native; 81617: name, native, translations; 81745: name, native, translations; 82618: name, native, translations; 82632: name, native, translations; 82803: name, translations; 82812: name, native, translations; 82832: name, native, translations; 82860: name, translations; 82926: name, native, translations; 84168: name, native, translations; 84389: name, native, translations; 84745: native; 85047: name, native, translations; 144059: native; 154483: native; 154853: name, native, translations.
+
+
+gb_finish_v6x — ONS Register of Geographic Codes (June 2026), W04 Communities; original parish geometry.
+Data: https://www.arcgis.com/sharing/rest/content/items/ef9bb98c8c62471684aaf42b8898f220/data
+Terms: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Contains public sector information licensed under the Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2026.
+Supplies type_local on cities 48162, 48384, 48481, 48485, 48533, 48738, 48740, 48750, 48855, 48901, 49191, 49192, 49546, 49980, 50095, 50346, 50359, 50614, 50672, 50675, 50694, 50836, 50876, 50891, 50955, 50962, 51008, 51239, 51389, 51573, 51576, 51660, 51663, 51688, 51888, 48737, 49189, 50341, 50357, 50890. Geometry checks only; no government point is imported.
+
+gb_finish_v6x — ONS/Nomis Census 2011 KS101EW, All usual residents, Total, Value.
+Data: https://www.nomisweb.co.uk/datasets/c2011ks101ew
+Terms: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Source: Office for National Statistics licensed under the Open Government Licence v3.0.
+Supplies population_year 2011 on Gosport 49688 and Undy 51696; amounts are retained unchanged.
+
+gb_finish_v6x — Wikidata own-item identity checks.
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q1765460.json
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Wikidata contributors, CC0 1.0. Own codes and identity checks on the community rows above; no Wikidata point is imported.
+
+
+gb_finish_v6x — National Records of Scotland, Settlements and Localities 2020.
+Data: https://www.nrscotland.gov.uk/media/2hsoadnx/shapefiles.zip
+Terms: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Copyright National Records of Scotland. Contains NRS data © Crown copyright and database right 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. Licensed under the Open Government Licence v3.0.
+Supplies type_local locality on Bellsbank 48462, Blackridge 48549, Mossblown 50634 and Netherlee 50681. No postcode product or government point is imported.
+
+
+gb_finish_v6x — ONS original parish/community and BUA boundaries, whole BUA to LAD lookup and June 2026 RGC.
+Data: https://geoportal.statistics.gov.uk/
+Terms: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Contains public sector information licensed under the Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2026.
+Supplies independently proved fields on cities 48162 (type_local, level), 48384 (type_local, level), 48481 (type_local, level), 48485 (type_local, level), 48533 (type_local, level), 48738 (type_local, level), 48740 (type_local, level), 48750 (type_local, level), 48855 (type_local, level), 48901 (type_local, level), 49191 (type_local, level), 49192 (type_local, level), 49546 (type_local, level), 49980 (type_local, level), 50095 (type_local, level), 50346 (type_local, level), 50359 (type_local, level), 50614 (type_local, level), 50672 (type_local, level), 50675 (type_local, level), 50694 (type_local, level), 50836 (type_local, level), 50876 (type_local, level), 50891 (type_local, level), 50955 (type_local, level), 50962 (type_local, level), 51008 (type_local, level), 51239 (type_local, level), 51389 (type_local, level), 51573 (type_local, level), 51576 (type_local, level), 51660 (type_local, level), 51663 (type_local, level), 51688 (type_local, level), 51888 (type_local, level), 48303 (type_local), 48397 (type_local), 48490 (type_local), 48737 (type_local, level), 48788 (type_local, level), 48847 (type_local, level), 48971 (type_local, level), 49026 (type_local), 49189 (type_local, level), 49307 (type_local, level), 49430 (type_local, level), 49525 (type_local, level), 49594 (type_local), 49697 (type_local), 50268 (type_local), 50287 (type_local, population, population_year), 50341 (type_local, level), 50357 (type_local), 50478 (type_local, level), 50559 (type_local), 50724 (type_local, level), 50890 (type_local, level), 51115 (type_local, level), 51224 (type_local), 51228 (type_local), 51327 (type_local, level), 51355 (type_local), 51408 (type_local, level), 51790 (type_local, level), 51494 (county_id), 51786 (county_id), 51952 (county_id). Original polygons check scope; no government coordinates are stored.
+
+
+gb_finish_v6x — Wikidata literal official-code bindings for the additional parish/community joins.
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q1765460.json
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Wikidata contributors, CC0 1.0. Supplies own-code identity evidence on cities 48162, 48384, 48481, 48485, 48533, 48738, 48740, 48750, 48855, 48901, 49191, 49192, 49546, 49980, 50095, 50346, 50359, 50614, 50672, 50675, 50694, 50836, 50876, 50891, 50955, 50962, 51008, 51239, 51389, 51573, 51576, 51660, 51663, 51688, 51888, 48303, 48737, 48788, 48847, 48971, 49026, 49189, 49307, 49430, 49525, 49594, 49697, 50268, 50341, 50357, 50478, 50724, 50890, 51115, 51224, 51228, 51327, 51408, 51790. No coordinate value is imported.
+
+
+gb_finish_v6x — ONS Census 2021, towns and cities on 2022 Built-up Area geography, workbook tables 1c/1d.
+Data: https://www.ons.gov.uk/file?uri=%2Fpeoplepopulationandcommunity%2Fhousing%2Fdatasets%2Ftownsandcitiescharacteristicsofbuiltupareasenglandandwalescensus2021%2F2021%2Ftownsandcitiescharacteristicsofbuiltupareasenglandandwalescensus2021.xlsx
+Terms: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026.
+Supplies population 33990 and population_year 2021 on Letchworth 50287, retaining published rounding to five.
+
+
+in_reg_v6x — India own-code categories and paths
+Dataset: Local Government Directory, Ministry of Panchayati Raj, Government of India, national urban-body, district, subdistrict and village directories, downloaded 12 October 2026.
+Data URL: https://lgdirectory.gov.in/downloadDirectory.do
+Terms URL: https://lgdirectory.gov.in/copyRightPolicy.do
+Credit: Source: Local Government Directory, Ministry of Panchayati Raj, Government of India. Contents are owned, updated and managed by the Panchayats and State Panchayati Raj Departments.
+Supplies: row-bound official category and hierarchy facts only, under the accepted 16 December category permission; no population or coordinates. Rows: 57690, 57814, 57960, 58133, 131556, 131630, 131658, 131727, 131830, 131836, 131842, 131879, 131905, 132093, 132135, 132151, 132228, 132238, 132293, 132331, 132358, 132580, 132606, 132653, 132806, 132810, 132906, 132927, 132928, 132956, 132992, 133137, 133143, 133173, 133221, 133254, 133257, 133278, 133338, 133400, 133401, 133476, 133630, 134043, 134228, 134237, 134359, 134394, 141861, 141862, 141875, 141882, 141883, 141884, 141888, 141889, 141899, 141901, 141908, 141909, 141911, 141916, 141921, 141936, 141942, 141956, 141961, 141964, 141970, 141971, 141972, 141973, 141976, 141979, 141983, 142005, 142026, 142061, 142077, 142101, 142104, 142105, 147725, 147779, 164843, 164857, 164866, 164870, 164910, 164912, 164922, 164994, 165016. Fields: county_id. Rows: 57690, 57814, 57960, 131556, 131630, 131727, 131836, 131879, 131905, 132093, 132135, 132151, 132228, 132238, 132293, 132331, 132580, 132606, 132806, 132810, 132906, 132928, 132992, 133137, 133221, 133254, 133257, 133338, 133400, 133476, 133630, 134043, 134228, 134237, 134359, 134394, 141861, 141862, 141875, 141882, 141883, 141884, 141888, 141889, 141899, 141901, 141908, 141909, 141911, 141916, 141921, 141942, 141956, 141964, 141970, 141971, 141972, 141973, 141976, 141979, 141983, 142005, 142026, 142061, 142077, 142101, 142104, 142105, 147725, 147779, 164843, 164857, 164866. Fields: type, type_local, level. The ledger records the exact field-specific proofs and current ULB exclusions.
+
+Dataset: Census of India 2011, national town and village Primary Census Abstract location codes and original designations.
+Data URL: https://censusindia.gov.in/nada/index.php/catalog/42559
+Data URL: https://censusindia.gov.in/nada/index.php/catalog/42554
+Terms URL: https://www.data.gov.in/Godl
+Credit: Office of the Registrar General & Census Commissioner, India, Census of India 2011, Government Open Data Licence - India. Original place codes/designations used for identity and category facts; no population or points imported. Rows: 57690, 57814, 57960, 58133, 131556, 131630, 131658, 131727, 131830, 131836, 131842, 131879, 131905, 132093, 132135, 132151, 132228, 132238, 132293, 132331, 132358, 132580, 132606, 132653, 132806, 132810, 132906, 132927, 132928, 132956, 132992, 133137, 133143, 133173, 133221, 133254, 133257, 133278, 133338, 133400, 133401, 133476, 133630, 134043, 134228, 134237, 134359, 134394, 141861, 141862, 141875, 141882, 141883, 141884, 141888, 141889, 141899, 141901, 141908, 141909, 141911, 141916, 141921, 141936, 141942, 141956, 141961, 141964, 141970, 141971, 141972, 141973, 141976, 141979, 141983, 142005, 142026, 142061, 142077, 142101, 142104, 142105, 147725, 147779, 164843, 164857, 164866, 164870, 164910, 164912, 164922, 164994, 165016.
+
+Dataset: Wikidata structured statements, archived item revisions recorded in in_reg_v6x.
+Data URL: https://www.wikidata.org/wiki/Special:EntityData
+Terms URL: https://www.wikidata.org/wiki/Wikidata:Licensing
+Licence: CC0 1.0; attribution: Wikidata contributors. Supplies archived P5578 identity leads, independently checked against official names, registers and retained populations; only the erroneous 147779 Kamptee binding is explicitly rejected; no coordinates or population imported. Rows: 57690, 57814, 57960, 58133, 131556, 131630, 131658, 131727, 131830, 131836, 131842, 131879, 131905, 132093, 132135, 132151, 132228, 132238, 132293, 132331, 132358, 132580, 132606, 132653, 132806, 132810, 132906, 132927, 132928, 132956, 132992, 133137, 133143, 133173, 133221, 133254, 133257, 133278, 133338, 133400, 133401, 133476, 133630, 134043, 134228, 134237, 134359, 134394, 141861, 141862, 141875, 141882, 141883, 141884, 141888, 141889, 141899, 141901, 141908, 141909, 141911, 141916, 141921, 141936, 141942, 141956, 141961, 141964, 141970, 141971, 141972, 141973, 141976, 141979, 141983, 142005, 142026, 142061, 142077, 142101, 142104, 142105, 147725, 147779, 164843, 164857, 164866, 164870, 164910, 164912, 164922, 164994, 165016.
+
+
+ru_finish_v6x — Russian county links
+Dataset: Rosstat OKTMO October 2026 and OKATO August 2026; official introductions.
+Data: https://rosstat.gov.ru/opendata/7708234640-oktmo
+Data: https://rosstat.gov.ru/opendata/7708234640-okato
+Terms: https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/
+Licence: official-document exclusion, Civil Code article 1259(6)(1), individually derived hierarchy facts only.
+Credit: Rosstat official classifiers. No additional attribution wording is prescribed by this exclusion.
+Changes: CSC independently derives county_id for cities 98962, 102759, 99807, 100379, 100751, 101598, 101991, 102197, 102623, 97793, 100457. No official table, point or population is copied.
+
+Dataset: Wikidata own-place identities, CC0 1.0.
+Data: https://www.wikidata.org/wiki/Wikidata:Data_access
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata contributors. CC0 requires no attribution.
+Changes: Own-code, Russian-name and own-point identity checks support county_id for the same eleven rows; no point is changed.
+
+ru_finish_v6x additional bulk own-item decisions
+Dataset: Wikidata (CC0 1.0) and Rosstat OKTMO October 2026 / OKATO August 2026.
+Data: https://www.wikidata.org/wiki/Wikidata:Data_access
+Data: https://rosstat.gov.ru/opendata/7708234640-oktmo
+Data: https://rosstat.gov.ru/opendata/7708234640-okato
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Terms: https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/
+Licence: CC0 for Wikidata; Civil Code article 1259(6)(1) official-document exclusion for individually derived class/hierarchy facts.
+Credit: Wikidata contributors and Rosstat. Neither basis prescribes additional credit wording.
+Rows and fields: 97553:county_id,type,type_local,level, 97691:county_id,type,type_local,level, 97723:county_id,type,type_local,level, 97785:county_id,type,type_local,level, 97892:county_id,type,type_local,level, 97951:county_id,type,type_local,level, 97991:type_local,level, 98013:county_id,type,type_local,level, 98014:county_id,type,type_local,level,  98099:type,type_local,level, 98129:county_id,type,type_local,level, 98132:county_id,type_local,level, 98151:county_id,type,type_local,level, 98203:type,type_local,level,  98224:type,type_local,level, 98243:county_id,type,type_local,level, 98255:county_id,type,type_local,level, 98268:county_id,type,type_local,level, 98417:type,type_local,level, 98439:type,type_local,level, 98455:county_id,type,type_local,level, 98492:county_id,type,type_local,level, 98497:county_id,type,type_local,level, 98519:type,type_local,level, 98567:county_id,type,type_local,level, 98580:county_id,type,type_local,level,  98584:county_id,type,type_local,level, 98585:county_id,type,type_local,level, 98641:county_id,type,type_local,level, 98648:county_id,type,type_local,level,  98729:county_id,type,type_local,level, 98763:county_id,type,type_local,level, 98792:type,type_local,level, 98881:type,type_local,level, 98941:type,type_local,level, 99013:county_id,type,type_local,level, 99022:county_id,type,type_local,level, 99052:type,type_local,level, 99080:type,type_local,level, 99160:type,type_local,level, 99331:county_id,type,type_local,level, 99394:county_id,type,type_local,level, 99418:county_id,type,type_local,level, 99498:type,type_local,level, 99515:type,type_local,level, 99591:type,type_local,level, 99606:type,type_local,level, 99672:county_id,type,type_local,level, 99676:county_id,type,type_local,level, 99679:county_id,type,type_local,level, 99700:county_id,type,type_local,level, 99782:type,type_local,level, 99791:type,type_local,level, 99847:type,type_local,level, 99989:type,type_local,level,    100074:type,type_local,level, 100082:county_id,type,type_local,level,  100139:type,type_local,level, 100158:type,type_local,level, 100246:type,type_local,level,  100343:county_id,type,type_local,level, 100418:county_id,type,type_local,level, 100481:county_id,type,type_local,level, 100503:county_id,type,type_local,level, 100512:county_id,type,type_local,level, 100576:type,type_local,level, 100752:county_id,type,type_local,level, 100798:type,type_local,level, 100808:county_id,type,type_local,level, 100843:county_id,type,type_local,level, 100865:county_id,type,type_local,level, 100972:type,type_local,level, 100981:county_id,type,type_local,level, 100996:county_id,type,type_local,level,  101016:county_id,type,type_local,level, 101054:county_id,type,type_local,level, 101066:type,type_local,level, 101124:type,type_local,level,  101136:county_id,type,type_local,level, 101138:type,type_local,level, 101167:county_id,type,type_local,level,  101384:county_id,type,type_local,level, 101401:type,type_local,level, 101452:type,type_local,level, 101525:county_id,type,type_local,level,  101627:county_id,type,type_local,level,  101632:county_id,type,type_local,level, 101657:type,type_local,level, 101698:county_id,type,type_local,level, 101702:county_id,type,type_local,level, 101706:type,type_local,level, 101723:county_id,type,type_local,level, 101729:county_id,type,type_local,level, 101769:county_id,type,type_local,level, 101771:county_id,type,type_local,level, 101846:county_id,type,type_local,level, 101861:county_id,type,type_local,level, 101944:county_id,type,type_local,level, 101969:county_id,type,type_local,level, 102114:type,type_local,level, 102199:type,type_local,level, 102214:type,type_local,level, 102217:county_id,type,type_local,level, 102227:county_id,type,type_local,level, 102286:type,type_local,level, 102332:type,type_local,level, 102350:county_id,type,type_local,level, 102353:county_id,type,type_local,level, 102376:county_id,type,type_local,level, 102401:county_id,type,type_local,level, 102425:county_id,type,type_local,level, 102438:type,type_local,level, 102446:county_id,type,type_local,level, 102456:county_id,type,type_local,level, 102471:type,type_local,level, 102479:county_id,type,type_local,level,   102549:county_id,type,type_local,level, 102573:type,type_local,level, 102620:county_id,type,type_local,level, 102737:type,type_local,level, 102757:type,type_local,level, 102789:type,type_local,level, 105848:type,type_local,level,  220420:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220421:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220422:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220423:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220424:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220425:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220426:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220427:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220428:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220429:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220430:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220431:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220432:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220433:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220434:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220435:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220436:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220437:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220438:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220439:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220440:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220441:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220442:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220443:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220444:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220445:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220446:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220447:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220448:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220449:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220450:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220451:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220452:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220453:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220454:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220455:id,name,state_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220456:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220457:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId, 220458:id,name,state_id,county_id,state_code,country_id,country_code,type,type_local,level,parent_id,latitude,longitude,native,population,timezone,translations,wikiDataId.
+
+Additional ru_finish_v6x stored additions: 220420, 220421, 220422, 220423, 220424, 220425, 220426, 220427, 220428, 220429, 220430, 220431, 220432, 220433, 220434, 220435, 220436, 220437, 220438, 220439, 220440, 220441, 220442, 220443, 220444, 220445, 220446, 220447, 220448, 220449, 220450, 220451, 220452, 220453, 220454, 220455, 220456, 220457, 220458. Names and points use own Wikidata CC0 item facts and own English article titles; categories and depth use the cited Rosstat official facts.
+Dataset: timezone-boundary-builder / OpenStreetMap contributors (ODbL 1.0), used for timezone at the own point.
+Data: https://github.com/evansiroky/timezone-boundary-builder/releases
+Terms: https://opendatacommons.org/licenses/odbl/1-0/
+Credit: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+Dataset: IANA time zone database, public domain.
+Data and terms: https://www.iana.org/time-zones
+Dataset: GeoNames Russia dump, used for own-feature alias and duplicate/history checks.
+Data: https://download.geonames.org/export/dump/RU.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+
+Digital Agency ABR category code list (jp_finish_v6x)
+Dataset: Official town-master category definitions, code 1: 大字・町.
+Data: https://www.digital.go.jp/policies/base_registry_address/csv-format-change/summary
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Credit: Source: Digital Agency, processed by CSC. PDL 1.0 / CC BY 4.0 compatible; no endorsement.
+Supplies: type_local on the 17 section rows of jp_finish_v6x (63501, 63757, 63973, 64006, 64073, 64317, 64488, 64733, 64737, 220206, 220216, 220222, 220224, 220225, 220226, 220227, 220352); category mapping for their section type. MIC municipality 63418 is not among them.
+
+Japan Local Autonomy Act, article 260 (jp_finish_v6x)
+Dataset: Official legal text, Act 67 of 1947, retained consolidation.
+Data: https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067
+Terms: https://laws.e-gov.go.jp/api/1/lawdata/345AC0000000048 (Copyright Act article 13: official legal text excluded from copyright)
+Credit: Source: e-Gov, Local Autonomy Act article 260; individual statutory town-area category facts applied by CSC.
+Supplies: statutory town-area mapping on the 17 section rows of jp_finish_v6x (63501, 63757, 63973, 64006, 64073, 64317, 64488, 64733, 64737, 220206, 220216, 220222, 220224, 220225, 220226, 220227, 220352). No coordinate or population supplied.
+
+Digital Agency Address Base Registry (jp_finish_v6x)
+Dataset: Complete town master.
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Credit: Source: Digital Agency Address Base Registry, processed for CSC. PDL 1.0, CC BY 4.0 compatible; no endorsement.
+Supplies: 17 proved section type/type_local values (the rows listed above) and their immediate municipality relationships; the municipalities 63418 and 220232 use MIC instead; added cities 220200-220231 native names and categories, their parent relationships where proved, and their names except the own-English-article name on 220226.
+
+GeoNames (jp_finish_v6x)
+Dataset: cities1000, frozen complete reference edition.
+Data: https://download.geonames.org/export/dump/cities1000.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, CC BY 4.0; CSC selects own named features and formats points to eight decimals.
+Supplies: added cities 220200-220231 own coordinates; unchanged original features checked for existing rows.
+
+Statistics Bureau of Japan, 2020 Population Census table 2 (jp_finish_v6x)
+Data: https://www.e-stat.go.jp/gis/statmap-search?type=1
+Terms: https://www.e-stat.go.jp/terms-of-use
+Credit: Source: Statistics Bureau of Japan, 2020 Population Census, processed by CSC. Government Standard Terms 2.0, CC BY 4.0 compatible.
+Supplies: population and population_year only for the exact own-row cells listed below. Census geography is used for own-area checking only.
+
+Wikidata own-place items (jp_finish_v6x)
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q671040.json (and the other own-item reads listed below).
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata, CC0; own identities verified by CSC.
+Supplies: verified wikiDataId bindings: 63973 Q35730158, 64006 Q3317299, 64317 Q11490891, 64488 Q49369170, 64733 Q49371929, 63418 Q671040, 220206 Q11480708, 220216 Q11613640, 220224 Q11434643, 220225 Q11434712, 220226 Q11537734, 220232 Q1350724; also cities 220226 and 220232 names from their own English sitelink titles, dropping unused trailing qualifiers; city 220232 coordinates from its own P625; other item coordinates are checks only.
+
+Ministry of Internal Affairs and Communications, Japanese local-government code roster (jp_finish_v6x)
+Data: https://www.soumu.go.jp/main_content/000925835.xlsx
+Terms: https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html
+Credit: Source: Ministry of Internal Affairs and Communications, processed by CSC; PDL 1.0 / CC BY 4.0 compatible, no endorsement.
+Supplies: cities 63418 and 220232 native, type, type_local and level, matched by their own codes 143821 and 465054 and their own current extents.
+220200 sources/finish2_table2_36.csv line 1585
+220201 sources/finish2_table2_43.csv line 3238
+220202 sources/finish2_table2_37.csv line 943
+220203 sources/finish2_table2_16.csv line 3669
+220205 sources/finish2_table2_22.csv line 5005
+220206 sources/finish2_table2_13.csv line 461
+220207 sources/finish2_table2_16.csv line 3670
+220208 sources/finish2_table2_06.csv line 3813
+220209 sources/finish2_table2_08.csv line 4774
+220210 sources/finish2_table2_01.csv line 20560
+220211 sources/finish2_table2_01.csv line 21450
+220212 sources/finish2_table2_01.csv line 20631
+220213 sources/finish2_table2_01.csv line 23480
+220214 sources/finish2_table2_01.csv line 24237
+220215 sources/finish2_table2_01.csv line 20775
+220217 sources/finish2_table2_40.csv line 8541
+220218 sources/finish2_table2_36.csv line 1628
+220219 sources/finish2_table2_36.csv line 1635
+220220 sources/finish2_table2_30.csv line 1707
+220221 sources/finish2_table2_46.csv line 1606
+220223 sources/finish2_table2_22.csv line 5119
+220224 sources/finish2_table2_13.csv line 2736
+220225 sources/finish2_table2_13.csv line 2737
+220226 sources/finish2_table2_13.csv line 2073
+220227 sources/finish2_table2_12.csv line 2030
+220228 sources/finish2_table2_12.csv line 6551
+220229 sources/finish2_table2_12.csv line 6565
+220230 sources/finish2_table2_43.csv line 2965
+220231 sources/finish2_table2_01.csv line 20593
+
+Statistics Bureau of Japan, 2020 Population Census b01_01 (jp_finish_v6x)
+Dataset: Population and households, current municipalities, 2020-10-01.
+Data: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142402&fileKind=0
+Terms: https://www.e-stat.go.jp/terms-of-use
+Credit: Source: Statistics Bureau of Japan, 2020 Population Census; processed by CSC. Government Standard Terms 2.0 / CC BY 4.0 compatible.
+Supplies: city 220232 population 11858 and population_year 2020, exact H4028, current municipality 46505, 屋久島町; not an old-territory or subarea total.
+
+Narusawa locality (jp_finish_v6x)
+Dataset: Digital Agency retained complete town master; GeoNames full Japan; Statistics Bureau 2020 Population Census table 2, Yamanashi.
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Data: https://download.geonames.org/export/dump/JP.zip
+Data: https://www.e-stat.go.jp/gis/statmap-search?type=1
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Terms: https://creativecommons.org/licenses/by/4.0/
+Terms: https://www.e-stat.go.jp/terms-of-use
+Credit: Source: Digital Agency Address Base Registry, PDL 1.0; GeoNames, CC BY 4.0; Statistics Bureau of Japan, 2020 Population Census, Government Standard Terms 2.0, CC BY 4.0 compatible; processed by CSC, no endorsement.
+Supplies: city 220233 name/native from complete own ABR record 194298/0000102; coordinates from own GeoNames feature 10799597; population 1711 and population_year 2020 from physical CSV line 1466, municipality 19429, area 0010, level 2, unsuppressed/uncombined total column 11.
+
+Wikidata own Japan items (jp_finish_v6x)
+Dataset: Wikidata literal own items, original GeoNames feature identities.
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Data: https://download.geonames.org/export/dump/JP.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: Wikidata structured data CC0; GeoNames CC BY 4.0.
+Supplies: wikiDataId and own English Wikipedia title where present for cities 63251, 63360, 63362, 63376, 63415, 63428, 63441, 63448, 63494, 63501, 63513, 63526, 63553, 63561, 63575, 63596, 63620, 63675, 63689, 63693, 63697, 63704, 63705, 63708, 63709, 63712, 63720, 63734, 63757, 63759, 63767, 63799, 63829, 63840, 63847, 63849, 63873, 63883, 63915, 63917, 63931, 63938, 63950, 63955, 63958, 63968, 63989, 64021, 64036, 64042, 64073, 64081, 64088, 64112, 64119, 64135, 64147, 64154, 64190, 64202, 64211, 64232, 64235, 64255, 64258, 64311, 64318, 64329, 64332, 64335, 64347, 64351, 64352, 64361, 64362, 64365, 64372, 64378, 64444, 64456, 64463, 64465, 64468, 64482, 64499, 64510, 64524, 64533, 64543, 64551, 64556, 64559, 64581, 64586, 64589, 64618, 64625, 64640, 64649, 64658, 64663, 64681, 64683, 64692, 64693, 64712, 64736, 64747, 213582, 213620, 213633. GeoNames original own codes, names and points validate identity; original stored points retained.
+Katsuren-haebaru 63757: section / 大字・町 from Digital Agency Address Base Registry category 1/status 1, PDL 1.0, and Local Autonomy Act article 260; parent Uruma 64600 and level 3 from own code 472131. Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip ; terms: https://www.digital.go.jp/policies/base_registry_address_tos ; credit: Source Digital Agency, processed by CSC, no endorsement.
+
+Existing current Japan municipalities (jp_finish_v6x)
+Dataset: MIC current local-government code roster; Statistics Bureau 2020 Population Census table 1-1; GeoNames original own features; Wikidata own items.
+Data: https://www.soumu.go.jp/main_content/000925835.xlsx
+Terms: https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html
+Data: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142402&fileKind=0
+Terms: https://www.e-stat.go.jp/terms-of-use
+Data: https://download.geonames.org/export/dump/JP.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Source MIC, PDL 1.0; Statistics Bureau, Government Standard Terms 2.0, CC BY 4.0 compatible; GeoNames, CC BY 4.0; Wikidata, CC0; processed by CSC, no endorsement.
+Supplies: cities 63840, 63950, 63989, 64088, 64255, 64311, 64362, 64589, 64640; official native and exact current class/local type/level from MIC; own English title and renamed-row Japanese/Simplified Chinese labels from Wikidata; population/year only on safe equal/empty exact own census cells. Original own GeoNames points are retained.
+63840 population unchanged
+63950 population unchanged
+63989 population unchanged
+64088 population unchanged
+64255 H855
+64311 H62
+64362 population unchanged
+64589 population unchanged
+64640 H1915
+
+Current Japan municipalities (jp_finish_v6x)
+Dataset: MIC current local-government code roster; GeoNames complete Japan; Wikidata literal own items; Statistics Bureau 2020 Population Census table 1-1.
+Data: https://www.soumu.go.jp/main_content/000925835.xlsx
+Terms: https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html
+Data: https://download.geonames.org/export/dump/JP.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Data: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142402&fileKind=0
+Terms: https://www.e-stat.go.jp/terms-of-use
+Credit: Source: MIC, PDL 1.0; GeoNames, CC BY 4.0; Wikidata, CC0; Statistics Bureau of Japan, 2020 Population Census, Government Standard Terms 2.0, CC BY 4.0 compatible; processed by CSC, no endorsement.
+Supplies: cities 220234, 220235, 220236, 220237, 220238, 220239, 220240, 220241, 220242, 220243, 220244, 220245, 220246, 220247, 220248, 220249, 220250, 220251, 220252, 220253, 220254, 220255, 220256, 220257, 220258, 220259, 220260, 220261, 220262, 220263, 220264, 220265, 220266, 220267, 220268, 220269, 220270, 220271, 220272, 220273, 220274, 220275, 220276, 220277, 220278, 220279, 220280, 220281, 220282, 220283, 220284, 220285, 220286, 220287, 220288, 220289, 220290, 220291, 220292, 220293, 220294, 220295, 220296, 220297, 220298, 220299, 220300, 220301, 220302, 220303, 220304, 220305, 220306, 220307, 220308, 220309, 220310, 220311, 220312, 220313, 220314, 220315, 220316, 220317, 220318, 220319, 220320, 220321, 220322, 220323, 220324, 220325, 220326, 220327, 220328, 220329, 220330, 220331, 220332, 220333, 220334, 220335, 220336, 220337, 220338, 220339, 220340, 220341, 220342, 220343, 220344, 220345, 220346, 220347; MIC native, fallback name and exact class/local type/level; own English Wikipedia title where present and wikiDataId from Wikidata; own GeoNames points except the explicitly listed own Wikidata P625 alternatives below; exact census cell population/year where present.
+220234 sources/finish3_JP.zip H1494
+220235 sources/finish3_JP.zip H2696
+220236 sources/finish3_JP.zip H2932
+220237 sources/finish3_JP.zip H1486
+220238 sources/finish3_JP.zip H2744
+220239 sources/finish5_items/Q1156290.json H3236
+220240 sources/finish3_JP.zip H3912
+220241 sources/finish3_JP.zip H3784
+220242 sources/finish3_JP.zip H4034
+220243 sources/finish3_JP.zip H3589
+220244 sources/finish3_JP.zip H3904
+220245 sources/finish5_items/Q1205014.json H3129
+220246 sources/finish3_JP.zip H634
+220247 sources/finish3_JP.zip H1099
+220248 sources/finish3_JP.zip H4069
+220249 sources/finish3_JP.zip H1702
+220250 sources/finish3_JP.zip H3755
+220251 sources/finish3_JP.zip H1352
+220252 sources/finish3_JP.zip H1356
+220253 sources/finish3_JP.zip H2694
+220254 sources/finish3_JP.zip H1287
+220255 sources/finish3_JP.zip H3673
+220256 sources/finish3_JP.zip H2828
+220257 sources/finish3_JP.zip H3911
+220258 sources/finish3_JP.zip H2402
+220259 sources/finish3_JP.zip H3128
+220260 sources/finish3_JP.zip H3913
+220261 sources/finish3_JP.zip H3921
+220262 sources/finish3_JP.zip H4074
+220263 sources/finish3_JP.zip H3906
+220264 sources/finish3_JP.zip H3492
+220265 sources/finish3_JP.zip H2842
+220266 sources/finish5_items/Q633422.json H3675
+220267 sources/finish3_JP.zip H110
+220268 sources/finish3_JP.zip H307
+220269 sources/finish3_JP.zip H737
+220270 sources/finish3_JP.zip H408
+220271 sources/finish3_JP.zip H1225
+220272 sources/finish5_items/Q1203689.json H1214
+220273 sources/finish3_JP.zip H1210
+220274 sources/finish3_JP.zip H486
+220275 sources/finish3_JP.zip H625
+220276 sources/finish3_JP.zip H407
+220277 sources/finish3_JP.zip H136
+220278 sources/finish3_JP.zip H144
+220279 sources/finish5_items/Q1355506.json H227
+220280 sources/finish3_JP.zip H252
+220281 sources/finish3_JP.zip H139
+220282 sources/finish3_JP.zip H180
+220283 sources/finish3_JP.zip H126
+220284 sources/finish3_JP.zip H169
+220285 sources/finish3_JP.zip H149
+220286 sources/finish3_JP.zip H257
+220287 sources/finish3_JP.zip H342
+220288 sources/finish3_JP.zip H115
+220289 sources/finish3_JP.zip H259
+220290 sources/finish3_JP.zip H237
+220291 sources/finish3_JP.zip H238
+220292 sources/finish3_JP.zip H96
+220293 sources/finish3_JP.zip H256
+220294 sources/finish3_JP.zip H204
+220295 sources/finish3_JP.zip H241
+220296 sources/finish3_JP.zip H120
+220297 sources/finish3_JP.zip H162
+220298 sources/finish3_JP.zip H150
+220299 sources/finish3_JP.zip H192
+220300 sources/finish3_JP.zip H146
+220301 sources/finish5_items/Q1355583.json H226
+220302 sources/finish3_JP.zip H176
+220303 sources/finish3_JP.zip H240
+220304 sources/finish3_JP.zip H164
+220305 sources/finish3_JP.zip H156
+220306 sources/finish3_JP.zip H134
+220307 sources/finish3_JP.zip H137
+220308 sources/finish3_JP.zip H219
+220309 sources/finish3_JP.zip H142
+220310 sources/finish3_JP.zip H239
+220311 sources/finish3_JP.zip H119
+220312 sources/finish3_JP.zip H122
+220313 sources/finish3_JP.zip H123
+220314 sources/finish3_JP.zip H116
+220315 sources/finish3_JP.zip H138
+220316 sources/finish3_JP.zip H574
+220317 sources/finish3_JP.zip H94
+220318 sources/finish3_JP.zip H160
+220319 sources/finish3_JP.zip H415
+220320 sources/finish3_JP.zip H105
+220321 sources/finish3_JP.zip H155
+220322 sources/finish3_JP.zip H165
+220323 sources/finish3_JP.zip H311
+220324 sources/finish3_JP.zip H172
+220325 sources/finish3_JP.zip H154
+220326 sources/finish3_JP.zip H132
+220327 sources/finish3_JP.zip H3908
+220328 sources/finish3_JP.zip H716
+220329 sources/finish3_JP.zip H3519
+220330 sources/finish3_JP.zip H1830
+220331 sources/finish3_JP.zip H258
+220332 sources/finish3_JP.zip H236
+220333 sources/finish3_JP.zip H2189
+220334 sources/finish3_JP.zip H2184
+220335 sources/finish3_JP.zip H2185
+220336 sources/finish3_JP.zip H2186
+220337 sources/finish3_JP.zip H2195
+220338 sources/finish3_JP.zip H2187
+220339 sources/finish3_JP.zip H3507
+220340 sources/finish3_JP.zip H1969
+220341 sources/finish3_JP.zip H1968
+220342 sources/finish3_JP.zip H1950
+220343 sources/finish3_JP.zip H1000
+220344 sources/finish3_JP.zip H3039
+220345 sources/finish3_JP.zip H135
+220346 sources/finish3_JP.zip H4089
+220347 sources/finish3_JP.zip H1540
+
+Official Japan named parts and own-name crosswalk (jp_finish_v6x)
+Dataset: Digital Agency Address Base Registry complete town master; Statistics Bureau 2020 census small-area table 2; GeoNames complete Japan; Wikidata literal own items; Local Autonomy Act article 260.
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Data: https://www.e-stat.go.jp/
+Terms: https://www.e-stat.go.jp/terms-of-use
+Data: https://download.geonames.org/export/dump/JP.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Data: https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067
+Terms: https://laws.e-gov.go.jp/
+Credit: Source Digital Agency, PDL 1.0; Statistics Bureau of Japan, Government Standard Terms 2.0, CC BY 4.0 compatible; GeoNames, CC BY 4.0; Wikidata, CC0; law text under Japanese Copyright Act article 13; processed by CSC, no endorsement.
+Supplies: cities 220348, 220349, 220350, 220351, 220352, 220353, 220354, 220355, 220356, 220357; complete ABR official native and fallback name, exact class/local type/level/parent where proved, exact original own GeoNames latitude/longitude, own Wikidata item where proved, exact own census population/year where proved. ABR Roman/full Japanese names also prove own-name identity on the new current municipalities listed above.
+220348 4723 None
+220349 2511 None
+220350 population empty None
+220351 3622 None
+220352 population empty None
+220353 2856 Q55523184
+220354 2244 None
+220355 3095 None
+220356 1385 None
+220357 490 Q72929283
+
+Yamagata existing municipality point (jp_finish_v6x)
+Dataset: Wikidata literal own item Q773311.
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q773311.json
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata structured data CC0.
+Supplies: city 64640 latitude and longitude from its own P625, independently checked inside N03 21215; current identity/name/category and census fields are attributed in the existing municipalities block.
+
+Japan named town-area fallback and romanised names (jp_finish_v6x)
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Credit: Source Digital Agency, PDL 1.0 / CC BY 4.0 compatible; processed by CSC, no endorsement.
+Supplies: own ABR romanised names for city 63701 and cities 220200, 220203, 220205, 220206, 220207, 220208, 220209, 220210, 220211, 220212, 220215, 220216, 220217, 220220, 220221, 220222, 220223, 220224, 220225, 220227, 220228, 220229, 220230, 220231, 220348, 220349, 220350, 220351, 220352, 220353, 220354, 220355, 220356, 220357. Full Japanese native names retained. All 101 reviewed town areas use locality with empty type_local, level and parent_id because their own immediate municipality or ward is unproved or unrepresented.
+
+Japan own name readings and translations (jp_finish_v6x)
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Credit: Digital Agency, PDL 1.0; romanisation by CSC, no endorsement.
+Supplies: name for cities 220201, 220202, 220204, 220213, 220214, 220218, 220219, 220233 from their own official kana; complete native retained.
+Data: https://www.wikidata.org/wiki/Wikidata:Licensing
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata contributors, CC0.
+Supplies: fitting own-item translations for cities 63513, 63675, 63938, 64088, 64311, 64618, 64640; name fallback for Latin-script keys, unproved other keys omitted. City 63701 has no own item: Latin-script name fallback only.
+
+
+pk_districts3_v6x — additional Pakistan district records and links
+Dataset: Pakistan administrative boundaries COD-AB, humanitarian edition 11 September 2024 (resource update 18 December 2026 is not a new boundary edition).
+Data: https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/65ca8eca-f530-41c7-ba74-460881fc66eb/download/pak_admin_boundaries.geojson.zip
+Terms: https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Credit: World Food Programme (WFP CO), Pakistan administrative boundaries, distributed by OCHA / Humanitarian Data Exchange, CC BY 3.0 IGO.
+Changes: CSC selected districts, crosswalked state grouping, checked current scope and original containment. No endorsement implied.
+Rows/fields: counties [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507, 22508, 22509, 22510], identity/state grouping/scope; cities [85350, 85361, 85372, 85391, 85413, 85415, 85424, 85443, 85472, 85494, 85514, 85518, 85523, 85531, 85533, 85554, 85569, 85612, 85615, 85618, 85630, 85634, 85666, 85669, 85679, 85692, 85693, 85695, 85704, 85706, 85707, 85723, 85725, 85739, 85743, 85765, 165461], county_id. No polygon centroid is copied.
+
+Dataset: GeoNames Pakistan daily extract, retained 19 December 2026.
+Data: https://download.geonames.org/export/dump/PK.zip
+Terms: https://creativecommons.org/licenses/by/4.0/ ; https://www.geonames.org/export/
+Credit: GeoNames (www.geonames.org), CC BY 4.0.
+Changes: CSC selected own ADM2 features and formatted coordinates to eight decimals.
+Rows/fields: counties [22504, 22505, 22506, 22507, 22508], latitude/longitude and own feature identity.
+
+Dataset: English Wikipedia own district/member articles.
+Data: https://en.wikipedia.org/wiki/Districts_of_Pakistan ; individual own article URLs in pk_districts3_v6x registry.
+Terms: https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors, CC BY-SA 4.0; article histories identify contributors.
+Changes: CSC retained own English titles, removed trailing disambiguators and compared individual administrative facts; no population or government table copied.
+Rows/fields: counties [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507, 22508, 22509, 22510], name and district scope/category facts.
+
+Dataset: Wikidata individual own district items.
+Data: https://www.wikidata.org/wiki/Special:EntityData/ ; own item URLs in pk_districts3_v6x registry.
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata contributors, CC0.
+Rows/fields: counties [22500, 22501, 22502, 22503, 22509, 22510], latitude/longitude from own P625; counties [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507, 22508, 22509, 22510], wikiDataId from exact own English district sitelink or exact P1566 of own ADM2 feature, as individually recorded.
+
+Dataset: IANA zone.tab; timezone-boundary-builder 2026e (containment check only).
+Data: https://data.iana.org/time-zones/tzdb/zone.tab ; https://github.com/evansiroky/timezone-boundary-builder/releases/tag/2026e
+Terms: https://data.iana.org/time-zones/tzdb/LICENSE ; https://opendatacommons.org/licenses/odbl/1-0/
+Credit: IANA time zone database; timezone-boundary-builder contributors and OpenStreetMap contributors.
+Rows/fields: counties [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507, 22508, 22509, 22510], timezone Asia/Karachi, checked at each own rounded point.
+
+
+in_ulb_v6x — India eponymous principal places in urban local bodies
+Dataset: Local Government Directory, Ministry of Panchayati Raj, Government of India; village register, state ULB category register, subdistricts and urban-body coverage, 12 October 2026.
+Data URL: https://lgdirectory.gov.in/downloadDirectory.do
+Terms URL: https://lgdirectory.gov.in/copyRightPolicy.do
+Credit: Source: Local Government Directory, Ministry of Panchayati Raj, Government of India. Contents are owned, updated and managed by the Panchayats and State Panchayati Raj Departments.
+Rows: 58133, 132653, 132927, 133401, 164910, 164912, 164922, 165016. Fields: type, type_local, level. Official category/hierarchy facts under the adopted category permission; no population or points.
+
+Dataset: Census of India 2011 town and village location codes and original designations.
+Data URL: https://censusindia.gov.in/nada/index.php/catalog/42559
+Data URL: https://censusindia.gov.in/nada/index.php/catalog/42554
+Terms URL: https://www.data.gov.in/Godl
+Credit: Office of the Registrar General & Census Commissioner, India, Census of India 2011, Government Open Data Licence - India.
+Rows: 58133, 132653, 132927, 133401, 164910, 164912, 164922, 165016. Fields supported: type, type_local, level (own-code identity checks only; no population or points).
+
+Dataset: Wikidata structured own-item P5578 statements (archived revisions).
+Data URL: https://www.wikidata.org/wiki/Special:EntityData
+Terms URL: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata contributors, CC0 1.0. Rows: 58133, 132653, 132927, 133401, 164910, 164912, 164922, 165016. Fields supported: type, type_local, level (identity only; no item or point changes).
+
+Dataset: Telangana municipal portals and Andhra Pradesh CDMA municipal profiles, checked 20 December 2026.
+Terms URL: https://banswadamunicipality.telangana.gov.in/pages/copyright-policy
+Terms URL: https://cdma.ap.gov.in/
+Credit: Municipal Administration and Urban Development Departments, Governments of Telangana and Andhra Pradesh; respective urban local bodies. Current category corroboration only under the adopted category permission; no protected text copied.
+Rows and fields: 58133, 132653, 132927, 133401, 164910, 164912, 164922, 165016; type, type_local, level.
+Data URL: https://banswadamunicipality.telangana.gov.in/
+Data URL: https://kuppam.cdma.ap.gov.in/ulbprofile/kuppam/about
+Data URL: https://manthanimunicipality.telangana.gov.in/
+Data URL: https://peddapallimunicipality.telangana.gov.in/
+Data URL: https://podili.cdma.ap.gov.in/ulbprofile/podili/about
+Data URL: https://narasmpetmunicipality.telangana.gov.in/
+Data URL: https://nakrekalmunicipality.telangana.gov.in/
+Data URL: https://kothakotamunicipality.telangana.gov.in/pages/basic-information
+
+
+Wikidata structured data — cn_items2_v6x
+Dataset: Wikidata own-item statements (CC0 1.0).
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q486149.json
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata contributors; CC0 requires no attribution.
+Rows: 19288, 19564, 19584, 19600, 19609, 19656, 19816, 20370, 157147, 157148, 157149, 157150, 157151, 157152, 157155, 157156, 157158, 157160, 157161, 157162, 157163, 157164, 157165, 157166, 157167, 157169, 157170, 157171, 157172, 157173, 157174, 157175, 157176, 157177, 157178, 157179, 157180, 157181, 157182, 157183, 157184, 157187, 157189, 157190, 157191, 157193, 157194, 157195, 157196, 157197, 157198, 157199, 157200, 157201, 157203, 157204, 157205, 157206, 157207, 157209, 157210, 157211, 157212, 157216, 157217, 157218, 157219, 157220, 157221, 157223, 157224, 157225, 157226, 157227, 157228, 157229, 157231, 157232, 157233, 157234, 157235, 157236, 157237, 157238, 157239, 157240, 157241, 157242, 157244, 157245, 157246, 157247, 157557, 157560, 157561, 157562, 157564, 157565, 157568, 157569, 157571, 157572, 157573, 157574, 157575, 157576, 157577, 157578, 157582, 157583, 157584, 157585, 157586, 157587, 157588, 157589, 157591, 157592, 157594, 157596, 157598, 157599, 157601, 157602, 157603, 157605, 157607, 157609, 157610, 157611, 157612, 157613, 157614, 157616, 157617, 157618, 157619, 157620, 157621, 157622, 157623, 157624, 157625, 157626, 157627, 157628, 157629, 157630, 157631, 157634, 157635, 157636, 157637, 157638, 157639, 157640, 157641, 157642, 157643, 157644, 157771, 157773, 157839, 157840, 157841, 157842, 157843, 157844, 157848, 157849, 157852, 157853, 157854, 157857, 157858, 157859, 157860, 157861, 157863, 157865, 157866, 157869, 157870, 157874, 157875, 157878, 157882, 157883, 157884, 157885, 157888, 157889, 157892, 157894, 157898, 157900, 157902, 157905, 157908, 157909, 157910, 157911, 157912, 157913, 157914, 157915, 157919, 157920, 157921, 157922, 157925, 157927, 157928, 157929, 157931, 157933, 157934, 157941, 157942, 157943, 157951, 157957, 157962, 157963, 157965, 157967, 157968, 157969, 157970, 157971, 157977, 157980, 157981, 157982, 157983, 157984, 157985, 157986, 157993, 157994, 157995, 157996, 157997, 157998, 158001, 158002, 158004, 158005, 158006, 158007, 158008, 158011, 158013, 158016, 158017, 158018, 158021, 158022, 158023, 158026, 158027, 158029, 158032, 158037, 158038, 158040, 158041, 158043, 158048, 158049, 158050, 158051, 158053, 158056, 158059, 158060, 158061, 158062, 158063, 158065, 158066, 158067, 158068, 158072, 158073, 158074, 158075, 158076, 158078, 158080, 158081, 158082, 158084, 158087, 158088, 158089, 158090, 158091, 158093, 158094, 158095, 158096, 158099, 158100, 158101, 158102, 158103, 158105, 158107, 158108, 158109, 158110, 158111, 158113, 158115, 158116, 158117, 158118, 158119, 158120, 158121, 158122, 158843, 159012, 159013, 159014, 159015, 159017, 159018, 159019, 159022, 159023, 159024, 159025, 159026, 159028, 159029, 159030, 159031, 159032, 159035, 159036, 159038, 159039, 159040, 159041, 159042, 159043, 159044, 159045, 159047, 159048, 159049, 159054, 159055, 159056, 159057, 159062, 159063, 159064, 159065, 159066, 159067, 159068, 159069, 159071, 159072, 159073, 159074, 159076, 159077, 159078, 159079, 159081, 159084, 159085, 159087, 159088, 159089, 159090, 159091, 159092, 159094, 159095, 159096, 159098, 159099, 159100, 159101, 159102, 159103, 159104, 159105, 159106, 159107, 159108, 159109, 159111, 159112, 159115, 159116, 159118, 159119, 159120, 159121, 159122, 159123, 159128, 159131, 159133, 159134, 159135, 159136, 159137, 159138, 159139, 159141, 159142, 159143, 159148, 159149, 159153, 159156, 159157, 159158, 159159, 159160, 159161, 159162, 159164, 159165, 159172, 159174, 159175, 159176, 159178, 159179, 159181, 159182, 159184, 159185, 159186, 159187, 159190, 159193, 159195, 159198, 159204, 159205, 159206, 159208, 159212, 159213, 159214, 159215, 159218, 159219, 159220, 159221, 159223, 159227, 159228, 159229, 159230, 159231, 159232, 159235, 159238, 159240, 159241, 159242, 159243, 159244, 159245, 159250, 159253, 159254, 159255, 159257, 159258, 159259, 159260, 159264, 159266, 159267, 159269, 159270, 159271, 159272, 159273, 159274, 159277, 159280, 159281, 159282, 159283, 159284, 159285, 159287, 159288, 159289, 159291, 159292, 159293, 159294, 159295, 159296, 159300, 159301, 159305, 159313, 159314, 159443, 159651, 159653, 159654, 159655, 159656, 159657, 159660, 159663, 159664, 159665, 159666, 159667, 159668, 159669, 159671, 159672, 159674, 159675, 159676, 159677, 159678, 159679, 159681, 159683, 159684, 159685, 159686, 159687, 159689, 159692, 159693, 159694, 159695, 159696, 159697, 159698, 159699, 159702, 159703, 159705, 159706, 159707, 159708, 159715, 159716, 159717, 159718, 159719, 159720, 159723, 159724, 159725, 159726, 159727, 159728, 159729, 159730, 159731, 159736, 159737, 159738, 159739, 159743, 159744, 159745, 159746, 159747, 159748, 159749, 159750, 159751, 159752, 159753, 159754, 159755, 159756
+Fields: population, population_year, wikiDataId.
