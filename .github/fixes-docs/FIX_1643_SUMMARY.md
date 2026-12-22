@@ -158560,3 +158560,45 @@ I retain the independently proved district county links and leave population sco
 ## China own-item and population families
 
 I finish the official-code and exact Chinese-name/parent item joins and the proved-own-item population edition. I update 589 existing rows with independently admitted scalar values. The [cn_items2_v6x ledger](ledgers/cn_items2_v6x.jsonl) records each value and its own-unit proof. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. No rows are added and no classes or hierarchy links change.
+
+## Russia: final per-row feature histories and village population
+
+I reconcile 145 existing populated-place identities, clear the unproved 64,323 population on Repyovsky village Rossosh (101004), and add nine distinct settlements. I use each place’s own English Wikipedia title, otherwise BGN/PCGN romanisation of its official Russian name. I retain Latin qualifiers only for same-subject bare-name collisions, official Russian native names and empty translations in additions. I record 137 classification events and all 155 before/after rows with canonical hashes in ru_fin2_v6x. The exact source registry records URLs, retrieval times, statuses, sizes, SHA-256 and licences; evidence files remain outside the repository.
+
+## gb_fin2_v6x: Britain bulk source joins
+
+I update 76 existing places. I admit each field independently from its own original identity, exact official code or name, original polygon, current branch or literal census cell. Field totals are county_id 6, level 31, population 22, population_year 30, state_code 14, state_id 14, type 14, type_local 29, wikiDataId 5. I keep the accepted source-specific local terms and preserve original place scope.
+
+I record the terminal outcomes for the own-item, original subdivision, NRS, NISRA and literal census-reference bulk joins. I adopt no exception. The additive ledger and source registry record each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. Classification changes have 50 identity events.
+
+Rollback: revert these fields, ledger, registry, credits and classification events together.
+
+## Philippines: original identities and recall features (ph_fin2_v6x)
+
+I settle 230 existing records and add 297 barangays through their own PSGC entries and original GeoNames features. I add 511 own 2024 total census observations and three own GeoNames point corrections. I preserve the master depth of ten children whose complete independent-city branch is unsettled. I clear 22 unproved or municipal identifiers on settled barangays. I rename 24 existing records, updating translations only to own-language labels and retaining other existing values with qualifier cleanup. Added names use own English Wikipedia titles or official PSGC names. I include 37 classification events. The ph_fin2_v6x registry records URL, retrieval time, status, size, SHA-256 and licence; evidence files remain outside the repository.
+
+## China cn_fin1 class and hierarchy family
+
+I update 632 existing China records with independently proved categories, hierarchy depth and deepest represented county links. The [cn_fin1_v6x ledger](ledgers/cn_fin1_v6x.jsonl) records each row decision. Immediate parents require represented identities at adjacent depth. Held linked groups keep their old depths. I add 50 canonical prefecture county rows; their same-unit city rows are disclosed duplicates retained until the next major version. Township path facts retain their third-party mirror provenance. The source registry records URL, retrieval time, status, size, SHA-256 and licence.
+
+## Nepal: municipal item bindings and official Latin names
+
+I add 77 urban municipalities and rename 12 existing places. I bind Waling, Malangwa and Bhadrapur to their own municipal Wikidata items after matching their GeoNames identifiers, points and districts; three classification events record the decisions. I use the official Latin-script names Golbazar and Changunarayan and retain their Nepali native names. I preserve all 77 district rows and add no population or county. The roster has 292 of 293 units represented; Nagarain remains held.
+
+The [np_fin2_v6x ledger](ledgers/np_fin2_v6x.jsonl) records each decision. Its [source registry](ledgers/np_fin2_v6x.sources.json) records the URL, retrieval time, status, size, SHA-256 and licence for each cited read.
+
+## China cn_fin2 recall discovery
+
+I add 486 distinct current towns after completing the frozen recall-discovery joins. The [cn_fin2_v6x ledger](ledgers/cn_fin2_v6x.jsonl) records their own identity, independently admitted fields and licensed points. Township paths retain the named third-party uiwjs mirror provenance. 5 represented places also receive independently proved own-article names. All other existing values, contributor packages and prior frozen pairings are preserved. The source registry records URL, retrieval time, status, size, SHA-256 and licence.
+
+## gb_fin3_v6x: Britain own places and original scopes
+
+I update 8 existing places and add 169 independently missing own places. I admit each field independently from its own original identity, exact official code or name, original polygon, current branch or literal census cell. Field totals are latitude 2, longitude 2, name 1, parent_id 2, population 1, population_year 1, translations 1, type 1, type_local 4. I keep the accepted source-specific local terms and preserve original place scope.
+
+I use openly licensed official council-style mentions, own GeoNames features, current local categories and literal own census cells. I preserve the identity of every place. I adopt no exception. The additive ledger and source registry record each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. Classification changes have 6 identity events.
+
+Rollback: revert these fields, ledger, registry, credits and classification events together.
+
+## Japan: complete own named-area joins (jp_fin2_v6x)
+
+I change 196 existing rows and add 410 independently proved named places and municipalities (156 named areas, 254 municipalities). I retain 185 classification events and 433 own resident population/year observations. Review held 17 observations (15 named findings and 2 additional same-class cases); existing population/year cells return exactly to base and added held cells are empty. No cells are summed. One existing population-only row leaves the package. Forty existing rows reclassified as sections lose the former municipality's population they had carried, because it is not their own figure. Complete ABR keys, original own GeoNames or Wikidata points, accepted municipal kinds and represented immediate-parent mappings remain independently supported. Census hierarchy codes do not determine administrative depth. The compact ledger and source registry record each remaining change; source credits are grouped once per edition.
