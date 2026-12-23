@@ -1623,7 +1623,8 @@
     "latitude": "51.10000000",
     "longitude": "114.53000000",
     "native": "Агинское",
-    "population": 5584,
+    "population": 17496,
+    "population_year": 2015,
     "timezone": "Asia/Chita",
     "translations": {
       "br": "Aginskoye",
@@ -6977,7 +6978,8 @@
     "latitude": "55.24205000",
     "longitude": "43.09699000",
     "native": "Ардатов",
-    "population": 8857,
+    "population": 8782,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Ardatov",
@@ -34087,7 +34089,8 @@
     "latitude": "56.73333000",
     "longitude": "37.16667000",
     "native": "Дубна",
-    "population": 5972,
+    "population": 75176,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Dubna",
@@ -43935,7 +43938,7 @@
     "latitude": "44.21630000",
     "longitude": "133.17706000",
     "native": "Гражданка",
-    "population": 76338,
+    "population": null,
     "timezone": "Asia/Vladivostok",
     "translations": {
       "br": "Grazhdanka",
@@ -63275,7 +63278,8 @@
     "latitude": "67.61475000",
     "longitude": "33.67274000",
     "native": "Кировск",
-    "population": 26986,
+    "population": 27250,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Kirovsk",
@@ -63404,7 +63408,8 @@
     "latitude": "45.84639000",
     "longitude": "48.12472000",
     "native": "Кировский",
-    "population": 2447,
+    "population": 2217,
+    "population_year": 2015,
     "timezone": "Europe/Astrakhan",
     "translations": {
       "br": "Kirovskiy",
@@ -72250,7 +72255,8 @@
     "latitude": "51.02389000",
     "longitude": "45.69694000",
     "native": "Красноармейск",
-    "population": 26606,
+    "population": 23609,
+    "population_year": 2015,
     "timezone": "Europe/Saratov",
     "translations": {
       "br": "Krasnoarmeysk",
@@ -73396,7 +73402,8 @@
     "latitude": "50.09790000",
     "longitude": "118.03690000",
     "native": "Краснокаменск",
-    "population": 4046,
+    "population": 53795,
+    "population_year": 2015,
     "timezone": "Asia/Chita",
     "translations": {
       "br": "Krasnokamensk",
@@ -73905,7 +73912,8 @@
     "latitude": "54.42530000",
     "longitude": "43.78963000",
     "native": "Краснослободск",
-    "population": 16419,
+    "population": 9713,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Krasnoslobodsk",
@@ -74804,7 +74812,8 @@
     "latitude": "55.59944000",
     "longitude": "37.03861000",
     "native": "Краснознаменск",
-    "population": 3374,
+    "population": 39273,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Krasnoznamensk",
@@ -92294,7 +92303,7 @@
     "latitude": "55.70267000",
     "longitude": "37.38322000",
     "native": "Марфино",
-    "population": 3268,
+    "population": null,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Marfino",
@@ -93976,7 +93985,8 @@
     "latitude": "48.99887000",
     "longitude": "140.20976000",
     "native": "Майский",
-    "population": 12155,
+    "population": 2453,
+    "population_year": 2015,
     "timezone": "Asia/Vladivostok",
     "translations": {
       "br": "Mayskiy",
@@ -123237,7 +123247,8 @@
     "latitude": "50.45778000",
     "longitude": "40.10806000",
     "native": "Павловск",
-    "population": 13850,
+    "population": 25081,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Pavlovsk",
@@ -124938,7 +124949,8 @@
     "latitude": "53.24850000",
     "longitude": "40.28710000",
     "native": "Первомайский",
-    "population": 1103,
+    "population": 12024,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Pervomayskiy",
@@ -130192,7 +130204,7 @@
     "latitude": "56.47040000",
     "longitude": "61.60920000",
     "native": "Покровское",
-    "population": 3751,
+    "population": null,
     "timezone": "Asia/Yekaterinburg",
     "translations": {
       "br": "Pokrovskoye",
@@ -143015,7 +143027,8 @@
     "latitude": "55.11087000",
     "longitude": "33.23292000",
     "native": "Сафоново",
-    "population": 4255,
+    "population": 43477,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Safonovo",
@@ -152768,7 +152781,7 @@
     "latitude": "51.54583000",
     "longitude": "39.08917000",
     "native": "Шилово",
-    "population": 13598,
+    "population": null,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Shilovo",
@@ -157464,7 +157477,8 @@
     "latitude": "59.91834000",
     "longitude": "150.74956000",
     "native": "Сокол",
-    "population": 3107,
+    "population": 4763,
+    "population_year": 2015,
     "timezone": "Asia/Magadan",
     "translations": {
       "br": "Sokol",
@@ -158479,7 +158493,8 @@
     "latitude": "51.41853000",
     "longitude": "36.74990000",
     "native": "Солнцево",
-    "population": 126309,
+    "population": 4163,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Solntsevo",
@@ -160205,7 +160220,7 @@
     "latitude": "57.58475000",
     "longitude": "48.95844000",
     "native": "Советск",
-    "population": 38614,
+    "population": null,
     "timezone": "Europe/Kirov",
     "translations": {
       "br": "Sovetsk",
@@ -168957,7 +168972,8 @@
     "latitude": "55.82515000",
     "longitude": "34.27361000",
     "native": "Сычевка",
-    "population": 2142,
+    "population": 8246,
+    "population_year": 2015,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Sychëvka",
@@ -171025,7 +171041,8 @@
     "latitude": "51.17559000",
     "longitude": "109.09484000",
     "native": "Тарбагатай",
-    "population": 4250,
+    "population": 2132,
+    "population_year": 2015,
     "timezone": "Asia/Chita",
     "translations": {
       "br": "Tarbagatay",
@@ -209072,7 +209089,8 @@
     "latitude": "56.25111000",
     "longitude": "93.53194000",
     "native": "Железногорск",
-    "population": 94959,
+    "population": 84860,
+    "population_year": 2015,
     "timezone": "Asia/Krasnoyarsk",
     "translations": {
       "br": "Zheleznogorsk",
@@ -210697,7 +210715,7 @@
     "latitude": "53.27869000",
     "longitude": "35.69055000",
     "native": "Знаменское",
-    "population": 5223,
+    "population": null,
     "timezone": "Europe/Moscow",
     "translations": {
       "br": "Znamenskoye",
@@ -215036,7 +215054,7 @@
     "latitude": "53.38722000",
     "longitude": "103.87694000",
     "native": "Оса",
-    "population": 19369,
+    "population": null,
     "timezone": "Asia/Irkutsk",
     "translations": {
       "br": "Osa",
@@ -217031,7 +217049,8 @@
     "latitude": "57.90525000",
     "longitude": "102.77838000",
     "native": "Железнодорожный",
-    "population": 7400,
+    "population": 6760,
+    "population_year": 2015,
     "timezone": "Asia/Irkutsk",
     "translations": {
       "br": "Zheleznodorozhnyy",
@@ -218738,7 +218757,8 @@
     "latitude": "48.70000000",
     "longitude": "45.20000000",
     "native": "Ленинск",
-    "population": 1862,
+    "population": 15426,
+    "population_year": 2015,
     "timezone": "Europe/Volgograd",
     "translations": {
       "br": "Leninsk",

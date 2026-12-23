@@ -158602,3 +158602,280 @@ Rollback: revert these fields, ledger, registry, credits and classification even
 ## Japan: complete own named-area joins (jp_fin2_v6x)
 
 I change 196 existing rows and add 410 independently proved named places and municipalities (156 named areas, 254 municipalities). I retain 185 classification events and 433 own resident population/year observations. Review held 17 observations (15 named findings and 2 additional same-class cases); existing population/year cells return exactly to base and added held cells are empty. No cells are summed. One existing population-only row leaves the package. Forty existing rows reclassified as sections lose the former municipality's population they had carried, because it is not their own figure. Complete ABR keys, original own GeoNames or Wikidata points, accepted municipal kinds and represented immediate-parent mappings remain independently supported. Census hierarchy codes do not determine administrative depth. The compact ledger and source registry record each remaining change; source credits are grouped once per edition.
+
+## gb_pop4_v6x: Britain own population editions
+
+I fill 3 empty populations, date 1 matching figure and replace 114 undated figures with their own official published observations. I prefer each admitted newer own edition and retain exact source cells, scope proofs and before/after hashes. Only population and population_year change. No identity event is added.
+
+I use own Census 2021 built-up areas, own Census 2011 subdivisions for rows declared as that subdivision, own Census 2011 Scottish localities, NRS Census 2022 localities, NISRA Census 2021 settlements and local government districts, and own Census 2021 TS001 territorial cells. I keep parish places and distinct urban parts separate from containing statistical areas. Published own cells are used verbatim, including the accepted BUA publication rounding; no containing-unit count, component sum, projection or allocation is imported. The source registry records each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. No exception is adopted.
+
+This package changes 118 rows: 3 filled, 1 dated and 114 replaced. P moves from 3,040 to 3,158 of 4,078; 920 remain held. A 2011 built-up area subdivision count is used only where the row is declared as that subdivision; 80 city, town, parish, community and undeclared rows whose only match was a same-name subdivision keep their exact before values until a count for their own unit is proved. Stakeford and Choppington retain their exact before values: the proposed subdivision cells violate the child/parent population rule and do not establish Choppington parish population.
+
+## gb_pop5_v6x: Britain populations by own declared unit
+
+I replace 35 figures, date 12 matching figures and fill 1 empty population from own Census 2021 cells. I bind declared parishes and Welsh communities through their own item, accepted class and P836 to PP002 on its December 2022 boundaries. I use whole 2021 BUA cells for independently scoped physical settlements, including Carlisle and the separate Wrexham city. I retain the published nearest-five BUA counts. No subdivision count supplies a different declared unit.
+
+I retain 32 of the 80 reverted rows with unresolved scope or own-cell evidence, including Leicester, whose own item is the city while the TS001 cell is the separate unitary authority. I hold both rows of all 11 child-parent clashes: no own child-section census cell resolves those comparisons. I retain their exact figures and years and record each missing binding. No changed row or child of a changed parent equals or exceeds its parent. Only population and population_year change; no identity event is added. P rises from 3158 to 3206 of 4078.
+
+The compact gb_pop5_v6x ledger records each changed row and its source paths. Its registry records URL, retrieval time, status, size, SHA-256 and licence for each cited read. Evidence files remain outside the repository. Rollback reverts these population fields, the new ledger and registry, credits and this section.
+
+## Japan: own named-area populations (jp_pop3_v6x)
+
+I fill population and population_year on 40 existing named areas using exact official usual-resident census cells, 36 from the 2020 census and 4 from the 2025 census. Each is the area's own published top cell; no component sum, containing municipality or former-territory total is used. For Kakunodate (63675) the 2020 table prints the neighbouring areas with the same short name, so its cell is identified by its code, which the 2015 table names. Ubagai (222345) takes the 2025 count, because its 2010 count also covered the area that is now 祖母井南. Each filled section count is below its municipality. I preserve all identity fields and add no migration events. The compact ledger and source registry retain before/after hashes and edition receipts. Source credits are grouped once per supplying census edition.
+
+## China retained 2020 resident population observations
+
+I fill 106 empty populations, replace 222 figures and date 398 matching figures from own CC0 Wikidata statements. Each matches its recorded own-unit 2020 resident census cell. I hold 155 admissions after rechecking retained evidence and parent populations. I also clear five undated child figures (20368, 157157, 157202, 159722 and 159873), because each equals or exceeds the 2020 census total of the unit it belongs to. The [cn_pop_v6x ledger](ledgers/cn_pop_v6x.jsonl) records the decisions; its registry records URL, retrieval time, status, size, SHA-256 and licence. No identity fields or migration events change.
+
+## China 2020 resident populations held back by wrong prefecture totals
+
+I fill 13 empty populations, replace 27 figures and date 49 matching figures from own CC0 Wikidata statements. The cn_pop_v6x round held these 89 rows only because the unit above each one stored a lower total. Those 22 upper totals are zero or undated figures that do not cover the whole unit: Qiannan (157632) stored 198,516, less than Duyun, one of its own cities. I clear the 22 totals and leave them empty until each has its own dated count. Each of the 89 amounts matches the place's own resident cell in the official 2020 census. Three more stay held: Boye (157771) and Zhuozhou (157773) keep their newer 2021 figures, and 158857 has no retrieval record for its checking document. The [cn_pop2_v6x ledger](ledgers/cn_pop2_v6x.jsonl) records the decisions. No identity fields or migration events change.
+
+## China 2020 resident populations for prefectures and counties with newly proved identities
+
+I fill 8 empty populations, replace 36 figures and date 74 matching figures from own CC0 Wikidata statements: 104 prefectures and 14 counties, districts and county-level cities. Earlier rounds had left these rows out because nobody had proved which unit each row is. Here each row's item is used by that row only, carries the unit's official 2023 code, and matches its name and province, and both the item's point and the stored point lie inside the unit. Each amount equals the unit's own resident count in an official 2020 census bulletin or yearbook. I also clear four undated figures above the total of the city or prefecture they belong to: 158336 (靖州) stored the count of 荆州 in Hubei, 157434 (浈江) stored the count of 镇江 in Jiangsu, and 157549 (云城) and 159516 (普陀) exceed their own cities. I hold 33 rows because no official document I could reach shows the same figure; in Baishan, Shenzhen, Wuhan and Shenyang, for example, the official count differs. The [cn_pop3_v6x ledger](ledgers/cn_pop3_v6x.jsonl) records the decisions. No identity fields or migration events change.
+
+## Japan 2025 census counts for 34 places dated 2020
+
+I move 34 populations from the 2020 census to the 2025 census. The jp_pop3_v6x package used 2020 first, although the 2025 small-area tables also list these places. Each 2025 figure is a single unflagged total for the same municipality, area code and full name as the 2020 one, and nothing is summed. 64190 (小郡下郷) and 64724 (大原) keep their 2020 counts, because parts of both areas became separate districts before 2025 and the newer figure covers less ground. The [jp_pop4_v6x ledger](ledgers/jp_pop4_v6x.jsonl) records the decisions. Only population and population_year change.
+
+## China 2020 populations where two rows share an item, and figures copied from another place
+
+I fill 4 empty populations, replace 15 figures and date 45 matching figures from own CC0 Wikidata statements: 15 prefectures and 49 county-level cities. In each case two rows carry the same item, but only one is declared as the unit that the item's official code names. The other is an old untyped import with no level, and it stays unchanged. Each amount equals the unit's own resident count in an official 2020 census document. I hold 22 rows because no official document I could reach shows the same figure.
+
+I also clear 45 undated figures that belong to a different place. An old import joined populations by English spelling alone, so 158586 (集安, Jilin) stored the 4,469,176 people of 吉安 in Jiangxi, and 158307 (桂阳, Hunan) stored the 5,987,018 people of 贵阳 in Guizhou. Each cleared figure is exactly the 2020 census count already stored and dated for a place in another province with the same English spelling. The [cn_pop4_v6x ledger](ledgers/cn_pop4_v6x.jsonl) names the owner of every cleared figure. No identity fields or migration events change.
+
+## China populations copied from a same-spelled place, second round
+
+I clear 29 undated figures that belong to a different place. An old import joined populations by English spelling, so 157706 (迁西, Hebei) stored the 732,008 people of 黔西 in Guizhou. For each figure, an official 2020 census document gives exactly that count for another place that stored the same number. Where both places share the same Chinese name, as with 五华 in Guangdong and Yunnan, the province that the document covers settles it. The owner rows stay unchanged, because these documents carry no named open licence and only check identity. I hold 19317 (宝山, Shanghai) and 157144 (蓟州, Tianjin), which also store another place's count, because open contributor pull requests #2484 and #2483 cover those areas. I also keep 158019 (林州, Henan, 950,939) and 159774 (白朗, Tibet, 44,564): each is the place's own count and equals another place's only by chance. In 71 other groups no owner is proved yet, and the places still share a figure across provinces; I leave those until an official document shows the owner. The [cn_owner_v6x ledger](ledgers/cn_owner_v6x.jsonl) names the owner and document for every cleared figure. No identity fields or migration events change.
+
+## Populations copied from a same-spelled place outside China
+
+The import that joined China's populations by English spelling did the same in other countries. 143202 (San Juan, Puerto Rico) stored the 35,294 people of San Juan, Texas. I correct 31 undated figures in Australia (7), the Philippines (6), Russia (5) and the United States (13). Each one equals the dated count of a place with the same English spelling in another state, and the row's own Wikidata item never reports it.
+
+I give 16 of them their own census count: seven Australian councils (2021) and nine US places (2020). Each count is a CC0 Wikidata statement that the Australian Bureau of Statistics or the US Census Bureau confirms for the same code. I clear the other 15 until their own count is confirmed for the unit the row describes. San Juan is one of them, because the municipality has 342,259 people, the urban area has 322,854, and the row doesn't say which it is.
+
+I keep 144231 (Malinao, Bohol), whose own item reports the same 49,570, and 81266 (Angat), which sits on the same point as its namesake. The [world_owner_v6x ledger](ledgers/world_owner_v6x.jsonl) names the owner of every figure. No identity fields or migration events change.
+
+## Puerto Rico 2020 census populations
+
+No Puerto Rico place had a dated population. I give 135 their own 2020 census count: 126 census-designated places and 9 municipios. For 121 the stored figure was right and only lacked its year. I replace 14 wrong figures, such as 143198 (San Antonio, 2,232 people), which stored the 1,434,625 people of San Antonio, Texas.
+
+Each count is the place's own CC0 Wikidata statement and equals the Census Bureau's 2020 count for the same unit. The item's own GNIS code is the Census unit's code, and each row is already described as that kind of unit. For 76 rows Wikidata has merged the stored item into the main item for the same community; the ledger records the merged item and I leave the stored id as it is. I hold 143155 (Palomas) because its item carries another place's Census code. Most of the other rows, including San Juan, need their type settled first. The [pr_pop_v6x ledger](ledgers/pr_pop_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## Puerto Rico municipios
+
+I mark 28 Puerto Rico places as municipios (`type_local` `municipio`, level 2) under the rule in TYPE_FIELD.md, and give each its own 2020 census count. San Juan had no population and now has 342,259. Carolina stored 286 people instead of 154,815, and Salinas stored 163,542 instead of 25,789.
+
+Each place's own Wikidata item is classed as a municipio, carries the municipio's GNIS code and holds the same 2020 count as the Census Bureau. Each stored point lies inside that municipio.
+
+They keep their published type `city` until v7. Most have no separate town row, so typing them `municipality` now would drop San Juan and other main cities from the settlement filter, and DATA_VERSIONING.md keeps filter changes for a major release.
+
+I hold 143220 (Toa Baja) because its stored point falls in Dorado, and 24 more places because each has a second row for the same municipio. The [pr_muni_v6x ledger](ledgers/pr_muni_v6x.jsonl) lists every row. No migration events change.
+
+## Puerto Rico municipios with two rows
+
+I mark 25 more Puerto Rico places as municipios (`type_local` `municipio`, level 2) and give each its own 2020 census count. Seven had a wrong or missing figure: Río Grande stored 724 people instead of 47,060, Naranjito, Orocovis, Sabana Grande and Maricao stored 0, and Rincón and San Germán had no population.
+
+24 of them have two rows, such as 143031 (Ciales) and 143032 (Ciales Municipio). The row marked here is the older one, and its own Wikidata item is the municipio, with the municipio's GNIS code and the Census Bureau's 2020 count. The other row stays unchanged as a disclosed duplicate for v7. The 25th, 143199 (San Germán Municipio), is the only row for its municipio.
+
+Each stored point lies inside its municipio. The published type stays `city` until v7, as for the 28 above. The [pr_muni2_v6x ledger](ledgers/pr_muni2_v6x.jsonl) lists every row and its duplicate. No migration events change.
+
+## Own counts for six cleared places
+
+#2552 cleared populations that belonged to other places with the same name. I give six of those places their own official count. Five Russian towns get Rosstat's 2015 count for the settlement alone, matched by the OKTMO code on their own item: 97655 (Ardatov, 8,782), 99064 (Kirovsk, 27,250), 99334 (Krasnoslobodsk, 9,713), 101070 (Safonovo, 43,477) and 102721 (Zheleznogorsk, 84,860). 143007 (Buena Vista, Puerto Rico) gets the Census Bureau's 2020 count of 1,253, matched by GNIS code. Its Wikidata item states 1,067, which is the count of another Buena Vista.
+
+Seven places from #2552 stay empty. The six Philippine rows (144279, 144286, 144492, 145299, 145459, 154534) carry items or points that disagree about which place they are. 149547 (Morningside, Pittsburgh) has only an unsourced 2010 figure. The [world_owner2_v6x ledger](ledgers/world_owner2_v6x.jsonl) lists the six filled rows. No migration events change.
+
+## 42 more populations copied from same-spelled places
+
+#2552 corrected places that stored the population of a same-spelled place elsewhere in the country. I found 42 more in six countries. For example, 98337 (Dubna, near Moscow) stored 5,972 people, which is the count of a Dubna in Tula region. Its own count is 75,176.
+
+For each one, the stored figure is on the Wikidata item of the other place, and every count on the row's own item is more than 1.5 times larger or smaller.
+
+- **22 get their own official count.** Ten Russian places get Rosstat's 2015 count for the settlement, matched by the OKTMO code on their own item. Twelve Honduran municipalities get the 2024 estimate of the national statistics office (INE), matched by department and name. INE spells 53878 (Cabañas, Copán) as Cabana.
+- **20 are cleared** (AR 3, BO 2, GR 2, HN 4, RU 7, US 2), because I don't yet hold an official count for the unit the row is declared as.
+
+The [world_owner3_v6x ledger](ledgers/world_owner3_v6x.jsonl) lists every row, the place its figure belonged to and its own counts. No migration events change.
+
+## Honduras 2024 municipal populations
+
+I update 107 Honduran municipalities to the national statistics office's (INE) 2024 population estimate. Distrito Central, the capital's municipality, goes from 1,157,509 to 1,342,325. Each stored figure was the municipality's own 2013 census count, without its year.
+
+That match is also the proof that each row is the municipality. Every row is already typed as a municipio, and I match it to INE's table by department and name. The Wikidata item of 53933 (Distrito Central) calls it the capital district; INE lists it as municipality HN0801.
+
+I leave 46 other municipality rows as they are. Their stored figure isn't the 2013 census count, they have no item, their item has no 2013 census count, or INE's table has no match by name.
+
+The [hn_pop_v6x ledger](ledgers/hn_pop_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## Honduras 2024 populations for the remaining municipalities
+
+I give the last 46 Honduran municipalities without a dated population the national statistics office's (INE) 2024 estimate. All 165 rows typed as a municipio now have one. Siguatepeque, for example, goes from 43,141 to 119,954.
+
+Each row's point lies inside its municipality on INE's boundaries, which is how #1884 and #1957 typed them. The 2024 figure is between 1.01 and 1.42 times the municipality's own 2013 census count in every case.
+
+What the stored figure was:
+
+- **13** held the municipality's own 2013 census count, without its year.
+- **15** held the count of one settlement, often the main town. Bonito Oriental had 3,732, against 28,427 in the 2013 census.
+- **7** held the count of the same-named municipality in another department.
+- **6** had no figure, or zero.
+- **5** held a figure I can't trace: 53848 (Alubarén), 53915 (Concepción del Norte), 54297 (Santa Cruz), 54317 (Siguatepeque), 54368 (Yamaranguila). Each municipality's 2013 count is more than twice as large.
+
+The [hn_pop2_v6x ledger](ledgers/hn_pop2_v6x.jsonl) lists every row and what its stored figure was. INE's table on HDX numbers a few municipalities differently from INE's own codes, so I match by department and name and record both codes. No identity fields or migration events change.
+
+## China: 12 more 2020 census populations; five Russian towns corrected
+
+I give 12 Chinese cities their 2020 census population. #2550 held them because I couldn't reach an official document showing the same figure. I have now found one for each: for example, the [Anshan bulletin](http://tjj.anshan.gov.cn/html/TJJ/202106/0162398367816467.html) gives Haicheng 1,067,905 people, where we stored 191,651. Three were zero, two were wrong and seven only lacked the year.
+
+The stored value is each city's own dated [Wikidata CC0 statement](https://creativecommons.org/publicdomain/zero/1.0/). The bulletins only confirm it. Seven come from government sites. The other five are copies: Luoding, Holingol and Fengzhen from local public accounts on The Paper (Fengzhen's is the Ulanqab table reposted by the Xinghe County court), and Karamay and Turpan from China News Service's copy of the Xinjiang figures.
+
+I also correct five Russian towns that stored the count of a same-spelled place elsewhere in Russia: 99067 (Kirovskiy), 99290 (Krasnoarmeysk), 100572 (Pavlovsk), 101435 (Sokol), 105969 (Zheleznodorozhnyy). Each gets its own 2015 count from Rosstat.
+
+Ten Chinese rows stay held. For Lufeng (157512) the city's own bulletin says 1,221,634, not Wikidata's 1,235,827. For Tonghua (20190) Wikidata's figure adds Meihekou, which the Jilin bulletin counts separately. For the other eight I still have no official document I can open.
+
+The [cn_pop5_v6x ledger](ledgers/cn_pop5_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 84 points moved into their own unit, 81 more 2020 census populations
+
+I move 84 Chinese places back inside their own county, district or city, and give 81 places their 2020 census population.
+
+**Points.** 71 of the 84 are in Anhui, where the stored points had drifted, mostly to the west. The other 13 are scattered. Two sat on a different place with the same English spelling: Anyuan in Pingxiang (158461) was in Anyuan County, Ganzhou, and Xiangcheng in Xuchang (158056) was in Xiangcheng, Zhoukou. Seda in Sichuan (159291) was 456 km from its true point. Each stored point lay at least 1 km outside the unit's outline. Each new point is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) point and lies inside it. Counted against the GeoNames list used in #1643, China loses no match and gains five.
+
+**Populations.** 18 were empty, 58 already had the right figure without a year, and 5 were wrong: 157187 Yi'an (402,062 to 227,493), 157213 Tianchang (61,292 to 603,780), 159110 Yonghe (1,286 to 49,946), 159658 Wuchuan (907,354 to 95,869), 159668 Haibowan (218,427 to 339,155). The stored value is each place's own Wikidata statement dated 2020. A 2020 census table shows the same number for the same unit, and every table I used adds up to its city total.
+
+Some tables come from the city itself: Chuzhou government's own bulletin, Internet Archive copy; Fuyang government's own table, Internet Archive copy; Hohhot statistics bureau's own bulletin; Shuozhou statistics bureau's own bulletin; Tongling statistics bureau's own bulletin; Wuhai government's own bulletin; Xinzhou government's own bulletin, Internet Archive copy. The others are copies or reports: Taiyuan Evening News (太原晚报) report of the bulletin on The Paper; copy of the Anqing bulletin posted on Sohu by 福气满满的圈子; copy of the Bozhou statistics bureau's bulletin posted on NetEase by 指间网络传媒; copy of the Hefei table posted on Sohu by the account 第一楼市; copy of the Huangshan table posted on Sohu by 中部城市生活指南; copy of the Jinzhong bulletin posted on Sohu by 新鲜事r update; copy of the Linfen bulletin, credited to 临汾日报, posted on NetEase; copy of the Lu'an bulletin posted on Sohu by 中部城市生活指南; copy of the Lu'an bulletin posted on Sohu by 天南地北金寨人; figures for Changfeng posted on The Paper by the county's account 幸福长丰. They only confirm the number.
+
+**Left alone.** Eleven more points lie within 1 km of their boundary, too close to call against these outlines. Thirteen populations wait because the census counted a development zone or scenic area apart from the district around it, so the figure may not match the whole place: ten urban districts in Hohhot, Hefei, Anqing and Chuzhou, plus Tumed Left Banner, Chaohu and Wutai. I also left out every place in the open China pull requests from other contributors.
+
+The [cn_pop6_v6x ledger](ledgers/cn_pop6_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 103 more 2020 census populations
+
+I give 103 Chinese places their 2020 census population. China goes from 1,109 to 1,212 places with a dated population, out of 4,590.
+
+**What changes.** 31 were empty, 51 already had the right figure without a year, and 21 were wrong: 19379 Changzhou (3,290,918 to 5,278,121), 19597 Handan (1,358,318 to 9,413,990), 19669 Huazhou (91,701 to 1,291,668), 19949 Nantong (2,273,326 to 7,726,635), 20029 Qinhuangdao (759,718 to 3,136,879), 20150 Suzhou (6,715,559 to 12,748,262), 20163 Taizhou (1,607,108 to 4,512,762), 20188 Tongchuanshi (223,603 to 698,322), 20239 Wuxi (4,396,835 to 7,462,135), 20340 Yancheng (1,615,717 to 6,709,629), 20349 Yangzhou (1,584,237 to 4,559,797), 20399 Yulinshi (90,870 to 3,624,750), 157174 Fengtai (7,230 to 633,385), 157214 Mingguang (32,722 to 485,627), 158817 Fuping (190,540 to 642,452), 158831 Huanglong (1,920 to 41,198), 158873 Shanyang (33,006 to 359,967), 159043 Licheng (72,276 to 134,186), 159466 Xiangshan (286,872 to 567,665), 159491 Deqing (331,438 to 548,568), 159533 Yunhe (511,086 to 129,216).
+
+Eleven of the 103 are prefecture-level cities typed `city`, such as Nanjing and Suzhou. Each is at level 2 with local type 市 and carries the whole city's own official code, so it gets the whole city's count, as Ji'an (19762) and Ürümqi (20484) already do.
+
+**Sources.** The stored value is each place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document shows the same number for the same unit. Where I used a table that lists every part of a city or province, I checked that the parts add up to its total.
+
+Official documents: Changzhi statistics bureau's own bulletin, Internet Archive copy; Chongqing statistics bureau's own bulletin; Daxing'anling statistics bureau's own bulletin; Hebei statistics bureau's own bulletin; Huainan bulletin on the Shouxian government's own site, Internet Archive copy; Huzhou bulletin posted on The Paper by the city's own account 湖州发布; Jiangsu statistics bureau's own bulletin, printed in its 2020 census yearbook; Langfang bulletin in 廊坊日报 on the Langfang government's own site, Internet Archive copy; Shenyang government's own bulletin; Xingtai government's own bulletin; Ya'an government's own bulletin, Internet Archive copy; Zhanjiang government's own bulletin; Zhejiang city bulletins reprinted in the Jinhua statistics bureau's own 2020 census report, Internet Archive copy. Copies: copy of the Jinzhou table posted on The Paper by 澎湃锦州; copy of the Shaanxi table posted on Sohu by 大西北消息速览; copy of the Yulin table posted on Sohu by 大西北消息速览; and 37 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm the number.
+
+**Left alone.** I hold back places whose published count may not match the whole unit. Xi'an's total includes part of the Xixian New Area shared with Xianyang. Hefei, Anqing, Chuzhou, Hohhot, Neijiang and Dazhou count development zones or new areas apart from the districts around them, and Bengbu seems to. Huanghua waits because Bohai New Area is counted apart. Gaoyang's count leaves out one township, and three units in Yangquan have lent or borrowed villages. Xingping (158807) stays undated because its stored 494,887 is the 2010 count: its own bulletin gives 463,254 for 2020. I also left out every place in the open China pull requests from other contributors.
+
+The [cn_pop7_v6x ledger](ledgers/cn_pop7_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 57 more 2020 census populations, 10 borrowed figures cleared
+
+I give 57 Chinese places their 2020 census population and clear 10 figures that belonged to other places. China goes from 1,212 to 1,269 places with a dated population, out of 4,590.
+
+**New and corrected figures.** 9 were empty, 41 already had the right figure without a year, and 7 were wrong: 19675 Huizhou (2,900,113 to 6,042,852), 20422 Zhangjiakou (692,602 to 4,118,908), 149269 Lianyungang (2,001,009 to 4,599,360), 157669 Baisha (8,077 to 164,699), 158748 Yushu (141,308 to 425,199), 159297 Xichang (966,000 to 955,041), 159713 Genhe (120,942 to 71,437).
+
+**Cleared figures.** An old import matched populations by English spelling, so these rows carried another place's count: 19999 Puyang 浦阳 (3,772,088), 20164 Taizhou 台州 (4,512,762), 157254 Jin'an 晋安 (829,236), 157307 Jianyang 建阳 (1,117,265), 157788 Huai'an 怀安 (4,556,230), 158637 Qianshan 千山 (441,224), 158641 Xinfu 新抚 (577,089), 158650 Mingshan 明山 (254,632), 158962 Donggang 东港 (568,566), 159537 Xingning 兴宁 (779,411). For nine of them I checked the place's own 2020 count, and it's different. The tenth, 19999 Puyang, showed more people than the county it belongs to. They stay empty because no openly licensed figure is proved for them here.
+
+**Rows that share a Wikidata item.** In 48 cases another row carries the same item. The figure goes only to the row declared as the official unit, and the other row stays as it is. In 26 cases it is an older entry for the same place. In the other 22 it is a different place that carries the wrong item: 157202 徽州 (has 惠州's item), 157157 鸠江 (has 九江's item), 19973 盘山 (has 盘锦市's item), 19932 那大 (has 儋州's item), 20147 索河 (has 荥阳's item), 19390 城郊 (has 卫辉市's item), 19708 建设 (has 长葛's item), 20323 秀林 (has 石首's item), 19565 关口 (has 浏阳's item), 20408 玉潭 (has 宁乡's item), 20010 乾州 (has 吉首's item), 20310 新兴 (has 东港's item), 19393 程堂村 (has 滕州市's item), 20087 胜利 (has 东营's item), 19463 东村 (has 海阳's item), 20307 新田 (has 侯马's item), 19849 临邛 (has 邛崃's item), 19695 简城 (has 简阳's item), 19882 雒城 (has 广汉's item), 19500 方亭 (has 什邡's item), 19707 剑南 (has 绵竹's item), 19576 古丽 (has 永康's item). Most are the city's seat town. Their items still need their own fixes, starting with 徽州 and 鸠江, and nothing in those rows changes here. This is how merged rows such as 19436 Datong were handled. Where both rows are declared as the same city, I left both alone.
+
+**Short names.** 7 autonomous counties and prefectures are stored under a short native name, such as 陵水 for 陵水黎族自治县. Each one's own official code, outline and map point prove which unit it is.
+
+**Sources.** The stored value is each place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document shows the same number for the same unit. I also tested 19 tables, and in each one the parts add up to the total.
+
+Official documents: Changsha statistics bureau's own bulletin, Internet Archive copy; Chengdu statistics bureau's own bulletin; Hainan statistics bureau's own bulletin, Internet Archive copy; Hebei statistics bureau's own bulletin; Henan's own 2020 census yearbook on the provincial government's file server; Hulunbuir statistics bureau's own bulletin; Jiangsu statistics bureau's own bulletin, printed in its 2020 census yearbook; Jiangxi statistics bureau's own bulletin, Internet Archive copy; Jilin statistics bureau's own 2020 census yearbook; Qingdao government's own bulletin; Shandong statistics bureau's own bulletin; Tongren government's own bulletin; Yantai statistics bureau's own bulletin; Zhangjiakou's own bulletin; Zhejiang city bulletins reprinted in the Jinhua statistics bureau's own 2020 census report, Internet Archive copy; Zhejiang statistics bureau's own bulletin. Copies: copy of the Linfen bulletin posted on NetEase; copy of the Xiangxi table posted on Sohu; and 21 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm or rule out a number.
+
+The [cn_pop8_v6x ledger](ledgers/cn_pop8_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: own Wikidata items for 12 places
+
+12 Chinese places carried another place's Wikidata item. I give each one its own.
+
+**Ten seat towns.** These rows carried the item of the city around them: 19463 东村, 19500 方亭, 19565 关口, 19695 简城, 19707 剑南, 19849 临邛, 19882 雒城, 19932 那大, 20147 索河, 20408 玉潭. Each town's own item has the same name, a code inside that city, names the city as its parent, and sits within 4 km of the stored point.
+
+**Two Anhui districts.** 157202 徽州 (Huizhou District) carried the item of 惠州, a city in Guangdong. 157157 鸠江 (Jiujiang District) carried the item of 九江, a city in Jiangxi. Only the English spelling is the same. Their Japanese names were the other cities' too, so I corrected those from the items' own labels.
+
+**Huizhou District's point and population.** Its stored point was about 5 km outside the district, so the item's own point replaces it. It also gets its 2020 count, 96,162, from the item's dated statement. The Huangshan city census table shows the same number, and the table's parts add up to its total. China goes from 1,269 to 1,270 places with a dated population, out of 4,590.
+
+**Not changed.** Jiujiang District's point still needs a better source: its stored point is outside the district, and so is the item's, by about 600 m. Other rows still carry another place's item, such as 19973 盘山, 19708 建设 and 20287 溪美. They stay as they are until each one is tied to its own item, and I haven't counted them all. Undated populations on the seat towns are untouched, including 19565 关口, whose 1,380,000 looks like the whole city's figure.
+
+**Sources.** Every stored value comes from [Wikidata, CC0](https://creativecommons.org/publicdomain/zero/1.0/). Unit outlines and the census table only confirm it.
+
+The [cn_items3_v6x ledger](ledgers/cn_items3_v6x.jsonl) lists every row. No classes, parent links or migration events change.
+
+## China: 325 more 2020 census populations, through the counties file
+
+I give 325 Chinese places their 2020 census population. China goes from 1,270 to 1,595 places with a dated population, out of 4,590.
+
+**Where the figures come from.** These rows had no Wikidata item, so earlier rounds passed over them. The item is on the row for the same place in our counties file. I match the two by official name, class, official code and map outline, and use the item's own dated 2020 statement. The city rows don't get the item themselves, because the counties file already carries it.
+
+**What changes.** 191 rows already had the right figure and get its year. 108 were empty. 26 had a different figure, which the 2020 count replaces: 158932 临朐 (299,646 to 806,314), 159352 昌宁 (790,676 to 319,858), 159425 祥云 (1,800 to 406,642), 157684 正定 (193,524 to 549,321), 159406 元阳 (26,352 to 359,155), 159841 平罗 (9,658 to 274,206), 157401 宕昌 (6,857 to 254,944), 19990 浦城 (59,832 to 297,719), 158147 郧西 (153,657 to 371,012), 158859 汉阴 (66,926 to 240,188), 158209 通城 (593,629 to 426,288), 157400 文县 (31,339 to 196,906), 157405 徽县 (39,643 to 189,888), 157402 康县 (27,027 to 162,418), 158998 惠民 (436,042 to 569,975), 158852 米脂县 (12,167 to 141,324), 159438 盈江 (253,694 to 292,508), 157768 曲阳 (553,772 to 573,975), 159797 墨脱 (3,157 to 14,889), 158363 高淳 (420,429 to 429,173), 157760 定兴 (505,845 to 512,765), 157758 涞水 (311,445 to 315,753), 157770 顺平 (266,078 to 269,678), 157759 阜平 (190,540 to 194,004), 157764 涞源 (245,464 to 248,890), 157765 望都 (231,062 to 233,790).
+
+**Sources.** The stored value is always the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document prints the same number for the same unit. I used 154 documents: 36 official bulletins, 3 copies posted on The Paper, and 115 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 190 of the rows. They only confirm a number.
+
+**Held back.** I left out 21 confirmed rows. Ten are districts in cities whose table counts a development zone apart, so the figure may not cover the whole district. Ten more are left out because a zone listed apart may have been cut from them, or the table's zones need a closer look, such as 永登 beside Lanzhou New Area. The last, 158428 宝应, has a second row for the same county.
+
+The [cn_pop9_v6x ledger](ledgers/cn_pop9_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 139 more 2020 census populations, mostly urban districts
+
+I give 139 more Chinese places their 2020 census population. China goes from 1,595 to 1,734 places with a dated population, out of 4,590. 93 of them are urban districts.
+
+**Where the figures come from.** This works like #2565. The place's own Wikidata item is on its row in the counties file. I match the two by official name, class, official code and map outline, and use the item's dated 2020 statement. Chinese urban districts are stored as `section / 区` here, so they count as declared units.
+
+**What changes.** 68 rows already had the right figure and get its year. 55 were empty. 16 had a different figure, which the 2020 count replaces: 157098 九龙坡 (78,582 to 1,526,821), 19521 涪陵 (156,753 to 1,115,016), 20385 永川 (192,954 to 1,148,896), 19604 合川 (377,213 to 1,245,294), 158421 阜宁县 (33,754 to 794,036), 20041 日喀则 (80,000 to 798,153), 19327 北碚 (247,702 to 834,887), 157103 黔江 (8,773 to 487,281), 159509 柯城 (902,767 to 528,847), 157295 芗城 (973,197 to 638,060), 158572 铁东 (511,574 to 313,650), 157506 平远 (94,291 to 190,482), 157649 海棠 (24,252 to 113,481), 157650 吉阳 (515,679 to 447,322), 158656 振安 (253,786 to 189,995), 159795 巴宜 (21,400 to 84,254).
+
+**Sources.** The stored value is always the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document prints the same number for the same unit. I used 43 documents: 18 official bulletins and yearbook pages, 4 copies posted on The Paper and Sohu, and 21 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 41 of the rows. For 69 rows the table is an image, so I read it by eye, and the parts of each table add up to its printed total. The documents only confirm a number.
+
+**Held back.** Some cities count a development zone apart from their districts, so a district's figure may not cover the whole district. I hold the districts of every such city, and of cities whose own table I couldn't find. That leaves out 106 districts whose number was confirmed, in cities such as Suzhou, Lanzhou and Nanjing.
+
+The [cn_pop10_v6x ledger](ledgers/cn_pop10_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 359 more 2020 census populations and 33 map points
+
+I give 359 more Chinese places their 2020 census population and move 33 map points that were outside their own place. China goes from 1,734 to 2,093 places with a dated population, out of 4,590. 149 of the 359 are urban districts.
+
+**Where the figures come from.** This works like #2565 and #2566. The place's own Wikidata item is on its row in the counties file. I match the two by official name, class, official code and map outline, and use the item's dated 2020 statement.
+
+**What changes in the populations.** 215 rows already had the right figure and get its year. The other 144 get their count: 110 were empty and 34 had a different figure. The largest corrections are 159461 江北 (3,731,203 to 488,885), 19370 昌平 (93,174 to 2,269,487), 157079 丰台 (7,230 to 2,019,764), 19439 大兴 (104,904 to 1,993,591), 19409 楚雄彝族自治州 (631,530 to 2,416,747), 158231 岳麓 (28,014 to 1,526,641), 19499 房山 (97,026 to 1,312,778), 20126 顺义 (117,623 to 1,324,044). The ledger lists them all.
+
+**What changes in the points.** 33 stored points were at least 1 km outside the place's outline. Each is replaced by the item's own Wikidata point, which lies inside. The furthest were 159405 泸西 (498.8 km), 157682 栾城 (388.8 km), 157334 城关 (230.5 km). 3 of these rows get only the new point, because their population isn't confirmed yet.
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement. For each population, a 2020 census document prints the same number for the same unit. I used 63 documents: 7 official bulletins and yearbooks, and 56 bulletins and tables reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 241 of the rows. 38 rows are confirmed by Yunnan's own 2020 census yearbook. The documents only confirm a number.
+
+**Tables saved as images.** Many city bulletins print their table as an image. For 138 rows I read the table by eye. For 159 rows, text recognition read the 34 tables, and I accept a table only when its parts add up exactly to its total.
+
+**Held back.** A district goes in only when its city's full table adds up from official districts and counties alone. Where a city counts a development zone apart, or I have no full table, I hold its districts. That leaves out 137 districts whose number was confirmed. I also hold 15 counties, nearly all because a listed zone may have been cut from them.
+
+The [cn_pop11_v6x ledger](ledgers/cn_pop11_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 245 more 2020 census populations, proved by whole-city sums
+
+I give 245 more Chinese places their 2020 census population. China goes from 2,093 to 2,338 places with a dated population, out of 4,590. 144 of them are urban districts and 63 are in Xinjiang.
+
+**What is new in the proof.** Earlier packages needed a census document that prints the place's own number. Many city bulletins count a development zone apart, so their district figure is smaller than the whole district. Here I check the whole city instead. The dated 2020 Wikidata counts of every official district and county in the city add up exactly to the city's printed census total. So nothing is left over for a zone, and each count covers its whole unit. The individual counts are not printed in a document I hold for every row. 16 of them are, with the same number. For 17 rows the city's bulletin prints a smaller number, because it lists a zone apart from the district. For example, it gives 赤坎区 390,300 without the zone, and the whole district has 414,539.
+
+**The sums.** 66 cities add up on their own. 6 Xinjiang prefectures add up once the city that the region governs directly is counted, for example 双河市 (54,731) in 博尔塔拉. Two pairs add up together because a zone lies across them: 白山 and 延边 with the 长白山 zone (61,146), and 深圳 and 汕尾. The ledger lists every unit, item and count behind each sum.
+
+**What changes.** 117 rows already had the right figure and get its year. 101 were empty. 27 had a different figure, which the 2020 count replaces: 157446 宝安 (2,301 to 4,476,554), 158625 中山 (4,418,060 to 388,564), 157496 惠城 (74,349 to 2,090,578), 158453 红谷滩 (2,357,839 to 555,755), 157445 南山 (9,732 to 1,795,826), 159464 鄞州 (375,292 to 1,588,187), 157541 湘桥 (1,750,945 to 575,795), 159598 平南 (62,483 to 1,104,273), 157544 榕城 (1,899,394 to 931,868), 159492 长兴 (63,753 to 673,776), 158673 海州 (744,773 to 234,029), 157452 香洲 (923,235 to 1,384,317), 158145 张湾 (6,590 to 431,859), 159928 于田 (664,906 to 257,038), 157511 陆河 (636,400 to 249,242), 158680 白塔 (687,890 to 359,401), 158361 六合 (636,400 to 946,563), 158175 华容 (553,800 to 256,834), 157483 茂南区 (1,307,802 to 1,035,411), 158178 掇刀 (632,954 to 430,532), 158675 太平 (3,000 to 142,171), 157387 合水 (650 to 135,908), 159948 额敏 (57,782 to 188,642), 158780 印台 (217,509 to 133,940), 158952 泰山 (907,744 to 837,374), 158176 鄂城 (668,727 to 695,697), 158141 铁山 (15,669 to 41,907).
+
+**Rows and items.** As in #2567, the place's own item is on its row in the counties file. I match the two by official name, class, official code and map outline.
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 53 census bulletins and table images. 53 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+**Held back.** Cities whose units don't add up to the printed total stay undated for now, such as Wuhan, Xi'an and Suzhou.
+
+The [cn_pop12_v6x ledger](ledgers/cn_pop12_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 109 more 2020 census populations, counties, cities and prefectures
+
+I give 109 more Chinese places their 2020 census population. China goes from 2,338 to 2,447 places with a dated population, out of 4,590. 16 of them are urban districts, 9 are prefectures and the rest are counties, banners and county-level cities.
+
+**How each figure is proved.** This works like #2568. The dated 2020 Wikidata counts of every official district and county in a city add up exactly to the city's printed census total. So nothing is left over for a development zone, and each count covers its whole unit. A prefecture row gets that printed total itself. The ledger lists every unit, item and count behind each sum. Most of these places don't have their own number printed in a document I hold. 8 of them do, with the same number.
+
+**How each row is matched.** Earlier packages covered places whose item is on their row in the counties file. 56 of these have that too, and 20 rows carry the item themselves. The others have no item recorded in either file. For every row, I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. I don't add the items to the rows here.
+
+**What changes.** 37 rows already had the right figure and get its year. 60 were empty. 12 had a different figure, which the 2020 count replaces: 159376 江城 (814,688 to 111,033), 157856 五常 (94,786 to 724,705), 158716 大通 (6,902 to 403,368), 157645 秀英 (290,000 to 567,108), 158657 宽甸 (70,867 to 334,636), 159374 景谷 (13,692 to 277,417), 158606 敦化 (148,844 to 392,486), 157949 兰西 (73,706 to 308,684), 157358 张家川 (62,497 to 244,406), 158607 珲春 (77,028 to 239,359), 157868 富裕 (75,147 to 224,040), 157877 城子河 (98,188 to 69,951).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 42 census bulletins and table images, all of them copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+**Held back.** I leave out rows whose item has two different 2020 counts, rows whose figure is already dated on another row, and cities stored twice.
+
+The [cn_pop13_v6x ledger](ledgers/cn_pop13_v6x.jsonl) lists every row. No identity fields or migration events change.
