@@ -158879,3 +158879,349 @@ I give 109 more Chinese places their 2020 census population. China goes from 2,3
 **Held back.** I leave out rows whose item has two different 2020 counts, rows whose figure is already dated on another row, and cities stored twice.
 
 The [cn_pop13_v6x ledger](ledgers/cn_pop13_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 60 more 2020 census populations, cities completed by reading missing items
+
+I give 60 more Chinese places their 2020 census population. China goes from 2,447 to 2,507 places with a dated population, out of 4,590. 25 of them are urban districts, 4 are prefectures and the rest are counties and county-level cities.
+
+**How each figure is proved.** This works like #2568 and #2569. The dated 2020 Wikidata counts of every official district and county in a city add up exactly to the city's printed census total. Many cities fell short before only because one unit's Wikidata item had never been read. I looked those items up by official code. Most rows here come from 19 cities and prefectures that add up. A prefecture row gets the printed total itself.
+
+**Counties beside a counted zone.** 8 rows are in 6 cities whose bulletin counts a development zone apart. There, the units and the named zones together add up exactly to the printed total. I date only counties and county-level cities away from the zone: 157799 丰宁, 157801 围场, 158077 内乡, 158079 社旗, 158375 丰县, 158428 宝应, 158595 长岭, 158934 青州市. For all 8, the bulletin prints the same number for the county itself. I leave out the city's districts, and counties a zone may have been cut from.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. 44 items are on the matching row in the counties file, and 7 rows carry the item themselves. I don't add items to rows here. Most of these places don't have their own number printed in a document I hold. 20 of them do, with the same number. For 2 the city's bulletin prints a smaller number, because it lists a zone apart.
+
+**What changes.** 22 rows already had the right figure and get its year. 29 were empty. 9 had a different figure, which the 2020 count replaces: 158165 襄城 (973,197 to 475,611), 159408 金平 (777,024 to 331,377), 158639 岫岩 (71,614 to 413,007), 159325 石林 (9,404 to 240,827), 158375 丰县 (1,140,872 to 935,200), 19805 老河口市 (253,112 to 420,495), 159410 河口 (241,317 to 101,971), 20243 武夷山 (137,133 to 259,668), 159279 康定 (100,000 to 126,785).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 23 census bulletins and table images, all of them copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+The [cn_pop14_v6x ledger](ledgers/cn_pop14_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 43 more 2020 census populations, counties and the cities Xinjiang governs directly
+
+I give 43 more Chinese places their 2020 census population. China goes from 2,507 to 2,550 places with a dated population, out of 4,590. 2 of them are urban districts and the rest are counties and county-level cities.
+
+**24 counties whose own number is printed.** A 2020 census bulletin prints the same number beside the place's name. For 16 of them the table is an image, so I read it by eye. Five are run directly by Hainan province. Most of the others are in cities that count a development zone apart. I judge these counties to be away from the zone by where it lies, and for 巢湖 the bulletin says its zone is included. I leave out counties such as 黄骅, where a zone may have been cut from the county.
+
+**13 places proved by a whole-city sum.** As in #2568, the dated 2020 counts of every official unit in the prefecture add up exactly to its printed census total. 2 of these are in 通化, where the bulletin prints 通化 (1,302,778) and 梅河口 (509,336) separately, and the units add up to both together.
+
+**6 cities that Xinjiang governs directly.** 北屯, 铁门关, 双河, 可克达拉, 昆玉, 胡杨河. Each is counted inside the prefecture around it. The prefecture's printed total, less its own counties, leaves exactly the city's own count.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. 33 items are on the matching row in the counties file, and 8 rows carry the item themselves. I don't add items to rows here.
+
+**What changes.** 11 rows already had the right figure and get its year. 26 were empty. 6 had a different figure, which the 2020 count replaces: 157294 南安 (9,994 to 1,517,514), 158975 蒙阴 (65,889 to 485,252), 158288 安乡 (57,769 to 427,412), 158335 芷江 (408,487 to 307,661), 159964 北屯 (104,811 to 20,414), 159966 双河 (7,498 to 54,731).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The 16 census bulletins and table images are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop15_v6x ledger](ledgers/cn_pop15_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 17 more 2020 census populations, places whose point check failed or could not run
+
+I give 17 more Chinese places their 2020 census population. China goes from 2,550 to 2,567 places with a dated population, out of 4,590. My earlier packages skipped these rows because the point check failed or could not run.
+
+**How each figure is proved.** This works like #2568. The dated 2020 Wikidata counts of every official unit in the prefecture add up exactly to its printed census total. For 沙湾, the prefecture's sum also counts 胡杨河, a city Xinjiang governs directly.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The point check differs from earlier packages in three ways.
+- 6 rows have a point less than 1 km outside the unit's simplified outline, and the item's own point is inside it: 157169 大通, 157200 屯溪, 157206 祁门, 157236 涡阳, 157309 光泽, 159596 港南.
+- 9 units changed name, class or code recently, so I hold no outline for them. Their stored point is less than 1 km from the item's own point: 157566 水城, 158786 凤翔, 158867 旬阳, 159298 会理市, 159389 禄丰, 159548 横州, 159801 米林, 159813 错那, 159947 沙湾.
+- 2 rows had a point more than 1 km outside the outline. I replace it with the item's own point, which is inside: 157312 建瓯 (19 km out), 159225 叙州 (11 km out).
+
+**What changes.** 11 rows already had the right figure and get its year. 4 were empty. 2 had a different figure, which the 2020 count replaces: 157169 大通 (6,902 to 165,671), 159548 横州 (909,400 to 896,099).
+
+**Left out.** 龙海 and 长泰 each have two rows, so I leave all four alone. 157595 黔西 has no outline and its point is about 10 km from the item's, so it waits too.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 12 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+The [cn_pop16_v6x ledger](ledgers/cn_pop16_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 2020 census populations for 19 towns
+
+I give 19 Chinese towns their 2020 census population. China goes from 2,567 to 2,586 places with a dated population, out of 4,590.
+
+**Why each figure needs a second check.** Many town counts on Wikidata name no source, and some are wrong. For example, 练塘 in Shanghai has 58,429 there, but the district's census bulletin prints 53,929. So I use a town's count only when something else confirms it.
+
+**14 towns whose own number is printed.** A 2020 census bulletin prints the same number beside the town's name. Ten are in 腾冲, two in 东莞 and two in 中山. The 中山 figures are on the city statistics bureau's own page, kept by the Internet Archive. The other two tables are images, so I read them by eye. The 腾冲 bulletin still calls 北海 and 清水 townships (乡), and they are towns (镇) now.
+
+**5 towns proved by their county.** 223607 涛源镇, 223648 东回镇, 223649 惠民镇, 223656 程海镇, 223657 石龙坝镇. The 2020 counts of every town and township in 永胜, 华坪 and 澜沧 add up exactly to that county's own census count, which is already in this database.
+
+**How each row is matched.** The item is a town by its nine-digit official code, and its Chinese name is the row's name. The row's point is at most 2.0 km from the item's point. 18 rows already carry that item. 20101 石龙 has none, and I don't add one here.
+
+**What changes.** 15 rows were empty. 1 already had the right figure and gets its year. 3 had an older figure, which the 2020 count replaces: 20101 石龙镇 (109,733 to 144,762), 164577 石碣镇 (246,960 to 282,255), 164580 南头镇 (130,370 to 158,234).
+
+**Left out.** 20469 朱家角 is confirmed too, but a contributor's open pull request changes that row, so I don't touch it. 勐阿 and 弄璋 have a count on Wikidata, but the towns in their counties fall short of the county total, and I hold no document that prints either number.
+
+**Sources.** Every stored value is the town's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The two table images are copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop17_v6x ledger](ledgers/cn_pop17_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 23 more 2020 census populations, counties whose own number is printed
+
+I give 23 more Chinese counties and county-level cities their 2020 census population. China goes from 2,586 to 2,609 places with a dated population, out of 4,590.
+
+**How each figure is proved.** A 2020 census bulletin prints the same number beside the place's name. For 20 of them the table is an image, so I read the whole table by eye and checked that its lines add up exactly to the printed city total. The other 3 are in 海西, where the bulletin prints them as text. My earlier packages missed most of the image tables because I had not saved those images.
+
+**Development zones.** Several of these cities count a development zone apart from their counties. For 蚌埠, the bulletin's urban total equals its four districts plus its two zones, so no county loses people to a zone. For the other cities I judge the counties to be away from the zones by where they lie. I leave out counties where a zone may have been cut from the county, such as 昌黎, 五台, 沙河, 沧县, 成安 and 临漳. I also leave out 磁县, because its bulletin prints 440,728 and its item says 426,345.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. 3 rows carry the item themselves. I don't add items to rows here.
+
+**What changes.** 10 rows already had the right figure and get its year. 13 were empty. None had a different figure.
+
+**Left out.** 肇州, 肇源, 镇赉, 义马, 德令哈 and 锡林浩特 each have two undated rows, so I leave them alone. 固镇 carries another place's item.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 10 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop18_v6x ledger](ledgers/cn_pop18_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 35 more 2020 census populations, proved by sums across neighbouring cities or by a printed number
+
+I give 35 more Chinese places their 2020 census population. China goes from 2,609 to 2,644 places with a dated population, out of 4,590. 23 of them are urban districts.
+
+**12 places in 西安 and 咸阳.** Each city's own bulletin moves people between the two because of a new area that spans them, so neither city adds up alone. Together they do. The dated 2020 Wikidata counts of every official unit in both cities add up to 17,166,620. That is exactly the printed totals of 西安 (12,952,907), 咸阳 (3,959,842) and 杨陵 (253,871). The places are 新城, 碑林, 莲湖, 灞桥, 未央, 雁塔, 高陵, 鄠邑, 周至, 秦都, 渭城, 泾阳. 咸阳's bulletin prints lower numbers for 秦都 (491,631), 渭城 (303,516) and 泾阳 (241,675), because 西安's total includes the new area's 咸阳 part. The stored counts cover the whole official unit.
+
+**6 places in 沈阳.** 辽宁's bulletin counts a zone between 沈阳 and 抚顺 apart. The units of both cities add up to 10,931,465, which is exactly the printed 沈阳 (9,027,781), 抚顺 (1,731,864) and zone (171,820). The places are 和平, 沈河, 皇姑, 沈北新区, 于洪, 康平.
+
+**湘西 and 凤凰.** The eight units of 湘西 add up exactly to the 2,488,105 that 湖南's bulletin prints. The prefecture row gets that total.
+
+**11 places with their own printed line.** A census bulletin prints the same number beside the name.
+- 兰州's bulletin says its new area runs towns from 永登 and 皋兰, so its five districts lose no one to it.
+- The bulletins of 临沂 and 常德 say outright that 河东, 莒南, 武陵, 汉寿 and 桃源 include their zones.
+- 怀化 counts only 洪江管理区 apart. I judge 鹤城 to be away from it by where it lies. I read that table by eye, and its lines add up exactly to the printed total.
+
+**4 places with a census bulletin of their own.** 晋江, 辉县, 夏津, 龙港. Each bulletin prints the same number for the whole county or city. 晋江 and 龙港 each have two 2020 counts on Wikidata (2,061,551 and 2,061,600, and 464,695 and 464,732), and I use the one the bulletin prints.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. I don't add items to rows here.
+
+**What changes.** 13 rows already had the right figure and get its year. 16 were empty. 6 had a different figure, which the 2020 count replaces: 158767 莲湖 (9,600,000 to 1,019,102), 19744 晋江 (1,416,151 to 2,061,551), 158612 和平 (353,903 to 730,785), 158765 新城 (297,825 to 617,986), 158797 渭城 (521,368 to 480,334), 158327 鹤城 (714,400 to 712,584).
+
+**Left out.** 长安, 大东 and 浑南 fail the item or point check. For 兴平 the sum supports Wikidata's 494,887, but its own bulletin prints 463,254 for 2020 and gives 494,887 as the 2010 count, so I leave it undated.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 13 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop19_v6x ledger](ledgers/cn_pop19_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 53 more 2020 census populations, for cities listed twice and urban districts
+
+I give 53 more Chinese places their 2020 census population. China goes from 2,644 to 2,697 places with a dated population, out of 4,590.
+
+**40 cities that appear twice.** Each of these cities has two rows with the same Wikidata item, and neither had a dated population. The dated figure goes on the newer row, which describes the whole city and sits under its parent city. The older row is unchanged and stays as a known duplicate until v7. The older rows often hold a small, town-sized figure with no year. The dated 2020 Wikidata counts of every official unit in the parent city add up exactly to the printed census total. For 陆丰, 新民 and 库尔勒 the exact total covers two neighbouring cities, or a prefecture and the separately governed city inside it. 泰安's bulletin prints a lower number for 新泰 (1,272,698) because it lists three special zones apart. Its six official units add up exactly to the printed 5,472,217 only with 新泰's whole count, 1,338,254.
+
+| Newer row, now dated | City | 2020 census | Older row, unchanged | Its figure |
+|---|---|---|---|---|
+| 157480 | 廉江 | 1,363,470 | 19821 廉江 | 100,341 |
+| 157482 | 吴川 | 907,354 | 20230 吴川 | 104,168 |
+| 157512 | 陆丰 | 1,235,827 | 19468 东海 | 264,709 |
+| 157522 | 阳春 | 875,896 | 20341 阳春 | 153,547 |
+| 157548 | 普宁 | 1,998,619 | 19996 普宁 | 874,954 |
+| 157633 | 都匀 | 529,688 | 19487 都匀 | 198,516 |
+| 157855 | 尚志 | 463,358 | 20070 尚志 | 463,358 |
+| 157936 | 绥芬河 | 114,564 | 20140 绥芬河 | 114,564 |
+| 157944 | 北安 | 308,237 | 19336 北安 | 436,444 |
+| 157955 | 肇东 | 666,532 | 20431 肇东 | 666,532 |
+| 158143 | 大冶市 | 871,214 | 19440 大冶 | 347,406 |
+| 158172 | 枣阳 | 888,794 | 20414 枣阳 | 184,509 |
+| 158180 | 钟祥市 | 868,897 | 20455 钟祥市 | 108,883 |
+| 158187 | 安陆 | 498,356 | 19282 安陆 | 71,198 |
+| 158342 | 冷水江 | 329,912 | 19809 冷水江 | 115,399 |
+| 158343 | 涟源 | 862,099 | 19824 涟源 | 66,501 |
+| 158624 | 新民 | 565,634 | 20302 新民 | 74,139 |
+| 158633 | 瓦房店 | 905,082 | 20206 瓦房店 | 250,591 |
+| 158634 | 庄河 | 742,496 | 20464 庄河 | 80,384 |
+| 158659 | 凤城 | 469,376 | 19504 凤城 | 120,514 |
+| 158703 | 北票 | 439,998 | 19333 北票 | 154,999 |
+| 158704 | 凌源 | 540,832 | 19843 凌源 | 91,418 |
+| 158710 | 兴城 | 490,300 | 20293 兴城 | 98,968 |
+| 158818 | 韩城 | 383,097 | 19595 韩城 | 58,049 |
+| 158819 | 华阴市 | 205,119 | 19667 华阴 | 205,119 |
+| 158956 | 新泰 | 1,338,254 | 20306 新泰 | 222,459 |
+| 158957 | 肥城 | 894,115 | 19501 肥城 | 77,606 |
+| 159070 | 介休 | 432,095 | 19722 介休 | 77,178 |
+| 159398 | 个旧 | 419,314 | 19552 个旧 | 136,135 |
+| 159468 | 余姚市 | 1,254,032 | 20411 余姚 | 114,177 |
+| 159486 | 海宁 | 1,076,199 | 19591 海宁 | 70,171 |
+| 159498 | 诸暨 | 1,218,072 | 20467 诸暨 | 110,721 |
+| 159505 | 兰溪 | 574,801 | 19801 兰溪 | 73,706 |
+| 159506 | 义乌 | 1,859,390 | 20383 义乌 | 1,481,384 |
+| 159507 | 东阳 | 1,087,950 | 19481 东阳 | 130,387 |
+| 159525 | 温岭 | 1,416,199 | 20219 温岭 | 67,433 |
+| 159526 | 临海 | 1,114,146 | 19844 临海 | none |
+| 159709 | 满洲里 | 150,508 | 19903 满洲里 | 54,808 |
+| 159734 | 乌兰浩特 | 356,035 | 20203 乌兰浩特 | 165,846 |
+| 159886 | 库尔勒 | 779,352 | 19779 库尔勒 | 549,324 |
+
+19468 is the town of 东海, which carries 陆丰's item by mistake. I leave it as it is here.
+
+**13 urban districts with their own printed line.** A census bulletin prints the same number beside the district's name. They are 下花园, 崇礼, 鹰手营子矿区, 江岸, 江汉, 硚口, 东西湖, 汉南, 吴江, 洪泽, 大丰, 岚山, 石拐. Some of these bulletins count development zones apart. I judge from where the districts lie that no zone takes people from them. In 武汉, Wikidata's figures move the zones' people into other districts and leave these five unchanged. I read the tables for 洪泽, 大丰, 石拐 and 岚山 by eye, and every line of each adds up exactly to its printed total.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline.
+
+**What changes.** 36 rows already had the right figure and get its year. 10 were empty. 7 had a different figure, which the 2020 count replaces: 159468 余姚市 (114,177 to 1,254,032), 159498 诸暨 (110,721 to 1,218,072), 158957 肥城 (77,606 to 894,115), 158180 钟祥市 (108,883 to 868,897), 159505 兰溪 (73,706 to 574,801), 158624 新民 (74,139 to 565,634), 158342 冷水江 (115,399 to 329,912).
+
+**Left out.** 海门 and 龙海, because I couldn't confirm that the item's point lies inside the unit. 景洪, because I haven't matched its prefecture's printed total to a saved document yet.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 34 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop20_v6x ledger](ledgers/cn_pop20_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 21 more 2020 census populations, for cities listed twice
+
+I give 21 more Chinese cities that appear twice their 2020 census population. China goes from 2,697 to 2,718 places with a dated population, out of 4,590.
+
+Each of these cities has two or three rows with the same Wikidata item, and none had a dated population. One row gets the dated figure. The others are unchanged and stay as known duplicates until v7.
+
+**Which row gets the figure.** It is the row that describes the whole city. For the 15 county-level cities, and for 濮阳 and 中山, that is the newer row. For 承德, 佛山, 六安 and 新乡 it is the older row, because the districts and counties sit under it and no unit sits under the newer one. 中山 has four rows under its older row too, but that row holds a town-sized 342,306, while the newer one already held a whole-city figure. So the newer row gets the count, and those four links stay as they are.
+
+| Row, now dated | City | 2020 census | Other rows, unchanged | Their figures |
+|---|---|---|---|---|
+| 19385 | 承德 | 3,354,444 | 19386 承德地区 | none |
+| 19514 | 佛山 | 9,498,863 | 19515 佛山市 | none |
+| 19895 | 六安 | 4,393,699 | 157330 六安 | 1,644,344 |
+| 20308 | 新乡 | 6,251,929 | 20309 新乡市 | none |
+| 20452 | 中山市 | 4,418,060 | 20451 中山 | 342,306 |
+| 158046 | 濮阳 | 3,772,088 | 20000 濮阳城关镇, 20001 濮阳市 | none, none |
+| 158069 | 义马市 | 135,819 | 20373 义马 | 82,509 |
+| 158206 | 武穴 | 676,264 | 20240 武穴 | 220,661 |
+| 158226 | 潜江 | 886,547 | 20008 潜江 | 179,079 |
+| 158250 | 湘乡 | 730,103 | 20257 湘乡 | 87,592 |
+| 158262 | 耒阳 | 1,140,675 | 19808 耒阳 | 129,116 |
+| 158379 | 邳州 | 1,462,563 | 19987 邳州 | 343,421 |
+| 158392 | 张家港 | 1,432,044 | 20420 张家港 | 1,447,600 |
+| 158440 | 靖江 | 663,408 | 19734 靖江 | 663,408 |
+| 158561 | 公主岭 | 862,313 | 19557 公主岭 | 140,909 |
+| 158757 | 德令哈市 | 88,227 | 19448 德令哈 | none |
+| 158923 | 莱阳 | 794,986 | 19792 莱阳 | 169,594 |
+| 158949 | 曲阜 | 621,971 | 20037 曲阜 | 85,144 |
+| 159097 | 原平 | 413,922 | 20391 原平 | 82,883 |
+| 159420 | 景洪 | 642,737 | 19733 景洪 | 642,737 |
+| 159742 | 锡林浩特市 | 349,953 | 20285 锡林浩特 | 120,965 |
+
+**How each number is proved.** A 2020 census bulletin prints the same number as the item.
+- For 承德, 佛山, 六安, 新乡, 中山市, 濮阳, 潜江, it is the total in the place's own bulletin.
+- For the other 14, it is the line beside the city's name in the bulletin of the prefecture above it. Some of these bulletins count development zones apart. I judge from where the cities lie that no zone takes people from them.
+- I read the tables for 武穴, 湘乡, 耒阳, 曲阜 and 义马 by eye, and every line of each adds up exactly to its printed total.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline.
+
+**What changes.** 15 rows already had the right figure and get its year. 6 had a different figure, which the 2020 count replaces: 19385 承德 (449,325 to 3,354,444), 19895 六安 (1,644,344 to 4,393,699), 158226 潜江 (179,079 to 886,547), 20452 中山市 (3,841,873 to 4,418,060), 158069 义马市 (82,509 to 135,819), 158392 张家港 (1,447,600 to 1,432,044).
+
+**Left out.**
+- 仙桃: its own bulletin prints 1,134,715, but Wikidata says 1,268,715.
+- 洪江: its bulletin counts a zone inside the city apart.
+- 寿光: a neighbouring zone may take people from it.
+- 邹城 and 淮安: the item's point lies outside the unit.
+- 通化: its item has two 2020 counts.
+- 龙海: I hold no outline to check the item's point against.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. Of the 21 census documents, 19 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com) and 2 are Internet Archive copies of the official bulletins of 忻州 and 中山. They only confirm a number.
+
+The [cn_pop21_v6x ledger](ledgers/cn_pop21_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 21 more 2020 census populations, from places' own bulletins and printed lines
+
+I give 21 more Chinese places their 2020 census population. China goes from 2,718 to 2,739 places with a dated population, out of 4,590.
+
+**How each number is proved.** A 2020 census document prints the same number as the place's Wikidata item.
+- For 8 places it is the total in a census bulletin of their own: 南阳, 昌都, 黔西南布依族苗族自治州, 徐水, 市北, 洞头, 玉林, 山南.
+- For the other 13 it is the line beside the name in the bulletin or census table of the city above: 琼山, 黄陂, 新洲, 利川, 津市, 兴化, 开原, 博山, 富阳, 椒江, 黄岩, 路桥, 大武口. Some of these documents count development zones apart. I judge from where the places lie that none of those zones takes people from them.
+
+**Places that appear twice.** 17 of these places have a second row for the same unit, and neither row had a dated population. The dated figure goes on the row that describes the whole unit. That is the newer row, except for 昌都, where the older row is the prefecture and the newer one is stored as a city. The other rows are unchanged and stay as known duplicates until v7.
+
+| Row, now dated | Place | 2020 census | Other row, unchanged | Its figure |
+|---|---|---|---|---|
+| 20003 | 昌都 | 760,966 | 20004 昌都市 | none |
+| 157606 | 黔西南布依族苗族自治州 | 3,015,112 | 20009 黔西南布依族苗族自治州 | none |
+| 157647 | 琼山 | 655,553 | 20034 琼山 | 87,657 |
+| 158136 | 黄陂 | 1,151,644 | 19654 黄陂 | 57,554 |
+| 158137 | 新洲 | 860,377 | 20317 新洲 | 78,767 |
+| 158217 | 利川 | 750,670 | 19834 利川 | 120,587 |
+| 158294 | 津市 | 212,739 | 19748 津市 | 82,906 |
+| 158442 | 兴化 | 1,128,204 | 20294 兴化 | 105,918 |
+| 158697 | 开原 | 460,927 | 19771 开原 | 112,462 |
+| 158900 | 博山 | 410,643 | 19348 博山 | 153,596 |
+| 159455 | 富阳 | 832,017 | 19526 富阳 | 70,183 |
+| 159519 | 椒江 | 826,074 | 19710 椒江 | 470,804 |
+| 159520 | 黄岩 | 707,453 | 19662 黄岩 | none |
+| 159521 | 路桥 | 628,934 | 19891 路桥 | none |
+| 159649 | 玉林 | 5,796,766 | 20398 玉林 | none |
+| 159832 | 山南 | 354,035 | 20074 山南市 | none |
+| 159839 | 大武口 | 298,292 | 19438 大武口 | 131,880 |
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. I don't add items to rows here.
+
+**What changes.** 10 rows already had the right figure and get its year. 11 were empty. No row had a different figure.
+
+**Left out.**
+- 玉泉: its bulletin says it leaves out part of the district.
+- 永年: three of its townships are left out of the 2010 figure it compares with, so I can't be sure of its area.
+- 蜀山 and 琅琊: their cities count development zones apart, and those zones may hold part of the district's people.
+- 莲池, 广阳, 抚宁, 路北, 开平, 曹妃甸, 任泽, 南和, 沙市, 双阳, 姜堰, 寿光, 兖州 and 长清: I couldn't rule out the same problem.
+
+**洞头.** Its own bulletin gives 148,807. The city's table prints 107,027 because it lists 灵昆, a subdistrict of 洞头 run by a zone, on a separate line of 41,780. The two add up to 148,807.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. Of the 18 census documents, 13 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com), 4 come from the sites of 恩施, 台州, 淄博 and 海口, and 1 is an Internet Archive copy of 黔西南's official bulletin. They only confirm a number.
+
+The [cn_pop22_v6x ledger](ledgers/cn_pop22_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 25 populations cleared because a development zone is left out
+
+I clear the 2020 population of 25 Chinese districts, counties and county-level cities, because each figure leaves out people who live there. China goes from 2,739 to 2,714 places with a dated population, out of 4,590.
+
+**What was wrong.** Some census tables count a development zone separately. The zone's streets still belong to a district or county, so the figure printed for that place is too low. Earlier packages dated these rows before I checked for this.
+
+| Row | Place | Figure cleared | Zone counted apart | Its people | Its streets and towns in this place |
+|---|---|---|---|---|---|
+| 157156 | 弋江 | 422,620 | 安徽芜湖三山经济开发区 | 184,553 | 5 of 5 |
+| 157248 | 宁国 | 384,644 | 宣城市经济开发区 | 106,576 | 1 of 3 |
+| 157705 | 乐亭 | 389,198 | 河北唐山海港经济开发区 | 98,218 | 1 of 2 |
+| 157782 | 张北 | 308,880 | 张家口市察北管理区 | 16,915 | 2 of 7 |
+| 157899 | 龙凤 | 290,827 | 大庆高新技术产业开发区 | 233,779 | 1 of 2 |
+| 157965 | 中原 | 962,642 | 郑州高新技术产业开发区 | 546,226 | 2 of 5 |
+| 157975 | 新郑 | 1,172,237 | 郑州航空港经济综合实验区 | 621,382 | 4 of 15 |
+| 157989 | 涧西 | 509,962 | 洛阳高新技术产业开发区 | 208,845 | 2 of 3 |
+| 158001 | 新华 | 336,957 | 平顶山市城乡一体化示范区 | 128,195 | 2 of 4 |
+| 158002 | 卫东 | 315,705 | 平顶山高新技术产业开发区 | 53,555 | 1 of 2 |
+| 158006 | 叶县 | 702,345 | 平顶山高新技术产业开发区 | 53,555 | 1 of 2 |
+| 158011 | 文峰 | 386,084 | 安阳高新技术产业开发区 | 193,017 | 3 of 3 |
+| 158030 | 原阳 | 542,849 | 新乡市平原城乡一体化示范区 | 206,350 | 6 of 6 |
+| 158047 | 华龙 | 607,028 | 濮阳经济技术开发区 | 260,477 | 6 of 7 |
+| 158061 | 召陵 | 400,875 | 漯河经济技术开发区 | 98,176 | 2 of 2 |
+| 158072 | 卧龙 | 866,748 | 南阳高新技术产业开发区 | 226,911 | 2 of 3 |
+| 158084 | 梁园 | 631,325 | 豫东综合物流产业聚集区 | 139,093 | 2 of 3 |
+| 158084 | 梁园 | 631,325 | 河南商丘经济开发区 | 176,334 | 3 of 3 |
+| 158090 | 虞城 | 972,091 | 豫东综合物流产业聚集区 | 139,093 | 1 of 3 |
+| 158113 | 驿城 | 756,859 | 河南驻马店经济开发区 | 268,684 | 1 of 5 |
+| 158192 | 江陵 | 278,192 | 荆州经济技术开发区 | 190,084 | 1 of 4 |
+| 158429 | 仪征 | 532,571 | 扬州经济技术开发区 | 238,785 | 1 of 5 |
+| 159664 | 九原 | 245,190 | 包头稀土高新技术产业开发区 | 184,127 | 2 of 3 |
+| 159683 | 科尔沁 | 718,665 | 通辽经济技术开发区 | 203,143 | 5 of 5 |
+| 159746 | 东乌珠穆沁 | 70,610 | 乌拉盖管理区管委会 | 23,466 | 1 of 4 |
+| 159754 | 阿拉善左旗 | 176,744 | 内蒙古阿拉善高新技术产业开发区 | not printed | 1 of 1 |
+
+**How I know.** Each stored figure is exactly the number printed for the place, with the zone counted separately. For the 14 places in Henan, that is the province's 2020 census yearbook. For the other 11, it is the city's census bulletin; I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com), and five of those tables are images read by machine. I then looked up each zone's streets in the civil affairs town list to see which place holds them. 阿拉善左旗's bulletin names the zone and its growth but not its count.
+
+**How I looked.** I compared the streets of all 124 zones in the statistics codes with every dated Chinese row. 沅江 also holds a street of a zone, but its city's bulletin counts that zone inside 南县, so I can't say its figure is too low and I leave it. I didn't check rows whose population has no year. 宣州 (157243) is one of them: its city's bulletin takes two of its streets out and counts them in the zone, so its 671,209 must not be given the year 2020.
+
+**Limits.** The two street lists are third-party copies and may be newer than 2020. Some streets of a zone aren't in the civil affairs list, and some zones reach into more than one place, so I don't add a zone's people to any figure. The rows stay empty until a count for the whole place is found.
+
+The [cn_zone_v6x ledger](ledgers/cn_zone_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.
+
+## China: 6 more populations cleared because a zone is left out
+
+I clear 6 more Chinese populations that leave out people living in the place, for the same reason as the 25 I cleared before. Five of them have no year. The sixth, 湖滨, is dated 2020, so China goes from 2,714 to 2,713 places with a dated population, out of 4,590.
+
+**What was wrong.** Some census tables count a development zone or special area separately, although some of its streets or towns belong to a district, county or city next to it. The figure printed for that place is then too low.
+
+| Row | Place | Figure cleared | Year | Counted apart | Its people | Its streets and towns in this place |
+|---|---|---|---|---|---|---|
+| 157207 | 琅琊 | 268,430 | none | 滁州经济技术开发区 | 141,870 | 2 of 3 |
+| 157243 | 宣州 | 671,209 | none | 宣城市经济开发区 | 106,576 | 2 of 3 |
+| 157816 | 黄骅市 | 484,313 | none | 沧州渤海新区 | 153,135 | 1 of 5 |
+| 158065 | 湖滨 | 284,641 | 2020 | 河南三门峡经济开发区 | 42,041 | 1 of 1 |
+| 158338 | 洪江 | 341,706 | none | 怀化市洪江管理区 | 57,004 | 6 of 6 |
+| 159086 | 五台 | 216,178 | none | 五台山风景名胜区 | 17,050 | 3 of 3 |
+
+**How I know.** Each stored figure is exactly the number printed for the place, with the zone on a line of its own. 湖滨's comes from Henan's 2020 census yearbook. 琅琊's and 五台's come from their city's bulletin on the city government's site, read from Internet Archive copies. For 宣州, 黄骅市 and 洪江 I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com); the last two are table images. The civil affairs town list shows which place holds each zone's streets, except for 湖滨: 向阳街道, the zone's only listed street, isn't in that list, so I placed it with OpenStreetMap, where its point is inside 湖滨.
+
+**How I looked.** I compared the zones in the statistics codes with every undated Chinese row that has a figure and one official code of its own. 宣州 has no Wikidata item to give it a code; the review of the earlier package pointed it out. 12 more rows (19626, 157162, 157164, 157190, 157223, 157776, 157971, 158039, 158054, 158094, 158103 and 158284) also hold a street of a zone, but no document I have prints their stored figure beside a zone counted apart, so I leave them.
+
+**Limits.** The two street lists are third-party copies and may be newer than 2020, and the map is today's. Some zones reach into more than one place, so I don't add a zone's people to any figure. The statistics codes don't list every zone, so there may be more places like these. The rows stay empty until a count for the whole place is found.
+
+The [cn_zone2_v6x ledger](ledgers/cn_zone2_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.

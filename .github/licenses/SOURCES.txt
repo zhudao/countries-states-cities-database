@@ -4769,3 +4769,48 @@ cn_pop13_v6x — 2020 populations for 109 Chinese places
 Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
 Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
 Fields: population, population_year=2020. City rows: 19419, 19957, 20026, 20164, 20237, 20261, 20369, 157358, 157362, 157364, 157380, 157465, 157470, 157471, 157472, 157490, 157495, 157514, 157517, 157565, 157593, 157600, 157632, 157645, 157845, 157856, 157862, 157867, 157868, 157877, 157879, 157896, 157907, 157924, 157930, 157946, 157948, 157949, 157950, 157952, 157953, 157977, 158274, 158524, 158527, 158604, 158605, 158606, 158607, 158608, 158609, 158647, 158657, 158716, 158826, 158830, 158954, 159060, 159209, 159262, 159344, 159345, 159346, 159368, 159371, 159372, 159373, 159374, 159375, 159376, 159377, 159378, 159379, 159386, 159387, 159424, 159428, 159429, 159442, 159446, 159484, 159524, 159574, 159616, 159624, 159632, 159633, 159634, 159635, 159640, 159691, 159700, 159701, 159703, 159705, 159722, 159782, 159872, 159875, 159880, 159883, 159891, 159912, 159915, 159921, 159933, 159934, 159937, 159951. Census documents and unit outlines are compared only and supply no stored value.
+
+cn_pop14_v6x — 2020 populations for 60 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 19271, 19382, 19551, 19805, 20129, 20243, 157413, 157436, 157439, 157527, 157528, 157570, 157799, 157801, 158077, 158079, 158165, 158166, 158167, 158168, 158170, 158375, 158428, 158485, 158486, 158487, 158574, 158595, 158635, 158636, 158638, 158639, 158649, 158650, 158651, 158653, 158702, 158906, 158907, 158908, 158934, 159033, 159034, 159035, 159037, 159279, 159325, 159327, 159328, 159400, 159402, 159408, 159410, 159856, 159857, 159858, 159859, 159860, 159861, 159862. Census documents and unit outlines are compared only and supply no stored value.
+
+cn_pop15_v6x — 2020 populations for 43 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 157154, 157294, 157660, 157664, 157671, 157673, 157674, 157762, 157813, 157825, 158245, 158246, 158288, 158333, 158334, 158335, 158336, 158337, 158583, 158586, 158719, 158720, 158721, 158722, 158723, 158724, 158726, 158731, 158732, 158733, 158734, 158886, 158946, 158965, 158970, 158973, 158975, 159964, 159965, 159966, 159967, 159968, 159969. Census documents and unit outlines are compared only and supply no stored value.
+
+cn_pop16_v6x — 2020 populations for 17 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020 and two coordinate statements
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020, and for 157312 and 159225 also latitude and longitude. City rows: 157169, 157200, 157206, 157236, 157309, 157312, 157566, 158786, 158867, 159225, 159298, 159389, 159548, 159596, 159801, 159813, 159947. Census documents and unit outlines are compared only and supply no stored value.
+
+cn_pop17_v6x — 2020 populations for 19 Chinese towns
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 20101, 164575, 164577, 164580, 223201, 223206, 223207, 223208, 223606, 223607, 223648, 223649, 223651, 223652, 223653, 223654, 223655, 223656, 223657. Census documents are compared only and supply no stored value.
+
+cn_pop18_v6x — 2020 populations for 23 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 157166, 157167, 157704, 157706, 157707, 157726, 157727, 157729, 157730, 158057, 158070, 158446, 158602, 158758, 158759, 158760, 159005, 159006, 159007, 159009, 159010, 159011, 159027. Census documents and unit outlines are compared only and supply no stored value.
+
+cn_pop19_v6x — 2020 populations for 35 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 19744, 157334, 157335, 157336, 157337, 157338, 158034, 158286, 158289, 158292, 158327, 158344, 158347, 158612, 158613, 158615, 158619, 158620, 158622, 158765, 158766, 158767, 158768, 158769, 158770, 158774, 158775, 158777, 158795, 158797, 158799, 158967, 158974, 158984, 159481. Census documents and unit outlines are compared only and supply no stored value.
+
+cn_pop20_v6x — 2020 populations for 53 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 157480, 157482, 157512, 157522, 157548, 157633, 157779, 157781, 157794, 157855, 157936, 157944, 157955, 158125, 158126, 158127, 158132, 158133, 158143, 158172, 158180, 158187, 158342, 158343, 158390, 158412, 158418, 158624, 158633, 158634, 158659, 158703, 158704, 158710, 158818, 158819, 158956, 158957, 158963, 159070, 159398, 159468, 159486, 159498, 159505, 159506, 159507, 159525, 159526, 159662, 159709, 159734, 159886. Census documents and unit outlines are compared only and supply no stored value.
+
+cn_pop21_v6x — 2020 populations for 21 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 19385, 19514, 19895, 20308, 20452, 158046, 158069, 158206, 158226, 158250, 158262, 158379, 158392, 158440, 158561, 158757, 158923, 158949, 159097, 159420, 159742. Census documents and unit outlines are compared only and supply no stored value.
+
+cn_pop22_v6x — 2020 populations for 21 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 19950, 20003, 157606, 157647, 157757, 158136, 158137, 158217, 158294, 158442, 158697, 158889, 158900, 159455, 159473, 159519, 159520, 159521, 159649, 159832, 159839. Census documents and unit outlines are compared only and supply no stored value.

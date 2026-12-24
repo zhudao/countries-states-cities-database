@@ -12,7 +12,8 @@
     "latitude": "31.90156940",
     "longitude": "102.22292370",
     "native": "阿坝藏族羌族自治州",
-    "population": null,
+    "population": 822587,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Aba Zangzu Qiangzu Zizhizhou",
@@ -4482,7 +4483,8 @@
     "latitude": "41.57547670",
     "longitude": "120.43907380",
     "native": "朝阳",
-    "population": 0,
+    "population": 2872857,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Chaoyang",
@@ -4610,7 +4612,8 @@
     "latitude": "40.95071470",
     "longitude": "117.95670310",
     "native": "承德",
-    "population": 449325,
+    "population": 3354444,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Chengde",
@@ -9767,6 +9770,7 @@
     "longitude": "113.11595580",
     "native": "佛山",
     "population": 9498863,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Foshan",
@@ -11275,7 +11279,8 @@
     "latitude": "30.05214960",
     "longitude": "101.96098390",
     "native": "甘孜藏族自治州",
-    "population": null,
+    "population": 1107431,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Garzê Zangzu Zizhizhou",
@@ -18905,7 +18910,8 @@
     "latitude": "24.81978000",
     "longitude": "118.57415000",
     "native": "晋江",
-    "population": 1416151,
+    "population": 2061551,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jinjiang",
@@ -21472,7 +21478,8 @@
     "latitude": "32.38494000",
     "longitude": "111.66953000",
     "native": "老河口市",
-    "population": 253112,
+    "population": 420495,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Laohekou",
@@ -25212,7 +25219,8 @@
     "latitude": "31.73561000",
     "longitude": "116.51688000",
     "native": "六安",
-    "population": 1644344,
+    "population": 4393699,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lu’an",
@@ -27436,6 +27444,7 @@
     "longitude": "112.52926930",
     "native": "南阳",
     "population": 9713112,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Nanyang",
@@ -29627,7 +29636,8 @@
     "latitude": "31.14348730",
     "longitude": "97.17123420",
     "native": "昌都",
-    "population": null,
+    "population": 760966,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qamdo",
@@ -33707,7 +33717,8 @@
     "latitude": "23.11444000",
     "longitude": "113.84722000",
     "native": "石龙",
-    "population": 109733,
+    "population": 144762,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shilong",
@@ -34877,6 +34888,7 @@
     "longitude": "124.36473900",
     "native": "四平",
     "population": 1814733,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Siping",
@@ -39303,7 +39315,8 @@
     "latitude": "27.75995000",
     "longitude": "118.03066000",
     "native": "武夷山",
-    "population": 137133,
+    "population": 259668,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wuyishan",
@@ -42028,6 +42041,7 @@
     "longitude": "114.05111100",
     "native": "新乡",
     "population": 6251929,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xinxiang",
@@ -47927,7 +47941,8 @@
     "latitude": "22.55358000",
     "longitude": "113.37550000",
     "native": "中山市",
-    "population": 3841873,
+    "population": 4418060,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Prefeti Zhongshan",
@@ -55465,6 +55480,7 @@
     "longitude": "117.85948130",
     "native": "巢湖",
     "population": 727162,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Chaohu",
@@ -55551,8 +55567,7 @@
     "latitude": "31.24052540",
     "longitude": "118.28789420",
     "native": "弋江",
-    "population": 422620,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yijiang",
@@ -55984,6 +55999,7 @@
     "longitude": "117.18254000",
     "native": "怀远",
     "population": 935335,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huaiyuan",
@@ -56024,7 +56040,8 @@
     "latitude": "33.14653000",
     "longitude": "117.88618000",
     "native": "五河",
-    "population": 0,
+    "population": 523531,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wuhe",
@@ -56107,7 +56124,8 @@
     "latitude": "32.63884800",
     "longitude": "117.03764440",
     "native": "大通",
-    "population": 6902,
+    "population": 165671,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Datong",
@@ -57449,6 +57467,7 @@
     "longitude": "118.21659420",
     "native": "屯溪",
     "population": 291188,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tunksi",
@@ -57706,6 +57725,7 @@
     "longitude": "117.25030680",
     "native": "祁门",
     "population": 145644,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qimen",
@@ -57747,7 +57767,7 @@
     "latitude": "32.29749000",
     "longitude": "118.30041000",
     "native": "琅琊",
-    "population": 268430,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Langya",
@@ -58991,6 +59011,7 @@
     "longitude": "115.89163400",
     "native": "涡阳",
     "population": 1170719,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Guoyang",
@@ -59288,7 +59309,7 @@
     "latitude": "30.93268580",
     "longitude": "118.44494740",
     "native": "宣州",
-    "population": 671209,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xuanzhou",
@@ -59505,8 +59526,7 @@
     "latitude": "30.51631680",
     "longitude": "118.67982220",
     "native": "宁国",
-    "population": 384644,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ningguo",
@@ -61483,7 +61503,8 @@
     "latitude": "24.96327000",
     "longitude": "118.38110000",
     "native": "南安",
-    "population": 9994,
+    "population": 1517514,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Nan'an",
@@ -62123,6 +62144,7 @@
     "longitude": "117.01333580",
     "native": "光泽",
     "population": 130294,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Guangze",
@@ -62244,10 +62266,11 @@
     "type": "city",
     "level": 3,
     "parent_id": 19947,
-    "latitude": "26.99059450",
-    "longitude": "117.81169840",
+    "latitude": "27.03867000",
+    "longitude": "118.32150000",
     "native": "建瓯",
     "population": 434451,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jian'ou",
@@ -63134,7 +63157,8 @@
     "latitude": "36.05734000",
     "longitude": "103.82270000",
     "native": "城关",
-    "population": 0,
+    "population": 1484016,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Chengguan",
@@ -63180,6 +63204,7 @@
     "longitude": "103.78314000",
     "native": "七里河",
     "population": 712271,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qilihe",
@@ -63222,7 +63247,8 @@
     "latitude": "36.09968000",
     "longitude": "103.62140000",
     "native": "西固",
-    "population": null,
+    "population": 407010,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xigu",
@@ -63265,7 +63291,8 @@
     "latitude": "36.10043000",
     "longitude": "103.71886000",
     "native": "安宁",
-    "population": 0,
+    "population": 439566,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Anning",
@@ -63309,6 +63336,7 @@
     "longitude": "102.86040000",
     "native": "红古",
     "population": 143795,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Honggu",
@@ -66460,7 +66488,8 @@
     "latitude": "35.69282300",
     "longitude": "103.44272400",
     "native": "东乡",
-    "population": null,
+    "population": 290034,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dongxiang",
@@ -67464,6 +67493,7 @@
     "longitude": "114.05664680",
     "native": "始兴",
     "population": 198060,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shixing",
@@ -67588,7 +67618,8 @@
     "latitude": "24.81883610",
     "longitude": "113.17505700",
     "native": "乳源",
-    "population": null,
+    "population": 187276,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ruyuan",
@@ -69359,6 +69390,7 @@
     "longitude": "110.14810900",
     "native": "廉江",
     "population": 1363470,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lianjiang",
@@ -69444,6 +69476,7 @@
     "longitude": "110.69422890",
     "native": "吴川",
     "population": 907354,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wuchuan",
@@ -70720,7 +70753,8 @@
     "latitude": "22.97291590",
     "longitude": "115.79465250",
     "native": "陆丰",
-    "population": 0,
+    "population": 1235827,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lufeng",
@@ -71146,6 +71180,7 @@
     "longitude": "111.69366090",
     "native": "阳春",
     "population": 875896,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yangchun",
@@ -71358,7 +71393,8 @@
     "latitude": "24.57302130",
     "longitude": "112.08852770",
     "native": "连山",
-    "population": 0,
+    "population": 95136,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lianshan",
@@ -71399,7 +71435,8 @@
     "latitude": "24.57796200",
     "longitude": "112.26431700",
     "native": "连南",
-    "population": null,
+    "population": 134691,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Liannan",
@@ -72150,7 +72187,8 @@
     "latitude": "23.30004530",
     "longitude": "116.16093700",
     "native": "普宁",
-    "population": 0,
+    "population": 1998619,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Puning",
@@ -72936,6 +72974,7 @@
     "longitude": "104.95511670",
     "native": "水城",
     "population": 746407,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shuicheng",
@@ -73106,7 +73145,8 @@
     "latitude": "27.53963160",
     "longitude": "106.82144130",
     "native": "播州",
-    "population": null,
+    "population": 761491,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Bozhou",
@@ -74662,7 +74702,8 @@
     "latitude": "25.09253810",
     "longitude": "104.90192050",
     "native": "黔西南布依族苗族自治州",
-    "population": null,
+    "population": 3015112,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qianxinan",
@@ -75822,6 +75863,7 @@
     "longitude": "107.45262390",
     "native": "都匀",
     "population": 529688,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Duyun",
@@ -76424,6 +76466,7 @@
     "longitude": "110.38019660",
     "native": "琼山",
     "population": 655553,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qiongshan",
@@ -76857,6 +76900,7 @@
     "longitude": "109.51280550",
     "native": "五指山",
     "population": 112269,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wuzhishan",
@@ -77025,7 +77069,8 @@
     "latitude": "19.09792860",
     "longitude": "108.64823530",
     "native": "东方",
-    "population": 0,
+    "population": 444458,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dongfang",
@@ -77331,7 +77376,8 @@
     "latitude": "18.75146290",
     "longitude": "109.16828330",
     "native": "乐东",
-    "population": null,
+    "population": 464435,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ledong",
@@ -77418,7 +77464,8 @@
     "latitude": "18.59444400",
     "longitude": "109.64833300",
     "native": "保亭",
-    "population": null,
+    "population": 156108,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Baoting",
@@ -77461,7 +77508,8 @@
     "latitude": "19.03277800",
     "longitude": "109.85111100",
     "native": "琼中",
-    "population": null,
+    "population": 179586,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qiongzhong",
@@ -78755,6 +78803,7 @@
     "longitude": "118.60429250",
     "native": "滦南",
     "population": 508538,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Luannan",
@@ -78797,8 +78846,7 @@
     "latitude": "39.34942920",
     "longitude": "118.94091220",
     "native": "乐亭",
-    "population": 389198,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Laoting",
@@ -78841,7 +78889,8 @@
     "latitude": "40.24285140",
     "longitude": "118.36649930",
     "native": "迁西",
-    "population": null,
+    "population": 365615,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qianxi",
@@ -78885,6 +78934,7 @@
     "longitude": "117.73233480",
     "native": "玉田",
     "population": 664906,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yutian",
@@ -79699,6 +79749,7 @@
     "longitude": "115.24157790",
     "native": "大名",
     "population": 726396,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Daming",
@@ -79741,7 +79792,8 @@
     "latitude": "36.56948460",
     "longitude": "113.66960100",
     "native": "涉县",
-    "population": null,
+    "population": 379559,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shexian",
@@ -79827,7 +79879,8 @@
     "latitude": "36.81217190",
     "longitude": "115.17519290",
     "native": "邱县",
-    "population": null,
+    "population": 210998,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qiuxian",
@@ -79871,6 +79924,7 @@
     "longitude": "114.84887960",
     "native": "鸡泽",
     "population": 297425,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jize",
@@ -81043,6 +81097,7 @@
     "longitude": "115.64178000",
     "native": "徐水",
     "population": 604275,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xushui",
@@ -81259,7 +81314,8 @@
     "latitude": "38.69068070",
     "longitude": "115.77194840",
     "native": "高阳",
-    "population": 0,
+    "population": 318986,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Gaoyang",
@@ -81996,7 +82052,8 @@
     "latitude": "40.50136780",
     "longitude": "115.28097800",
     "native": "下花园",
-    "population": 0,
+    "population": 64216,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xiahuayuan",
@@ -82083,6 +82140,7 @@
     "longitude": "115.27440000",
     "native": "崇礼",
     "population": 105501,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Chongli",
@@ -82123,8 +82181,7 @@
     "latitude": "41.28777500",
     "longitude": "114.76929500",
     "native": "张北",
-    "population": 308880,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhangbei",
@@ -82651,6 +82708,7 @@
     "longitude": "117.65362000",
     "native": "鹰手营子矿区",
     "population": 54730,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yingshouyingzi Mining District",
@@ -82823,7 +82881,8 @@
     "latitude": "41.21949640",
     "longitude": "116.63407770",
     "native": "丰宁",
-    "population": null,
+    "population": 326353,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Fengning",
@@ -82910,7 +82969,8 @@
     "latitude": "42.11530920",
     "longitude": "117.58036210",
     "native": "围场",
-    "population": null,
+    "population": 423676,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Weichang",
@@ -83434,7 +83494,8 @@
     "latitude": "38.05249800",
     "longitude": "117.09817780",
     "native": "孟村",
-    "population": null,
+    "population": 203507,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mengcun",
@@ -83563,7 +83624,7 @@
     "latitude": "38.37099000",
     "longitude": "117.33290000",
     "native": "黄骅市",
-    "population": 484313,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huanghua",
@@ -83952,7 +84013,8 @@
     "latitude": "39.88514680",
     "longitude": "116.98038040",
     "native": "大厂",
-    "population": 0,
+    "population": 171366,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dachang",
@@ -85262,6 +85324,7 @@
     "longitude": "127.96348160",
     "native": "尚志",
     "population": 463358,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shangzhi",
@@ -87166,8 +87229,7 @@
     "latitude": "46.56754950",
     "longitude": "125.13773530",
     "native": "龙凤",
-    "population": 290827,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Longfeng",
@@ -88765,6 +88827,7 @@
     "longitude": "131.15562080",
     "native": "绥芬河",
     "population": 114564,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Suifenhe",
@@ -89107,6 +89170,7 @@
     "longitude": "127.15180200",
     "native": "北安",
     "population": 308237,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Bei'an",
@@ -89584,6 +89648,7 @@
     "longitude": "125.81450200",
     "native": "肇东",
     "population": 666532,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhaodong",
@@ -90001,8 +90066,7 @@
     "latitude": "34.74936220",
     "longitude": "113.60698990",
     "native": "中原",
-    "population": 962642,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhongyuan",
@@ -90428,8 +90492,7 @@
     "latitude": "34.39711330",
     "longitude": "113.73367780",
     "native": "新郑",
-    "population": 1172237,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xinzheng",
@@ -91042,8 +91105,7 @@
     "latitude": "34.65892280",
     "longitude": "112.38937310",
     "native": "涧西",
-    "population": 509962,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jianxi",
@@ -91521,8 +91583,7 @@
     "latitude": "33.73852530",
     "longitude": "113.29042710",
     "native": "新华",
-    "population": 336957,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xinhua",
@@ -91564,8 +91625,7 @@
     "latitude": "33.73690710",
     "longitude": "113.32892380",
     "native": "卫东",
-    "population": 315705,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Weidong",
@@ -91735,8 +91795,7 @@
     "latitude": "33.54912000",
     "longitude": "113.36127200",
     "native": "叶县",
-    "population": 702345,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yexian",
@@ -91949,8 +92008,7 @@
     "latitude": "36.03476470",
     "longitude": "114.38025820",
     "native": "文峰",
-    "population": 386084,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wenfeng",
@@ -92680,8 +92738,7 @@
     "latitude": "35.05653290",
     "longitude": "113.95883300",
     "native": "原阳",
-    "population": 542849,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yuanyang",
@@ -92852,7 +92909,8 @@
     "latitude": "35.46251410",
     "longitude": "113.79762280",
     "native": "辉县",
-    "population": 0,
+    "population": 845588,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huixian",
@@ -93367,6 +93425,7 @@
     "longitude": "115.02340710",
     "native": "濮阳",
     "population": 3772088,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Puyang",
@@ -93408,8 +93467,7 @@
     "latitude": "35.77766580",
     "longitude": "115.06838930",
     "native": "华龙",
-    "population": 607028,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hualong",
@@ -93794,7 +93852,8 @@
     "latitude": "34.20388400",
     "longitude": "113.37874500",
     "native": "禹州",
-    "population": null,
+    "population": 1109782,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yuzhou",
@@ -93963,8 +94022,7 @@
     "latitude": "33.56844280",
     "longitude": "114.19814270",
     "native": "召陵",
-    "population": 400875,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhaoling",
@@ -94138,8 +94196,7 @@
     "latitude": "34.76352840",
     "longitude": "111.26475730",
     "native": "湖滨",
-    "population": 284641,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hubin",
@@ -94311,7 +94368,8 @@
     "latitude": "34.74549240",
     "longitude": "111.86619160",
     "native": "义马市",
-    "population": 82509,
+    "population": 135819,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yima",
@@ -94355,6 +94413,7 @@
     "longitude": "110.87956050",
     "native": "灵宝",
     "population": 656571,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lingbao",
@@ -94437,8 +94496,7 @@
     "latitude": "32.98932460",
     "longitude": "112.52006060",
     "native": "卧龙",
-    "population": 866748,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wolong",
@@ -94653,6 +94711,7 @@
     "longitude": "111.85530800",
     "native": "内乡",
     "population": 549068,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Neixiang",
@@ -94738,6 +94797,7 @@
     "longitude": "112.94722200",
     "native": "社旗",
     "population": 561573,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Sheqi",
@@ -94952,8 +95012,7 @@
     "latitude": "34.48300000",
     "longitude": "115.60385500",
     "native": "梁园",
-    "population": 631325,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Liangyuan",
@@ -95216,8 +95275,7 @@
     "latitude": "34.36915400",
     "longitude": "115.90216900",
     "native": "虞城",
-    "population": 972091,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yucheng",
@@ -96170,8 +96228,7 @@
     "latitude": "32.94141900",
     "longitude": "113.93606000",
     "native": "驿城",
-    "population": 756859,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yicheng",
@@ -96645,6 +96702,7 @@
     "longitude": "114.29954000",
     "native": "江岸",
     "population": 965260,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jiang'an",
@@ -96688,6 +96746,7 @@
     "longitude": "114.26555000",
     "native": "江汉",
     "population": 647932,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jianghan",
@@ -96730,7 +96789,8 @@
     "latitude": "30.57188000",
     "longitude": "114.25890000",
     "native": "硚口",
-    "population": 0,
+    "population": 666661,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qiaokou",
@@ -96942,6 +97002,7 @@
     "longitude": "114.13076160",
     "native": "东西湖",
     "population": 845782,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dongxihu",
@@ -96985,6 +97046,7 @@
     "longitude": "114.07654000",
     "native": "汉南",
     "population": 145103,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hannan",
@@ -97112,6 +97174,7 @@
     "longitude": "114.38201730",
     "native": "黄陂",
     "population": 1151644,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huangpi",
@@ -97152,7 +97215,8 @@
     "latitude": "30.84377020",
     "longitude": "114.79600130",
     "native": "新洲",
-    "population": 0,
+    "population": 860377,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xinzhou",
@@ -97409,7 +97473,8 @@
     "latitude": "30.09855670",
     "longitude": "114.97480740",
     "native": "大冶市",
-    "population": 0,
+    "population": 871214,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Daye",
@@ -98358,7 +98423,8 @@
     "latitude": "32.01254000",
     "longitude": "112.12784000",
     "native": "襄城",
-    "population": 973197,
+    "population": 475611,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xiangcheng",
@@ -98400,6 +98466,7 @@
     "longitude": "112.12962980",
     "native": "樊城",
     "population": 920794,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Fancheng",
@@ -98443,6 +98510,7 @@
     "longitude": "112.21194444",
     "native": "襄州",
     "population": 923235,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xiangzhou",
@@ -98484,6 +98552,7 @@
     "longitude": "111.83317670",
     "native": "南漳",
     "population": 455690,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Nanzhang",
@@ -98567,7 +98636,8 @@
     "latitude": "31.87993380",
     "longitude": "111.25558530",
     "native": "保康",
-    "population": 0,
+    "population": 223622,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Baokang",
@@ -98652,6 +98722,7 @@
     "longitude": "112.76657160",
     "native": "枣阳",
     "population": 888794,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zaoyang",
@@ -98990,7 +99061,8 @@
     "latitude": "31.17023220",
     "longitude": "112.58233310",
     "native": "钟祥市",
-    "population": 108883,
+    "population": 868897,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhongxiang",
@@ -99296,6 +99368,7 @@
     "longitude": "113.64802030",
     "native": "安陆",
     "population": 498356,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Anlu",
@@ -99463,8 +99536,7 @@
     "latitude": "30.04462040",
     "longitude": "112.41882560",
     "native": "江陵",
-    "population": 278192,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jiangling",
@@ -100074,6 +100146,7 @@
     "longitude": "115.55628610",
     "native": "武穴",
     "population": 676264,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wuxue",
@@ -100509,6 +100582,7 @@
     "longitude": "108.81575900",
     "native": "利川",
     "population": 750670,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lichuan",
@@ -100854,7 +100928,8 @@
     "latitude": "30.40498260",
     "longitude": "112.89403720",
     "native": "潜江",
-    "population": 179079,
+    "population": 886547,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qianjiang",
@@ -101594,7 +101669,8 @@
     "latitude": "26.38238400",
     "longitude": "113.84281200",
     "native": "炎陵",
-    "population": 0,
+    "population": 160274,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yanling",
@@ -101640,6 +101716,7 @@
     "longitude": "113.43546860",
     "native": "醴陵",
     "population": 885987,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Liling",
@@ -101767,6 +101844,7 @@
     "longitude": "112.52559330",
     "native": "湘乡",
     "population": 730103,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xiangxiang",
@@ -102245,6 +102323,7 @@
     "longitude": "112.85457830",
     "native": "耒阳",
     "population": 1140675,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Leiyang",
@@ -103209,7 +103288,8 @@
     "latitude": "29.03106000",
     "longitude": "111.69262000",
     "native": "武陵",
-    "population": 0,
+    "population": 730970,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wuling",
@@ -103293,7 +103373,8 @@
     "latitude": "29.41355960",
     "longitude": "112.16527070",
     "native": "安乡",
-    "population": 57769,
+    "population": 427412,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Anxiang",
@@ -103335,6 +103416,7 @@
     "longitude": "112.03020700",
     "native": "汉寿",
     "population": 706249,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hanshou",
@@ -103465,7 +103547,8 @@
     "latitude": "28.88960600",
     "longitude": "111.25262100",
     "native": "桃源",
-    "population": 0,
+    "population": 809220,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Taoyuan",
@@ -103552,7 +103635,8 @@
     "latitude": "29.49452300",
     "longitude": "111.85987000",
     "native": "津市",
-    "population": 0,
+    "population": 212739,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jinshi",
@@ -104993,7 +105077,8 @@
     "latitude": "27.55538000",
     "longitude": "109.96113000",
     "native": "鹤城",
-    "population": 714400,
+    "population": 712584,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hecheng",
@@ -105251,7 +105336,8 @@
     "latitude": "27.77210140",
     "longitude": "109.69217280",
     "native": "麻阳",
-    "population": null,
+    "population": 313305,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mayang",
@@ -105294,7 +105380,8 @@
     "latitude": "27.23470000",
     "longitude": "109.10899000",
     "native": "新晃",
-    "population": 0,
+    "population": 220775,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xinhuang",
@@ -105337,7 +105424,8 @@
     "latitude": "27.40671040",
     "longitude": "109.61132390",
     "native": "芷江",
-    "population": 408487,
+    "population": 307661,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhijiang",
@@ -105380,7 +105468,8 @@
     "latitude": "26.55699300",
     "longitude": "109.57093300",
     "native": "靖州",
-    "population": null,
+    "population": 233638,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jingzhou",
@@ -105423,7 +105512,8 @@
     "latitude": "26.24389300",
     "longitude": "109.68749000",
     "native": "通道",
-    "population": null,
+    "population": 201047,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tongdao",
@@ -105466,7 +105556,7 @@
     "latitude": "27.23285730",
     "longitude": "110.07902550",
     "native": "洪江",
-    "population": 341706,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hongjiang",
@@ -105637,7 +105727,8 @@
     "latitude": "27.65813250",
     "longitude": "111.45347190",
     "native": "冷水江",
-    "population": 115399,
+    "population": 329912,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lengshuijiang",
@@ -105679,6 +105770,7 @@
     "longitude": "111.77766490",
     "native": "涟源",
     "population": 862099,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lianyuan",
@@ -105719,7 +105811,8 @@
     "latitude": "28.71204450",
     "longitude": "109.80680400",
     "native": "湘西",
-    "population": 0,
+    "population": 2488105,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xiangxi",
@@ -105850,7 +105943,8 @@
     "latitude": "28.01058500",
     "longitude": "109.53212900",
     "native": "凤凰",
-    "population": 0,
+    "population": 351619,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Fenghuang",
@@ -107057,7 +107151,8 @@
     "latitude": "34.69651250",
     "longitude": "116.65298210",
     "native": "丰县",
-    "population": 1140872,
+    "population": 935200,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Fengxian",
@@ -107233,6 +107328,7 @@
     "longitude": "118.00681730",
     "native": "邳州",
     "population": 1462563,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Pizhou",
@@ -107707,7 +107803,8 @@
     "latitude": "31.15983000",
     "longitude": "120.63992000",
     "native": "吴江",
-    "population": 0,
+    "population": 1545023,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wujiang",
@@ -107794,7 +107891,8 @@
     "latitude": "31.87829760",
     "longitude": "120.55145950",
     "native": "张家港",
-    "population": 1447600,
+    "population": 1432044,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhangjiagang",
@@ -108571,6 +108669,7 @@
     "longitude": "118.86519000",
     "native": "洪泽",
     "population": 285097,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hongze",
@@ -108828,6 +108927,7 @@
     "longitude": "120.45135000",
     "native": "大丰",
     "population": 645603,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dafeng",
@@ -109260,6 +109360,7 @@
     "longitude": "119.35296950",
     "native": "宝应",
     "population": 682219,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Baoiñ",
@@ -109302,8 +109403,7 @@
     "latitude": "32.27391000",
     "longitude": "119.16188000",
     "native": "仪征",
-    "population": 532571,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yizheng",
@@ -109771,6 +109871,7 @@
     "longitude": "120.27250830",
     "native": "靖江",
     "population": 663408,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jingjiang",
@@ -109855,7 +109956,8 @@
     "latitude": "32.91391510",
     "longitude": "119.84760350",
     "native": "兴化",
-    "population": 0,
+    "population": 1128204,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xinghua",
@@ -110026,7 +110128,8 @@
     "latitude": "33.72483170",
     "longitude": "118.69823860",
     "native": "泗阳",
-    "population": 0,
+    "population": 829562,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Siyang",
@@ -111689,7 +111792,8 @@
     "latitude": "25.84777778",
     "longitude": "114.90194444",
     "native": "章贡",
-    "population": 0,
+    "population": 1123276,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhanggong",
@@ -111733,6 +111837,7 @@
     "longitude": "114.75855000",
     "native": "南康",
     "population": 888474,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Nankang",
@@ -111774,6 +111879,7 @@
     "longitude": "115.09025370",
     "native": "赣县",
     "population": 576310,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ganxian",
@@ -114873,6 +114979,7 @@
     "longitude": "124.76567490",
     "native": "公主岭",
     "population": 862313,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Gongzhuling",
@@ -115422,7 +115529,8 @@
     "latitude": "43.34287900",
     "longitude": "125.29878020",
     "native": "伊通",
-    "population": 0,
+    "population": 331873,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yitong",
@@ -115765,6 +115873,7 @@
     "longitude": "126.34500000",
     "native": "辉南",
     "population": 237113,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huinan",
@@ -115889,7 +115998,8 @@
     "latitude": "41.25833300",
     "longitude": "126.01777800",
     "native": "集安",
-    "population": null,
+    "population": 169220,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ji'an",
@@ -116271,6 +116381,7 @@
     "longitude": "123.58732750",
     "native": "长岭",
     "population": 451620,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Changling",
@@ -116567,7 +116678,8 @@
     "latitude": "45.50497000",
     "longitude": "124.28630000",
     "native": "大安",
-    "population": 0,
+    "population": 270911,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Da'an",
@@ -116987,7 +117099,8 @@
     "latitude": "41.78721000",
     "longitude": "123.41450000",
     "native": "和平",
-    "population": 353903,
+    "population": 730785,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Heping",
@@ -117029,6 +117142,7 @@
     "longitude": "123.45216730",
     "native": "沈河",
     "population": 782628,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shenhe",
@@ -117110,7 +117224,8 @@
     "latitude": "41.82241890",
     "longitude": "123.43541320",
     "native": "皇姑",
-    "population": 0,
+    "population": 877287,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huanggu",
@@ -117279,6 +117394,7 @@
     "longitude": "123.51742000",
     "native": "沈北新区",
     "population": 619375,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shenbei Nevez",
@@ -117322,6 +117438,7 @@
     "longitude": "123.30222000",
     "native": "于洪",
     "population": 1066062,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yuhong",
@@ -117404,6 +117521,7 @@
     "longitude": "123.34471810",
     "native": "康平",
     "population": 278384,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Kangping",
@@ -117490,7 +117608,8 @@
     "latitude": "41.99395460",
     "longitude": "122.82330660",
     "native": "新民",
-    "population": 74139,
+    "population": 565634,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xinmin",
@@ -117833,6 +117952,7 @@
     "longitude": "122.00503900",
     "native": "瓦房店",
     "population": 905082,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wafangdian",
@@ -117874,6 +117994,7 @@
     "longitude": "122.97083890",
     "native": "庄河",
     "population": 742496,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhuanghe",
@@ -117917,6 +118038,7 @@
     "longitude": "122.98360000",
     "native": "铁东",
     "population": 511574,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tiedong",
@@ -117959,7 +118081,8 @@
     "latitude": "41.14846000",
     "longitude": "123.02420000",
     "native": "立山",
-    "population": 0,
+    "population": 529275,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lishan",
@@ -118043,7 +118166,8 @@
     "latitude": "41.37854790",
     "longitude": "122.42683430",
     "native": "台安",
-    "population": null,
+    "population": 300764,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tai'an",
@@ -118086,7 +118210,8 @@
     "latitude": "40.28774450",
     "longitude": "123.27591540",
     "native": "岫岩",
-    "population": 71614,
+    "population": 413007,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xiuyan",
@@ -118478,7 +118603,8 @@
     "latitude": "41.32697000",
     "longitude": "123.76150000",
     "native": "溪湖",
-    "population": 0,
+    "population": 204660,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xihu",
@@ -118521,7 +118647,8 @@
     "latitude": "41.30672000",
     "longitude": "123.81110000",
     "native": "明山",
-    "population": null,
+    "population": 378936,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mingshan",
@@ -118563,6 +118690,7 @@
     "longitude": "123.74594520",
     "native": "南芬",
     "population": 55560,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Nanfen",
@@ -118603,7 +118731,8 @@
     "latitude": "41.26810660",
     "longitude": "125.34873060",
     "native": "桓仁",
-    "population": null,
+    "population": 229953,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huanren",
@@ -118860,7 +118989,8 @@
     "latitude": "40.45007630",
     "longitude": "124.06374540",
     "native": "凤城",
-    "population": 0,
+    "population": 469376,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Fengcheng",
@@ -120373,7 +120503,8 @@
     "latitude": "42.40676260",
     "longitude": "124.24509300",
     "native": "开原",
-    "population": null,
+    "population": 460927,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Kaiyuan",
@@ -120546,7 +120677,8 @@
     "latitude": "41.11554140",
     "longitude": "119.73279480",
     "native": "喀喇沁左翼",
-    "population": null,
+    "population": 346133,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Kalaqin Zuoyi",
@@ -120590,6 +120722,7 @@
     "longitude": "120.76553320",
     "native": "北票",
     "population": 439998,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Beipiao",
@@ -120630,7 +120763,8 @@
     "latitude": "40.97183810",
     "longitude": "119.26956390",
     "native": "凌源",
-    "population": 0,
+    "population": 540832,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lingyuan",
@@ -120887,6 +121021,7 @@
     "longitude": "120.47930380",
     "native": "兴城",
     "population": 490300,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xingcheng",
@@ -121275,6 +121410,7 @@
     "longitude": "102.39906000",
     "native": "乐都",
     "population": 240949,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ledu",
@@ -121318,6 +121454,7 @@
     "longitude": "102.10674000",
     "native": "平安",
     "population": 117883,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ping'an",
@@ -121358,7 +121495,8 @@
     "latitude": "36.15623500",
     "longitude": "102.77473440",
     "native": "民和",
-    "population": null,
+    "population": 326964,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Minhe",
@@ -121399,7 +121537,8 @@
     "latitude": "36.80535050",
     "longitude": "102.15998980",
     "native": "互助",
-    "population": null,
+    "population": 337941,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huzhu",
@@ -121440,7 +121579,8 @@
     "latitude": "36.08185270",
     "longitude": "102.18513870",
     "native": "化隆",
-    "population": null,
+    "population": 200474,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hualong",
@@ -121481,7 +121621,8 @@
     "latitude": "35.71326230",
     "longitude": "102.49216450",
     "native": "循化",
-    "population": null,
+    "population": 134260,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xunhua",
@@ -121563,7 +121704,8 @@
     "latitude": "37.46180720",
     "longitude": "101.71985250",
     "native": "门源",
-    "population": null,
+    "population": 138335,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Menyuan",
@@ -121774,6 +121916,7 @@
     "longitude": "102.01666667",
     "native": "同仁",
     "population": 101519,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tongren",
@@ -121814,7 +121957,8 @@
     "latitude": "35.93993270",
     "longitude": "102.02855990",
     "native": "尖扎",
-    "population": 0,
+    "population": 58173,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jianzha",
@@ -121855,7 +121999,8 @@
     "latitude": "35.03544910",
     "longitude": "101.46456370",
     "native": "泽库",
-    "population": 0,
+    "population": 75659,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zeku",
@@ -121896,7 +122041,8 @@
     "latitude": "34.73621240",
     "longitude": "101.61455510",
     "native": "河南",
-    "population": 0,
+    "population": 40864,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Henan",
@@ -122817,6 +122963,7 @@
     "longitude": "97.36011000",
     "native": "德令哈市",
     "population": 88227,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Delingha",
@@ -122859,7 +123006,8 @@
     "latitude": "37.98333333",
     "longitude": "91.60000000",
     "native": "茫崖",
-    "population": null,
+    "population": 18856,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mangya",
@@ -122900,7 +123048,8 @@
     "latitude": "36.83533910",
     "longitude": "98.31307420",
     "native": "乌兰",
-    "population": 0,
+    "population": 31507,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wulan",
@@ -122942,6 +123091,7 @@
     "longitude": "97.19256300",
     "native": "都兰",
     "population": 68273,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dulan",
@@ -123108,7 +123258,8 @@
     "latitude": "34.26814000",
     "longitude": "108.95610000",
     "native": "新城",
-    "population": 297825,
+    "population": 617986,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xincheng",
@@ -123151,7 +123302,8 @@
     "latitude": "34.23203000",
     "longitude": "108.92928000",
     "native": "碑林",
-    "population": 0,
+    "population": 756840,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Beilin",
@@ -123192,7 +123344,8 @@
     "latitude": "34.26886790",
     "longitude": "108.93040860",
     "native": "莲湖",
-    "population": 9600000,
+    "population": 1019102,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lianhu",
@@ -123234,6 +123387,7 @@
     "longitude": "109.05951990",
     "native": "灞桥",
     "population": 1020259,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Baqiao",
@@ -123276,7 +123430,8 @@
     "latitude": "34.29460000",
     "longitude": "108.94225000",
     "native": "未央",
-    "population": 0,
+    "population": 1891363,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Weiyang",
@@ -123319,7 +123474,8 @@
     "latitude": "34.22417000",
     "longitude": "108.94410000",
     "native": "雁塔",
-    "population": 0,
+    "population": 2046737,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yanta",
@@ -123487,7 +123643,8 @@
     "latitude": "34.53515000",
     "longitude": "109.08730000",
     "native": "高陵",
-    "population": 0,
+    "population": 441814,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Gaoling",
@@ -123531,6 +123688,7 @@
     "longitude": "108.60562000",
     "native": "鄠邑",
     "population": 609181,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huyi",
@@ -123617,7 +123775,8 @@
     "latitude": "34.16322750",
     "longitude": "108.20406790",
     "native": "周至",
-    "population": 0,
+    "population": 557482,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhouzhi",
@@ -123967,6 +124126,7 @@
     "longitude": "107.39494000",
     "native": "凤翔",
     "population": 386156,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Fengxiang",
@@ -124360,6 +124520,7 @@
     "longitude": "108.70161680",
     "native": "秦都",
     "population": 834374,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qindu",
@@ -124444,7 +124605,8 @@
     "latitude": "34.34294000",
     "longitude": "108.72915000",
     "native": "渭城",
-    "population": 521368,
+    "population": 480334,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Weicheng",
@@ -124530,6 +124692,7 @@
     "longitude": "108.83112810",
     "native": "泾阳",
     "population": 460108,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jingyang",
@@ -125362,6 +125525,7 @@
     "longitude": "110.36138900",
     "native": "韩城",
     "population": 383097,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hancheng",
@@ -125405,6 +125569,7 @@
     "longitude": "110.09209150",
     "native": "华阴市",
     "population": 205119,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huayin",
@@ -127472,6 +127637,7 @@
     "longitude": "109.35896000",
     "native": "旬阳",
     "population": 357876,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xunyang",
@@ -128252,6 +128418,7 @@
     "longitude": "116.45032060",
     "native": "平阴",
     "population": 323072,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Pingyin",
@@ -128384,7 +128551,8 @@
     "latitude": "36.08731760",
     "longitude": "120.36966390",
     "native": "市北",
-    "population": 0,
+    "population": 1096879,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shibei",
@@ -128853,6 +129021,7 @@
     "longitude": "117.85670230",
     "native": "博山",
     "population": 410643,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Boshan",
@@ -129116,7 +129285,8 @@
     "latitude": "34.76754000",
     "longitude": "117.58055000",
     "native": "峄城",
-    "population": null,
+    "population": 362524,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yicheng",
@@ -129160,6 +129330,7 @@
     "longitude": "117.25138889",
     "native": "薛城",
     "population": 593590,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xuecheng",
@@ -129201,6 +129372,7 @@
     "longitude": "117.72977280",
     "native": "台儿庄",
     "population": 305102,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tai'erzhuang",
@@ -129802,6 +129974,7 @@
     "longitude": "120.70686440",
     "native": "莱阳",
     "population": 794986,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Laiyang",
@@ -130269,6 +130442,7 @@
     "longitude": "118.47381180",
     "native": "青州市",
     "population": 960882,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qingzhou",
@@ -130785,6 +130959,7 @@
     "longitude": "116.49146460",
     "native": "汶上",
     "population": 687544,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wenshang",
@@ -130916,6 +131091,7 @@
     "longitude": "116.98754300",
     "native": "曲阜",
     "population": 621971,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qufu",
@@ -131216,6 +131392,7 @@
     "longitude": "117.76202860",
     "native": "新泰",
     "population": 1338254,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xintai",
@@ -131256,7 +131433,8 @@
     "latitude": "36.18414430",
     "longitude": "116.76534660",
     "native": "肥城",
-    "population": 77606,
+    "population": 894115,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Feicheng",
@@ -131516,7 +131694,8 @@
     "latitude": "35.11313000",
     "longitude": "119.31100000",
     "native": "岚山",
-    "population": null,
+    "population": 379308,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lanshan",
@@ -131601,7 +131780,8 @@
     "latitude": "35.58674240",
     "longitude": "118.82697530",
     "native": "莒县",
-    "population": null,
+    "population": 973252,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Juxian",
@@ -131687,7 +131867,8 @@
     "latitude": "35.09025560",
     "longitude": "118.39723840",
     "native": "河东",
-    "population": 0,
+    "population": 908324,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hedong",
@@ -131817,6 +131998,7 @@
     "longitude": "118.62276460",
     "native": "沂水",
     "population": 967570,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yishui",
@@ -131948,6 +132130,7 @@
     "longitude": "117.60973030",
     "native": "平邑",
     "population": 892276,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Pingyi",
@@ -131991,6 +132174,7 @@
     "longitude": "118.82967040",
     "native": "莒南",
     "population": 841035,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Junan",
@@ -132033,7 +132217,8 @@
     "latitude": "35.72006640",
     "longitude": "117.94622380",
     "native": "蒙阴",
-    "population": 65889,
+    "population": 485252,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mengyin",
@@ -132378,6 +132563,7 @@
     "longitude": "115.99579950",
     "native": "夏津",
     "population": 458112,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xiajin",
@@ -133293,7 +133479,8 @@
     "latitude": "34.85874590",
     "longitude": "115.55082460",
     "native": "曹县",
-    "population": null,
+    "population": 1384282,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Caoxian",
@@ -133336,7 +133523,8 @@
     "latitude": "34.78054340",
     "longitude": "116.10089310",
     "native": "单县",
-    "population": null,
+    "population": 1026555,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shanxian",
@@ -133379,7 +133567,8 @@
     "latitude": "34.95339670",
     "longitude": "115.88430080",
     "native": "成武",
-    "population": 0,
+    "population": 595159,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Chengwu",
@@ -133464,7 +133653,8 @@
     "latitude": "35.57597520",
     "longitude": "115.93349440",
     "native": "郓城",
-    "population": 0,
+    "population": 1120854,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yuncheng",
@@ -133508,6 +133698,7 @@
     "longitude": "115.53878410",
     "native": "鄄城",
     "population": 747972,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Juancheng",
@@ -133551,6 +133742,7 @@
     "longitude": "115.10152070",
     "native": "东明",
     "population": 760956,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dongming",
@@ -134239,6 +134431,7 @@
     "longitude": "114.07675830",
     "native": "天镇",
     "population": 160691,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tianzhen",
@@ -134498,7 +134691,8 @@
     "latitude": "37.87772760",
     "longitude": "113.51849320",
     "native": "矿区",
-    "population": null,
+    "population": 230691,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Kuangqu",
@@ -134541,7 +134735,8 @@
     "latitude": "37.96818840",
     "longitude": "113.55745690",
     "native": "郊区",
-    "population": 0,
+    "population": 275094,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jiaoqu",
@@ -134585,6 +134780,7 @@
     "longitude": "113.77714310",
     "native": "平定",
     "population": 306228,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Pingding",
@@ -134669,7 +134865,8 @@
     "latitude": "36.26221990",
     "longitude": "113.08476820",
     "native": "潞州",
-    "population": 0,
+    "population": 895280,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Luzhou",
@@ -136112,6 +136309,7 @@
     "longitude": "112.00171300",
     "native": "介休",
     "population": 432095,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jiexiu",
@@ -136766,7 +136964,7 @@
     "latitude": "38.80269000",
     "longitude": "113.41129300",
     "native": "五台",
-    "population": 216178,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wutai",
@@ -137239,6 +137437,7 @@
     "longitude": "112.69949580",
     "native": "原平",
     "population": 413922,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yuanping",
@@ -142798,10 +142997,11 @@
     "type": "district",
     "level": 3,
     "parent_id": 20365,
-    "latitude": "28.58689000",
-    "longitude": "104.71866100",
+    "latitude": "28.69656000",
+    "longitude": "104.53476000",
     "native": "叙州",
     "population": 938157,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xuzhou",
@@ -145029,7 +145229,8 @@
     "latitude": "30.00025580",
     "longitude": "101.95455810",
     "native": "康定",
-    "population": 100000,
+    "population": 126785,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Kangding",
@@ -145800,7 +146001,8 @@
     "latitude": "26.66001720",
     "longitude": "102.24387320",
     "native": "会理市",
-    "population": 0,
+    "population": 390531,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huili",
@@ -146921,7 +147123,8 @@
     "latitude": "24.76117680",
     "longitude": "103.42693710",
     "native": "石林",
-    "population": 9404,
+    "population": 240827,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shilin",
@@ -147008,7 +147211,8 @@
     "latitude": "25.55354590",
     "longitude": "102.46934590",
     "native": "禄劝",
-    "population": null,
+    "population": 378881,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Luquan",
@@ -147051,7 +147255,8 @@
     "latitude": "25.65400800",
     "longitude": "103.13490840",
     "native": "寻甸",
-    "population": null,
+    "population": 460739,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xundian",
@@ -149690,6 +149895,7 @@
     "longitude": "102.07231000",
     "native": "禄丰",
     "population": 366512,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lufeng",
@@ -150083,6 +150289,7 @@
     "longitude": "103.15773910",
     "native": "个旧",
     "population": 419314,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Gejiu",
@@ -150168,7 +150375,8 @@
     "latitude": "23.39708680",
     "longitude": "103.36224580",
     "native": "蒙自",
-    "population": 0,
+    "population": 585976,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mengzi",
@@ -150253,7 +150461,8 @@
     "latitude": "23.10347630",
     "longitude": "103.79811550",
     "native": "屏边",
-    "population": null,
+    "population": 129448,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Pingbian",
@@ -150472,7 +150681,8 @@
     "latitude": "22.75777200",
     "longitude": "103.16283200",
     "native": "金平",
-    "population": 777024,
+    "population": 331377,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jinping",
@@ -150559,7 +150769,8 @@
     "latitude": "22.74053580",
     "longitude": "103.82435280",
     "native": "河口",
-    "population": 241317,
+    "population": 101971,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hekou",
@@ -150955,6 +151166,7 @@
     "longitude": "100.79839160",
     "native": "景洪",
     "population": 642737,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jinghong",
@@ -152427,7 +152639,8 @@
     "latitude": "30.05048470",
     "longitude": "119.95590510",
     "native": "富阳",
-    "population": 0,
+    "population": 832017,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Fuyang",
@@ -152989,7 +153202,8 @@
     "latitude": "30.04030940",
     "longitude": "121.15008820",
     "native": "余姚市",
-    "population": 114177,
+    "population": 1254032,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yuyao",
@@ -153205,6 +153419,7 @@
     "longitude": "121.15267190",
     "native": "洞头",
     "population": 148807,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dongtou",
@@ -153548,7 +153763,8 @@
     "latitude": "27.58204000",
     "longitude": "120.54882000",
     "native": "龙港",
-    "population": 0,
+    "population": 464695,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Longgang",
@@ -153764,6 +153980,7 @@
     "longitude": "120.67597330",
     "native": "海宁",
     "population": 1076199,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Haining",
@@ -154282,7 +154499,8 @@
     "latitude": "29.71121210",
     "longitude": "120.24198550",
     "native": "诸暨",
-    "population": 110721,
+    "population": 1218072,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhuji",
@@ -154587,7 +154805,8 @@
     "latitude": "29.21177690",
     "longitude": "119.45534500",
     "native": "兰溪",
-    "population": 73706,
+    "population": 574801,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lanxi",
@@ -154629,6 +154848,7 @@
     "longitude": "120.07038050",
     "native": "义乌",
     "population": 1859390,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yiwu",
@@ -154670,6 +154890,7 @@
     "longitude": "120.23726690",
     "native": "东阳",
     "population": 1087950,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dongyang",
@@ -155193,6 +155414,7 @@
     "longitude": "121.43857110",
     "native": "椒江",
     "population": 826074,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jiaojiang",
@@ -155235,7 +155457,8 @@
     "latitude": "28.65319000",
     "longitude": "121.25763250",
     "native": "黄岩",
-    "population": 0,
+    "population": 707453,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huangyan",
@@ -155276,7 +155499,8 @@
     "latitude": "28.58187180",
     "longitude": "121.33388070",
     "native": "路桥",
-    "population": 0,
+    "population": 628934,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Luqiao",
@@ -155452,6 +155676,7 @@
     "longitude": "121.38084080",
     "native": "温岭",
     "population": 1416199,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Wenling",
@@ -155492,7 +155717,8 @@
     "latitude": "28.86168860",
     "longitude": "121.14022230",
     "native": "临海",
-    "population": 0,
+    "population": 1114146,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Linhai",
@@ -156455,7 +156681,8 @@
     "latitude": "22.68955000",
     "longitude": "109.26740000",
     "native": "横州",
-    "population": 909400,
+    "population": 896099,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hengzhou",
@@ -158561,7 +158788,8 @@
     "latitude": "23.07764750",
     "longitude": "109.59589350",
     "native": "港南",
-    "population": 0,
+    "population": 516598,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Gangnan",
@@ -160885,7 +161113,8 @@
     "latitude": "22.41991890",
     "longitude": "110.21431490",
     "native": "玉林",
-    "population": null,
+    "population": 5796766,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Yulin",
@@ -161450,6 +161679,7 @@
     "longitude": "110.28927420",
     "native": "石拐",
     "population": 24745,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shiguai",
@@ -161536,8 +161766,7 @@
     "latitude": "40.60920690",
     "longitude": "109.96152470",
     "native": "九原",
-    "population": 245190,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jiuyuan",
@@ -162356,8 +162585,7 @@
     "latitude": "43.61813000",
     "longitude": "122.25473000",
     "native": "科尔沁",
-    "population": 718665,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Horqin",
@@ -163484,6 +163712,7 @@
     "longitude": "117.44643240",
     "native": "满洲里",
     "population": 150508,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Manzhouli",
@@ -164568,6 +164797,7 @@
     "longitude": "122.08734440",
     "native": "乌兰浩特",
     "population": 356035,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ulanhot",
@@ -164908,6 +165138,7 @@
     "longitude": "116.07891270",
     "native": "锡林浩特市",
     "population": 349953,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xilinhot",
@@ -165077,8 +165308,7 @@
     "latitude": "45.79840700",
     "longitude": "117.86654400",
     "native": "东乌珠穆沁",
-    "population": 70610,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Ujimqin ar Reter",
@@ -165421,8 +165651,7 @@
     "latitude": "39.55407350",
     "longitude": "105.30423620",
     "native": "阿拉善左旗",
-    "population": 176744,
-    "population_year": 2020,
+    "population": null,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Alxa a-gleiz",
@@ -167435,7 +167664,8 @@
     "latitude": "29.21638000",
     "longitude": "94.21271000",
     "native": "米林",
-    "population": null,
+    "population": 26176,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mainling",
@@ -167960,7 +168190,8 @@
     "latitude": "27.98888889",
     "longitude": "91.95861111",
     "native": "错那",
-    "population": 0,
+    "population": 13932,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Cona",
@@ -168790,6 +169021,7 @@
     "longitude": "91.75231380",
     "native": "山南",
     "population": 354035,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Lhoka",
@@ -169097,6 +169329,7 @@
     "longitude": "106.36303250",
     "native": "大武口",
     "population": 298292,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dawukou",
@@ -169841,7 +170074,8 @@
     "latitude": "43.79246310",
     "longitude": "87.63016820",
     "native": "天山",
-    "population": 0,
+    "population": 652792,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tianshan",
@@ -169884,7 +170118,8 @@
     "latitude": "43.79985000",
     "longitude": "87.59528000",
     "native": "沙依巴克",
-    "population": null,
+    "population": 799539,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Saybag",
@@ -169928,6 +170163,7 @@
     "longitude": "87.57126000",
     "native": "新市",
     "population": 1011440,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Xinshi",
@@ -169971,6 +170207,7 @@
     "longitude": "87.63965000",
     "native": "水磨沟",
     "population": 549576,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shuimogou",
@@ -170014,6 +170251,7 @@
     "longitude": "87.29045000",
     "native": "头屯河",
     "population": 419022,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Toutunhe",
@@ -170057,6 +170295,7 @@
     "longitude": "88.30388000",
     "native": "达坂城",
     "population": 35540,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Dabancheng",
@@ -170100,6 +170339,7 @@
     "longitude": "87.66558000",
     "native": "米东",
     "population": 512870,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Midong",
@@ -171017,6 +171257,7 @@
     "longitude": "85.71623400",
     "native": "库尔勒",
     "population": 779352,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Korla",
@@ -173362,6 +173603,7 @@
     "longitude": "85.61766000",
     "native": "沙湾",
     "population": 301046,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shawan",
@@ -174057,7 +174299,8 @@
     "latitude": "47.35833333",
     "longitude": "87.81805556",
     "native": "北屯",
-    "population": 104811,
+    "population": 20414,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Beitun",
@@ -174100,7 +174343,8 @@
     "latitude": "41.82000000",
     "longitude": "85.65300000",
     "native": "铁门关",
-    "population": null,
+    "population": 104746,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Tiemenguan",
@@ -174143,7 +174387,8 @@
     "latitude": "44.84000000",
     "longitude": "82.35170000",
     "native": "双河",
-    "population": 7498,
+    "population": 54731,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shuanghe",
@@ -174186,7 +174431,8 @@
     "latitude": "43.93406000",
     "longitude": "80.99816000",
     "native": "可克达拉",
-    "population": null,
+    "population": 69524,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Kokdala",
@@ -174229,7 +174475,8 @@
     "latitude": "37.20944400",
     "longitude": "79.29083300",
     "native": "昆玉",
-    "population": null,
+    "population": 63487,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Kunyu",
@@ -174272,7 +174519,8 @@
     "latitude": "44.69250000",
     "longitude": "84.82500000",
     "native": "胡杨河",
-    "population": null,
+    "population": 29891,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huyanghe",
@@ -174465,6 +174713,7 @@
     "longitude": "113.46692000",
     "native": null,
     "population": 382445,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "zh-CN": "坦洲"
@@ -174510,7 +174759,8 @@
     "latitude": "23.09546000",
     "longitude": "113.79195000",
     "native": null,
-    "population": 246960,
+    "population": 282255,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "zh-CN": "石碣"
@@ -174579,7 +174829,8 @@
     "latitude": "22.72171000",
     "longitude": "113.29261000",
     "native": null,
-    "population": 130370,
+    "population": 158234,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "zh-CN": "南头"
@@ -175301,7 +175552,8 @@
     "latitude": "25.21667000",
     "longitude": "98.60000000",
     "native": "曲石镇",
-    "population": null,
+    "population": 39024,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qushi",
@@ -175477,7 +175729,8 @@
     "latitude": "25.42740000",
     "longitude": "98.65324000",
     "native": "界头镇",
-    "population": null,
+    "population": 58380,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Jietou",
@@ -175510,7 +175763,8 @@
     "latitude": "25.32356000",
     "longitude": "98.27802000",
     "native": "猴桥镇",
-    "population": null,
+    "population": 25919,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Houqiao",
@@ -175544,7 +175798,8 @@
     "latitude": "25.01667000",
     "longitude": "98.46667000",
     "native": "和顺镇",
-    "population": null,
+    "population": 15832,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Heshun Town",
@@ -188996,7 +189251,8 @@
     "latitude": "25.05575000",
     "longitude": "98.39993000",
     "native": "中和镇",
-    "population": null,
+    "population": 34241,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Zhonghe",
@@ -189030,7 +189286,8 @@
     "latitude": "26.22830000",
     "longitude": "100.56000000",
     "native": "涛源镇",
-    "population": null,
+    "population": 31031,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Taoyuan",
@@ -190414,7 +190671,8 @@
     "latitude": "22.44052000",
     "longitude": "99.80010000",
     "native": "东回镇",
-    "population": null,
+    "population": 13997,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Donghui",
@@ -190447,7 +190705,8 @@
     "latitude": "22.26138000",
     "longitude": "100.08290000",
     "native": "惠民镇",
-    "population": null,
+    "population": 17677,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Huimin",
@@ -190514,7 +190773,8 @@
     "latitude": "25.08005000",
     "longitude": "98.57746000",
     "native": "北海镇",
-    "population": null,
+    "population": 20481,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Beihai",
@@ -190547,7 +190807,8 @@
     "latitude": "24.97024000",
     "longitude": "98.39368000",
     "native": "荷花镇",
-    "population": null,
+    "population": 21911,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Hehua",
@@ -190580,7 +190841,8 @@
     "latitude": "24.93190000",
     "longitude": "98.67010000",
     "native": "芒棒镇",
-    "population": null,
+    "population": 34639,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mangbang",
@@ -190614,7 +190876,8 @@
     "latitude": "25.49314000",
     "longitude": "98.54153000",
     "native": "明光镇",
-    "population": null,
+    "population": 32722,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Mingguang",
@@ -190647,7 +190910,8 @@
     "latitude": "24.93872000",
     "longitude": "98.45974000",
     "native": "清水镇",
-    "population": null,
+    "population": 13865,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Qingshui",
@@ -190680,7 +190944,8 @@
     "latitude": "26.46172000",
     "longitude": "100.67862000",
     "native": "程海镇",
-    "population": null,
+    "population": 33241,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Chenghai",
@@ -190713,7 +190978,8 @@
     "latitude": "26.57927000",
     "longitude": "101.36325000",
     "native": "石龙坝镇",
-    "population": null,
+    "population": 16788,
+    "population_year": 2020,
     "timezone": "Asia/Shanghai",
     "translations": {
       "br": "Shilongba",
