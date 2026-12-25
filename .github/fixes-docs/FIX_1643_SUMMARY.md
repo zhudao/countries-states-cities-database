@@ -159225,3 +159225,154 @@ I clear 6 more Chinese populations that leave out people living in the place, fo
 **Limits.** The two street lists are third-party copies and may be newer than 2020, and the map is today's. Some zones reach into more than one place, so I don't add a zone's people to any figure. The statistics codes don't list every zone, so there may be more places like these. The rows stay empty until a count for the whole place is found.
 
 The [cn_zone2_v6x ledger](ledgers/cn_zone2_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.
+
+## China: 2 Huai'an populations cleared because a zone office is left out
+
+I clear 2 more Chinese populations that leave out people living in the place, for the same reason as the 31 I cleared before. Both are in Huai'an. China goes from 2,713 to 2,711 places with a dated population, out of 4,590.
+
+**What was wrong.** Huai'an's census table counts its development zone, 淮安经济技术开发区, on a line of its own (416,180 people). One office of that zone lies in each of these two places, so the figure printed for the place is too low.
+
+| Row | Place | Figure cleared | Year | Zone office in it | Its people | Whole place |
+|---|---|---|---|---|---|---|
+| 158412 | 洪泽 | 285,097 | 2020 | 淮洪路办事处 | 2,733 | 287,830 |
+| 158413 | 涟水 | 829,699 | 2020 | 金港路办事处 | 5,036 | 834,735 |
+
+**How I know.** Both stored figures are exactly the numbers in the city's census bulletin, and its eight lines, the zone included, add up to the city's 4,556,230. I read a copy of the bulletin posted by 红黑统计公报库 (tjgb.hongheiku.com), where the table is an image. The township table on citypopulation.de places the two offices, and each office's people are exactly the gap between the stored figure and the whole place.
+
+**Limits.** I found no second source that places the two offices. I don't store the whole totals. City Population declares CC BY 4.0 on its page, but it is a third-party compilation and I found no second source for these two totals. The rows stay empty until a second source confirms a count for the whole place.
+
+The [cn_zone3_v6x ledger](ledgers/cn_zone3_v6x.jsonl) lists both rows and the documents. No identity fields or migration events change.
+
+## India: 1,078 towns classed through their 2011 census population (in_census_v6x)
+
+I set type, local type, level, district and population year on 1,078 existing towns. Many of them were classed in October and put back for v5, because nothing then proved which place each row had always meant.
+
+**Proof.** Each row's name and population have not changed since v4.0, and together they are exactly one town in its state in the 2011 census. That town's census code belongs to one current urban local body of the same name in the Local Government Directory of 24 December 2026, which gives the class and the district. The stored population is the census figure, so its year is 2011.
+
+**What I left out.** I hold 48 matched rows: 36 that are not stored as a plain city, 5 whose council type has no accepted local name in the state, 5 that share a Wikidata item with another row, and 2 whose council lies in several districts. Rows whose census code leads to no council, to a council with another name, or to two of our rows are also untouched. The directory gives Agartala's census code to Ranirbazar, for example, so a code alone is never enough.
+
+No name, point, population, item or translation changes, and no row is added or removed. The in_census_v6x ledger holds the proof and hashes for each row.
+
+**Two records completed.** Tianjin's Huogezhuang (149180) and Panzhuang (149191) already have level 3, but no migration event said why. I add one for each, with no data change. In the Shanghai ledger (cn_sh_levels_v5x), rows 164581, 157117 and 157120 are label-only corrections: their parent and level did not change, and the link method recorded there only says how each row was matched.
+
+## 2,394 populations of 0 emptied (zero_pop_v6x)
+
+2,394 places in 100 country files stored a population of 0 with no year. Many are plainly inhabited, such as Hotan prefecture in China, Dharwad in India and Saravena in Colombia. A 0 reads as "nobody lives here", while an empty value says the figure isn't known, so I empty them.
+
+The largest groups are IR 529, IN 368, SA 247, CN 158, CL 114, NL 65, UA 62, CO 51, RS 47, YE 36, TH 34, TR 34. The 15 zeros that carry a year stay as they are. I did not check each place on its own: a few could be truly empty, and any of them can take a dated 0 when a source shows it.
+
+Only `population` changes, from 0 to null. The zero_pop_v6x ledger lists every row with its hashes.
+
+## India: 487 more census years and 61 classes (in_date2_v6x)
+
+I add the year 2011 to 487 Indian towns whose stored population is exactly the 2011 census total of one town of that name in the state. 395 names match exactly and 92 are spelling variants with the same population.
+
+**Classes.** 61 of these towns had no class, and the current Local Government Directory settles it: 24 are still census towns (`locality / census town`, level 4) and 37 have a council of the same name (`municipality`, level 3, with the state's own term). Their name and population have not changed since v4.0. The directory also gives the district.
+
+**What I left out.** 128 matches are held: towns that two of our rows match, rows stored as a village, district or section, councils formed after 2011 whose area may differ, points more than 75 km from their district's point, and a few names that only look alike, such as Krishnarajasagara and Krishnarajanagara. Where the census lists a town both alone and with its outgrowth, only the figure for the town alone counts here.
+
+No name, point, population, item or translation changes, and no row is added or removed. The in_date2_v6x ledger holds the proof and hashes for each row.
+
+## India: 46 town points moved onto the town (in_points_v6x)
+
+I move 46 Indian towns whose stored point was 5 km or more from the town. The largest are Jaipur (23 km), Meerut (7 km), Bareilly (7 km), Warangal (26 km), Bokaro (16 km), Nanded (33 km). Many of the old points sat near the middle of the district instead.
+
+**Proof.** Each row is tied to one GeoNames place in its state: the name matches and the stored population is exactly the same, or the town's own Wikidata item is that place and the populations are within 10%. A second source puts the town within 5 km of the GeoNames point: the row's own Wikidata item for 15 rows, the town's Wikidata item (found through its GeoNames id) for 13, and an OpenStreetMap settlement for the other 18. A district's item never counts. 25 of the rows still carry their district's item, which I leave for a later fix. OpenStreetMap is only a check and supplies no value.
+
+**Left alone.** 29 more rows wait: 57677 Amethi, 57835 Balangir, 58119 Balaghat, 58183 Champawat, 131514 Chemmumiahpet, 132168 Indapur, 132388 Kanuru, 132543 Kodoli, 132582 Koregaon, 132844 Mahabaleshwar, 133185 Navelim, 133192 Nawada, 133351 Panna, 133408 Pennathur, 133488 Pratapgarh, 133493 Puduvayal, 133809 Sarupathar, 133810 Sarwar, 133834 Secunderabad, 133858 Sheikhpura, 133910 Shajapur, 134109 Tamenglong, 134120 Tawang, 134283 Uniara, 142028 Monoharpur, 147509 Mahrajganj, 147524 Musafirkhana, 147913 Talode, 166854 Araria. For some no second source agreed. For others the stored point is on a different place with the same name, so the row may mix two places.
+
+**Duplicates.** 131551 Chikkaballapur and 133598 Ramanagara now sit beside older rows for the same towns, 131547 Chik Ballapur and 131616 Closepet. Both pairs stay until the next major version.
+
+Only `latitude` and `longitude` change. The in_points_v6x ledger holds the proof for each row.
+
+## India: 1,840 missing towns added (in_add_v6x)
+
+I add 1,840 Indian towns that were missing. 1,181 are census towns (`locality / census town`, level 4) and 659 have their own council (`municipality`, level 3, with the state's own term).
+
+**Proof.** Each town is one place in three sources. Its GeoNames population is exactly the 2011 census total of one town with the same or nearly the same name. 1,647 of them also carry the same 2011 district code in both; the other 193 have a near-identical name in the same state, mostly where a district was split after 2011. The town's census code then leads to its current class and district in the Local Government Directory of 24 December 2026.
+
+**Values.** The point is GeoNames' own, the population is the census total with its year, and the name is the 2011 census name, or the English Wikipedia title for 854 towns. 915 towns also get their own Wikidata item; I left it empty wherever more than one item fits. 765 of those also get their name in the state's own language and script.
+
+**What I left out.** Towns whose name is already used in the state, or that an existing row may already represent, are held, as are towns whose GeoNames name is not their census name, towns now inside a council with another name, points more than 90 km from their district's point, and towns the directory doesn't settle.
+
+No existing row changes. New ids run from 226000 to 227839. The in_add_v6x ledger holds the proof for each row.
+
+## 20 points and 16 borrowed populations outside India (world_points_v6x)
+
+**Points.** I move 20 settlements whose stored point was 10 km or more away: AR 154399 Necochea, CN 159763 Qüxü, IR 134880 Garmsar, IR 135014 Ramsar, IR 135030 Sarayan, IR 150464 Lotfabad, IR 150735 Kani Sur, JP 63378 Furano, JP 64041 Motosu, JP 64102 Nantan, JP 64278 Sanjō, JP 64311 Shibetsu, JP 64643 Yamanashi, JP 64764 Ōtsu, NG 77032 Modakeke, PG 81027 Alotau, PG 81054 Kainantu, PH 81268 Angeles City, PH 143945 General Santos, RS 97474 Žitište. GeoNames lists one place in the country with the same name and exactly the same population, and the town's Wikidata item is within 5 km of it. For 15 rows that is the row's own item. The other 5 carry the item of a district, county or municipality, so I used the town's item that Wikidata links to the same GeoNames id. I left municipalities, prefectures and other units alone, because the centre of a unit is a fair point for it.
+
+**Populations.** I clear 16 undated populations that belong to another place with the same name: AR 1460 Santa Lucía, CN 158003 Shilong, CN 158893 Chengyang, DE 28595 Reuth, GR 53160 Pyrgetós, IT 138814 Gallo, MX 68224 Altamirano, MX 68235 Amanalco de Becerra, MX 69260 Colinas del Sol, MX 69945 Eldorado, NL 78829 Valkenburg, PL 88580 Wola, PT 89068 Calheta, TR 107870 Kale, UA 109809 Kosmach, UA 110187 Oleksandrivka. Each stored number is exactly the namesake's in GeoNames, the row's own point and Wikidata item are somewhere else, and every count I found for the place itself differs by more than 15%. For example, Wola in Poland (88580) is a city district of about 151,000 people but stored 8,508, the figure for a place called Wola 278 km away.
+
+Nothing else changes. The world_points_v6x ledger holds the proof for each row.
+
+## India: 301 own Wikidata items (in_own_items_v6x)
+
+I give 301 existing Indian rows their own Wikidata item. Rows with an item go from 4,683 to 4,984 of 6,175.
+
+**Proof.** For 64 rows, one Indian town on Wikidata has the same or nearly the same name and exactly the stored population. For the other 237, one place with the same or nearly the same name lies within about 8 km of the stored point. I skipped a row when more than one item fitted, when another row already uses the item, and when the item is a district or a village council.
+
+Only `wikiDataId` changes. The in_own_items_v6x ledger holds the proof for each row.
+
+## India: 651 more classes and 150 town-only counts (in_final_v6x)
+
+**Classes.** 651 Indian towns stored only as `city` get their local type, level and district from the Local Government Directory. For 29 of them, the town's own Wikidata item carries its 2011 census code. For the other 622, three things agree: the row's own Wikidata item is a town or city within 10 km, the directory has exactly one council of that name in the state, and that council's district holds the row's point. That is weaker than an official code, so I hold a row when anything disagrees.
+
+**Populations.** 150 rows stored the 2011 census figure for the town plus its outgrowth, the built-up area just outside the council. I store the town's own 2011 count instead and add the year. For example, Indore goes from 1,994,397 to 1,964,086. The census prints both figures.
+
+**What I left out.** 119 more matches are held. The reasons include a population far from the census town of that name (Kushinagar, Dantewada), a council of that name in another district, two towns with the same name in one state, and states where our data has no settled local term for that kind of council.
+
+No name, point, item or translation changes, and no row is added or removed. The in_final_v6x ledger holds the proof and hashes for each row.
+
+## India: wrong items, points and namesake populations (in_fix_v6x)
+
+**Wikidata items.** 48 rows sit on the right place but carried the item of somewhere else, at least 60 km away. For example, Thanna Mandi carried the item of Thanjavur district, 2,586 km away. GeoNames confirms each stored point. 37 rows get their own item, found through the GeoNames id at that point. The other 11 become empty, because I found no single item for them. Panna and Ramgarh carried the item of the district they are in, and now get the town's own. Where GeoNames' own link shows the stored item is right and only Wikidata's coordinates are off, I kept the item.
+
+**Points.** I move 11 towns whose stored point is 5 km or more off: Patan (38 km), Sangli (36 km), Thane (34 km), Junagadh (33 km), Hamirpur (27 km), Anand (27 km), Panna (25 km), Fatehpur (21 km), Washim (12 km), Mau (11 km), Jhansi (9 km). GeoNames and the row's own Wikidata item agree on the new point to within 5 km. The exception is Panna, whose old item was its district's. The new point is the GeoNames place its new item is linked to, and its stored population is exactly the town's 2011 census count.
+
+**Populations.** I clear 11 undated populations that are exactly the figure of another place with the same name: 131868 Fatehpur, 132062 Hamirpur, 132944 Mau, 133376 Patan, 133604 Ramgarh, 133841 Seoni, 133906 Shahabad, 134040 Sultanpur, 141876 Bangaon, 167575 Nizamabad, 167599 Udaipur. GeoNames' own count for each row's place differs by more than 15%.
+
+**Added.** I add 8 missing towns: Ramdurg, Baraily, Armur, Mahidpur, Gotegaon, Gobindgarh, Byasanagar, Tilda Newra. GeoNames gives each one the 2011 census figure for the town plus its outgrowth. I store the town's own census count, with 2011 as its year. The census code leads to the council and district in the Local Government Directory. New ids run from 227840 to 227847.
+
+Nothing else changes. The in_fix_v6x ledger holds the proof for each row.
+
+## China: 15 more census populations and 4 points (cn_last_v6x)
+
+I give 15 Chinese places their 2020 census population: 铜官、郊区、叶集、龙湖、南海、观山湖、赤水、黔西、东山、兴山、东湖、濂溪、万柏林、水富、兴宁. China goes from 2,711 to 2,726 places with a dated population, out of 4,590.
+
+**Proof.** Each number is the place's own 2020 count on Wikidata, on the item that carries its full official code. In every city, the 2020 counts of all its official districts and counties add up exactly to the city's printed census total, so no development zone is left out. For 万柏林 the check is the Taiyuan table on Chinese Wikipedia, which adds up to 5,304,061.
+
+**Points.** I move 4 points that lay outside their district: 铜官、郊区、东湖、濂溪. The point for 铜官 is its Wikidata item's own, and the other three are OpenStreetMap's centre of the district. The other 11 stored points lie inside their district's OpenStreetMap outline.
+
+The cn_last_v6x ledger holds the proof for each row.
+
+## China: 1,335 own Wikidata items (cn_own_items_v6x)
+
+I store the Wikidata item on 1,335 Chinese places. Rows with an item go from 2,484 to 3,819 of 4,590.
+
+**Proof.** Every item carries the place's full official code, its Chinese name, and a 2020 count equal to the population the row already stores with that year. No other city row uses any of these items.
+
+**Shared with counties.** 1,288 of these places also have a row in the counties file that already holds the item. Both rows describe the same place, so both now carry it, as some rows in Germany, Indonesia and Peru already do. A join between cities and counties on `wikiDataId` will match both rows for these places.
+
+Only `wikiDataId` changes. The cn_own_items_v6x ledger holds the proof for each row.
+
+## China: 305 local types and 213 county links (cn_class3_v6x)
+
+I add the official local type to 305 Chinese places, and link 213 of them to their own row in the counties file. The local types are 县 on 125, 区 on 94, 市 on 70, 自治县 on 16.
+
+**Proof.** Each row's own Wikidata item carries one official code. The Ministry of Civil Affairs 2023 list gives that code the same name. The item itself states the class, such as county of China for 县, and no class is taken from the name alone. The class also fits the type the row already has. 77 of these rows were held in the earlier cn_classes_v6x ledger, because nothing tied the row to one place. Each now has its own item with the same official code, and the ledger records the reason.
+
+Three border counties in Tibet, Mêdog, Lhozhag and Zanda, were left out of the earlier China packages and stay out here.
+
+**County links.** A link is added only where the counties file has one row in the same province with the same Wikidata item. Its official name matches in every case.
+
+No type, level, name, point or population changes. The cn_class3_v6x ledger holds the proof for each row.
+
+## China: 169 items from county rows, 33 local types and 33 links (cn_linked_v6x)
+
+I store the Wikidata item on 169 more Chinese places, taken from each place's own row in the counties file. 33 of them also get their official local type and the link to that county row.
+
+**Proof.** The counties file has one row of that name in the province, and its item carries the code that the Ministry of Civil Affairs 2023 list gives to exactly that name. For the local types, the item itself states the class, such as municipal district for 区. 27 of these rows were held in the earlier cn_classes_v6x ledger, because nothing tied the row to one place. Each now has its own item with the same official code, and the ledger records the reason. The item's point lies within 20 km of the row, or 10 km where the row was not linked before. The one exception is Bayingolin, a prefecture so large that the two points are 296 km apart. No other city row uses any of these items.
+
+**Shared items.** Both rows describe the same place, so both carry the item. A join between cities and counties on `wikiDataId` will match both.
+
+No type, level, name, point or population changes. The cn_linked_v6x ledger holds the proof for each row.

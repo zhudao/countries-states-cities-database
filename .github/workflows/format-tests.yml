@@ -27,81 +27,210 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  inputs:
+    name: Format inputs
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      reuse: ${{ steps.plan.outputs.reuse }}
+      round_trip: ${{ steps.plan.outputs.round_trip }}
+    steps:
+      - name: Check for an identical tested merge tree or unchanged round-trip inputs
+        id: plan
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const { pull_request: pr, before, action } = context.payload;
+            if (!pr) return;
+            const repo = context.repo;
+            const file = '.github/workflows/format-tests.yml';
+            const commit = async sha => (await github.rest.git.getCommit({ ...repo, commit_sha: sha })).data;
+            try {
+              const preview = await commit(context.sha);
+              if (!/^[0-9a-f]{40}$/.test(preview.tree.sha)) return;
+              core.setOutput('tree', preview.tree.sha);
+              if (action !== 'synchronize' || !before || pr.base.ref !== 'master') return;
+
+              // A PR changing this workflow cannot supply its own test receipt.
+              const workflow = async ref => (await github.rest.repos.getContent({ ...repo, ref, path: file })).data.sha;
+              const trusted = await workflow(pr.base.sha);
+              if (!trusted || await workflow(before) !== trusted || await workflow(pr.head.sha) !== trusted) return;
+              const { data } = await github.rest.actions.listWorkflowRuns({
+                ...repo, workflow_id: 'format-tests.yml', event: 'pull_request', head_sha: before, per_page: 1
+              });
+              const prior = data.workflow_runs[0];
+              if (!prior || prior.head_sha !== before || prior.path !== file || prior.conclusion !== 'success') return;
+              const { data: { jobs } } = await github.rest.actions.listJobsForWorkflowRun({ ...repo, run_id: prior.id });
+              const passed = name => jobs.find(j => j.name === name && j.conclusion === 'success');
+              const receipt = new RegExp(`^Tested PR #${pr.number} tree ([0-9a-f]{40})$`);
+              const tested = passed('Format inputs')?.steps.filter(s => s.conclusion === 'success')
+                .map(s => receipt.exec(s.name)?.[1]).find(Boolean);
+              if (!tested || !passed('Unit tests') || !passed('MySQL round trip and export formats')) return;
+
+              const head = await commit(pr.head.sha);
+              if (tested === preview.tree.sha && head.parents.length === 2 && head.parents[0].sha === before &&
+                  head.parents[1].sha === pr.base.sha && head.tree.sha === preview.tree.sha) {
+                await core.summary.addRaw(`Both format jobs reuse [run ${prior.id}](${prior.html_url}) for identical tree ${preview.tree.sha}. Ledger validation runs independently.`).write();
+                core.setOutput('round_trip', 'true');
+                core.setOutput('reuse', 'true');
+                return;
+              }
+
+              // The round trip checks out only these folders, so a push that leaves them and this workflow
+              // byte-identical cannot change its result. The unit tests read more and still run.
+              const inputs = async sha => {
+                const entries = async tree => (await github.rest.git.getTree({ ...repo, tree_sha: tree })).data.tree;
+                const pick = (list, path) => {
+                  const found = list.find(e => e.path === path)?.sha;
+                  if (!found) throw new Error(`${path} is missing from tree ${sha}`);
+                  return found;
+                };
+                const root = await entries(sha);
+                const workflows = await entries(pick(await entries(pick(root, '.github')), 'workflows'));
+                return [...['bin', 'contributions', 'migrations'].map(path => pick(root, path)),
+                  pick(workflows, 'format-tests.yml')].join(' ');
+              };
+              if (await inputs(tested) !== await inputs(preview.tree.sha)) return;
+              await core.summary.addRaw(`The round trip reuses [run ${prior.id}](${prior.html_url}): bin/, contributions/, migrations/ and this workflow are unchanged since tree ${tested}. Unit tests and ledger validation run.`).write();
+              core.setOutput('round_trip', 'true');
+            } catch (err) {
+              core.warning('Could not establish identical inputs. Running full tests.');
+            }
+
+      # A successful workflow is required as well as this marker. Never chain reused runs.
+      - name: "Tested PR #${{ github.event.number }} tree ${{ steps.plan.outputs.tree }}"
+        if: steps.plan.outputs.tree != '' && steps.plan.outputs.round_trip != 'true'
+        run: echo 'Full format tests selected'
+
   unit:
+    needs: inputs
     name: Unit tests
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Reuse identical tested tree
+        if: needs.inputs.outputs.reuse == 'true'
+        run: echo 'See Format inputs for the prior successful run and exact tree.'
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           persist-credentials: false
+          # The unit suites use small source fixtures. The round trip below reads every table.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/.github/fixes-docs/
+            !/contributions/cities/
+            !/contributions/postcodes/
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           python-version: '3.12'
 
       - name: Python dependencies
+        if: needs.inputs.outputs.reuse != 'true'
         run: pip install mysql-connector-python pyyaml pandas pyarrow
 
       - name: Import and sync tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: python -m unittest discover -s bin/scripts/sync -p 'test_*.py'
 
       - name: Release migration tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: python -m unittest discover -s bin/scripts/release -p 'test_*.py'
 
       - name: Export converter tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: python -m unittest discover -s bin/scripts/export -p 'test_*.py'
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           node-version: '26'   # as the PR Validator; its lock needs >=22 (content-type 3)
 
       - name: TOON reference reader (used by the export checker and the read-back test)
+        if: needs.inputs.outputs.reuse != 'true'
         run: npm install --no-save --no-audit --no-fund --prefix bin/scripts/export @toon-format/toon@4.4.0
 
       - name: Export checker tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: python -m unittest discover -s bin/db/tests -p 'test_*.py'
 
       - name: PR validator script tests
+        if: needs.inputs.outputs.reuse != 'true'
         working-directory: .github/scripts
         run: npm ci --omit=dev && npm test
 
       - name: Prisma state mapping tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: node --test prisma/city-state.test.ts
 
       - name: TOON read back with the reference reader
+        if: needs.inputs.outputs.reuse != 'true'
         run: node --test bin/scripts/export/toon_readback.test.mjs
 
   round-trip:
+    needs: inputs
     name: MySQL round trip and export formats
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Reuse the tested round trip
+        if: needs.inputs.outputs.round_trip == 'true'
+        run: echo 'See Format inputs for the prior successful run and why it still applies.'
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: needs.inputs.outputs.round_trip != 'true'
         with:
           persist-credentials: false
+          # Start with tools only. Fetch all source and ledger files alongside setup below.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /bin/
 
       - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        if: needs.inputs.outputs.round_trip != 'true'
         with:
           php-version: '8.2'
-
-      - name: PHP dependencies
-        working-directory: bin
-        run: composer install --no-interaction --prefer-dist --no-progress
+          coverage: none  # Match release exports. No PHP coverage is collected here.
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: needs.inputs.outputs.round_trip != 'true'
         with:
           python-version: '3.12'
 
-      - name: Python dependencies
-        run: pip install mysql-connector-python pyyaml pandas pyarrow
-
-      - name: Start MySQL
+      - name: Fetch source and ledger while preparing MySQL and dependencies
+        if: needs.inputs.outputs.round_trip != 'true'
+        shell: bash
         run: |
-          sudo systemctl start mysql.service
-          until mysqladmin ping -h127.0.0.1 -uroot -proot --silent; do sleep 1; done
+          set -e
+          # GitHub compresses everything in a request before it sends the first byte, over a minute for all of
+          # these files at once. Ask for the same files in parallel requests of 50, then check them out.
+          (
+            git ls-tree -r --format='%(objectname)' HEAD contributions/ migrations/ | sort -u |
+              xargs -r -n 50 -P 8 git -c fetch.negotiationAlgorithm=noop fetch --quiet --no-tags \
+                --no-write-fetch-head --no-auto-maintenance --filter=blob:none origin
+            git sparse-checkout add /contributions/ /migrations/
+          ) &
+          data_pid=$!
+          sudo systemctl start mysql.service &
+          mysql_pid=$!
+          composer --working-dir=bin install --no-interaction --prefer-dist --no-progress &
+          composer_pid=$!
+          pip install mysql-connector-python pyyaml pandas pyarrow &
+          pip_pid=$!
+          status=0
+          for pid in "$data_pid" "$mysql_pid" "$composer_pid" "$pip_pid"; do
+            wait "$pid" || status=$?
+          done
+          if ((status)); then exit "$status"; fi
+          mysqladmin ping -h127.0.0.1 -uroot -proot --silent --wait=30
+          test -s migrations/events.jsonl
+          test -s migrations/reserved_ids.jsonl
 
       - name: Migration up, down and refused down
+        if: needs.inputs.outputs.round_trip != 'true'
         env:
           MYSQL_PASSWORD: root
         run: |
@@ -109,6 +238,7 @@ jobs:
           php bin/db/tests/test_county_states_migration.php
 
       - name: Import the data with a test-only city that has no state
+        if: needs.inputs.outputs.round_trip != 'true'
         run: |
           # TEST DATA ONLY: written in this runner, never committed
           printf '%s\n' '[{"id": 999001, "name": "TEST ONLY stateless city", "state_id": null, "state_code": null,' \
@@ -131,27 +261,68 @@ jobs:
           mysql -uroot -proot world < bin/db/schema.sql
           python3 bin/scripts/sync/import_json_to_mysql.py --host 127.0.0.1 --user root --password root --database world
 
-      - name: Sync back and compare
+      - name: Sync back and compare alongside format exports
+        if: needs.inputs.outputs.round_trip != 'true'
+        shell: bash
         run: |
-          python3 bin/scripts/sync/sync_mysql_to_json.py --host 127.0.0.1 --user root --password root --database world
-          python3 bin/scripts/sync/check_round_trip.py --snapshot "$RUNNER_TEMP/contributions-imported"
-
-      - name: Export every format
-        working-directory: bin
-        run: |
-          for command in export:json export:csv export:xml export:yaml export:mongodb export:sql-server; do php console "$command"; done
-          python3 scripts/export/json_to_toon.py
-          cd .. && python3 bin/scripts/export/export_plist.py && python3 bin/scripts/export/json_to_parquet.py --tables cities counties
-
-      - name: Check the city with no state in each format
-        run: python3 bin/db/tests/check_null_state_exports.py 999001 EH
+          # Fail each background subshell at its first error, even outside Actions.
+          set -e
+          mkdir -p csv  # ExportCsv opens files directly.
+          # Both readers use the completed import. Only sync writes contributions/.
+          (
+            python3 bin/scripts/sync/sync_mysql_to_json.py --host 127.0.0.1 --user root --password root --database world
+            python3 bin/scripts/sync/check_round_trip.py --snapshot "$RUNNER_TEMP/contributions-imported"
+          ) &
+          sync_pid=$!
+          (
+            cd bin
+            php console export:json
+            # YAML and the other converters read the same finished JSON. Bound
+            # concurrency to two export processes and keep CSV before PLIST.
+            (
+              php console export:yaml
+              cd ..
+              python3 bin/db/tests/check_null_state_exports.py 999001 EH --formats yaml
+            ) &
+            yaml_pid=$!
+            (
+              for command in export:csv export:xml export:mongodb export:sql-server; do php console "$command"; done
+              python3 scripts/export/json_to_toon.py
+              cd ..
+              python3 bin/scripts/export/export_plist.py
+              python3 bin/scripts/export/json_to_parquet.py --tables cities counties
+            ) &
+            other_pid=$!
+            status=0
+            wait "$yaml_pid" || status=$?
+            wait "$other_pid" || status=$?
+            exit "$status"
+          ) &
+          export_pid=$!
+          # Wait for both even on failure. A bare wait would hide nonzero exits.
+          status=0
+          wait "$sync_pid" || status=$?
+          wait "$export_pid" || status=$?
+          exit "$status"
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: needs.inputs.outputs.round_trip != 'true'
         with:
           node-version: '26'
 
-      - name: Check a county of several regions in each format (Taupō District, four regions)
+      - name: Check remaining city formats and the multi-region county
+        if: needs.inputs.outputs.round_trip != 'true'
         run: |
+          set -e
           npm install --no-save --no-audit --no-fund --prefix bin/scripts/export @toon-format/toon@4.4.0   # the checker reads TOON with it
-          python3 bin/db/tests/check_county_states_exports.py 14024
-          python3 bin/scripts/export/check_county_states_csv.py
+          python3 bin/db/tests/check_null_state_exports.py 999001 EH --formats other &
+          city_pid=$!
+          (
+            python3 bin/db/tests/check_county_states_exports.py 14024  # Taupō District, four regions
+            python3 bin/scripts/export/check_county_states_csv.py
+          ) &
+          county_pid=$!
+          status=0
+          wait "$city_pid" || status=$?
+          wait "$county_pid" || status=$?
+          exit "$status"

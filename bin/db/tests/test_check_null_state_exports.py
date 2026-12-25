@@ -68,10 +68,48 @@ class CheckerTest(unittest.TestCase):
         """The correct set has no problems."""
         self.assertEqual(self.problems(), [])
 
+    def test_ci_format_groups(self):
+        """Each CI command checks its own inputs and the default still requires both."""
+        with tempfile.TemporaryDirectory() as root:
+            write_exports(root)
+
+            def check(*options):
+                """Run the checker as CI does and return its status."""
+                return subprocess.run([sys.executable, CHECKER, '9', 'EH', *options],
+                                      cwd=root, capture_output=True, text=True).returncode
+
+            Path(root, 'yml/cities.yml').unlink()
+            self.assertEqual(check('--formats', 'yaml'), 1)
+            self.assertEqual(check('--formats', 'other'), 0)
+            self.assertEqual(check(), 1)
+            Path(root, 'yml/cities.yml').write_text(json.dumps([EH]))
+            Path(root, 'csv/cities.csv').unlink()
+            self.assertEqual(check('--formats', 'yaml'), 0)
+            self.assertEqual(check('--formats', 'other'), 1)
+
     def test_missing_files(self):
         """Each missing artifact is a problem, PLIST and Parquet included."""
         for rel in ('plist/cities.plist', 'parquet/cities.parquet', 'xml/cities.xml', 'mongodb/cities.json'):
             self.assertProblem(f'{rel}: not generated', change=lambda root, rel=rel: Path(root, rel).unlink())
+
+    def test_concurrent_failures(self):
+        """A broken YAML export and a missing CSV must both be reported."""
+        def break_exports(root):
+            """Invalidate two separate checks in the same run."""
+            Path(root, 'yml/cities.yml').write_text('city: [{id: 9, state_id: 5}]')
+            Path(root, 'csv/cities.csv').unlink()
+        problems = self.problems(break_exports)
+        self.assertIn('yml/cities.yml: state fields are not null', problems)
+        self.assertIn('csv/cities.csv: not generated', problems)
+
+    def test_duplicate_csv_city(self):
+        """A second matching city at the end of the CSV must fail the check."""
+        def duplicate(root):
+            """Append a second copy of the stateless city."""
+            path = Path(root, 'csv/cities.csv')
+            with path.open('a', encoding='utf-8') as stream:
+                stream.write(path.read_text().splitlines()[1] + '\n')
+        self.assertProblem('csv/cities.csv', change=duplicate)
 
     def test_missing_xml_elements(self):
         """An XML city without its state elements fails; empty elements are what passes."""
@@ -119,7 +157,7 @@ class CheckerTest(unittest.TestCase):
             return change
         for col, value in (('state_id', 5), ('state_code', 'LA'), ('state_name', 'Louisiana')):
             self.assertProblem('parquet: a state column is missing',
-                               change=rewrite(lambda df, col=col: df.drop(columns=[col], inplace=True)))
+                               change=rewrite(lambda df, col=col: df.pop(col)))
             self.assertProblem('parquet: state fields are not null',
                                change=rewrite(lambda df, col=col, value=value: df.loc.__setitem__((0, col), value)))
 
