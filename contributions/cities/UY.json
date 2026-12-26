@@ -349,7 +349,7 @@
     "parent_id": null,
     "latitude": "-30.71905000",
     "longitude": "-57.32596000",
-    "native": "Baltasar Brot",
+    "native": "Baltasar Brum",
     "population": 2728,
     "timezone": "America/Montevideo",
     "translations": {
@@ -461,7 +461,7 @@
     "created_at": "2019-10-06T10:37:12",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q808981",
     "population_year": 2023
   },
   {
@@ -1386,7 +1386,7 @@
     "created_at": "2019-10-06T10:37:12",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q1368997",
     "population_year": 2023
   },
   {
@@ -2453,7 +2453,7 @@
     "parent_id": null,
     "latitude": "-34.48759000",
     "longitude": "-55.62793000",
-    "native": "Miguas",
+    "native": "Migues",
     "population": 2109,
     "timezone": "America/Montevideo",
     "translations": {
@@ -5348,7 +5348,7 @@
     "parent_id": null,
     "latitude": "-34.86388889",
     "longitude": "-56.34111111",
-    "native": "Racimo",
+    "native": "Casabó",
     "population": 2000,
     "timezone": "America/Montevideo",
     "translations": {
@@ -6386,8 +6386,8 @@
     "type": "adm1",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.80400000",
-    "longitude": "-56.27700000",
+    "latitude": "-34.88575000",
+    "longitude": "-56.19125000",
     "native": "Arroyo Seco",
     "population": null,
     "timezone": "America/Montevideo",
@@ -6808,19 +6808,17 @@
       "ko": "콜론",
       "pt-BR": "Cólon",
       "pt": "Cólon",
-      "nl": "Dubbele punt",
-      "hr": "Debelo crijevo",
+      "nl": "Colón",
+      "hr": "Colón",
       "fa": "کولون",
-      "de": "Doppelpunkt",
+      "de": "Colón",
       "es": "Colon",
       "fr": "Côlon",
-      "ja": "結腸",
       "it": "Colon",
-      "zh-CN": "冒号",
       "tr": "Kolon",
       "ru": "Колон",
       "uk": "Колон",
-      "pl": "Okrężnica",
+      "pl": "Colón",
       "hi": "कोलन",
       "ar": "كولون"
     },
@@ -6841,29 +6839,21 @@
     "parent_id": null,
     "latitude": "-34.87500000",
     "longitude": "-56.19200000",
-    "native": "Va",
+    "native": "Goes",
     "population": null,
     "timezone": "America/Montevideo",
     "translations": {
-      "br": "A ya",
-      "ko": "간다",
+      "br": "Goes",
       "pt-BR": "Vai",
       "pt": "Vai",
-      "nl": "Gaat",
-      "hr": "Ide",
-      "fa": "می‌رود",
+      "nl": "Goes",
+      "hr": "Goes",
       "de": "Geht",
-      "es": "Va",
-      "fr": "Va",
-      "ja": "行く",
-      "it": "Va",
-      "zh-CN": "去",
-      "tr": "Gitmek",
-      "ru": "Идет",
-      "uk": "Іде",
-      "pl": "Wchodzi",
-      "hi": "जाता है",
-      "ar": "يذهب"
+      "es": "Goes",
+      "fr": "Goes",
+      "it": "Goes",
+      "tr": "Goes",
+      "pl": "Goes"
     },
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T17:11:50",
@@ -7129,7 +7119,7 @@
     "parent_id": null,
     "latitude": "-34.86100000",
     "longitude": "-56.16300000",
-    "native": "Larañaga",
+    "native": "Larrañaga",
     "population": null,
     "timezone": "America/Montevideo",
     "translations": {
@@ -7209,9 +7199,9 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.84600000",
-    "longitude": "-56.22300000",
-    "native": "Estos",
+    "latitude": "-34.79062000",
+    "longitude": "-56.25476000",
+    "native": "Lezica",
     "population": null,
     "timezone": "America/Montevideo",
     "translations": {
@@ -7379,7 +7369,6 @@
     "timezone": "America/Montevideo",
     "translations": {
       "br": "Mercado Modelo",
-      "ko": "모델 시장",
       "pt-BR": "Mercado Modelo",
       "pt": "Mercado Modelo",
       "nl": "Markt Modelo",
@@ -7390,8 +7379,7 @@
       "fr": "Marché Modelo",
       "ja": "メルカド・モデロ",
       "it": "Mercato Modello",
-      "zh-CN": "模范市场",
-      "tr": "Model Pazarı",
+      "tr": "Mercado Modelo",
       "ru": "Mercado Modelo",
       "uk": "Меркадо Модело",
       "pl": "Mercado Modelo",
@@ -7555,7 +7543,6 @@
       "fr": "Paso de la Arena",
       "ja": "パソ・デ・ラ・アレナ",
       "it": "Paso de la Arena",
-      "zh-CN": "竞技场大道",
       "tr": "Arena Pasosu",
       "ru": "Пасо де ла Арена",
       "uk": "Пасо-де-ла-Арена",
@@ -7701,8 +7688,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.84700000",
-    "longitude": "-56.25200000",
+    "latitude": "-34.82419444",
+    "longitude": "-56.10161111",
     "native": "Punta de Rieles",
     "population": null,
     "timezone": "America/Montevideo",
@@ -7742,8 +7729,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.76600000",
-    "longitude": "-56.33000000",
+    "latitude": "-34.86311111",
+    "longitude": "-56.24158333",
     "native": "Tres Ombues",
     "population": null,
     "timezone": "America/Montevideo",
@@ -9581,7 +9568,7 @@
     "created_at": "2026-05-24T12:01:37",
     "updated_at": "2026-05-24T12:01:37",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q176474"
   },
   {
     "id": 162220,
@@ -12666,7 +12653,7 @@
     "created_at": "2026-05-24T12:01:37",
     "updated_at": "2026-05-24T12:01:37",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q984714",
     "population_year": 2023
   },
   {
@@ -12734,7 +12721,7 @@
     "created_at": "2026-05-24T12:01:37",
     "updated_at": "2026-05-24T12:01:37",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q984718",
     "population_year": 2023
   },
   {
@@ -12955,7 +12942,7 @@
     "created_at": "2026-05-24T12:01:37",
     "updated_at": "2026-05-24T12:01:37",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q579754"
   },
   {
     "id": 162371,
@@ -15778,7 +15765,7 @@
     "created_at": "2026-05-24T12:01:37",
     "updated_at": "2026-05-24T12:01:37",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q950640"
   },
   {
     "id": 162497,
@@ -16574,7 +16561,7 @@
     "created_at": "2026-05-24T12:01:37",
     "updated_at": "2026-05-24T12:01:37",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q1005338",
     "population_year": 2023
   },
   {
@@ -21984,7 +21971,7 @@
     "created_at": "2026-05-24T12:01:37",
     "updated_at": "2026-05-24T12:01:37",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7911864"
   },
   {
     "id": 162776,
@@ -46243,7 +46230,7 @@
     "created_at": "2026-05-24T12:01:37",
     "updated_at": "2026-05-24T12:01:37",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q305717"
   },
   {
     "id": 163931,

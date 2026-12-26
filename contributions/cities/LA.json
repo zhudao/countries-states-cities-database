@@ -161,7 +161,7 @@
     "created_at": "2019-10-06T10:07:51",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q717371"
   },
   {
     "id": 65858,
@@ -653,7 +653,7 @@
     "created_at": "2019-10-06T10:07:51",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2310194"
+    "wikiDataId": null
   },
   {
     "id": 65870,
@@ -1610,7 +1610,7 @@
     "parent_id": null,
     "latitude": "19.44940000",
     "longitude": "103.19170000",
-    "native": "ມ.ໂພນສະຫວັນ",
+    "native": "ໂພນສະຫວັນ",
     "population": 37507,
     "timezone": "Asia/Vientiane",
     "translations": {

@@ -523,7 +523,7 @@
     "parent_id": 70511,
     "latitude": "29.98937000",
     "longitude": "-107.55210000",
-    "native": "Abednego C. García",
+    "native": "Abdenago C. García",
     "population": 2504,
     "population_year": 2020,
     "timezone": "America/Chihuahua",
@@ -938,7 +938,7 @@
     "created_at": "2019-10-06T10:08:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20129532"
+    "wikiDataId": "Q2984107"
   },
   {
     "id": 68028,
@@ -2414,7 +2414,7 @@
     "parent_id": null,
     "latitude": "21.12116000",
     "longitude": "-98.48701000",
-    "native": "Allá",
+    "native": "Acoapa",
     "population": 1264,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -5349,7 +5349,7 @@
     "created_at": "2019-10-06T10:08:26",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20274418"
+    "wikiDataId": "Q2015779"
   },
   {
     "id": 68132,
@@ -6777,7 +6777,7 @@
     "parent_id": null,
     "latitude": "16.98376000",
     "longitude": "-92.93804000",
-    "native": "Quemar",
+    "native": "Ajilhó",
     "population": 1271,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -10552,7 +10552,7 @@
     "parent_id": null,
     "latitude": "20.55261000",
     "longitude": "-100.58367000",
-    "native": "Amatake",
+    "native": "Ameche",
     "population": 2869,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -11907,7 +11907,7 @@
     "created_at": "2019-10-06T10:08:27",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q20233561"
+    "wikiDataId": "Q765491"
   },
   {
     "id": 68286,
@@ -13177,7 +13177,7 @@
       "pt-BR": "Áquila",
       "pt": "Áquila",
       "nl": "Aquila",
-      "hr": "Oro",
+      "hr": "Aquila",
       "fa": "آکیلا",
       "de": "Aquila",
       "es": "Águila",
@@ -13185,10 +13185,9 @@
       "ja": "アクイラ",
       "it": "Aquila",
       "zh-CN": "阿奎拉",
-      "tr": "Kartal",
+      "tr": "Aquila",
       "ru": "Акила",
-      "uk": "Орёл",
-      "pl": "Orzeł",
+      "pl": "Aquila",
       "hi": "अक्विला",
       "ar": "أكويلا"
     },
@@ -14779,7 +14778,7 @@
     "created_at": "2019-10-06T10:08:28",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20431243"
+    "wikiDataId": "Q2600953"
   },
   {
     "id": 68353,
@@ -15916,25 +15915,19 @@
     "population_year": 2020,
     "timezone": "America/Ciudad_Juarez",
     "translations": {
-      "br": "Pignat",
-      "ko": "승천",
+      "br": "Ascensión",
       "pt-BR": "Ascensão",
       "pt": "Ascensão",
-      "nl": "Hemelvaart",
+      "nl": "Ascensión",
       "hr": "Uzašašće",
-      "fa": "عروج",
-      "de": "Aufstieg",
+      "de": "Ascensión",
       "es": "Ascensión",
       "fr": "Ascension",
-      "ja": "上昇",
       "it": "Ascensione",
-      "zh-CN": "升天",
-      "tr": "Yükseliş",
-      "ru": "Вознесение",
-      "uk": "Вознесіння",
-      "pl": "Wniebowstąpienie",
-      "hi": "असेंशन",
-      "ar": "الصعود"
+      "tr": "Ascensión",
+      "ru": "Асенсьон",
+      "pl": "Ascensión",
+      "hi": "असेंशन"
     },
     "created_at": "2019-10-06T10:08:28",
     "updated_at": "2025-12-02T16:59:27",
@@ -15970,7 +15963,7 @@
       "es": "Asientos",
       "fr": "Asientos",
       "ja": "アシエントス",
-      "it": "Sedili",
+      "it": "Asientos",
       "zh-CN": "阿西恩托斯",
       "tr": "Asientos",
       "ru": "Асьентос",
@@ -17584,7 +17577,7 @@
     "parent_id": 75382,
     "latitude": "19.66776000",
     "longitude": "-98.90402000",
-    "native": "Atlingo",
+    "native": "Atlatongo",
     "population": 4486,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -17655,7 +17648,7 @@
     "created_at": "2019-10-06T10:08:28",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23047418"
+    "wikiDataId": "Q2606760"
   },
   {
     "id": 68420,
@@ -19762,7 +19755,7 @@
     "created_at": "2019-10-06T10:08:28",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20139855"
+    "wikiDataId": "Q556236"
   },
   {
     "id": 68469,
@@ -22050,7 +22043,7 @@
     "parent_id": 72572,
     "latitude": "24.08337000",
     "longitude": "-99.12526000",
-    "native": "Marreto",
+    "native": "Barretal",
     "population": 3082,
     "population_year": 2020,
     "timezone": "America/Monterrey",
@@ -28178,7 +28171,7 @@
       "ja": "ブエナベントゥラ",
       "it": "Buonaventura",
       "zh-CN": "布埃纳文图拉",
-      "tr": "İyi akşamlar",
+      "tr": "Buenaventura",
       "ru": "Буэнавентура",
       "uk": "Буенавентура",
       "pl": "Buenaventura",
@@ -31919,7 +31912,7 @@
     "parent_id": 170146,
     "latitude": "26.23130000",
     "longitude": "-98.85019000",
-    "native": "Camarico",
+    "native": "Camargo",
     "population": 112,
     "population_year": 2020,
     "timezone": "America/Matamoros",
@@ -34130,7 +34123,7 @@
     "created_at": "2019-10-06T10:08:31",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20236109",
+    "wikiDataId": "Q17279980",
     "type_local": "localidad urbana"
   },
   {
@@ -35005,7 +34998,7 @@
     "parent_id": null,
     "latitude": "19.52667000",
     "longitude": "-102.45074000",
-    "native": "Conducir",
+    "native": "Carona",
     "population": 1390,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -37259,7 +37252,7 @@
     "created_at": "2019-10-06T10:08:31",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20220456"
+    "wikiDataId": "Q2991093"
   },
   {
     "id": 68884,
@@ -39314,7 +39307,7 @@
     "created_at": "2019-10-06T10:08:31",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20257912"
+    "wikiDataId": null
   },
   {
     "id": 68932,
@@ -40141,7 +40134,7 @@
     "parent_id": null,
     "latitude": "16.30000000",
     "longitude": "-94.18333000",
-    "native": "Chahuita",
+    "native": "Chahuite",
     "population": 9837,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -46796,7 +46789,7 @@
     "parent_id": 170412,
     "latitude": "21.25778000",
     "longitude": "-89.79843000",
-    "native": "Regordete",
+    "native": "Chuburná",
     "population": 2874,
     "population_year": 2020,
     "timezone": "America/Merida",
@@ -49738,7 +49731,7 @@
     "parent_id": 75404,
     "latitude": "19.77557000",
     "longitude": "-98.57471000",
-    "native": "Ciudy Sahagun",
+    "native": "Ciudad Sahagún",
     "population": 31737,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -50237,7 +50230,7 @@
     "parent_id": 170185,
     "latitude": "19.49339000",
     "longitude": "-98.53665000",
-    "native": "Ciudad de Nananamilpa",
+    "native": "Ciudad de Nanacamilpa",
     "population": 13401,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -54562,7 +54555,7 @@
     "population_year": 2020,
     "timezone": "America/Mexico_City",
     "translations": {
-      "br": "Kevredigezh ekologel ar c'hevredad (Lucha Social)",
+      "br": "Colonia Ecológica Asociación de Lucha Social",
       "ko": "Colonia Ecológica Asociación de Lucha Social(루차 소셜)",
       "pt-BR": "Colonia Ecológica Associação de Lucha Social (Lucha Social)",
       "pt": "Colonia Ecológica Associação de Lucha Social (Lucha Social)",
@@ -54574,7 +54567,6 @@
       "fr": "Colonia Ecológica Asociación de Lucha Social (Lucha Social)",
       "ja": "Colonia Ecológica Asociación de Lucha Social (ルチャ ソーシャル)",
       "it": "Colonia ecologica Associazione di Lucha Social (Lucha Social)",
-      "zh-CN": "Colonia Ecológica Asociación de Lucha Social (摔跤社会)",
       "tr": "Colonia Ecológica Asociación de Lucha Social (Lucha Social)",
       "ru": "Colonia Ecológica Asociación de Lucha Social (Lucha Social)",
       "uk": "Colonia Ecológica Asociación de Lucha Social (Lucha Social)",
@@ -55824,7 +55816,7 @@
     "created_at": "2019-10-06T10:08:34",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20276409"
+    "wikiDataId": "Q3433717"
   },
   {
     "id": 69323,
@@ -59256,7 +59248,7 @@
     "population_year": 2020,
     "timezone": "America/Mexico_City",
     "translations": {
-      "br": "Trevadenn an Anglez",
+      "br": "Colonia los Ángeles",
       "ko": "콜로니아 로스 앙헬레스",
       "pt-BR": "Colônia los Ángeles",
       "pt": "Colônia los Ángeles",
@@ -62369,7 +62361,7 @@
     "created_at": "2019-10-06T10:08:35",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20276559"
+    "wikiDataId": "Q61237738"
   },
   {
     "id": 69476,
@@ -63613,7 +63605,7 @@
     "created_at": "2019-10-06T10:08:35",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27769965"
+    "wikiDataId": "Q534620"
   },
   {
     "id": 69505,
@@ -63843,7 +63835,7 @@
     "parent_id": 68127,
     "latitude": "21.75154000",
     "longitude": "-102.26832000",
-    "native": "Cotorino",
+    "native": "Cotorina",
     "population": 1533,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -67301,7 +67293,7 @@
     "created_at": "2019-10-06T10:08:36",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27769681"
+    "wikiDataId": "Q2202119"
   },
   {
     "id": 69591,
@@ -68130,7 +68122,7 @@
     "parent_id": null,
     "latitude": "19.01349000",
     "longitude": "-98.84351000",
-    "native": "Cuepartuaticva",
+    "native": "Cuecuecuatitla",
     "population": 1869,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -69917,7 +69909,7 @@
     "created_at": "2019-10-06T10:08:37",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20138554"
+    "wikiDataId": "Q1998007"
   },
   {
     "id": 69652,
@@ -70302,7 +70294,7 @@
     "created_at": "2019-10-06T10:08:37",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27769955"
+    "wikiDataId": "Q20270883"
   },
   {
     "id": 69662,
@@ -71175,7 +71167,7 @@
     "parent_id": 169170,
     "latitude": "19.97028000",
     "longitude": "-99.88389000",
-    "native": "Parada (San Antonio se detuvo)",
+    "native": "Detiña (San Antonio Detiña)",
     "population": 2230,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -76407,7 +76399,6 @@
       "fr": "Ejido de la Finca",
       "ja": "エヒード・デ・ラ・フィンカ",
       "it": "Ejido de la Finca",
-      "zh-CN": "农场公社",
       "tr": "Finca'nın Ejido'su",
       "ru": "Эхидо де ла Финка",
       "uk": "Ехідо-де-ла-Фінка",
@@ -80477,19 +80468,16 @@
       "pt": "O Chocolate",
       "nl": "De Chocolade",
       "hr": "El Čokolada",
-      "fa": "شکلات ال",
       "de": "El Chocolate",
       "es": "El Chocolate",
       "fr": "Le Chocolat",
       "ja": "エル・チョコレート",
       "it": "Il cioccolato",
-      "zh-CN": "埃尔巧克力",
       "tr": "El Çikolata",
       "ru": "Эль Шоколад",
       "uk": "Ель Шоколад",
-      "pl": "Czekolada",
-      "hi": "एल चॉकलेट",
-      "ar": "الشوكولاتة"
+      "pl": "El Chocolate",
+      "hi": "एल चॉकलेट"
     },
     "created_at": "2019-10-06T10:08:38",
     "updated_at": "2025-12-02T14:39:31",
@@ -90501,7 +90489,7 @@
       "ko": "엘 푸에블리토",
       "pt-BR": "O Pueblito",
       "pt": "O Pueblito",
-      "nl": "Het Dorp",
+      "nl": "El Pueblito",
       "hr": "El Pueblito",
       "fa": "ال پوبلیتو",
       "de": "El Pueblito",
@@ -90520,7 +90508,7 @@
     "created_at": "2019-10-06T10:08:40",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q20246301"
   },
   {
     "id": 70137,
@@ -95696,7 +95684,7 @@
       "tr": "El Vicarlo",
       "ru": "Эль Викарло",
       "uk": "Ель Вікарло",
-      "pl": "Wikary",
+      "pl": "El Vicarlo",
       "hi": "एल विकार्लो",
       "ar": "إل فيكارلو"
     },
@@ -96456,7 +96444,7 @@
       "ko": "에밀리아노 사파타",
       "pt-BR": "Emiliano Zapata",
       "pt": "Emiliano Zapata",
-      "nl": "Presidente Municipal",
+      "nl": "Emiliano Zapata",
       "hr": "Emiliano Zapata",
       "fa": "امیلیانو زاپاتا",
       "de": "Emiliano Zapata",
@@ -96475,7 +96463,7 @@
     "created_at": "2019-10-06T10:08:41",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q10758396"
+    "wikiDataId": "Q6330764"
   },
   {
     "id": 70277,
@@ -96561,7 +96549,7 @@
     "created_at": "2019-10-06T10:08:41",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20134267"
+    "wikiDataId": "Q3887833"
   },
   {
     "id": 70279,
@@ -98127,24 +98115,22 @@
     "timezone": "America/Mexico_City",
     "translations": {
       "br": "Escaleras",
-      "ko": "계단",
       "pt-BR": "Escadas",
       "pt": "Escadas",
       "nl": "Escaleras",
       "hr": "Eskaleras",
       "fa": "اسکالراس",
-      "de": "Treppen",
+      "de": "Escaleras",
       "es": "Escaleras",
       "fr": "Escaliers",
       "ja": "エスカレラス",
       "it": "Scale",
       "zh-CN": "埃斯卡莱拉斯",
-      "tr": "Merdivenler",
+      "tr": "Escaleras",
       "ru": "Эскалерас",
       "uk": "Ескалерас",
       "pl": "Escaleras",
-      "hi": "एस्केलेरास",
-      "ar": "سلالم"
+      "hi": "एस्केलेरास"
     },
     "created_at": "2019-10-06T10:08:42",
     "updated_at": "2025-12-02T14:39:31",
@@ -98529,7 +98515,7 @@
       "tr": "Escárcega",
       "ru": "Эскарсега",
       "uk": "Ескарсега",
-      "pl": "Szkatułka",
+      "pl": "Escárcega",
       "hi": "एस्कार्सेगा",
       "ar": "إسكارسيغا"
     },
@@ -106869,7 +106855,7 @@
     "created_at": "2019-10-06T10:08:43",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q27779109"
+    "wikiDataId": "Q3505240"
   },
   {
     "id": 70521,
@@ -108387,7 +108373,7 @@
     "parent_id": 68131,
     "latitude": "25.87694000",
     "longitude": "-109.04417000",
-    "native": "GOARS Número de",
+    "native": "Goros Número Dos",
     "population": 1758,
     "population_year": 2020,
     "timezone": "America/Mazatlan",
@@ -108671,7 +108657,7 @@
     "created_at": "2019-10-06T10:08:44",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q3846541"
+    "wikiDataId": "Q5594128"
   },
   {
     "id": 70564,
@@ -108943,7 +108929,7 @@
     "parent_id": 170225,
     "latitude": "18.81560000",
     "longitude": "-96.92444000",
-    "native": "Guadalupo",
+    "native": "Guadalupe",
     "population": 3652,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -109115,7 +109101,7 @@
     "parent_id": 169011,
     "latitude": "21.71644000",
     "longitude": "-100.97645000",
-    "native": "Guadalupo",
+    "native": "Guadalupe",
     "population": 1645,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -111578,7 +111564,7 @@
       "ja": "ゲレロ",
       "it": "Guerrero",
       "zh-CN": "格雷罗",
-      "tr": "Savaşçı",
+      "tr": "Guerrero",
       "ru": "Герреро",
       "uk": "Герреро",
       "pl": "Guerrero",
@@ -115158,7 +115144,7 @@
     "parent_id": null,
     "latitude": "16.61003000",
     "longitude": "-98.23028000",
-    "native": "Hujjintepec",
+    "native": "Huajintepec",
     "population": 2567,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -116861,7 +116847,7 @@
     "created_at": "2019-10-06T10:08:45",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27778063"
+    "wikiDataId": "Q3891487"
   },
   {
     "id": 70760,
@@ -117764,7 +117750,7 @@
     "created_at": "2019-10-06T10:08:46",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20224509"
+    "wikiDataId": "Q2001180"
   },
   {
     "id": 70782,
@@ -118165,7 +118151,7 @@
     "parent_id": null,
     "latitude": "19.38679000",
     "longitude": "-98.26992000",
-    "native": "Argiousquisca",
+    "native": "Huiloapan",
     "population": 2877,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -118319,7 +118305,7 @@
     "created_at": "2019-10-06T10:08:46",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20146492"
+    "wikiDataId": "Q1962816"
   },
   {
     "id": 70796,
@@ -120179,7 +120165,7 @@
     "parent_id": 169373,
     "latitude": "18.94028000",
     "longitude": "-99.01444000",
-    "native": "Construido Ignacio (Santa Catherine Tlayca)",
+    "native": "Ignacio Bastida (Santa Catarina Tlayca)",
     "population": 1119,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -121368,7 +121354,7 @@
     "created_at": "2019-10-06T10:08:46",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q27784467"
+    "wikiDataId": "Q9008189"
   },
   {
     "id": 70868,
@@ -121474,25 +121460,22 @@
     "population_year": 2020,
     "timezone": "America/Chihuahua",
     "translations": {
-      "br": "Dizalc'hiezh",
+      "br": "Independencia",
       "ko": "인디펜던시아",
       "pt-BR": "Independência",
       "pt": "Independência",
-      "nl": "Onafhankelijkheid",
-      "hr": "Nezavisnost",
+      "nl": "Independencia",
+      "hr": "Independencia",
       "fa": "ایندیپندنتسیا",
-      "de": "Unabhängigkeit",
+      "de": "Independencia",
       "es": "Independencia",
       "fr": "Indépendance",
       "ja": "インデペンデンシア",
       "it": "Indipendenza",
-      "zh-CN": "独立",
-      "tr": "Bağımsızlık",
+      "tr": "Independencia",
       "ru": "Индепенденсия",
       "uk": "Індепенденсія",
-      "pl": "Niepodległość",
-      "hi": "स्वतंत्रता",
-      "ar": "الاستقلال"
+      "pl": "Niepodległość"
     },
     "created_at": "2019-10-06T10:08:46",
     "updated_at": "2025-12-02T14:39:55",
@@ -122567,7 +122550,7 @@
     "parent_id": 75442,
     "latitude": "19.41656000",
     "longitude": "-97.43776000",
-    "native": "Itzototo",
+    "native": "Itzoteno",
     "population": 1423,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -124183,7 +124166,7 @@
     "created_at": "2019-10-06T10:08:47",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20140723"
+    "wikiDataId": "Q5770638"
   },
   {
     "id": 70935,
@@ -125056,7 +125039,7 @@
     "parent_id": 170492,
     "latitude": "22.88722000",
     "longitude": "-103.48528000",
-    "native": "J. Jesus Gonzalz Ortega (San Mateo)",
+    "native": "J. Jesús González Ortega (San Mateo)",
     "population": 1009,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -125443,7 +125426,7 @@
     "latitude": "16.50000000",
     "longitude": "-95.46667000",
     "native": "Jalapa",
-    "population": 5001,
+    "population": null,
     "timezone": "America/Mexico_City",
     "translations": {
       "br": "Jalapa",
@@ -126114,7 +126097,7 @@
     "created_at": "2019-10-06T10:08:47",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q20148531"
+    "wikiDataId": "Q5925610"
   },
   {
     "id": 70980,
@@ -126686,7 +126669,7 @@
     "parent_id": 70977,
     "latitude": "18.13687000",
     "longitude": "-93.04534000",
-    "native": "Pie",
+    "native": "Jalupa",
     "population": 5622,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -129052,7 +129035,7 @@
     "latitude": "28.33333000",
     "longitude": "-105.40000000",
     "native": "Jiménez",
-    "population": 1162,
+    "population": null,
     "timezone": "America/Chihuahua",
     "translations": {
       "br": "Jiménez",
@@ -130452,7 +130435,7 @@
     "created_at": "2019-10-06T10:08:49",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20149648"
+    "wikiDataId": "Q2669544"
   },
   {
     "id": 71082,
@@ -132773,7 +132756,7 @@
     "created_at": "2019-10-06T10:08:50",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20214043"
+    "wikiDataId": "Q2656539"
   },
   {
     "id": 71136,
@@ -133246,7 +133229,7 @@
     "created_at": "2019-10-06T10:08:50",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q26590"
+    "wikiDataId": "Q2557122"
   },
   {
     "id": 71147,
@@ -133346,7 +133329,7 @@
     "parent_id": null,
     "latitude": "20.27602000",
     "longitude": "-101.35916000",
-    "native": "Esófasma",
+    "native": "Jícamas",
     "population": 1623,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -134468,21 +134451,17 @@
       "ko": "라 아센시온",
       "pt-BR": "A Ascensão",
       "pt": "A Ascensão",
-      "nl": "De Hemelvaart",
+      "nl": "La Ascensión",
       "hr": "Uzašašće",
       "fa": "لا آسنسیون",
-      "de": "Himmelfahrt",
+      "de": "La Ascensión",
       "es": "La Ascensión",
       "fr": "L'Ascension",
       "ja": "ラ・アセンシオン",
       "it": "L'Ascensione",
-      "zh-CN": "升天",
-      "tr": "Yükseliş",
-      "ru": "Вознесение",
-      "uk": "Вознесіння",
-      "pl": "Wniebowstąpienie",
-      "hi": "ला असेंशन",
-      "ar": "الصعود"
+      "tr": "La Ascensión",
+      "pl": "La Ascensión",
+      "hi": "ला असेंशन"
     },
     "created_at": "2019-10-06T10:08:51",
     "updated_at": "2025-12-02T14:39:55",
@@ -136582,9 +136561,8 @@
       "ja": "ラ・コンパニア",
       "it": "La Compagnia",
       "zh-CN": "拉康帕尼亚",
-      "tr": "Şirket",
+      "tr": "La Compañía",
       "ru": "La Compañía",
-      "uk": "Компанія",
       "pl": "La Compañía",
       "hi": "ला कंपनीया",
       "ar": "لا كومبانيا"
@@ -137383,25 +137361,22 @@
     "population": 2709,
     "timezone": "America/Chihuahua",
     "translations": {
-      "br": "Bonreizh",
+      "br": "La Constitución",
       "ko": "라 콘스티투시온",
       "pt-BR": "A Constituição",
       "pt": "A Constituição",
-      "nl": "De Grondwet",
-      "hr": "Ustav",
-      "fa": "قانون اساسی",
-      "de": "Die Verfassung",
+      "nl": "La Constitución",
+      "hr": "La Constitución",
+      "de": "La Constitución",
       "es": "La Constitución",
       "fr": "La Constitution",
       "ja": "ラ・コンスティトゥシオン",
       "it": "La Costituzione",
-      "zh-CN": "宪法",
-      "tr": "Anayasa",
+      "tr": "La Constitución",
       "ru": "La Constitución",
       "uk": "Ла Конститусьйон",
       "pl": "Konstytucja",
-      "hi": "ला कॉन्स्टिट्यूसिओन",
-      "ar": "الدستور"
+      "hi": "ला कॉन्स्टिट्यूसिओन"
     },
     "created_at": "2019-10-06T10:08:51",
     "updated_at": "2025-12-02T14:39:55",
@@ -137902,7 +137877,7 @@
       "ko": "라 쿠르바",
       "pt-BR": "A Curva",
       "pt": "A Curva",
-      "nl": "De Kromming",
+      "nl": "La Curva",
       "hr": "La Curva",
       "fa": "لا کوروا",
       "de": "La Curva",
@@ -137936,7 +137911,7 @@
     "parent_id": 169998,
     "latitude": "20.44046000",
     "longitude": "-100.15296000",
-    "native": "El D",
+    "native": "La D",
     "population": 4830,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -143996,10 +143971,8 @@
       "fr": "La Mission",
       "ja": "ラ・ミッション",
       "it": "La Missione",
-      "zh-CN": "使命",
-      "tr": "Görev",
+      "tr": "La Misión",
       "ru": "La Misión",
-      "uk": "Місія",
       "pl": "Misja",
       "hi": "ला मिशन",
       "ar": "لا ميسيون"
@@ -146773,7 +146746,7 @@
       "ko": "라 프로비덴시아",
       "pt-BR": "A Providência",
       "pt": "A Providência",
-      "nl": "De Voorzienigheid",
+      "nl": "La Providencia",
       "hr": "La Providencia",
       "fa": "لا پروویدنسیا",
       "de": "La Providencia",
@@ -146785,7 +146758,7 @@
       "tr": "Providencia",
       "ru": "Ла Провиденсия",
       "uk": "Ла-Провіденсія",
-      "pl": "Opatrzność",
+      "pl": "La Providencia",
       "hi": "ला प्रोविडेंसिया",
       "ar": "لا بروفيدنسيا"
     },
@@ -146939,19 +146912,17 @@
     "population": 3790,
     "timezone": "America/Mexico_City",
     "translations": {
-      "br": "Naetaat",
+      "br": "La Purificación",
       "ko": "라 퓨리피카시온",
       "pt-BR": "A Purificação",
       "pt": "A Purificação",
-      "nl": "De zuivering",
+      "nl": "La Purificación",
       "hr": "La Purificación",
-      "fa": "تصفیه خانه",
       "de": "La Purificación",
       "es": "La Purificación",
       "fr": "La Purificación",
       "ja": "ラ・ピュリフィカシオン",
       "it": "La Purificación",
-      "zh-CN": "净化",
       "tr": "La Purificación",
       "ru": "La Purificación",
       "uk": "Ла Пуріфіксьон",
@@ -150068,7 +150039,7 @@
     "parent_id": 169926,
     "latitude": "20.12862000",
     "longitude": "-97.65343000",
-    "native": "Camallagne lacapan",
+    "native": "Lacapan Camallagne",
     "population": 1119,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -150789,7 +150760,7 @@
     "population_year": 2020,
     "timezone": "America/Matamoros",
     "translations": {
-      "br": "Lenn ar Roue (Lenn ar Roue)",
+      "br": "Laguna del Rey",
       "ko": "라구나 델 레이(Químicas del Rey)",
       "pt-BR": "Laguna del Rey (Químicas del Rey)",
       "pt": "Laguna del Rey (Químicas del Rey)",
@@ -150799,9 +150770,7 @@
       "de": "Laguna del Rey (Químicas del Rey)",
       "es": "Laguna del Rey (Químicas del Rey)",
       "fr": "Laguna del Rey (Químicas del Rey)",
-      "ja": "レイ湖 (クイミカス デル レイ)",
       "it": "Laguna del Rey (Químicas del Rey)",
-      "zh-CN": "雷伊湖 (Químicas del Rey)",
       "tr": "Laguna del Rey (Químicas del Rey)",
       "ru": "Лагуна-дель-Рей (Químicas del Rey)",
       "uk": "Лагуна дель Рей (Químicas del Rey)",
@@ -152209,7 +152178,7 @@
       "pt-BR": "As Computadoras",
       "pt": "As Computadoras",
       "nl": "Las Compuertas",
-      "hr": "Računala",
+      "hr": "Las Compuertas",
       "fa": "لاس کامپیوترتاس",
       "de": "Las Compuertas",
       "es": "Las Compuertas",
@@ -152219,9 +152188,7 @@
       "zh-CN": "拉斯康普埃塔斯",
       "tr": "Las Computertas",
       "ru": "Лас-Компуэртас",
-      "uk": "Лас-Комп'ютертас",
       "pl": "Las Compuertas",
-      "hi": "लास कंप्यूटर्स",
       "ar": "لاس كومبويرتاس"
     },
     "created_at": "2019-10-06T10:08:55",
@@ -153850,7 +153817,7 @@
     "created_at": "2019-10-06T10:08:56",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20147663"
+    "wikiDataId": "Q15979055"
   },
   {
     "id": 71631,
@@ -154751,7 +154718,7 @@
     "created_at": "2019-10-06T10:08:56",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20245630"
+    "wikiDataId": "Q15979075"
   },
   {
     "id": 71652,
@@ -155108,7 +155075,7 @@
     "parent_id": null,
     "latitude": "20.90944000",
     "longitude": "-89.60111000",
-    "native": "Vicario de Leona",
+    "native": "Leona Vicario",
     "population": 2754,
     "timezone": "America/Merida",
     "translations": {
@@ -163788,7 +163755,7 @@
     "parent_id": 169029,
     "latitude": "17.05893000",
     "longitude": "-99.24728000",
-    "native": "Los tepetatos",
+    "native": "Los Tepetates",
     "population": 2060,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -166188,7 +166155,7 @@
     "parent_id": 170330,
     "latitude": "19.65866000",
     "longitude": "-96.75591000",
-    "native": "Mafas",
+    "native": "Mafafas",
     "population": 1465,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -168290,7 +168257,7 @@
     "parent_id": 168898,
     "latitude": "15.80973000",
     "longitude": "-93.58933000",
-    "native": "Manuel Ávila Camacho (puente duro)",
+    "native": "Manuel Ávila Camacho (Ponte Duro)",
     "population": 1866,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -171526,7 +171493,7 @@
     "created_at": "2019-10-06T10:09:05",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20146665"
+    "wikiDataId": "Q50006406"
   },
   {
     "id": 72047,
@@ -171712,7 +171679,7 @@
     "parent_id": null,
     "latitude": "18.30744000",
     "longitude": "-95.33044000",
-    "native": "Por una minoría",
+    "native": "Mazumiapam",
     "population": 2133,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -174713,7 +174680,7 @@
     "parent_id": 170155,
     "latitude": "26.42969000",
     "longitude": "-99.15212000",
-    "native": "Mar",
+    "native": "Mier",
     "population": 6061,
     "population_year": 2020,
     "timezone": "America/Matamoros",
@@ -174913,7 +174880,7 @@
     "created_at": "2019-10-06T10:09:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20148565"
+    "wikiDataId": "Q9032651"
   },
   {
     "id": 72126,
@@ -175126,7 +175093,7 @@
     "created_at": "2019-10-06T10:09:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20237100"
+    "wikiDataId": null
   },
   {
     "id": 72131,
@@ -177060,7 +177027,7 @@
     "created_at": "2019-10-06T10:09:07",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20149556"
+    "wikiDataId": "Q2288836"
   },
   {
     "id": 72177,
@@ -177146,7 +177113,7 @@
     "created_at": "2019-10-06T10:09:07",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q20149594"
+    "wikiDataId": "Q27798313"
   },
   {
     "id": 72179,
@@ -178064,7 +178031,7 @@
     "population_year": 2020,
     "timezone": "America/Mexico_City",
     "translations": {
-      "br": "Menez Meur",
+      "br": "Monte Grande",
       "ko": "몬테 그란데",
       "pt-BR": "Monte Grande",
       "pt": "Monte Grande",
@@ -179374,7 +179341,7 @@
     "created_at": "2019-10-06T10:09:08",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20221840"
+    "wikiDataId": "Q4302633"
   },
   {
     "id": 72231,
@@ -179775,7 +179742,7 @@
     "parent_id": null,
     "latitude": "20.18377000",
     "longitude": "-99.20514000",
-    "native": "Tambalearse",
+    "native": "Motovatha",
     "population": 1081,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -179860,7 +179827,7 @@
     "parent_id": 170409,
     "latitude": "21.09571000",
     "longitude": "-89.28332000",
-    "native": "Moto",
+    "native": "Motul",
     "population": 26081,
     "population_year": 2020,
     "timezone": "America/Merida",
@@ -180247,7 +180214,7 @@
     "parent_id": null,
     "latitude": "26.60000000",
     "longitude": "-112.33333000",
-    "native": "Mulega",
+    "native": "Mulegé",
     "population": 64022,
     "population_year": 2020,
     "timezone": "America/Mazatlan",
@@ -181788,16 +181755,16 @@
     "parent_id": null,
     "latitude": "17.66160000",
     "longitude": "-97.33566000",
-    "native": "Nacimiento",
+    "native": "Nativitas",
     "population": 60000,
     "timezone": "America/Mexico_City",
     "translations": {
-      "br": "Ganedigezh",
+      "br": "Nativitas",
       "ko": "나티비타스",
       "pt-BR": "Nativitas",
       "pt": "Nativitas",
-      "nl": "Geboorte",
-      "hr": "Božić",
+      "nl": "Nativitas",
+      "hr": "Nativitas",
       "fa": "ناتیویتاس",
       "de": "Nativitas",
       "es": "Nativitas",
@@ -181858,7 +181825,7 @@
     "created_at": "2019-10-06T10:09:08",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20224658"
+    "wikiDataId": "Q9048936"
   },
   {
     "id": 72290,
@@ -183914,7 +183881,7 @@
     "created_at": "2019-10-06T10:09:09",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20255256"
+    "wikiDataId": "Q6044290"
   },
   {
     "id": 72339,
@@ -187531,7 +187498,7 @@
     "created_at": "2019-10-06T10:09:11",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20257714"
+    "wikiDataId": "Q12353331"
   },
   {
     "id": 72426,
@@ -190045,7 +190012,7 @@
       "ko": "오호 데 아과",
       "pt-BR": "Ojo de Agua",
       "pt": "Ojo de Agua",
-      "nl": "Oog van water",
+      "nl": "Ojo de Agua",
       "hr": "Ojo de Agua",
       "fa": "اوخو د آگوا",
       "de": "Ojo de Agua",
@@ -190058,8 +190025,7 @@
       "ru": "Охо де Агуа",
       "uk": "Охо-де-Агуа",
       "pl": "Ojo de Agua",
-      "hi": "ओजो डे अगुआ",
-      "ar": "عين الماء"
+      "hi": "ओजो डे अगुआ"
     },
     "created_at": "2019-10-06T10:09:13",
     "updated_at": "2025-12-02T14:39:31",
@@ -191060,7 +191026,7 @@
     "parent_id": null,
     "latitude": "14.83292000",
     "longitude": "-92.23279000",
-    "native": "Oh Jacob",
+    "native": "Omoa",
     "population": 1131,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -191182,7 +191148,7 @@
     "parent_id": null,
     "latitude": "20.55169000",
     "longitude": "-89.85714000",
-    "native": "Opicén",
+    "native": "Opichén",
     "population": 7080,
     "population_year": 2020,
     "timezone": "America/Merida",
@@ -191210,7 +191176,7 @@
     "created_at": "2019-10-06T10:09:14",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20290328"
+    "wikiDataId": "Q3293971"
   },
   {
     "id": 72513,
@@ -191511,7 +191477,7 @@
     "created_at": "2019-10-06T10:09:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20231160"
+    "wikiDataId": "Q4337295"
   },
   {
     "id": 72520,
@@ -192907,7 +192873,7 @@
       "ko": "옥스쿠츠카브",
       "pt-BR": "Oxkutzkab",
       "pt": "Oxkutzkab",
-      "nl": "Ossenhaas",
+      "nl": "Oxkutzkab",
       "hr": "Oxkutzkab",
       "fa": "آکسکوتزکاب",
       "de": "Oxkutzkab",
@@ -193153,7 +193119,7 @@
     "parent_id": null,
     "latitude": "17.67232000",
     "longitude": "-99.02464000",
-    "native": "Ozotitlán",
+    "native": "Oztotitlán",
     "population": 1265,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -194081,7 +194047,7 @@
     "created_at": "2019-10-06T10:09:15",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20291586"
+    "wikiDataId": "Q5294870"
   },
   {
     "id": 72580,
@@ -196717,7 +196683,7 @@
     "parent_id": null,
     "latitude": "19.35177000",
     "longitude": "-101.69204000",
-    "native": "Infiel",
+    "native": "Parahuén",
     "population": 1191,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -197359,7 +197325,7 @@
     "parent_id": null,
     "latitude": "17.91552000",
     "longitude": "-92.91612000",
-    "native": "En la pareja",
+    "native": "Parilla",
     "population": 9664,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -200871,24 +200837,18 @@
     "timezone": "America/Mexico_City",
     "translations": {
       "br": "Perseverancia",
-      "ko": "인내심",
       "pt-BR": "Perseverança",
       "pt": "Perseverança",
-      "nl": "Volharding",
-      "hr": "Ustrajnost",
+      "nl": "Perseverancia",
+      "hr": "Perseverancia",
       "fa": "پرسِورانسیا",
-      "de": "Beharrlichkeit",
+      "de": "Perseverancia",
       "es": "Perseverancia",
       "fr": "Persévérance",
-      "ja": "忍耐",
       "it": "Perseverancia",
-      "zh-CN": "坚持不懈",
-      "tr": "Azim",
+      "tr": "Perseverancia",
       "ru": "Perseverancia",
-      "uk": "Наполегливість",
-      "pl": "Wytrwałość",
-      "hi": "दृढ़ता",
-      "ar": "المثابرة"
+      "pl": "Perseverancia"
     },
     "created_at": "2019-10-06T10:09:22",
     "updated_at": "2025-12-02T14:39:31",
@@ -201237,7 +201197,7 @@
     "created_at": "2019-10-06T10:09:22",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20245210"
+    "wikiDataId": "Q2977890"
   },
   {
     "id": 72747,
@@ -204361,7 +204321,7 @@
     "created_at": "2019-10-06T10:09:25",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20262764"
+    "wikiDataId": "Q61294463"
   },
   {
     "id": 72820,
@@ -208223,7 +208183,7 @@
     "created_at": "2019-10-06T10:09:27",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q7248518"
+    "wikiDataId": "Q3844650"
   },
   {
     "id": 72910,
@@ -208413,11 +208373,11 @@
     "population_year": 2020,
     "timezone": "America/Mexico_City",
     "translations": {
-      "br": "Araokaat",
+      "br": "Progreso",
       "ko": "프로그레소",
       "pt-BR": "Progresso",
       "pt": "Progresso",
-      "nl": "Vooruitgang",
+      "nl": "Progreso",
       "hr": "Progreso",
       "fa": "پروگرسو",
       "de": "Progreso",
@@ -208426,10 +208386,10 @@
       "ja": "プログレソ",
       "it": "Progresso",
       "zh-CN": "普罗格雷索",
-      "tr": "İlerleme",
+      "tr": "Progreso",
       "ru": "Прогресо",
       "uk": "Прогресо",
-      "pl": "Postęp",
+      "pl": "Progreso",
       "hi": "प्रोग्रेसो",
       "ar": "بروغريسو"
     },
@@ -208512,7 +208472,7 @@
       "ja": "プログレソ（カンポ47）",
       "it": "Progreso (Campo 47)",
       "zh-CN": "普罗格雷索（Campo 47）",
-      "tr": "İlerleme (Bölüm 47)",
+      "tr": "Progreso",
       "ru": "Прогресо (Кампо 47)",
       "uk": "Прогресо (Кампо 47)",
       "pl": "Postęp (Campo 47)",
@@ -209403,7 +209363,7 @@
       "ko": "푸에블로 누에보",
       "pt-BR": "Pueblo Nuevo",
       "pt": "Pueblo Nuevo",
-      "nl": "Nieuw dorp",
+      "nl": "Pueblo Nuevo",
       "hr": "Pueblo Nuevo",
       "fa": "پوئبلو نوئوو",
       "de": "Pueblo Nuevo",
@@ -209411,8 +209371,7 @@
       "fr": "Pueblo Nuevo",
       "ja": "プエブロ・ヌエボ",
       "it": "Pueblo Nuevo",
-      "zh-CN": "新镇",
-      "tr": "Yeni Kasaba",
+      "tr": "Pueblo Nuevo",
       "ru": "Пуэбло Нуэво",
       "uk": "Пуебло Нуево",
       "pl": "Pueblo Nuevo",
@@ -209656,7 +209615,7 @@
       "ko": "푸에블로 누에보",
       "pt-BR": "Pueblo Nuevo",
       "pt": "Pueblo Nuevo",
-      "nl": "Nieuw dorp",
+      "nl": "Pueblo Nuevo",
       "hr": "Pueblo Nuevo",
       "fa": "پوئبلو نوئوو",
       "de": "Pueblo Nuevo",
@@ -209664,8 +209623,7 @@
       "fr": "Pueblo Nuevo",
       "ja": "プエブロ・ヌエボ",
       "it": "Pueblo Nuevo",
-      "zh-CN": "新镇",
-      "tr": "Yeni Kasaba",
+      "tr": "Pueblo Nuevo",
       "ru": "Пуэбло Нуэво",
       "uk": "Пуебло Нуево",
       "pl": "Pueblo Nuevo",
@@ -210522,11 +210480,10 @@
       "fr": "Puerta del Monte",
       "ja": "プエルタ・デル・モンテ",
       "it": "Porta del Monte",
-      "zh-CN": "蒙特门",
       "tr": "Puerta del Monte",
       "ru": "Пуэрта дель Монте",
       "uk": "Пуерта-дель-Монте",
-      "pl": "Brama Góry",
+      "pl": "Puerta del Monte",
       "hi": "पुएर्ता डेल मोंटे",
       "ar": "بويرتا ديل مونتي"
     },
@@ -211576,7 +211533,7 @@
     "parent_id": null,
     "latitude": "20.07913000",
     "longitude": "-100.45291000",
-    "native": "Arroyo",
+    "native": "Puroagua",
     "population": 2766,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -218110,7 +218067,7 @@
     "created_at": "2019-10-06T10:09:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20260759"
+    "wikiDataId": "Q25479901"
   },
   {
     "id": 73142,
@@ -219609,7 +219566,7 @@
     "created_at": "2019-10-06T10:09:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20129713"
+    "wikiDataId": "Q4394741"
   },
   {
     "id": 73177,
@@ -220466,7 +220423,7 @@
     "created_at": "2019-10-06T10:09:30",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20275847"
+    "wikiDataId": "Q2656443"
   },
   {
     "id": 73197,
@@ -238128,7 +238085,7 @@
     "created_at": "2019-10-06T10:09:40",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20235108"
+    "wikiDataId": "Q61274227"
   },
   {
     "id": 73619,
@@ -248914,7 +248871,7 @@
     "parent_id": 169278,
     "latitude": "19.91694000",
     "longitude": "-101.12861000",
-    "native": "San Juan Benitito Juárez (Sat John Tarararama)",
+    "native": "San Juan Benito Juárez (San Juan Tararameo)",
     "population": 2709,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -254078,7 +254035,7 @@
     "created_at": "2019-10-06T10:09:46",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20147209"
+    "wikiDataId": "Q1656269"
   },
   {
     "id": 74000,
@@ -260087,7 +260044,7 @@
     "created_at": "2019-10-06T10:09:49",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27767917"
+    "wikiDataId": "Q7336395"
   },
   {
     "id": 74143,
@@ -262369,7 +262326,7 @@
     "parent_id": 169641,
     "latitude": "16.07765000",
     "longitude": "-96.46299000",
-    "native": "San Miguel Suchextepec",
+    "native": "San Miguel Suchixtepec",
     "population": 1781,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -263419,7 +263376,7 @@
     "parent_id": null,
     "latitude": "19.25265000",
     "longitude": "-100.08320000",
-    "native": "En San Miguel Xoltpec",
+    "native": "San Miguel Xoltepec",
     "population": 1417,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -264490,7 +264447,7 @@
       "tr": "San Nicolas",
       "ru": "Сан-Николас",
       "uk": "Сан-Ніколас",
-      "pl": "Święty Mikołaj",
+      "pl": "San Nicolás",
       "hi": "सैन निकोलस",
       "ar": "سان نيكولاس"
     },
@@ -267705,7 +267662,7 @@
     "parent_id": null,
     "latitude": "19.26359000",
     "longitude": "-99.48590000",
-    "native": "San Pedro fuera",
+    "native": "San Pedro Chochula",
     "population": 8798,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -271010,7 +270967,7 @@
     "created_at": "2019-10-06T10:09:54",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q20229901"
+    "wikiDataId": "Q7415153"
   },
   {
     "id": 74406,
@@ -272647,7 +272604,7 @@
     "created_at": "2019-10-06T10:09:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27796600"
+    "wikiDataId": "Q3844533"
   },
   {
     "id": 74445,
@@ -275209,7 +275166,7 @@
     "created_at": "2019-10-06T10:09:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20272661"
+    "wikiDataId": "Q9073753"
   },
   {
     "id": 74506,
@@ -276865,7 +276822,7 @@
     "parent_id": null,
     "latitude": "19.76869000",
     "longitude": "-98.90885000",
-    "native": "Santa ana tlachiiahualpa",
+    "native": "Santa Ana Tlachiahualpa",
     "population": 5781,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -283240,7 +283197,7 @@
     "created_at": "2019-10-06T10:09:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q50013853"
   },
   {
     "id": 74697,
@@ -285017,7 +284974,7 @@
     "parent_id": null,
     "latitude": "15.99245000",
     "longitude": "-95.70382000",
-    "native": "San Huamelula",
+    "native": "Santa María Huamelula",
     "population": 1374,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -288200,7 +288157,7 @@
     "created_at": "2019-10-06T10:10:02",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q2741046"
+    "wikiDataId": "Q18419392"
   },
   {
     "id": 74815,
@@ -290958,7 +290915,7 @@
     "parent_id": 169870,
     "latitude": "18.82472000",
     "longitude": "-98.58167000",
-    "native": "Santiago Attitzihuacán",
+    "native": "Santiago Atzitzihuacán",
     "population": 1002,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -297850,13 +297807,11 @@
       "fr": "Sauceda de La Borda",
       "ja": "サウセダ・デ・ラ・ボルダ",
       "it": "Sauceda de La Borda",
-      "zh-CN": "拉博达酱",
       "tr": "La Borda Sosu",
       "ru": "Соседа де Ла Борда",
       "uk": "Сауседа-де-ла-Борда",
-      "pl": "Sos z Bordy",
-      "hi": "सॉसेडा डे ला बोर्डा",
-      "ar": "صلصة لا بوردا"
+      "pl": "Sauceda de La Borda",
+      "hi": "सॉसेडा डे ला बोर्डा"
     },
     "created_at": "2019-10-06T10:10:06",
     "updated_at": "2025-12-02T14:39:31",
@@ -300410,7 +300365,7 @@
     "parent_id": null,
     "latitude": "27.10145000",
     "longitude": "-109.50236000",
-    "native": "Lechada",
+    "native": "Siviral",
     "population": 1021,
     "timezone": "America/Hermosillo",
     "translations": {
@@ -302541,7 +302496,7 @@
     "created_at": "2019-10-06T10:10:08",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q2651753"
+    "wikiDataId": "Q7665321"
   },
   {
     "id": 75155,
@@ -306465,29 +306420,25 @@
     "parent_id": null,
     "latitude": "25.91625000",
     "longitude": "-108.93545000",
-    "native": "Taxtos",
+    "native": "Taxtes",
     "population": null,
     "timezone": "America/Mazatlan",
     "translations": {
       "br": "Taosoù",
-      "ko": "세금",
-      "pt-BR": "Impostos",
-      "pt": "Impostos",
+      "pt-BR": "Taxtes",
+      "pt": "Taxtes",
       "nl": "Taxtes",
-      "hr": "Porezi",
+      "hr": "Taxtes",
       "fa": "تاکستس",
       "de": "Taxes",
-      "es": "Impuestos",
+      "es": "Taxtes",
       "fr": "Taxtes",
       "ja": "タクテス",
       "it": "Tasse",
       "zh-CN": "塔克斯特",
-      "tr": "Vergiler",
+      "tr": "Taxtes",
       "ru": "Такстес",
-      "uk": "Податки",
-      "pl": "Podatki",
-      "hi": "कर",
-      "ar": "الضرائب"
+      "pl": "Taxtes"
     },
     "created_at": "2019-10-06T10:10:09",
     "updated_at": "2025-12-02T17:11:50",
@@ -307708,7 +307659,7 @@
     "parent_id": 72099,
     "latitude": "32.56667000",
     "longitude": "-114.98333000",
-    "native": "Tecolots",
+    "native": "Tecolotes",
     "population": 4197,
     "population_year": 2020,
     "timezone": "America/Tijuana",
@@ -307717,7 +307668,7 @@
       "ko": "테콜롯",
       "pt-BR": "Tecolotes",
       "pt": "Tecolotes",
-      "nl": "Tecolots",
+      "nl": "Tecolotes",
       "hr": "Tecolotes",
       "fa": "تکولوت‌ها",
       "de": "Tecolotes",
@@ -309108,7 +309059,7 @@
     "created_at": "2019-10-06T10:10:11",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20245527"
+    "wikiDataId": "Q6140337"
   },
   {
     "id": 75311,
@@ -309166,7 +309117,7 @@
     "parent_id": 170436,
     "latitude": "20.81671000",
     "longitude": "-89.56144000",
-    "native": "Tek de regil",
+    "native": "Tekik de Regil",
     "population": 2080,
     "population_year": 2020,
     "timezone": "America/Merida",
@@ -310994,7 +310945,7 @@
     "created_at": "2019-10-06T10:10:11",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27796595"
+    "wikiDataId": "Q3844567"
   },
   {
     "id": 75356,
@@ -313228,7 +313179,7 @@
     "created_at": "2019-10-06T10:10:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27777438"
+    "wikiDataId": "Q2837324"
   },
   {
     "id": 75409,
@@ -316758,7 +316709,7 @@
     "parent_id": 170251,
     "latitude": "18.98709000",
     "longitude": "-97.06085000",
-    "native": "SEGUIDOR",
+    "native": "Tetla",
     "population": 3237,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -318416,7 +318367,7 @@
     "created_at": "2019-10-06T10:10:15",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27796586"
+    "wikiDataId": "Q2652286"
   },
   {
     "id": 75531,
@@ -318502,7 +318453,7 @@
     "created_at": "2019-10-06T10:10:15",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q20236608"
   },
   {
     "id": 75533,
@@ -321118,7 +321069,7 @@
     "created_at": "2019-10-06T10:10:16",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27767720"
+    "wikiDataId": "Q1939344"
   },
   {
     "id": 75596,
@@ -323434,7 +323385,7 @@
     "created_at": "2019-10-06T10:10:16",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20237424"
+    "wikiDataId": null
   },
   {
     "id": 75650,
@@ -324423,7 +324374,7 @@
     "created_at": "2019-10-06T10:10:17",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20262909"
+    "wikiDataId": "Q7810708"
   },
   {
     "id": 75673,
@@ -325511,7 +325462,7 @@
     "parent_id": 169892,
     "latitude": "20.05788000",
     "longitude": "-97.96249000",
-    "native": "Tlasses (Tesoro de Stitiago)",
+    "native": "Tlaxco (Santiago Tlaxco)",
     "population": 1945,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -326055,7 +326006,7 @@
     "created_at": "2019-10-06T10:10:18",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20237411"
+    "wikiDataId": "Q408181"
   },
   {
     "id": 75712,
@@ -326284,7 +326235,7 @@
     "parent_id": null,
     "latitude": "18.95000000",
     "longitude": "-97.01667000",
-    "native": "Tocón",
+    "native": "Tocuila",
     "population": 6911,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -331541,7 +331492,7 @@
     "created_at": "2019-10-06T10:10:21",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20290753"
+    "wikiDataId": "Q1769090"
   },
   {
     "id": 75841,
@@ -333286,7 +333237,7 @@
     "created_at": "2019-10-06T10:10:21",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27767540"
+    "wikiDataId": "Q20291216"
   },
   {
     "id": 75885,
@@ -333533,7 +333484,7 @@
     "created_at": "2019-10-06T10:10:22",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20230171"
+    "wikiDataId": "Q2119805"
   },
   {
     "id": 75891,
@@ -333590,7 +333541,7 @@
     "parent_id": null,
     "latitude": "19.57104000",
     "longitude": "-101.71614000",
-    "native": "Eres",
+    "native": "Uricho",
     "population": 2573,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -336327,11 +336278,11 @@
       "fa": "ونتانا",
       "de": "Ventana",
       "es": "Ventana",
-      "fr": "Fenêtre",
+      "fr": "Ventana",
       "ja": "ベンタナ",
-      "it": "Finestra",
+      "it": "Ventana",
       "zh-CN": "文塔纳",
-      "tr": "Pencere",
+      "tr": "Ventana",
       "ru": "Вентана",
       "uk": "Вентана",
       "pl": "Ventana",
@@ -336513,7 +336464,7 @@
     "created_at": "2019-10-06T10:10:23",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q20237452"
+    "wikiDataId": null
   },
   {
     "id": 75961,
@@ -338875,7 +338826,7 @@
     "created_at": "2019-10-06T10:10:24",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2120791"
   },
   {
     "id": 76016,
@@ -340884,7 +340835,7 @@
     "created_at": "2019-10-06T10:10:25",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27767937"
+    "wikiDataId": "Q20148948"
   },
   {
     "id": 76065,
@@ -341069,8 +341020,8 @@
     "type_local": "localidad urbana",
     "level": 3,
     "parent_id": 169684,
-    "latitude": "16.04794000",
-    "longitude": "-97.53109000",
+    "latitude": "16.12833333",
+    "longitude": "-97.60861111",
     "native": "Villa de Tututepec de Melchor Ocampo",
     "population": 1894,
     "population_year": 2020,
@@ -342731,7 +342682,7 @@
     "parent_id": 170003,
     "latitude": "19.69529000",
     "longitude": "-88.37681000",
-    "native": "X-Pix",
+    "native": "X-pichil",
     "population": 1227,
     "population_year": 2020,
     "timezone": "America/Cancun",
@@ -342859,7 +342810,7 @@
     "parent_id": null,
     "latitude": "17.15436000",
     "longitude": "-96.26753000",
-    "native": "Arocía",
+    "native": "Xagacía",
     "population": null,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -343156,7 +343107,7 @@
     "parent_id": null,
     "latitude": "19.08170000",
     "longitude": "-98.51620000",
-    "native": "Hymithzinla",
+    "native": "Xalitzintla",
     "population": 2196,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -343239,7 +343190,7 @@
     "parent_id": null,
     "latitude": "17.47066000",
     "longitude": "-98.60675000",
-    "native": "Halpatlahuac",
+    "native": "Xalpatlahuac",
     "population": 11966,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -343267,7 +343218,7 @@
     "created_at": "2019-10-06T10:10:26",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q8042859"
+    "wikiDataId": "Q3846450"
   },
   {
     "id": 76122,
@@ -343712,7 +343663,7 @@
     "parent_id": 194217,
     "latitude": "19.92144000",
     "longitude": "-99.64232000",
-    "native": "Jimoyy",
+    "native": "Xhimójay",
     "population": 1101,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -344873,7 +344824,7 @@
     "parent_id": 169360,
     "latitude": "18.78722000",
     "longitude": "-99.29944000",
-    "native": "Paraíso (Cirrenium Cirors)",
+    "native": "Xochicalco (Cirenio Longares)",
     "population": 1010,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -346071,7 +346022,7 @@
     "parent_id": null,
     "latitude": "19.30932000",
     "longitude": "-98.37471000",
-    "native": "Chocoyucano",
+    "native": "Xocoyucan",
     "population": 3628,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -347099,7 +347050,7 @@
     "parent_id": null,
     "latitude": "20.79167000",
     "longitude": "-88.03673000",
-    "native": "Yalkuba",
+    "native": "Yalkoba",
     "population": 2808,
     "timezone": "America/Merida",
     "translations": {
@@ -349114,7 +349065,7 @@
     "parent_id": null,
     "latitude": "18.88099000",
     "longitude": "-97.84762000",
-    "native": "Zacaoa",
+    "native": "Zacaola",
     "population": 2791,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -349413,7 +349364,7 @@
     "parent_id": null,
     "latitude": "16.93982000",
     "longitude": "-95.20312000",
-    "native": "Comenzó",
+    "native": "Zacatal",
     "population": 1141,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -351942,7 +351893,7 @@
     "parent_id": 169117,
     "latitude": "19.93850000",
     "longitude": "-98.66871000",
-    "native": "Zampoala",
+    "native": "Zempoala",
     "population": 7205,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -352027,7 +351978,7 @@
     "parent_id": null,
     "latitude": "19.15003000",
     "longitude": "-98.78494000",
-    "native": "Zepalano",
+    "native": "Zentlalpan",
     "population": 1792,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -353697,7 +353648,7 @@
     "parent_id": null,
     "latitude": "20.00898000",
     "longitude": "-97.59606000",
-    "native": "Zasioopano",
+    "native": "Zoquiopan",
     "population": 1012,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -354125,7 +354076,7 @@
     "parent_id": null,
     "latitude": "19.09023000",
     "longitude": "-98.78359000",
-    "native": "Zoynatina",
+    "native": "Zoyatzingo",
     "population": 2795,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -357162,7 +357113,7 @@
     "parent_id": null,
     "latitude": "20.27555500",
     "longitude": "-104.23444400",
-    "native": "Tucade",
+    "native": "Atengo",
     "population": 5599,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -357633,8 +357584,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "20.81666667",
-    "longitude": "-104.20000000",
+    "latitude": "20.03333333",
+    "longitude": "-104.43333333",
     "native": "Ayutla Jalisco",
     "population": null,
     "timezone": "America/Mexico_City",
@@ -362648,7 +362599,6 @@
     "timezone": "America/Mexico_City",
     "translations": {
       "br": "Comanja de Corona",
-      "ko": "코로나의 사령관",
       "pt-BR": "Comanja de Corona",
       "pt": "Comanja de Corona",
       "nl": "Comanja de Corona",
@@ -362659,7 +362609,6 @@
       "fr": "Comté de Corona",
       "ja": "コマンハ・デ・コロナ",
       "it": "Comanja de Corona",
-      "zh-CN": "科罗纳公司",
       "tr": "Corona Komanjası",
       "ru": "Comanja de Corona",
       "uk": "Команха-де-Корона",
@@ -365788,7 +365737,7 @@
       "ko": "엘 크루세로",
       "pt-BR": "O Cruzeiro",
       "pt": "O Cruzeiro",
-      "nl": "De Kruisvaarder",
+      "nl": "El Crucero",
       "hr": "El Crucero",
       "fa": "ال کروسرو",
       "de": "El Crucero",
@@ -365800,7 +365749,7 @@
       "tr": "El Crucero",
       "ru": "Эль Крусеро",
       "uk": "Ель Крусеро",
-      "pl": "Krzyżowiec",
+      "pl": "El Crucero",
       "hi": "एल क्रुसेरो",
       "ar": "إل كروسيرو"
     },
@@ -373413,7 +373362,7 @@
     "parent_id": 169157,
     "latitude": "20.88639000",
     "longitude": "-103.82444000",
-    "native": "IPROVIE I",
+    "native": "Iprovipe I",
     "population": 1115,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -373570,7 +373519,7 @@
     "created_at": "2020-06-28T22:59:16",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27784496"
+    "wikiDataId": "Q3142829"
   },
   {
     "id": 142575,
@@ -376521,7 +376470,7 @@
     "created_at": "2020-06-28T22:59:16",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27784063"
+    "wikiDataId": "Q3847025"
   },
   {
     "id": 142644,
@@ -379930,7 +379879,7 @@
       "ko": "라 비르헨시타",
       "pt-BR": "A Virgem",
       "pt": "A Virgem",
-      "nl": "De Maagd",
+      "nl": "La Virgencita",
       "hr": "La Virgencita",
       "fa": "لا ویرجینسیتا",
       "de": "La Virgencita",
@@ -379939,10 +379888,10 @@
       "ja": "ラ・ビルヘンシータ",
       "it": "La Virgencita",
       "zh-CN": "拉维尔根西塔",
-      "tr": "Bakire",
+      "tr": "La Virgencita",
       "ru": "La Virgencita",
       "uk": "Ла Віргенсіта",
-      "pl": "Dziewica",
+      "pl": "La Virgencita",
       "hi": "ला विरजेन्सिटा",
       "ar": "لا فيرجنسيتا"
     },
@@ -381428,18 +381377,15 @@
       "pt": "Los Sauces",
       "nl": "De sauzen",
       "hr": "Los Sauces",
-      "fa": "سس لس",
       "de": "Los Sauces",
       "es": "Los Sauces",
       "fr": "Les Sauces",
       "ja": "ロス・サウセス",
       "it": "Los Sauces",
-      "zh-CN": "洛斯酱汁",
       "tr": "Los Soslar",
       "ru": "Лос Соусес",
       "uk": "Лос-Соуси",
-      "pl": "Sosy Los",
-      "hi": "लॉस सॉस",
+      "pl": "Los Sauces",
       "ar": "لوس سوسيس"
     },
     "created_at": "2020-06-28T22:59:17",
@@ -381938,7 +381884,7 @@
     "population_year": 2020,
     "timezone": "America/Mexico_City",
     "translations": {
-      "br": "Mec'hiko",
+      "br": "Mexticacán",
       "ko": "멕시카칸",
       "pt-BR": "Mexticacán",
       "pt": "Mexticacán",
@@ -381950,8 +381896,7 @@
       "fr": "Mexticacán",
       "ja": "メクスティカカン",
       "it": "Mexticacán",
-      "zh-CN": "墨西哥城",
-      "tr": "Meksikalı",
+      "tr": "Mexticacán",
       "ru": "Мексикакан",
       "uk": "Мексикакан",
       "pl": "Mexticacán",
@@ -386381,7 +386326,7 @@
     "parent_id": 169159,
     "latitude": "20.48806000",
     "longitude": "-103.54972000",
-    "native": "Santa Cruz de la colina (Tepetas)",
+    "native": "Santa Cruz de la Loma (Tepetates)",
     "population": 1375,
     "population_year": 2020,
     "timezone": "America/Mexico_City",
@@ -386549,8 +386494,8 @@
     "type_local": "localidad urbana",
     "level": 3,
     "parent_id": 169159,
-    "latitude": "20.53333000",
-    "longitude": "-103.43333000",
+    "latitude": "20.54750000",
+    "longitude": "-103.33388889",
     "native": "Santa Cruz del Valle",
     "population": 14637,
     "timezone": "America/Mexico_City",
@@ -387552,7 +387497,7 @@
     "parent_id": null,
     "latitude": "20.42545000",
     "longitude": "-103.02801000",
-    "native": "Tecutano",
+    "native": "Tecuattitan",
     "population": 1267,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -387722,7 +387667,7 @@
     "parent_id": null,
     "latitude": "21.50318000",
     "longitude": "-102.65799000",
-    "native": "Diezayuca",
+    "native": "Tenayuca",
     "population": 1901,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -387763,7 +387708,7 @@
     "parent_id": null,
     "latitude": "21.13330000",
     "longitude": "-102.85000000",
-    "native": "Teocálico",
+    "native": "Teocaltiche",
     "population": null,
     "timezone": "America/Mexico_City",
     "translations": {
@@ -388426,7 +388371,7 @@
       "tr": "Domates",
       "ru": "Томатлан",
       "uk": "Томатлан",
-      "pl": "Pomidor",
+      "pl": "Tomatlán",
       "hi": "Tomatlan",
       "ar": "توماتلان"
     },
@@ -389005,24 +388950,19 @@
     "timezone": "America/Mexico_City",
     "translations": {
       "br": "Unvaniezh Tula",
-      "ko": "툴라 연합",
       "pt-BR": "União de Tula",
       "pt": "União de Tula",
       "nl": "Unie van Tula",
       "hr": "Unión de Tula",
-      "fa": "اتحادیه تولا",
       "de": "Union de Tula",
       "es": "Unión de Tula",
       "fr": "Union de Tula",
       "ja": "ウニオン・デ・トゥーラ",
       "it": "Unione di Tula",
-      "zh-CN": "图拉联盟",
-      "tr": "Tula Birliği",
+      "tr": "Unión de Tula",
       "ru": "Unión de Tula",
       "uk": "Уніон де Тула",
-      "pl": "Związek Tula",
-      "hi": "तुला संघ",
-      "ar": "اتحاد تولا"
+      "pl": "Związek Tula"
     },
     "created_at": "2020-06-28T22:59:18",
     "updated_at": "2025-12-02T17:11:50",
@@ -393586,7 +393526,7 @@
     "parent_id": 72215,
     "latitude": "25.07694000",
     "longitude": "-98.98306000",
-    "native": "El bar",
+    "native": "La Barreta",
     "population": 495,
     "timezone": "America/Monterrey",
     "translations": {
@@ -474036,7 +473976,8 @@
     "population_year": 2020,
     "created_at": "2026-12-24T15:44:46",
     "updated_at": "2026-12-24T15:44:46",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q2449386"
   },
   {
     "id": 211104,
@@ -474057,7 +473998,8 @@
     "population_year": 2020,
     "created_at": "2026-12-24T15:44:46",
     "updated_at": "2026-12-24T15:44:46",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q20289594"
   },
   {
     "id": 211105,

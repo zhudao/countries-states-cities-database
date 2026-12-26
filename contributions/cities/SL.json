@@ -52,7 +52,7 @@
     "parent_id": null,
     "latitude": "8.10826000",
     "longitude": "-11.84772000",
-    "native": "Baiiim",
+    "native": "Baiima",
     "population": 4116,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -134,7 +134,7 @@
     "parent_id": null,
     "latitude": "8.34959000",
     "longitude": "-11.33059000",
-    "native": "Bare",
+    "native": "Barma",
     "population": 7529,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -257,7 +257,7 @@
     "parent_id": null,
     "latitude": "7.87481000",
     "longitude": "-11.34548000",
-    "native": "Blamma",
+    "native": "Blama",
     "population": 8146,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -913,7 +913,7 @@
     "parent_id": null,
     "latitude": "9.87852000",
     "longitude": "-11.16548000",
-    "native": "Gberia Photombu",
+    "native": "Gberia Fotombu",
     "population": 3034,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -1241,7 +1241,7 @@
     "parent_id": null,
     "latitude": "8.27890000",
     "longitude": "-10.57300000",
-    "native": "Kilahun",
+    "native": "Kailahun",
     "population": 14085,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -1282,7 +1282,7 @@
     "parent_id": null,
     "latitude": "8.10768000",
     "longitude": "-10.75146000",
-    "native": "Cahaleun District",
+    "native": "Kailahun District",
     "population": 409520,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -1719,7 +1719,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35699020"
   },
   {
     "id": 104645,
@@ -1801,7 +1801,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35699796"
   },
   {
     "id": 104647,
@@ -1842,7 +1842,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1781849"
+    "wikiDataId": "Q35701143"
   },
   {
     "id": 104648,
@@ -1883,7 +1883,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35704980"
   },
   {
     "id": 104649,
@@ -1924,7 +1924,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35712026"
   },
   {
     "id": 104650,
@@ -1965,7 +1965,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35718946"
   },
   {
     "id": 104651,
@@ -2088,7 +2088,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723014"
   },
   {
     "id": 104654,
@@ -2170,7 +2170,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723786"
   },
   {
     "id": 104656,
@@ -2184,7 +2184,7 @@
     "parent_id": null,
     "latitude": "8.08742000",
     "longitude": "-11.68841000",
-    "native": "Mambooma",
+    "native": "Mamboma",
     "population": 5201,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -2211,7 +2211,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723794"
   },
   {
     "id": 104657,
@@ -2247,7 +2247,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723968"
   },
   {
     "id": 104658,
@@ -2288,7 +2288,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35724062"
   },
   {
     "id": 104659,
@@ -2329,7 +2329,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35725828"
   },
   {
     "id": 104660,
@@ -2370,7 +2370,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35725873"
   },
   {
     "id": 104661,
@@ -2411,7 +2411,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35725958"
   },
   {
     "id": 104662,
@@ -2452,7 +2452,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35731355"
   },
   {
     "id": 104663,
@@ -2493,7 +2493,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35731586"
   },
   {
     "id": 104664,
@@ -2534,7 +2534,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35734461"
   },
   {
     "id": 104665,
@@ -2917,7 +2917,7 @@
     "parent_id": null,
     "latitude": "8.67121000",
     "longitude": "-12.38497000",
-    "native": "Rocupr",
+    "native": "Rokupr",
     "population": 12744,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -3245,7 +3245,7 @@
     "parent_id": null,
     "latitude": "8.70395000",
     "longitude": "-11.21260000",
-    "native": "Teşeya",
+    "native": "Tefeya",
     "population": 3544,
     "timezone": "Africa/Freetown",
     "translations": {
@@ -3682,7 +3682,7 @@
     "created_at": "2019-10-05T23:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q8072148"
   },
   {
     "id": 160111,

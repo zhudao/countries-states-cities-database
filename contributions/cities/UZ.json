@@ -421,7 +421,7 @@
     "parent_id": null,
     "latitude": "38.82139000",
     "longitude": "65.65306000",
-    "native": "Baykor",
+    "native": "Beshkent",
     "population": 18900,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -448,7 +448,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q892026"
   },
   {
     "id": 129905,
@@ -544,7 +544,7 @@
     "parent_id": null,
     "latitude": "40.81108000",
     "longitude": "69.19417000",
-    "native": "Po'stloq",
+    "native": "Bo‘ka",
     "population": 19642,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -571,7 +571,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q31887573"
+    "wikiDataId": "Q3814773"
   },
   {
     "id": 129908,
@@ -708,7 +708,7 @@
     "parent_id": null,
     "latitude": "39.76472000",
     "longitude": "67.27139000",
-    "native": "etishtirish",
+    "native": "Bulung‘ur",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -735,7 +735,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q31885663"
+    "wikiDataId": "Q798042"
   },
   {
     "id": 129912,
@@ -749,7 +749,7 @@
     "parent_id": null,
     "latitude": "39.69667000",
     "longitude": "66.76861000",
-    "native": "Xasis",
+    "native": "Charxin",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -776,7 +776,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q31902781"
+    "wikiDataId": "Q23829148"
   },
   {
     "id": 129913,
@@ -817,7 +817,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q31903050"
+    "wikiDataId": "Q4508384"
   },
   {
     "id": 129914,
@@ -940,7 +940,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q31905537"
+    "wikiDataId": "Q2631684"
   },
   {
     "id": 129917,
@@ -1036,7 +1036,7 @@
     "parent_id": null,
     "latitude": "40.12694000",
     "longitude": "68.49444000",
-    "native": "Doshtobod",
+    "native": "Dashtobod",
     "population": 36500,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -1104,7 +1104,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q31910030"
+    "wikiDataId": "Q4155342"
   },
   {
     "id": 129921,
@@ -1159,7 +1159,7 @@
     "parent_id": null,
     "latitude": "40.52472000",
     "longitude": "68.03583000",
-    "native": "Dub",
+    "native": "Do‘stlik",
     "population": 11903,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -1186,7 +1186,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q31912870"
+    "wikiDataId": "Q892038"
   },
   {
     "id": 129923,
@@ -1241,7 +1241,7 @@
     "parent_id": null,
     "latitude": "40.66194000",
     "longitude": "68.17222000",
-    "native": "Grafina",
+    "native": "Gagarin",
     "population": 26660,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -1268,7 +1268,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q31916588"
+    "wikiDataId": "Q769370"
   },
   {
     "id": 129925,
@@ -1282,7 +1282,7 @@
     "parent_id": null,
     "latitude": "39.85778000",
     "longitude": "64.44833000",
-    "native": "Galansioma",
+    "native": "Galaosiyo",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -1350,7 +1350,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q31916861"
+    "wikiDataId": "Q797827"
   },
   {
     "id": 129927,
@@ -1364,7 +1364,7 @@
     "parent_id": null,
     "latitude": "40.10000000",
     "longitude": "64.68333000",
-    "native": "G'ijduwon",
+    "native": "G‘ijduvon",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -1487,7 +1487,7 @@
     "parent_id": null,
     "latitude": "41.55806000",
     "longitude": "69.77083000",
-    "native": "Ajdonlik",
+    "native": "G‘azalkent",
     "population": 21600,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -1514,7 +1514,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q31919018"
+    "wikiDataId": "Q891863"
   },
   {
     "id": 129931,
@@ -1596,7 +1596,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q31919174"
+    "wikiDataId": "Q891719"
   },
   {
     "id": 129933,
@@ -1760,7 +1760,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q31923275"
+    "wikiDataId": "Q4203822"
   },
   {
     "id": 129937,
@@ -1924,7 +1924,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q31928532"
+    "wikiDataId": "Q891722"
   },
   {
     "id": 129941,
@@ -2102,7 +2102,7 @@
     "parent_id": null,
     "latitude": "41.37833000",
     "longitude": "60.36389000",
-    "native": "Kits",
+    "native": "Xiva",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -2184,7 +2184,7 @@
     "parent_id": null,
     "latitude": "42.40043000",
     "longitude": "59.46005000",
-    "native": "Xŭjayli",
+    "native": "Xo‘jayli",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -2252,7 +2252,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q31932288"
+    "wikiDataId": "Q4221197"
   },
   {
     "id": 129949,
@@ -2375,7 +2375,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q722982"
   },
   {
     "id": 129952,
@@ -2676,7 +2676,7 @@
     "parent_id": null,
     "latitude": "43.76833000",
     "longitude": "59.02139000",
-    "native": "M dona",
+    "native": "Mo‘ynoq",
     "population": 13500,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -2826,7 +2826,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q31970870"
+    "wikiDataId": "Q798259"
   },
   {
     "id": 129963,
@@ -2990,7 +2990,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q31979770"
+    "wikiDataId": "Q769537"
   },
   {
     "id": 129967,
@@ -3045,7 +3045,7 @@
     "parent_id": null,
     "latitude": "39.41500000",
     "longitude": "63.80333000",
-    "native": "Oq",
+    "native": "Olot",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -3127,7 +3127,7 @@
     "parent_id": null,
     "latitude": "43.06874000",
     "longitude": "58.90372000",
-    "native": "Ltinkova",
+    "native": "Oltinko‘l",
     "population": 59122,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -3154,7 +3154,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q31980284"
+    "wikiDataId": "Q3660788"
   },
   {
     "id": 129971,
@@ -3236,7 +3236,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q31980861"
+    "wikiDataId": "Q510617"
   },
   {
     "id": 129973,
@@ -3455,7 +3455,7 @@
     "parent_id": null,
     "latitude": "40.41667000",
     "longitude": "63.83333000",
-    "native": "Tummulus",
+    "native": "Peshku tumani",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -3564,7 +3564,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q31999206"
+    "wikiDataId": "Q723164"
   },
   {
     "id": 129981,
@@ -3646,7 +3646,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q32004143"
+    "wikiDataId": "Q3926489"
   },
   {
     "id": 129983,
@@ -3892,7 +3892,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q867152"
   },
   {
     "id": 129989,
@@ -3988,7 +3988,7 @@
     "parent_id": null,
     "latitude": "41.53500000",
     "longitude": "60.34556000",
-    "native": "Qŭshkpir",
+    "native": "Qo‘shko‘pir",
     "population": 17800,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -4111,7 +4111,7 @@
     "parent_id": null,
     "latitude": "41.37222000",
     "longitude": "69.38167000",
-    "native": "Sarib",
+    "native": "Salor",
     "population": 26494,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -4138,7 +4138,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q32014979"
+    "wikiDataId": "Q4405699"
   },
   {
     "id": 129995,
@@ -4466,7 +4466,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q32018847"
+    "wikiDataId": "Q891639"
   },
   {
     "id": 130003,
@@ -4603,7 +4603,7 @@
     "parent_id": null,
     "latitude": "37.22417000",
     "longitude": "67.27833000",
-    "native": "Ho'l",
+    "native": "Termiz",
     "population": 182800,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -4671,7 +4671,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q32035118"
+    "wikiDataId": "Q18756770"
   },
   {
     "id": 130008,
@@ -4726,7 +4726,7 @@
     "parent_id": null,
     "latitude": "40.99984000",
     "longitude": "71.51162000",
-    "native": "To'rqaoo'rghonlik",
+    "native": "To‘rqao‘rg‘on",
     "population": 30300,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -4753,7 +4753,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q32036936"
+    "wikiDataId": "Q722993"
   },
   {
     "id": 130010,
@@ -4767,7 +4767,7 @@
     "parent_id": null,
     "latitude": "41.03210000",
     "longitude": "69.36253000",
-    "native": "Ttitepa",
+    "native": "To‘ytepa",
     "population": 51400,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -5013,7 +5013,7 @@
     "parent_id": null,
     "latitude": "40.03028000",
     "longitude": "64.51500000",
-    "native": "Xiyobon",
+    "native": "Vobkent",
     "population": null,
     "timezone": "Asia/Samarkand",
     "translations": {
@@ -5163,7 +5163,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q31934372"
+    "wikiDataId": "Q4537922"
   },
   {
     "id": 130020,
@@ -5245,7 +5245,7 @@
     "created_at": "2019-10-06T10:37:13",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q20080698"
+    "wikiDataId": "Q4537936"
   },
   {
     "id": 130022,
@@ -5423,7 +5423,7 @@
     "parent_id": null,
     "latitude": "40.98333000",
     "longitude": "68.90000000",
-    "native": "Zofar",
+    "native": "Zafar",
     "population": 24781,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -5450,7 +5450,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q32058669"
+    "wikiDataId": "Q4062707"
   },
   {
     "id": 130027,
@@ -5505,7 +5505,7 @@
     "parent_id": null,
     "latitude": "41.18667000",
     "longitude": "69.14528000",
-    "native": "Ŭrtaooul",
+    "native": "O‘rtaovul",
     "population": 14047,
     "timezone": "Asia/Tashkent",
     "translations": {
@@ -5532,7 +5532,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q32059593"
+    "wikiDataId": "Q4477307"
   },
   {
     "id": 165699,

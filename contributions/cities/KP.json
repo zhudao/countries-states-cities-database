@@ -24,11 +24,11 @@
       "fa": "آناک",
       "de": "Anak",
       "es": "Anak",
-      "fr": "Enfant",
+      "fr": "Anak",
       "ja": "アナク",
       "it": "Anak",
       "zh-CN": "亚纳克",
-      "tr": "Çocuklar",
+      "tr": "Anak",
       "ru": "Анак",
       "uk": "Анак",
       "pl": "Anak",
@@ -345,8 +345,8 @@
     "translations": {
       "br": "Chasŏng",
       "ko": "차성",
-      "pt-BR": "Perseguindo",
-      "pt": "Perseguindo",
+      "pt-BR": "Chasŏng",
+      "pt": "Chasŏng",
       "nl": "Chasŏng",
       "hr": "Chasŏng",
       "fa": "چاسونگ",
@@ -940,7 +940,7 @@
     "created_at": "2019-10-06T10:07:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q489829"
+    "wikiDataId": "Q27248085"
   },
   {
     "id": 65203,
@@ -1068,8 +1068,8 @@
   {
     "id": 65206,
     "name": "Kaesŏng",
-    "state_id": 4003,
-    "state_code": "05",
+    "state_id": 5719,
+    "state_code": "15",
     "country_id": 115,
     "country_code": "KP",
     "type": "adm1",
@@ -1268,7 +1268,7 @@
     "created_at": "2019-10-06T10:07:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q196062"
+    "wikiDataId": "Q27247720"
   },
   {
     "id": 65211,
@@ -1765,8 +1765,8 @@
   {
     "id": 65223,
     "name": "Namp’o",
-    "state_id": 3997,
-    "state_code": "02",
+    "state_id": 5718,
+    "state_code": "14",
     "country_id": 115,
     "country_code": "KP",
     "type": "adm1",
@@ -2129,7 +2129,7 @@
     "created_at": "2019-10-06T10:07:45",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18808"
   },
   {
     "id": 65232,
@@ -2293,7 +2293,7 @@
     "created_at": "2019-10-06T10:07:45",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q27244299"
   },
   {
     "id": 65236,

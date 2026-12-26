@@ -218,7 +218,7 @@
     "parent_id": null,
     "latitude": "30.82796000",
     "longitude": "30.53552000",
-    "native": "أد دلنجات",
+    "native": "الدلنجات",
     "population": 68901,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -245,7 +245,7 @@
     "created_at": "2019-10-06T09:45:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23955761"
+    "wikiDataId": "Q7174045"
   },
   {
     "id": 31761,
@@ -369,7 +369,7 @@
     "created_at": "2019-10-06T09:45:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q31865526"
+    "wikiDataId": "Q340572"
   },
   {
     "id": 31764,
@@ -467,7 +467,7 @@
     "parent_id": null,
     "latitude": "28.34919000",
     "longitude": "28.86591000",
-    "native": "البويط",
+    "native": "الباويطي",
     "population": null,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -489,7 +489,7 @@
       "uk": "Аль-Бавіці",
       "pl": "Al Bawīţī",
       "hi": "अल बाविती",
-      "ar": "البويط"
+      "ar": "الباويطي"
     },
     "created_at": "2019-10-06T09:45:30",
     "updated_at": "2025-12-02T17:11:50",
@@ -701,7 +701,7 @@
     "created_at": "2019-10-06T09:45:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23955433"
+    "wikiDataId": "Q12186906"
   },
   {
     "id": 31772,
@@ -715,7 +715,7 @@
     "parent_id": null,
     "latitude": "25.45141000",
     "longitude": "30.54635000",
-    "native": "الخرجة",
+    "native": "الخارجة",
     "population": 83108,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -908,7 +908,7 @@
     "created_at": "2019-10-06T09:45:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23955475"
+    "wikiDataId": "Q2562082"
   },
   {
     "id": 31777,
@@ -1031,7 +1031,7 @@
     "created_at": "2019-10-06T09:45:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23955489"
+    "wikiDataId": "Q7266461"
   },
   {
     "id": 31780,
@@ -1129,7 +1129,7 @@
     "parent_id": null,
     "latitude": "29.33778000",
     "longitude": "31.20556000",
-    "native": "الواسطة",
+    "native": "الواسطى",
     "population": 57870,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -1240,7 +1240,7 @@
     "created_at": "2019-10-06T09:45:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23955404"
+    "wikiDataId": "Q4703973"
   },
   {
     "id": 31785,
@@ -1323,7 +1323,7 @@
     "created_at": "2019-10-06T09:45:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23955572"
+    "wikiDataId": "Q12242255"
   },
   {
     "id": 31787,
@@ -1669,7 +1669,7 @@
     "parent_id": null,
     "latitude": "29.56472000",
     "longitude": "31.28111000",
-    "native": "آش ساف",
+    "native": "الصف",
     "population": 61531,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -1696,7 +1696,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23955229"
+    "wikiDataId": "Q5599705"
   },
   {
     "id": 31796,
@@ -1877,7 +1877,7 @@
     "parent_id": null,
     "latitude": "31.21452000",
     "longitude": "31.35798000",
-    "native": "بلقيس",
+    "native": "بلقاس",
     "population": 137080,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -1899,7 +1899,7 @@
       "uk": "Бількас",
       "pl": "Bilqās",
       "hi": "बिल्कास",
-      "ar": "بلقيس"
+      "ar": "بلقاس"
     },
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:39:31",
@@ -2230,7 +2230,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23952236"
+    "wikiDataId": "Q2900613"
   },
   {
     "id": 31809,
@@ -2271,7 +2271,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q23951929"
+    "wikiDataId": "Q6025025"
   },
   {
     "id": 31810,
@@ -2285,7 +2285,7 @@
     "parent_id": null,
     "latitude": "31.13259000",
     "longitude": "30.64784000",
-    "native": "ديسوق",
+    "native": "دسوق",
     "population": 149291,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -2312,7 +2312,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23951808"
+    "wikiDataId": "Q395863"
   },
   {
     "id": 31811,
@@ -2436,7 +2436,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23951614"
+    "wikiDataId": "Q6050110"
   },
   {
     "id": 31814,
@@ -2477,7 +2477,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23951368"
+    "wikiDataId": "Q4119537"
   },
   {
     "id": 31815,
@@ -2642,7 +2642,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23949980"
+    "wikiDataId": "Q2612130"
   },
   {
     "id": 31819,
@@ -2698,7 +2698,7 @@
     "parent_id": null,
     "latitude": "31.30730000",
     "longitude": "30.29810000",
-    "native": "إيدكو",
+    "native": "إدكو",
     "population": 177152,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -2823,7 +2823,7 @@
     "parent_id": null,
     "latitude": "29.23760000",
     "longitude": "30.78944000",
-    "native": "إيستسا",
+    "native": "إطسا",
     "population": 74357,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -2850,7 +2850,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23950077"
+    "wikiDataId": "Q6044316"
   },
   {
     "id": 31824,
@@ -2975,7 +2975,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q31915573"
+    "wikiDataId": "Q335769"
   },
   {
     "id": 31827,
@@ -3141,7 +3141,7 @@
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23949640"
+    "wikiDataId": "Q5601247"
   },
   {
     "id": 31831,
@@ -3155,7 +3155,7 @@
     "parent_id": null,
     "latitude": "25.91407000",
     "longitude": "32.76362000",
-    "native": "كوسا",
+    "native": "قوص",
     "population": 84386,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -3177,7 +3177,7 @@
       "uk": "Коуса",
       "pl": "Kousa",
       "hi": "कौसा",
-      "ar": "كوسا"
+      "ar": "قوص"
     },
     "created_at": "2019-10-06T09:45:31",
     "updated_at": "2025-12-02T14:39:31",
@@ -3608,7 +3608,7 @@
     "parent_id": null,
     "latitude": "28.41899000",
     "longitude": "30.77924000",
-    "native": "ماتاي",
+    "native": "مطاي",
     "population": 82328,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -4066,7 +4066,7 @@
     "parent_id": null,
     "latitude": "30.56482000",
     "longitude": "31.15777000",
-    "native": "قويسينة",
+    "native": "قويسنا",
     "population": 65690,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -4088,7 +4088,7 @@
       "uk": "Кувайсіна",
       "pl": "Quwaysinā",
       "hi": "Quwaysina",
-      "ar": "قويسينة"
+      "ar": "قويسنا"
     },
     "created_at": "2019-10-06T09:45:32",
     "updated_at": "2025-12-02T14:39:31",
@@ -4191,7 +4191,7 @@
     "parent_id": null,
     "latitude": "31.39951000",
     "longitude": "30.41718000",
-    "native": "روزيتا",
+    "native": "رشيد",
     "population": 301795,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -4755,7 +4755,7 @@
     "created_at": "2019-10-06T09:45:32",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23936898"
+    "wikiDataId": "Q12217667"
   },
   {
     "id": 31871,
@@ -4770,7 +4770,7 @@
     "parent_id": null,
     "latitude": "30.67980000",
     "longitude": "30.94364000",
-    "native": "تالا",
+    "native": "تلا",
     "population": 72536,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -4811,7 +4811,7 @@
     "parent_id": null,
     "latitude": "30.78847000",
     "longitude": "31.00192000",
-    "native": "تاندا",
+    "native": "طنطا",
     "population": 576648,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -4977,7 +4977,7 @@
     "parent_id": null,
     "latitude": "31.05390000",
     "longitude": "31.37787000",
-    "native": "طالخا",
+    "native": "طلخا",
     "population": 112851,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -5060,7 +5060,7 @@
     "parent_id": null,
     "latitude": "30.91280000",
     "longitude": "30.29019000",
-    "native": "حووش عيسى",
+    "native": "حوش عيسى",
     "population": 82999,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -5087,7 +5087,7 @@
     "created_at": "2019-10-06T09:45:32",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23950194"
+    "wikiDataId": "Q4165211"
   },
   {
     "id": 31880,
@@ -5141,8 +5141,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "30.29939390",
-    "longitude": "31.61417890",
+    "latitude": "30.30222200",
+    "longitude": "31.74555600",
     "native": "العاشر من رمضان",
     "population": 500000,
     "timezone": "Africa/Cairo",
@@ -5306,8 +5306,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "30.74800820",
-    "longitude": "31.38893080",
+    "latitude": "30.75438000",
+    "longitude": "31.44016000",
     "native": "ديار نجم",
     "population": null,
     "timezone": "Africa/Cairo",
@@ -5335,7 +5335,7 @@
     "created_at": "2022-01-16T21:39:45",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q23951814"
+    "wikiDataId": "Q6411560"
   },
   {
     "id": 149226,
@@ -5347,8 +5347,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "31.13933960",
-    "longitude": "32.14949670",
+    "latitude": "30.86167000",
+    "longitude": "31.91806000",
     "native": "الحسينية",
     "population": null,
     "timezone": "Africa/Cairo",
@@ -5471,9 +5471,9 @@
     "type": "adm1",
     "level": null,
     "parent_id": null,
-    "latitude": "30.65516210",
-    "longitude": "31.50671570",
-    "native": "هيهيا",
+    "latitude": "30.66870200",
+    "longitude": "31.59040000",
+    "native": "ههيا",
     "population": 66702,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -5495,7 +5495,7 @@
       "uk": "хіх'я",
       "pl": "Hihya",
       "hi": "हिहया",
-      "ar": "هيهيا"
+      "ar": "ههيا"
     },
     "created_at": "2022-01-16T21:39:45",
     "updated_at": "2025-12-02T17:11:50",
@@ -5594,8 +5594,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "30.50037450",
-    "longitude": "31.23766850",
+    "latitude": "30.51527800",
+    "longitude": "31.34611100",
     "native": "منيا القمح",
     "population": null,
     "timezone": "Africa/Cairo",
@@ -5677,8 +5677,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "30.58456230",
-    "longitude": "31.34747790",
+    "latitude": "30.56666667",
+    "longitude": "31.50000000",
     "native": "الزقازيق",
     "population": 99284,
     "timezone": "Africa/Cairo",
@@ -6171,7 +6171,7 @@
     "parent_id": null,
     "latitude": "29.93927900",
     "longitude": "31.29000700",
-    "native": "تورا",
+    "native": "طرة",
     "population": 247819,
     "timezone": "Africa/Cairo",
     "translations": {
@@ -7224,7 +7224,7 @@
     "parent_id": null,
     "latitude": "30.97478000",
     "longitude": "31.87231000",
-    "native": "Τάνις",
+    "native": "صان الحجر القبلية",
     "population": 30969,
     "timezone": "Africa/Cairo",
     "translations": {},

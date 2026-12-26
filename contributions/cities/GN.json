@@ -11,7 +11,7 @@
     "parent_id": null,
     "latitude": "8.69011000",
     "longitude": "-8.64869000",
-    "native": "Wedla",
+    "native": "Beyla",
     "population": 19848,
     "timezone": "Africa/Conakry",
     "translations": {
@@ -91,8 +91,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "10.33333000",
-    "longitude": "-14.16667000",
+    "latitude": "10.18416667",
+    "longitude": "-14.04388889",
     "native": "Boffa",
     "population": 27047,
     "timezone": "Africa/Conakry",
@@ -120,7 +120,7 @@
     "created_at": "2019-10-06T09:53:21",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q890340"
+    "wikiDataId": "Q2908600"
   },
   {
     "id": 52324,
@@ -325,7 +325,7 @@
     "created_at": "2019-10-06T09:53:21",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q616816"
+    "wikiDataId": "Q1021470"
   },
   {
     "id": 52329,
@@ -421,7 +421,7 @@
     "parent_id": null,
     "latitude": "9.43056000",
     "longitude": "-13.08806000",
-    "native": "Florécariah",
+    "native": "Forécariah",
     "population": 23010,
     "timezone": "Africa/Conakry",
     "translations": {
@@ -460,8 +460,8 @@
     "type": "adm2",
     "level": null,
     "parent_id": null,
-    "latitude": "10.41667000",
-    "longitude": "-13.58333000",
+    "latitude": "10.36676000",
+    "longitude": "-13.58253000",
     "native": "Fria",
     "population": 64169,
     "timezone": "Africa/Conakry",
@@ -489,7 +489,7 @@
     "created_at": "2019-10-06T09:53:21",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1456055"
+    "wikiDataId": "Q1456064"
   },
   {
     "id": 52333,
@@ -542,9 +542,9 @@
     "type": "prefecture",
     "level": null,
     "parent_id": null,
-    "latitude": "11.72434350",
-    "longitude": "-13.24778750",
-    "native": "Préfecture gaoual",
+    "latitude": "11.75027800",
+    "longitude": "-13.20111100",
+    "native": "Préfecture de Gaoual",
     "population": 193612,
     "timezone": "Africa/Conakry",
     "translations": {
@@ -1186,7 +1186,7 @@
     "created_at": "2019-10-06T09:53:21",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q623145"
+    "wikiDataId": "Q1099959"
   },
   {
     "id": 52350,
@@ -1323,7 +1323,7 @@
     "parent_id": null,
     "latitude": "12.08333000",
     "longitude": "-12.08333000",
-    "native": "Préfecture du Mali",
+    "native": "Préfecture de Mali",
     "population": 288001,
     "timezone": "Africa/Conakry",
     "translations": {
@@ -1336,7 +1336,7 @@
       "fa": "استان مالی",
       "de": "Mali Prefecture",
       "es": "Mali Prefecture",
-      "fr": "Préfecture du Mali",
+      "fr": "Préfecture de Mali",
       "ja": "マリ県",
       "it": "Mali Prefecture",
       "zh-CN": "马里州",
@@ -1608,8 +1608,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "10.83333000",
-    "longitude": "-12.58333000",
+    "latitude": "11.05880000",
+    "longitude": "-12.39950000",
     "native": "Pita",
     "population": 278530,
     "timezone": "Africa/Conakry",
@@ -1637,7 +1637,7 @@
     "created_at": "2019-10-06T09:53:21",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q736507"
+    "wikiDataId": "Q1152701"
   },
   {
     "id": 52361,
@@ -1801,7 +1801,7 @@
     "created_at": "2019-10-06T09:53:21",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7418183"
   },
   {
     "id": 52365,
@@ -2184,7 +2184,7 @@
     "parent_id": null,
     "latitude": "12.53110000",
     "longitude": "-13.12240000",
-    "native": "Youkumounk",
+    "native": "Youkounkoun",
     "population": 7952,
     "timezone": "Africa/Conakry",
     "translations": {

@@ -667,7 +667,7 @@
     "parent_id": null,
     "latitude": "14.16667000",
     "longitude": "-16.83333000",
-    "native": "Jo-Fadiout",
+    "native": "Joal-Fadiouth",
     "population": null,
     "timezone": "Africa/Dakar",
     "translations": {
@@ -858,7 +858,7 @@
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3194399"
   },
   {
     "id": 104723,
@@ -1159,7 +1159,7 @@
     "parent_id": null,
     "latitude": "15.61867000",
     "longitude": "-16.22436000",
-    "native": "Lougue",
+    "native": "Louga",
     "population": 113365,
     "timezone": "Africa/Dakar",
     "translations": {
@@ -1403,8 +1403,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "14.40569000",
-    "longitude": "-16.85559000",
+    "latitude": "14.41044444",
+    "longitude": "-16.96494444",
     "native": "Mbour",
     "population": null,
     "timezone": "Africa/Dakar",
@@ -1432,7 +1432,7 @@
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2086960"
+    "wikiDataId": "Q1019431"
   },
   {
     "id": 104737,
@@ -1446,7 +1446,7 @@
     "parent_id": null,
     "latitude": "14.70649000",
     "longitude": "-17.47581000",
-    "native": "Mermozo Boabab",
+    "native": "Mermoz Boabab",
     "population": 15000,
     "timezone": "Africa/Dakar",
     "translations": {
@@ -1473,7 +1473,7 @@
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35728123"
   },
   {
     "id": 104738,
@@ -1760,7 +1760,7 @@
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q30744802"
   },
   {
     "id": 104745,
@@ -1774,7 +1774,7 @@
     "parent_id": null,
     "latitude": "15.60588000",
     "longitude": "-13.32230000",
-    "native": "Or SOGO",
+    "native": "Ourossogui",
     "population": 27222,
     "timezone": "Africa/Dakar",
     "translations": {
@@ -2613,7 +2613,7 @@
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2087146"
+    "wikiDataId": "Q49369015"
   },
   {
     "id": 104766,
@@ -2627,7 +2627,7 @@
     "parent_id": null,
     "latitude": "14.41667000",
     "longitude": "-16.70000000",
-    "native": "Tidiaye",
+    "native": "Thiadiaye",
     "population": 20168,
     "timezone": "Africa/Dakar",
     "translations": {
@@ -2900,7 +2900,7 @@
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3566189"
   },
   {
     "id": 104773,
@@ -2941,7 +2941,7 @@
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3566245"
   },
   {
     "id": 104774,

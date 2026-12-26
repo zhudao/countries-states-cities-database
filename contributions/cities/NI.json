@@ -366,7 +366,7 @@
     "created_at": "2019-10-06T10:11:40",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1648230"
+    "wikiDataId": "Q21052380"
   },
   {
     "id": 77163,
@@ -749,7 +749,7 @@
     "parent_id": null,
     "latitude": "12.48250000",
     "longitude": "-87.17304000",
-    "native": "Corintio",
+    "native": "Corinto",
     "population": 19183,
     "timezone": "America/Managua",
     "translations": {
@@ -790,7 +790,7 @@
     "parent_id": null,
     "latitude": "12.17575000",
     "longitude": "-83.06145000",
-    "native": "Isla de maíz",
+    "native": "Corn Island",
     "population": 8011,
     "timezone": "America/Managua",
     "translations": {
@@ -1815,7 +1815,7 @@
     "parent_id": null,
     "latitude": "12.24096000",
     "longitude": "-83.74517000",
-    "native": "Cucrahilla",
+    "native": "Kukra Hill",
     "population": null,
     "timezone": "America/Managua",
     "translations": {
@@ -1883,7 +1883,7 @@
     "created_at": "2019-10-06T10:11:40",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q138756272"
   },
   {
     "id": 77200,
@@ -2129,7 +2129,7 @@
     "created_at": "2019-10-06T10:11:41",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q21052193"
+    "wikiDataId": "Q31810120"
   },
   {
     "id": 77206,
@@ -2293,7 +2293,7 @@
     "created_at": "2019-10-06T10:11:41",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2215577"
+    "wikiDataId": "Q22696380"
   },
   {
     "id": 77210,
@@ -2305,8 +2305,8 @@
     "type": "adm2",
     "level": null,
     "parent_id": null,
-    "latitude": "13.17000000",
-    "longitude": "-85.85000000",
+    "latitude": "13.34855278",
+    "longitude": "-85.94315556",
     "native": "Las Praderas",
     "population": 7836,
     "timezone": "America/Managua",
@@ -2512,7 +2512,7 @@
     "parent_id": null,
     "latitude": "11.91445000",
     "longitude": "-86.14458000",
-    "native": "Masatpe",
+    "native": "Masatepe",
     "population": 21452,
     "timezone": "America/Managua",
     "translations": {
@@ -2635,7 +2635,7 @@
     "parent_id": null,
     "latitude": "12.83734000",
     "longitude": "-85.46218000",
-    "native": "Mateguás",
+    "native": "Matiguás",
     "population": 10523,
     "timezone": "America/Managua",
     "translations": {
@@ -2744,7 +2744,7 @@
     "created_at": "2019-10-06T10:11:41",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2215641"
+    "wikiDataId": "Q131565290"
   },
   {
     "id": 77221,
@@ -2908,7 +2908,7 @@
     "created_at": "2019-10-06T10:11:41",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1647907"
+    "wikiDataId": "Q1648230"
   },
   {
     "id": 77225,
@@ -3031,7 +3031,7 @@
     "created_at": "2019-10-06T10:11:41",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1647907"
+    "wikiDataId": "Q2215641"
   },
   {
     "id": 77228,
@@ -4013,7 +4013,7 @@
     "created_at": "2019-10-06T10:11:41",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2605034"
+    "wikiDataId": "Q113941752"
   },
   {
     "id": 77252,
@@ -4027,7 +4027,7 @@
     "parent_id": null,
     "latitude": "12.50683000",
     "longitude": "-86.90292000",
-    "native": "Quezalguacue",
+    "native": "Quezalguaque",
     "population": 1974,
     "timezone": "America/Managua",
     "translations": {
@@ -4968,8 +4968,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "11.74321000",
-    "longitude": "-86.21413000",
+    "latitude": "11.80370000",
+    "longitude": "-86.16344167",
     "native": "Santa Teresa",
     "population": 5789,
     "timezone": "America/Managua",
@@ -4997,7 +4997,7 @@
     "created_at": "2019-10-06T10:11:41",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q21054785"
+    "wikiDataId": "Q137424105"
   },
   {
     "id": 77276,
@@ -5298,7 +5298,7 @@
     "parent_id": null,
     "latitude": "13.53151000",
     "longitude": "-86.28710000",
-    "native": "Telpanneca",
+    "native": "Telpaneca",
     "population": 2037,
     "timezone": "America/Managua",
     "translations": {
@@ -5993,8 +5993,8 @@
     "type": "adm2",
     "level": null,
     "parent_id": null,
-    "latitude": "13.92071420",
-    "longitude": "-86.14212330",
+    "latitude": "13.92199700",
+    "longitude": "-86.12534700",
     "native": "Jalapa",
     "population": 24037,
     "timezone": "America/Managua",
@@ -6077,7 +6077,7 @@
     "parent_id": null,
     "latitude": "13.65956840",
     "longitude": "-86.44536490",
-    "native": "Mozzte",
+    "native": "Mozonte",
     "population": 6795,
     "timezone": "America/Managua",
     "translations": {

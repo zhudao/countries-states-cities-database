@@ -858,7 +858,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q24038948"
+    "wikiDataId": "Q13075397"
   },
   {
     "id": 67652,
@@ -1094,7 +1094,7 @@
       "ja": "マウライク",
       "it": "Mawlaik",
       "zh-CN": "毛莱克",
-      "tr": "Mevlâna",
+      "tr": "Mawlaik",
       "ru": "Маулайк",
       "uk": "Мавлейк",
       "pl": "Mawlaik",
@@ -1227,7 +1227,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1360351"
   },
   {
     "id": 67661,
@@ -1350,7 +1350,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2712129"
   },
   {
     "id": 67664,
@@ -1391,7 +1391,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1360304"
   },
   {
     "id": 67665,
@@ -1545,7 +1545,7 @@
       "ja": "ミャイド",
       "it": "Myaydo",
       "zh-CN": "迈多",
-      "tr": "Benim adım",
+      "tr": "Myaydo",
       "ru": "Мяйдо",
       "uk": "Мяйдо",
       "pl": "Myaydo",
@@ -1883,7 +1883,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1360275"
   },
   {
     "id": 67677,
@@ -1965,7 +1965,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27697441"
+    "wikiDataId": "Q31753955"
   },
   {
     "id": 67679,
@@ -2129,7 +2129,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1360318"
   },
   {
     "id": 67683,
@@ -2184,7 +2184,7 @@
     "parent_id": null,
     "latitude": "18.48130000",
     "longitude": "96.43742000",
-    "native": "ပျူ",
+    "native": "ဖြူး",
     "population": 40386,
     "timezone": "Asia/Yangon",
     "translations": {
@@ -2293,7 +2293,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q27405"
   },
   {
     "id": 67687,
@@ -2430,7 +2430,7 @@
     "parent_id": null,
     "latitude": "16.06750000",
     "longitude": "97.90694000",
-    "native": "တန်ဂွန်",
+    "native": "တံခွန်တိုင်",
     "population": 4994,
     "timezone": "Asia/Yangon",
     "translations": {
@@ -2539,7 +2539,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3516145"
   },
   {
     "id": 67693,
@@ -2662,7 +2662,7 @@
     "created_at": "2019-10-06T10:08:04",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7710164"
   },
   {
     "id": 67696,

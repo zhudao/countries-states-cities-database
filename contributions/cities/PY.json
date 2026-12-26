@@ -298,7 +298,7 @@
     "parent_id": null,
     "latitude": "-25.27876000",
     "longitude": "-57.17192000",
-    "native": "Atirá",
+    "native": "Atyrá",
     "population": 4768,
     "timezone": "America/Asuncion",
     "translations": {
@@ -529,7 +529,7 @@
     "created_at": "2019-10-06T10:14:37",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q34783829"
+    "wikiDataId": "Q2475384"
   },
   {
     "id": 89729,
@@ -570,7 +570,7 @@
     "created_at": "2019-10-06T10:14:37",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q135959"
   },
   {
     "id": 89730,
@@ -871,7 +871,7 @@
     "parent_id": null,
     "latitude": "-24.80000000",
     "longitude": "-56.03333000",
-    "native": "Capiares",
+    "native": "Capiíbary",
     "population": 3537,
     "timezone": "America/Asuncion",
     "translations": {
@@ -898,7 +898,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q17564711"
+    "wikiDataId": "Q1989270"
   },
   {
     "id": 89738,
@@ -953,7 +953,7 @@
     "parent_id": null,
     "latitude": "-25.80000000",
     "longitude": "-57.23333000",
-    "native": "Carapguá",
+    "native": "Carapeguá",
     "population": 5784,
     "timezone": "America/Asuncion",
     "translations": {
@@ -980,7 +980,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1035409"
   },
   {
     "id": 89740,
@@ -1021,7 +1021,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1751129"
   },
   {
     "id": 89741,
@@ -1731,7 +1731,7 @@
     "parent_id": null,
     "latitude": "-24.08040000",
     "longitude": "-54.93933000",
-    "native": "Corpus Cristi",
+    "native": "Corpus Christi",
     "population": 1387,
     "timezone": "America/Asuncion",
     "translations": {
@@ -2086,7 +2086,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q733744"
   },
   {
     "id": 89767,
@@ -2168,7 +2168,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q136498"
   },
   {
     "id": 89769,
@@ -2496,7 +2496,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1984240"
   },
   {
     "id": 89777,
@@ -3288,7 +3288,7 @@
     "parent_id": null,
     "latitude": "-24.97518000",
     "longitude": "-56.30927000",
-    "native": "Mbutuu",
+    "native": "Mbutuý",
     "population": 1466,
     "timezone": "America/Asuncion",
     "translations": {
@@ -3561,7 +3561,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q541522"
+    "wikiDataId": "Q123643626"
   },
   {
     "id": 89803,
@@ -3722,7 +3722,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q917103"
   },
   {
     "id": 89807,
@@ -3886,7 +3886,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1750484"
   },
   {
     "id": 89811,
@@ -3900,7 +3900,7 @@
     "parent_id": null,
     "latitude": "-25.46498000",
     "longitude": "-57.04183000",
-    "native": "Piribuy",
+    "native": "Piribebuy",
     "population": 10337,
     "timezone": "America/Asuncion",
     "translations": {
@@ -4214,7 +4214,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2445785"
   },
   {
     "id": 89819,
@@ -4296,7 +4296,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q388644"
   },
   {
     "id": 89821,
@@ -5359,7 +5359,7 @@
     "created_at": "2019-10-06T10:14:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q288685"
   },
   {
     "id": 89847,
@@ -5414,7 +5414,7 @@
     "parent_id": null,
     "latitude": "-24.83333000",
     "longitude": "-56.35000000",
-    "native": "Yataidad del norte",
+    "native": "Yataity del Norte",
     "population": 1392,
     "timezone": "America/Asuncion",
     "translations": {
@@ -5659,7 +5659,7 @@
     "parent_id": null,
     "latitude": "-25.40777000",
     "longitude": "-57.28889000",
-    "native": "Ypacrara",
+    "native": "Ypacarai",
     "population": 9655,
     "timezone": "America/Asuncion",
     "translations": {

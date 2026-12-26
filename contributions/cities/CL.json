@@ -382,7 +382,7 @@
     "parent_id": null,
     "latitude": "-38.71122000",
     "longitude": "-73.16101000",
-    "native": "Carhue",
+    "native": "Carahue",
     "population": 24377,
     "timezone": "America/Santiago",
     "translations": {
@@ -2065,7 +2065,7 @@
     "parent_id": null,
     "latitude": "-35.96496000",
     "longitude": "-71.68360000",
-    "native": "Longvava",
+    "native": "Longaví",
     "population": 28499,
     "timezone": "America/Santiago",
     "translations": {
@@ -2844,7 +2844,7 @@
     "parent_id": null,
     "latitude": "-53.14138970",
     "longitude": "-70.90576650",
-    "native": "Antártida",
+    "native": "Antártica",
     "population": null,
     "timezone": "America/Punta_Arenas",
     "translations": {
@@ -3172,8 +3172,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-41.34285000",
-    "longitude": "-72.65800000",
+    "latitude": "-41.25603000",
+    "longitude": "-73.00649000",
     "native": "Llanquihue",
     "population": 408052,
     "timezone": "America/Santiago",
@@ -5017,7 +5017,7 @@
     "created_at": "2019-10-06T09:36:03",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1643896"
+    "wikiDataId": "Q23660600"
   },
   {
     "id": 19127,
@@ -5646,7 +5646,7 @@
     "parent_id": null,
     "latitude": "-37.33333333",
     "longitude": "-71.68333333",
-    "native": "Antuitro",
+    "native": "Antuco",
     "population": null,
     "timezone": "America/Santiago",
     "translations": {
@@ -6835,7 +6835,7 @@
     "parent_id": null,
     "latitude": "-39.10000000",
     "longitude": "-72.68333333",
-    "native": "Gorbia",
+    "native": "Gorbea",
     "population": null,
     "timezone": "America/Santiago",
     "translations": {
@@ -7452,7 +7452,7 @@
     "parent_id": null,
     "latitude": "-34.26666667",
     "longitude": "-70.96666667",
-    "native": "Coínico",
+    "native": "Coinco",
     "population": null,
     "timezone": "America/Santiago",
     "translations": {
@@ -7616,7 +7616,7 @@
     "parent_id": null,
     "latitude": "-34.11666667",
     "longitude": "-71.73333333",
-    "native": "Lituecha",
+    "native": "Litueche",
     "population": null,
     "timezone": "America/Santiago",
     "translations": {
@@ -7698,7 +7698,7 @@
     "parent_id": null,
     "latitude": "-34.45000000",
     "longitude": "-70.95000000",
-    "native": "Malaloa",
+    "native": "Malloa",
     "population": null,
     "timezone": "America/Santiago",
     "translations": {
@@ -8069,7 +8069,7 @@
     "parent_id": null,
     "latitude": "-34.40000000",
     "longitude": "-71.16666667",
-    "native": "Peuma",
+    "native": "Peumo",
     "population": 14313,
     "timezone": "America/Santiago",
     "translations": {
@@ -8535,14 +8535,14 @@
       "fa": "پریماورا",
       "de": "Primavera",
       "es": "Primavera",
-      "fr": "Printemps",
+      "fr": "Primavera",
       "ja": "プリマヴェーラ",
       "it": "Primavera",
-      "zh-CN": "春天",
-      "tr": "İlkbahar",
+      "zh-CN": "普里马韦拉",
+      "tr": "Primavera",
       "ru": "Примавера",
       "uk": "Прімавера",
-      "pl": "Wiosna",
+      "pl": "Primavera",
       "hi": "Primavera",
       "ar": "بريمافيرا"
     },
@@ -9465,8 +9465,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-36.79999910",
-    "longitude": "-72.04207620",
+    "latitude": "-36.79982300",
+    "longitude": "-72.03035100",
     "native": "San Ignacio",
     "population": null,
     "timezone": "America/Santiago",
@@ -9754,7 +9754,7 @@
     "parent_id": null,
     "latitude": "-34.97653333",
     "longitude": "-71.80478611",
-    "native": "Hualajé",
+    "native": "Hualañé",
     "population": 9657,
     "timezone": "America/Santiago",
     "translations": {
@@ -9795,7 +9795,7 @@
     "parent_id": null,
     "latitude": "-34.98333333",
     "longitude": "-72.00000000",
-    "native": "Lictén",
+    "native": "Licantén",
     "population": null,
     "timezone": "America/Santiago",
     "translations": {
@@ -9918,7 +9918,7 @@
     "parent_id": null,
     "latitude": "-35.83333333",
     "longitude": "-72.63333333",
-    "native": "Telarizar",
+    "native": "Pelluhue",
     "population": 7202,
     "timezone": "America/Santiago",
     "translations": {
@@ -10615,7 +10615,7 @@
     "parent_id": null,
     "latitude": "-33.45000000",
     "longitude": "-71.66666667",
-    "native": "El tabú",
+    "native": "El Tabo",
     "population": 13286,
     "timezone": "America/Santiago",
     "translations": {
@@ -11355,7 +11355,7 @@
     "parent_id": null,
     "latitude": "-41.50000000",
     "longitude": "-72.31666667",
-    "native": "Cochama",
+    "native": "Cochamó",
     "population": 3908,
     "timezone": "America/Santiago",
     "translations": {
@@ -11767,7 +11767,7 @@
     "parent_id": null,
     "latitude": "-42.85572000",
     "longitude": "-73.56436000",
-    "native": "Quilén",
+    "native": "Queilén",
     "population": null,
     "timezone": "America/Santiago",
     "translations": {

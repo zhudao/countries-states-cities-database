@@ -1642,8 +1642,8 @@
     "type_local": "comune",
     "level": 3,
     "parent_id": null,
-    "latitude": "37.81667000",
-    "longitude": "13.58333000",
+    "latitude": "38.11565805",
+    "longitude": "13.36126194",
     "native": "Palermo",
     "population": 630167,
     "timezone": "Europe/Rome",
@@ -5319,7 +5319,7 @@
     "created_at": "2019-10-06T10:06:40",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18493339"
+    "wikiDataId": "Q737844"
   },
   {
     "id": 58326,
@@ -13135,7 +13135,7 @@
     "created_at": "2019-10-06T10:06:41",
     "updated_at": "2025-12-11T20:19:10",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q49287928"
   },
   {
     "id": 58508,
@@ -17289,7 +17289,7 @@
     "created_at": "2019-10-06T10:06:41",
     "updated_at": "2025-12-11T20:19:10",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18496036"
   },
   {
     "id": 58605,
@@ -20380,7 +20380,7 @@
     "created_at": "2019-10-06T10:06:42",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18475701"
+    "wikiDataId": "Q650512"
   },
   {
     "id": 58677,
@@ -21064,7 +21064,7 @@
     "created_at": "2019-10-06T10:06:42",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18468538"
+    "wikiDataId": "Q13198155"
   },
   {
     "id": 58693,
@@ -23556,8 +23556,8 @@
   {
     "id": 58751,
     "name": "Poggio Berni",
-    "state_id": 1779,
-    "state_code": "FC",
+    "state_id": 1713,
+    "state_code": "RN",
     "country_id": 107,
     "country_code": "IT",
     "type": "adm3",
@@ -26051,8 +26051,8 @@
     "type_local": "comune",
     "level": 3,
     "parent_id": null,
-    "latitude": "45.15194000",
-    "longitude": "8.04661000",
+    "latitude": "44.95598300",
+    "longitude": "7.18277900",
     "native": "Pomaretto",
     "population": 2050,
     "timezone": "Europe/Rome",
@@ -35090,7 +35090,7 @@
     "created_at": "2019-10-06T10:06:46",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18475941"
+    "wikiDataId": "Q51335841"
   },
   {
     "id": 59021,
@@ -39838,7 +39838,7 @@
     "created_at": "2019-10-06T10:06:49",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18485920"
+    "wikiDataId": "Q1876554"
   },
   {
     "id": 59219,
@@ -41336,7 +41336,7 @@
     "created_at": "2019-10-06T10:06:50",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18482318"
+    "wikiDataId": "Q18478665"
   },
   {
     "id": 59254,
@@ -41378,7 +41378,7 @@
     "created_at": "2019-10-06T10:06:50",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18476108"
+    "wikiDataId": "Q24050459"
   },
   {
     "id": 59255,
@@ -41990,8 +41990,8 @@
     "type_local": "comune",
     "level": 3,
     "parent_id": null,
-    "latitude": "36.91667000",
-    "longitude": "14.60000000",
+    "latitude": "36.92500000",
+    "longitude": "14.73055556",
     "native": "Ragusa",
     "population": 74122,
     "population_year": 2026,
@@ -45149,7 +45149,7 @@
     "created_at": "2019-10-06T10:06:51",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18444514"
+    "wikiDataId": "Q2802501"
   },
   {
     "id": 59343,
@@ -57168,7 +57168,7 @@
     "created_at": "2019-10-06T10:06:57",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18449062"
+    "wikiDataId": "Q3941232"
   },
   {
     "id": 59624,
@@ -61642,7 +61642,7 @@
     "parent_id": 165970,
     "latitude": "45.71771000",
     "longitude": "7.25547000",
-    "native": "San Mauritius",
+    "native": "Saint Maurice",
     "population": 2067,
     "population_year": 2021,
     "timezone": "Europe/Rome",
@@ -65133,7 +65133,7 @@
     "created_at": "2019-10-06T10:07:00",
     "updated_at": "2025-12-11T20:19:10",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2858881"
   },
   {
     "id": 59810,
@@ -69984,7 +69984,7 @@
     "created_at": "2019-10-06T10:07:01",
     "updated_at": "2025-12-11T20:19:11",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q33478987"
   },
   {
     "id": 59923,
@@ -70886,7 +70886,7 @@
     "created_at": "2019-10-06T10:07:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q33479088"
   },
   {
     "id": 59944,
@@ -72476,7 +72476,7 @@
     "created_at": "2019-10-06T10:07:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18462847"
+    "wikiDataId": "Q3947233"
   },
   {
     "id": 59981,
@@ -76816,8 +76816,8 @@
   {
     "id": 60082,
     "name": "San Martino dei Mulini",
-    "state_id": 1779,
-    "state_code": "FC",
+    "state_id": 1713,
+    "state_code": "RN",
     "country_id": 107,
     "country_code": "IT",
     "type": "city",
@@ -80971,7 +80971,7 @@
     "created_at": "2019-10-06T10:07:03",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18446250"
+    "wikiDataId": "Q3947821"
   },
   {
     "id": 60179,
@@ -83419,7 +83419,7 @@
     "created_at": "2019-10-06T10:07:04",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18477025"
+    "wikiDataId": "Q28670677"
   },
   {
     "id": 60236,
@@ -87975,8 +87975,8 @@
   {
     "id": 60342,
     "name": "Sant'Andrea",
-    "state_id": 1779,
-    "state_code": "FC",
+    "state_id": 1713,
+    "state_code": "RN",
     "country_id": 107,
     "country_code": "IT",
     "type": "city",
@@ -89342,7 +89342,7 @@
     "created_at": "2019-10-06T10:07:05",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18503622"
+    "wikiDataId": "Q3948734"
   },
   {
     "id": 60374,
@@ -92477,7 +92477,7 @@
     "created_at": "2019-10-06T10:07:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18455264"
+    "wikiDataId": "Q3949053"
   },
   {
     "id": 60447,
@@ -94665,7 +94665,7 @@
     "created_at": "2019-10-06T10:07:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18477046"
+    "wikiDataId": "Q2323666"
   },
   {
     "id": 60498,
@@ -100371,7 +100371,7 @@
     "created_at": "2019-10-06T10:07:08",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18500372"
+    "wikiDataId": "Q16600819"
   },
   {
     "id": 60631,
@@ -101314,7 +101314,7 @@
     "created_at": "2019-10-06T10:07:08",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18477278"
+    "wikiDataId": "Q26804576"
   },
   {
     "id": 60653,
@@ -101964,8 +101964,8 @@
   {
     "id": 60668,
     "name": "Scortichino",
-    "state_id": 1719,
-    "state_code": "RO",
+    "state_id": 1746,
+    "state_code": "FE",
     "country_id": 107,
     "country_code": "IT",
     "type": "city",
@@ -108779,7 +108779,7 @@
     "created_at": "2019-10-06T10:07:10",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18466457"
+    "wikiDataId": "Q3958646"
   },
   {
     "id": 60827,
@@ -113777,7 +113777,7 @@
     "parent_id": 166274,
     "latitude": "45.63947000",
     "longitude": "8.19892000",
-    "native": "Soprano",
+    "native": "Soprana",
     "population": 835,
     "timezone": "Europe/Rome",
     "translations": {
@@ -118652,7 +118652,7 @@
     "created_at": "2019-10-06T10:07:13",
     "updated_at": "2025-12-11T20:19:11",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q33495221"
   },
   {
     "id": 61057,
@@ -119251,7 +119251,7 @@
     "created_at": "2019-10-06T10:07:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18489123"
+    "wikiDataId": "Q3973481"
   },
   {
     "id": 61071,
@@ -132206,7 +132206,7 @@
     "created_at": "2019-10-06T10:07:16",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18493670"
+    "wikiDataId": "Q3995427"
   },
   {
     "id": 61374,
@@ -133667,7 +133667,7 @@
     "created_at": "2019-10-06T10:07:16",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18441845"
+    "wikiDataId": "Q3995766"
   },
   {
     "id": 61408,
@@ -135054,8 +135054,8 @@
     "type_local": "comune",
     "level": 3,
     "parent_id": null,
-    "latitude": "37.83333000",
-    "longitude": "12.66667000",
+    "latitude": "38.01750000",
+    "longitude": "12.51500000",
     "native": "Trapani",
     "population": 54636,
     "population_year": 2026,
@@ -139417,7 +139417,7 @@
     "created_at": "2019-10-06T10:07:21",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18503742"
+    "wikiDataId": "Q1238548"
   },
   {
     "id": 61543,
@@ -155943,7 +155943,7 @@
     "created_at": "2019-10-06T10:07:24",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18471200"
+    "wikiDataId": "Q2686316"
   },
   {
     "id": 61928,
@@ -158387,7 +158387,7 @@
     "created_at": "2019-10-06T10:07:25",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q272777"
+    "wikiDataId": "Q3558434"
   },
   {
     "id": 61985,
@@ -160324,8 +160324,8 @@
   {
     "id": 62030,
     "name": "Villa Verucchio",
-    "state_id": 1779,
-    "state_code": "FC",
+    "state_id": 1713,
+    "state_code": "RN",
     "country_id": 107,
     "country_code": "IT",
     "type": "city",
@@ -160487,7 +160487,7 @@
     "created_at": "2019-10-06T10:07:25",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18429174"
+    "wikiDataId": "Q108307901"
   },
   {
     "id": 62034,
@@ -162040,8 +162040,8 @@
   {
     "id": 62070,
     "name": "Villagrande",
-    "state_id": 1693,
-    "state_code": "PU",
+    "state_id": 1713,
+    "state_code": "RN",
     "country_id": 107,
     "country_code": "IT",
     "type": "adm3",
@@ -162376,7 +162376,7 @@
     "created_at": "2019-10-06T10:07:25",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18455377"
+    "wikiDataId": "Q4012865"
   },
   {
     "id": 62078,
@@ -163106,7 +163106,7 @@
     "created_at": "2019-10-06T10:07:26",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18491927"
+    "wikiDataId": "Q4012880"
   },
   {
     "id": 62095,
@@ -164954,7 +164954,7 @@
     "created_at": "2019-10-06T10:07:26",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18510326"
+    "wikiDataId": "Q2225123"
   },
   {
     "id": 62138,
@@ -170725,7 +170725,7 @@
     "parent_id": null,
     "latitude": "40.84788000",
     "longitude": "14.28355000",
-    "native": "Area industriale",
+    "native": "Zona Industriale",
     "population": 6241,
     "timezone": "Europe/Rome",
     "translations": {
@@ -171435,7 +171435,7 @@
     "created_at": "2019-10-06T10:07:27",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18436859"
+    "wikiDataId": "Q4024990"
   },
   {
     "id": 135235,
@@ -177691,8 +177691,8 @@
       "hr": "Marina Albisola",
       "fa": "مارینا آلبیسولا",
       "de": "Albisola Marina",
-      "es": "Puerto deportivo de Albisola",
-      "fr": "Port de plaisance d'Albisola",
+      "es": "Albisola Marina",
+      "fr": "Albisola Marina",
       "ja": "アルビソラ マリーナ",
       "it": "Albisola Marina",
       "zh-CN": "阿尔比索拉马里纳",
@@ -179681,7 +179681,7 @@
     "created_at": "2019-10-06T10:39:07",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18503836"
+    "wikiDataId": "Q2712234"
   },
   {
     "id": 135428,
@@ -184878,7 +184878,7 @@
     "created_at": "2019-10-06T10:39:07",
     "updated_at": "2025-12-11T20:19:12",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3621160"
   },
   {
     "id": 135549,
@@ -186852,7 +186852,7 @@
     "created_at": "2019-10-06T10:39:08",
     "updated_at": "2025-12-11T20:19:12",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q33422178"
   },
   {
     "id": 135595,
@@ -192265,7 +192265,7 @@
     "created_at": "2019-10-06T10:39:09",
     "updated_at": "2025-12-11T20:19:12",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q113343708"
   },
   {
     "id": 135721,
@@ -192738,7 +192738,7 @@
     "created_at": "2019-10-06T10:39:09",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18508845"
+    "wikiDataId": "Q2477630"
   },
   {
     "id": 135732,
@@ -193898,7 +193898,7 @@
     "created_at": "2019-10-06T10:39:09",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18454420"
+    "wikiDataId": "Q3529964"
   },
   {
     "id": 135759,
@@ -195874,7 +195874,7 @@
     "created_at": "2019-10-06T10:39:09",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18445851"
+    "wikiDataId": "Q13100489"
   },
   {
     "id": 135805,
@@ -197944,8 +197944,8 @@
     "type_local": "comune",
     "level": 3,
     "parent_id": null,
-    "latitude": "40.93333000",
-    "longitude": "16.66667000",
+    "latitude": "41.12527778",
+    "longitude": "16.86666667",
     "native": "Bari",
     "population": 315473,
     "timezone": "Europe/Rome",
@@ -209198,8 +209198,8 @@
     "type_local": "comune",
     "level": 3,
     "parent_id": null,
-    "latitude": "46.71667000",
-    "longitude": "11.50000000",
+    "latitude": "46.49811300",
+    "longitude": "11.35478000",
     "native": "Bolzano",
     "population": 106107,
     "timezone": "Europe/Rome",
@@ -219352,7 +219352,7 @@
     "created_at": "2019-10-06T10:39:13",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18488889"
+    "wikiDataId": "Q13100545"
   },
   {
     "id": 136352,
@@ -219737,7 +219737,7 @@
     "created_at": "2019-10-06T10:39:13",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18472745"
+    "wikiDataId": "Q13100553"
   },
   {
     "id": 136361,
@@ -221542,7 +221542,7 @@
     "created_at": "2019-10-06T10:39:13",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18478626"
+    "wikiDataId": "Q2110433"
   },
   {
     "id": 136403,
@@ -223991,7 +223991,7 @@
     "created_at": "2019-10-06T10:39:14",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18473145"
+    "wikiDataId": "Q72143884"
   },
   {
     "id": 136460,
@@ -237256,7 +237256,7 @@
     "created_at": "2019-10-06T10:39:16",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18478671"
+    "wikiDataId": "Q13100582"
   },
   {
     "id": 136769,
@@ -237770,7 +237770,7 @@
     "created_at": "2019-10-06T10:39:16",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18496863"
+    "wikiDataId": "Q3689014"
   },
   {
     "id": 136781,
@@ -245039,7 +245039,7 @@
     "parent_id": 138374,
     "latitude": "38.02514000",
     "longitude": "12.54840000",
-    "native": "Santa Casa",
+    "native": "Casa Santa",
     "population": 21422,
     "population_year": 2021,
     "timezone": "Europe/Rome",
@@ -263985,8 +263985,8 @@
     "type_local": "comune",
     "level": 3,
     "parent_id": null,
-    "latitude": "37.47169000",
-    "longitude": "14.84731000",
+    "latitude": "37.50266944",
+    "longitude": "15.08726944",
     "native": "Catania",
     "population": 311584,
     "timezone": "Europe/Rome",
@@ -264916,7 +264916,7 @@
     "created_at": "2019-10-06T10:39:23",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18504337"
+    "wikiDataId": "Q18288076"
   },
   {
     "id": 137413,
@@ -268737,7 +268737,7 @@
     "created_at": "2019-10-06T10:39:23",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18506133"
+    "wikiDataId": "Q2633666"
   },
   {
     "id": 137502,
@@ -272086,7 +272086,7 @@
     "created_at": "2019-10-06T10:39:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18473289"
+    "wikiDataId": "Q23759754"
   },
   {
     "id": 137580,
@@ -274460,7 +274460,7 @@
     "parent_id": 59729,
     "latitude": "45.75091000",
     "longitude": "7.35372000",
-    "native": "Capoluogo",
+    "native": "Chef-Lieu",
     "population": 2920,
     "population_year": 2021,
     "timezone": "Europe/Rome",
@@ -282523,8 +282523,8 @@
   {
     "id": 137823,
     "name": "Coccanile-Cesta",
-    "state_id": 1719,
-    "state_code": "RO",
+    "state_id": 1746,
+    "state_code": "FE",
     "country_id": 107,
     "country_code": "IT",
     "type": "city",
@@ -286723,7 +286723,7 @@
     "created_at": "2019-10-06T10:39:27",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18492666"
+    "wikiDataId": "Q2077914"
   },
   {
     "id": 137921,
@@ -291708,8 +291708,8 @@
   {
     "id": 138037,
     "name": "Corpo Reno",
-    "state_id": 5627,
-    "state_code": "BO",
+    "state_id": 1746,
+    "state_code": "FE",
     "country_id": 107,
     "country_code": "IT",
     "type": "city",
@@ -291717,7 +291717,7 @@
     "parent_id": null,
     "latitude": "44.75591000",
     "longitude": "11.30794000",
-    "native": "Corpo di Reno",
+    "native": "Corporeno",
     "population": 1494,
     "timezone": "Europe/Rome",
     "translations": {
@@ -291744,7 +291744,7 @@
     "created_at": "2019-10-06T10:39:29",
     "updated_at": "2025-12-11T20:19:13",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18439225"
   },
   {
     "id": 138038,
@@ -292948,7 +292948,7 @@
     "created_at": "2019-10-06T10:39:29",
     "updated_at": "2025-12-11T20:19:26",
     "flag": 1,
-    "wikiDataId": "Q3702780"
+    "wikiDataId": "Q21964271"
   },
   {
     "id": 138066,
@@ -295025,7 +295025,7 @@
     "parent_id": null,
     "latitude": "40.88234000",
     "longitude": "14.07786000",
-    "native": "Parco di campagna",
+    "native": "Country Park",
     "population": 1469,
     "timezone": "Europe/Rome",
     "translations": {
@@ -303676,8 +303676,8 @@
   {
     "id": 138316,
     "name": "Dosso",
-    "state_id": 5627,
-    "state_code": "BO",
+    "state_id": 1746,
+    "state_code": "FE",
     "country_id": 107,
     "country_code": "IT",
     "type": "city",
@@ -308603,7 +308603,7 @@
     "created_at": "2019-10-06T10:39:32",
     "updated_at": "2025-12-11T20:19:14",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q33435910"
   },
   {
     "id": 138431,
@@ -310235,7 +310235,7 @@
     "created_at": "2019-10-06T10:39:33",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18446847"
+    "wikiDataId": "Q2648870"
   },
   {
     "id": 138469,
@@ -311009,7 +311009,7 @@
     "created_at": "2019-10-06T10:39:33",
     "updated_at": "2025-12-11T20:19:14",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18457554"
   },
   {
     "id": 138488,
@@ -319248,7 +319248,7 @@
     "created_at": "2019-10-06T10:39:36",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q3749016"
+    "wikiDataId": "Q18445994"
   },
   {
     "id": 138680,
@@ -325011,8 +325011,8 @@
   {
     "id": 138814,
     "name": "Gallo",
-    "state_id": 5627,
-    "state_code": "BO",
+    "state_id": 1746,
+    "state_code": "FE",
     "country_id": 107,
     "country_code": "IT",
     "type": "city",
@@ -328346,7 +328346,7 @@
     "created_at": "2019-10-06T10:39:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18447874"
+    "wikiDataId": "Q2661893"
   },
   {
     "id": 138892,
@@ -329119,7 +329119,7 @@
     "created_at": "2019-10-06T10:39:39",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18443295"
+    "wikiDataId": "Q2094555"
   },
   {
     "id": 138911,
@@ -330022,7 +330022,7 @@
     "created_at": "2019-10-06T10:39:40",
     "updated_at": "2025-12-11T20:19:14",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18468217"
   },
   {
     "id": 138932,
@@ -332557,7 +332557,7 @@
     "created_at": "2019-10-06T10:39:40",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18453758"
+    "wikiDataId": "Q2796650"
   },
   {
     "id": 138991,
@@ -350628,7 +350628,7 @@
     "created_at": "2019-10-06T10:39:43",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q49285442"
+    "wikiDataId": "Q65392130"
   },
   {
     "id": 139413,
@@ -351013,7 +351013,7 @@
     "created_at": "2019-10-06T10:39:44",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18432633"
+    "wikiDataId": "Q2377710"
   },
   {
     "id": 139422,
@@ -351785,7 +351785,7 @@
     "created_at": "2019-10-06T10:39:44",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18443517"
+    "wikiDataId": "Q9417"
   },
   {
     "id": 139440,
@@ -351889,21 +351889,19 @@
     "population": 282,
     "timezone": "Europe/Rome",
     "translations": {
-      "br": "Faggeto Lario",
+      "br": "Lemna",
       "ko": "렘나",
-      "pt-BR": "Faggeto Lario",
+      "pt-BR": "Lemna",
       "pt": "Lemna",
       "nl": "Lemna",
-      "hr": "Faggeto Lario",
+      "hr": "Lemna",
       "fa": "لمنا",
       "de": "Lemna",
       "es": "Lemna",
       "fr": "Lemna",
       "ja": "レムナ",
       "it": "Lemna",
-      "zh-CN": "浮萍",
       "tr": "Lemna",
-      "ru": "Ряска",
       "uk": "Лемна",
       "pl": "Lemna",
       "hi": "लेम्ना",
@@ -351912,7 +351910,7 @@
     "created_at": "2019-10-06T10:39:44",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18487625"
+    "wikiDataId": "Q13100877"
   },
   {
     "id": 139443,
@@ -362519,7 +362517,7 @@
     "created_at": "2019-10-06T10:39:47",
     "updated_at": "2025-12-11T20:19:14",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18437469"
   },
   {
     "id": 139691,
@@ -370761,7 +370759,7 @@
     "created_at": "2019-10-06T10:39:50",
     "updated_at": "2025-12-11T20:19:14",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18437491"
   },
   {
     "id": 139883,
@@ -371961,7 +371959,7 @@
     "created_at": "2019-10-06T10:39:50",
     "updated_at": "2025-12-11T20:19:14",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q33460690"
   },
   {
     "id": 139911,
@@ -372562,7 +372560,7 @@
     "created_at": "2019-10-06T10:39:50",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18448900"
+    "wikiDataId": "Q3849932"
   },
   {
     "id": 139925,
@@ -379083,7 +379081,7 @@
     "created_at": "2019-10-06T10:39:52",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1921150"
+    "wikiDataId": null
   },
   {
     "id": 140077,
@@ -379999,8 +379997,8 @@
     "type_local": "comune",
     "level": 3,
     "parent_id": null,
-    "latitude": "38.05000000",
-    "longitude": "14.86667000",
+    "latitude": "38.19361111",
+    "longitude": "15.55416667",
     "native": "Messina",
     "population": 218786,
     "timezone": "Europe/Rome",
@@ -381998,7 +381996,7 @@
     "created_at": "2019-10-06T10:39:54",
     "updated_at": "2025-12-11T20:19:15",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1003563"
   },
   {
     "id": 140145,
@@ -389385,7 +389383,7 @@
     "created_at": "2019-10-06T10:39:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q33463540"
   },
   {
     "id": 140317,
@@ -390502,7 +390500,7 @@
     "created_at": "2019-10-06T10:39:57",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18487688"
+    "wikiDataId": "Q13100978"
   },
   {
     "id": 140343,
@@ -395010,7 +395008,7 @@
     "created_at": "2019-10-06T10:39:58",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18494838"
+    "wikiDataId": "Q10852"
   },
   {
     "id": 140448,
@@ -406094,7 +406092,7 @@
     "created_at": "2019-10-06T10:40:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18439916"
+    "wikiDataId": "Q3868687"
   },
   {
     "id": 140706,
@@ -408801,7 +408799,7 @@
     "created_at": "2019-10-06T10:40:03",
     "updated_at": "2025-12-11T20:19:15",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18475265"
   },
   {
     "id": 140770,
@@ -420094,7 +420092,7 @@
     "created_at": "2019-10-06T10:40:07",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q18487731"
+    "wikiDataId": "Q13101032"
   },
   {
     "id": 141033,

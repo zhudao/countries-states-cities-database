@@ -243,7 +243,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1935231"
+    "wikiDataId": "Q3624939"
   },
   {
     "id": 21647,
@@ -296,8 +296,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "10.50000000",
-    "longitude": "-85.25000000",
+    "latitude": "10.52541000",
+    "longitude": "-85.25537000",
     "native": "Bagaces",
     "population": 4108,
     "timezone": "America/Costa_Rica",
@@ -325,7 +325,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q647978"
+    "wikiDataId": "Q1401294"
   },
   {
     "id": 21649,
@@ -448,7 +448,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23746715"
+    "wikiDataId": "Q3637906"
   },
   {
     "id": 21652,
@@ -612,7 +612,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23745297"
+    "wikiDataId": "Q3650836"
   },
   {
     "id": 21656,
@@ -653,7 +653,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23745345"
+    "wikiDataId": "Q3655489"
   },
   {
     "id": 21657,
@@ -858,7 +858,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23745417"
+    "wikiDataId": "Q3665705"
   },
   {
     "id": 21662,
@@ -899,7 +899,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23745475"
+    "wikiDataId": "Q3925393"
   },
   {
     "id": 21663,
@@ -940,7 +940,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23745491"
+    "wikiDataId": "Q3682623"
   },
   {
     "id": 21664,
@@ -980,7 +980,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23745494"
+    "wikiDataId": "Q3683885"
   },
   {
     "id": 21665,
@@ -1021,7 +1021,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23745508"
+    "wikiDataId": "Q3686041"
   },
   {
     "id": 21666,
@@ -1062,7 +1062,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23743507"
+    "wikiDataId": "Q3694385"
   },
   {
     "id": 21667,
@@ -1076,11 +1076,11 @@
     "parent_id": null,
     "latitude": "8.58333000",
     "longitude": "-82.91667000",
-    "native": "Pasillos",
+    "native": "Corredores",
     "population": null,
     "timezone": "America/Costa_Rica",
     "translations": {
-      "br": "Kevreerien",
+      "br": "Corredores",
       "ko": "코레도레스",
       "pt-BR": "Corretores",
       "pt": "Corretores",
@@ -1096,7 +1096,7 @@
       "tr": "Koridorlar",
       "ru": "Корредорес",
       "uk": "Корредорес",
-      "pl": "Kordegardy",
+      "pl": "Corredores",
       "hi": "कोरेडोरेस",
       "ar": "كوريدوريس"
     },
@@ -1144,7 +1144,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23743515"
+    "wikiDataId": "Q3695881"
   },
   {
     "id": 21669,
@@ -1226,7 +1226,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1935162"
+    "wikiDataId": "Q2569193"
   },
   {
     "id": 21671,
@@ -1349,7 +1349,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1444404"
+    "wikiDataId": "Q14108797"
   },
   {
     "id": 21674,
@@ -1554,7 +1554,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23743713"
+    "wikiDataId": "Q3733257"
   },
   {
     "id": 21679,
@@ -1636,7 +1636,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23741797"
+    "wikiDataId": "Q19720576"
   },
   {
     "id": 21681,
@@ -1691,7 +1691,7 @@
     "parent_id": null,
     "latitude": "9.94848000",
     "longitude": "-84.06365000",
-    "native": "Gicoechea",
+    "native": "Goicoechea",
     "population": 26005,
     "timezone": "America/Costa_Rica",
     "translations": {
@@ -1800,7 +1800,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23741849"
+    "wikiDataId": "Q3774987"
   },
   {
     "id": 21685,
@@ -1855,7 +1855,7 @@
     "parent_id": null,
     "latitude": "9.94805000",
     "longitude": "-84.05665000",
-    "native": "Guadalupo",
+    "native": "Guadalupe",
     "population": 20913,
     "timezone": "America/Costa_Rica",
     "translations": {
@@ -1937,7 +1937,7 @@
     "parent_id": null,
     "latitude": "10.20000000",
     "longitude": "-83.66667000",
-    "native": "Gacimo",
+    "native": "Guácimo",
     "population": 21885,
     "timezone": "America/Costa_Rica",
     "translations": {
@@ -2005,7 +2005,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q609975"
+    "wikiDataId": "Q89129532"
   },
   {
     "id": 21690,
@@ -2128,7 +2128,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23742002"
+    "wikiDataId": "Q1751694"
   },
   {
     "id": 21693,
@@ -2251,7 +2251,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23742046"
+    "wikiDataId": "Q1578889"
   },
   {
     "id": 21696,
@@ -2292,7 +2292,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23742060"
+    "wikiDataId": "Q3627686"
   },
   {
     "id": 21697,
@@ -2415,7 +2415,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23740198"
+    "wikiDataId": null
   },
   {
     "id": 21700,
@@ -2620,7 +2620,7 @@
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23740235"
+    "wikiDataId": "Q3835738"
   },
   {
     "id": 21705,
@@ -2673,8 +2673,8 @@
     "type": "adm3",
     "level": null,
     "parent_id": null,
-    "latitude": "10.00000000",
-    "longitude": "-83.25000000",
+    "latitude": "10.08550000",
+    "longitude": "-83.28341667",
     "native": "Matina",
     "population": 11117,
     "timezone": "America/Costa_Rica",
@@ -2702,7 +2702,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2669000"
+    "wikiDataId": "Q3851882"
   },
   {
     "id": 21707,
@@ -2784,7 +2784,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q3183475"
+    "wikiDataId": "Q3854927"
   },
   {
     "id": 21709,
@@ -2825,7 +2825,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23740335"
+    "wikiDataId": "Q3858775"
   },
   {
     "id": 21710,
@@ -3042,8 +3042,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "10.11667000",
-    "longitude": "-84.40000000",
+    "latitude": "10.09866000",
+    "longitude": "-84.37824000",
     "native": "Naranjo",
     "population": 3559,
     "timezone": "America/Costa_Rica",
@@ -3071,7 +3071,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2544794"
+    "wikiDataId": "Q1757000"
   },
   {
     "id": 21716,
@@ -3194,7 +3194,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q936794"
+    "wikiDataId": "Q1757497"
   },
   {
     "id": 21719,
@@ -3206,8 +3206,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "9.90000000",
-    "longitude": "-84.56667000",
+    "latitude": "9.91193000",
+    "longitude": "-84.52337000",
     "native": "Orotina",
     "population": 10880,
     "timezone": "America/Costa_Rica",
@@ -3235,7 +3235,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q891356"
+    "wikiDataId": "Q1179301"
   },
   {
     "id": 21720,
@@ -3399,7 +3399,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23738505"
+    "wikiDataId": "Q3892789"
   },
   {
     "id": 21724,
@@ -3452,8 +3452,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "9.75000000",
-    "longitude": "-83.80000000",
+    "latitude": "9.83333333",
+    "longitude": "-83.86666667",
     "native": "Paraíso",
     "population": 25295,
     "timezone": "America/Costa_Rica",
@@ -3481,7 +3481,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2618877"
+    "wikiDataId": "Q1579868"
   },
   {
     "id": 21726,
@@ -3604,7 +3604,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23738587"
+    "wikiDataId": "Q589447"
   },
   {
     "id": 21729,
@@ -3645,7 +3645,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23738634"
+    "wikiDataId": "Q3905819"
   },
   {
     "id": 21730,
@@ -3727,7 +3727,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23738674"
+    "wikiDataId": "Q3906874"
   },
   {
     "id": 21732,
@@ -3739,8 +3739,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "10.36667000",
-    "longitude": "-84.61667000",
+    "latitude": "10.75106340",
+    "longitude": "-84.45564810",
     "native": "Pocosol",
     "population": 18913,
     "timezone": "America/Costa_Rica",
@@ -3905,7 +3905,7 @@
     "parent_id": null,
     "latitude": "9.95808000",
     "longitude": "-84.03050000",
-    "native": "Pural",
+    "native": "Purral",
     "population": 34370,
     "timezone": "America/Costa_Rica",
     "translations": {
@@ -4096,7 +4096,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736864"
+    "wikiDataId": "Q3941982"
   },
   {
     "id": 21741,
@@ -4219,7 +4219,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23736873"
+    "wikiDataId": "Q3944213"
   },
   {
     "id": 21744,
@@ -4260,7 +4260,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736889"
+    "wikiDataId": "Q3945548"
   },
   {
     "id": 21745,
@@ -4301,7 +4301,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736896"
+    "wikiDataId": "Q3945549"
   },
   {
     "id": 21746,
@@ -4342,7 +4342,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23736909"
+    "wikiDataId": "Q3946712"
   },
   {
     "id": 21747,
@@ -4465,7 +4465,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736930"
+    "wikiDataId": "Q3947040"
   },
   {
     "id": 21750,
@@ -4506,7 +4506,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23736933"
+    "wikiDataId": "Q586184"
   },
   {
     "id": 21751,
@@ -4670,7 +4670,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23736957"
+    "wikiDataId": "Q3947398"
   },
   {
     "id": 21755,
@@ -4711,7 +4711,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736949"
+    "wikiDataId": null
   },
   {
     "id": 21756,
@@ -4793,7 +4793,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736960"
+    "wikiDataId": "Q3947434"
   },
   {
     "id": 21758,
@@ -4875,7 +4875,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736963"
+    "wikiDataId": "Q3947445"
   },
   {
     "id": 21760,
@@ -4928,8 +4928,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "9.95000000",
-    "longitude": "-84.51667000",
+    "latitude": "9.93635000",
+    "longitude": "-84.52200000",
     "native": "San Mateo",
     "population": 2679,
     "timezone": "America/Costa_Rica",
@@ -4957,7 +4957,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1936056"
+    "wikiDataId": "Q3029861"
   },
   {
     "id": 21762,
@@ -4998,7 +4998,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736977"
+    "wikiDataId": "Q3947697"
   },
   {
     "id": 21763,
@@ -5039,7 +5039,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23736977"
+    "wikiDataId": null
   },
   {
     "id": 21764,
@@ -5121,7 +5121,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736995"
+    "wikiDataId": "Q3947868"
   },
   {
     "id": 21766,
@@ -5162,7 +5162,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23736998"
+    "wikiDataId": "Q3947877"
   },
   {
     "id": 21767,
@@ -5174,8 +5174,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "10.05000000",
-    "longitude": "-84.06667000",
+    "latitude": "10.01817000",
+    "longitude": "-84.09465000",
     "native": "San Rafael",
     "population": 1355,
     "timezone": "America/Costa_Rica",
@@ -5203,7 +5203,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q587080"
+    "wikiDataId": "Q3947875"
   },
   {
     "id": 21768,
@@ -5326,7 +5326,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1932227"
+    "wikiDataId": "Q535835"
   },
   {
     "id": 21771,
@@ -5449,7 +5449,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23734994"
+    "wikiDataId": "Q3948042"
   },
   {
     "id": 21774,
@@ -5613,7 +5613,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23737052"
+    "wikiDataId": "Q3949384"
   },
   {
     "id": 21778,
@@ -5695,7 +5695,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23737055"
+    "wikiDataId": null
   },
   {
     "id": 21780,
@@ -5777,7 +5777,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23734998"
+    "wikiDataId": null
   },
   {
     "id": 21782,
@@ -5789,8 +5789,8 @@
     "type": "adm4",
     "level": null,
     "parent_id": null,
-    "latitude": "10.11667000",
-    "longitude": "-83.50000000",
+    "latitude": "10.09748000",
+    "longitude": "-83.50659000",
     "native": "Siquirres",
     "population": 18231,
     "timezone": "America/Costa_Rica",
@@ -5818,7 +5818,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q930152"
+    "wikiDataId": "Q3961977"
   },
   {
     "id": 21783,
@@ -5955,7 +5955,7 @@
     "parent_id": null,
     "latitude": "9.65965000",
     "longitude": "-84.02138000",
-    "native": "Trazzur",
+    "native": "Tarrazú",
     "population": null,
     "timezone": "America/Costa_Rica",
     "translations": {
@@ -6187,7 +6187,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23735189"
+    "wikiDataId": "Q1112873"
   },
   {
     "id": 21792,
@@ -6201,7 +6201,7 @@
     "parent_id": null,
     "latitude": "9.85336000",
     "longitude": "-83.72273000",
-    "native": "Tucurrical",
+    "native": "Tucurrique",
     "population": 2697,
     "timezone": "America/Costa_Rica",
     "translations": {
@@ -6240,8 +6240,8 @@
     "type": "adm4",
     "level": null,
     "parent_id": null,
-    "latitude": "9.80000000",
-    "longitude": "-83.53333000",
+    "latitude": "9.90000000",
+    "longitude": "-83.68330000",
     "native": "Turrialba",
     "population": 29620,
     "timezone": "America/Costa_Rica",
@@ -6269,7 +6269,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2610150"
+    "wikiDataId": "Q2625953"
   },
   {
     "id": 21794,
@@ -6322,8 +6322,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "10.85000000",
-    "longitude": "-85.16667000",
+    "latitude": "10.89780000",
+    "longitude": "-85.01310000",
     "native": "Upala",
     "population": 14154,
     "timezone": "America/Costa_Rica",
@@ -6351,7 +6351,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2223674"
+    "wikiDataId": "Q691346"
   },
   {
     "id": 21796,
@@ -6474,7 +6474,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q12856942"
+    "wikiDataId": "Q975960"
   },
   {
     "id": 21799,

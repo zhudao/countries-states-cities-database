@@ -1927,7 +1927,7 @@
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2015255"
   },
   {
     "id": 9296,
@@ -2263,7 +2263,7 @@
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2715502"
   },
   {
     "id": 9304,
@@ -4069,7 +4069,7 @@
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1750675"
   },
   {
     "id": 9347,
@@ -5917,7 +5917,7 @@
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2719438"
   },
   {
     "id": 9391,
@@ -6799,7 +6799,7 @@
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q576734"
   },
   {
     "id": 9412,
@@ -19713,7 +19713,7 @@
     "parent_id": null,
     "latitude": "42.83528000",
     "longitude": "22.65167000",
-    "native": "Тран",
+    "native": "Трън",
     "population": 3102,
     "timezone": "Europe/Sofia",
     "translations": {
@@ -19908,7 +19908,7 @@
     "created_at": "2019-10-06T09:34:50",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2721122"
   },
   {
     "id": 9729,
@@ -20091,7 +20091,7 @@
     "parent_id": 9622,
     "latitude": "43.69281000",
     "longitude": "23.44518000",
-    "native": "Валчедрам",
+    "native": "Вълчедръм",
     "population": 5207,
     "timezone": "Europe/Sofia",
     "translations": {
@@ -20133,7 +20133,7 @@
     "parent_id": 9623,
     "latitude": "43.40000000",
     "longitude": "27.55000000",
-    "native": "Валчидол",
+    "native": "Вълчи дол",
     "population": 3697,
     "timezone": "Europe/Sofia",
     "translations": {

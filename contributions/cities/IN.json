@@ -408,7 +408,7 @@
     "population": 28547,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Ouzhpenn",
+      "br": "Addanki",
       "ko": "아단키",
       "pt-BR": "Addanki",
       "pt": "Addanki",
@@ -647,7 +647,7 @@
     "created_at": "2019-10-06T09:53:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q490654",
     "population_year": 2011
   },
   {
@@ -677,13 +677,11 @@
       "fa": "آگار",
       "de": "Agar",
       "es": "Agar",
-      "fr": "Gélose",
-      "ja": "寒天",
+      "fr": "Agar",
       "it": "Agar",
-      "zh-CN": "琼脂",
+      "zh-CN": "阿加尔",
       "tr": "Agar",
       "ru": "Агар",
-      "uk": "Агар-агар",
       "pl": "Agar",
       "hi": "अगर",
       "ar": "أجار"
@@ -2363,7 +2361,7 @@
     "created_at": "2019-10-06T09:53:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4731123"
   },
   {
     "id": 57643,
@@ -2375,8 +2373,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "29.69223000",
-    "longitude": "79.49789000",
+    "latitude": "29.59713000",
+    "longitude": "79.65911000",
     "native": "अल्मोड़ा",
     "population": 34122,
     "timezone": "Asia/Kolkata",
@@ -2404,7 +2402,7 @@
     "created_at": "2019-10-06T09:53:43",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q1805066"
+    "wikiDataId": "Q588817"
   },
   {
     "id": 57644,
@@ -2627,8 +2625,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "27.50000000",
-    "longitude": "76.50000000",
+    "latitude": "27.56666667",
+    "longitude": "76.61666667",
     "native": "अलवर",
     "population": 341422,
     "timezone": "Asia/Kolkata",
@@ -2656,7 +2654,7 @@
     "created_at": "2019-10-06T09:53:43",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q449690"
+    "wikiDataId": "Q2722762"
   },
   {
     "id": 57651,
@@ -2869,7 +2867,7 @@
     "created_at": "2019-10-06T09:53:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q766918"
+    "wikiDataId": "Q583709"
   },
   {
     "id": 57656,
@@ -3342,7 +3340,7 @@
     "created_at": "2019-10-06T09:53:43",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791799"
+    "wikiDataId": "Q585809"
   },
   {
     "id": 57667,
@@ -4506,8 +4504,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "14.55000000",
-    "longitude": "77.41667000",
+    "latitude": "14.68333333",
+    "longitude": "77.60000000",
     "native": "अनंतपुर",
     "population": null,
     "timezone": "Asia/Kolkata",
@@ -4535,7 +4533,7 @@
     "created_at": "2019-10-06T09:53:43",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q15212"
+    "wikiDataId": "Q760144"
   },
   {
     "id": 57699,
@@ -7555,7 +7553,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q3631399",
+    "wikiDataId": "Q1320672",
     "population_year": 2011
   },
   {
@@ -8457,7 +8455,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1910231",
+    "wikiDataId": "Q520858",
     "population_year": 2011
   },
   {
@@ -8555,8 +8553,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "29.97315000",
-    "longitude": "79.83224000",
+    "latitude": "29.83738000",
+    "longitude": "79.77161000",
     "native": "बागेश्वर",
     "population": 9079,
     "timezone": "Asia/Kolkata",
@@ -8584,7 +8582,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q1815313"
+    "wikiDataId": "Q638649"
   },
   {
     "id": 57801,
@@ -8881,7 +8879,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791613"
+    "wikiDataId": "Q625684"
   },
   {
     "id": 57809,
@@ -9779,7 +9777,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q584644"
+    "wikiDataId": null
   },
   {
     "id": 57830,
@@ -9962,8 +9960,8 @@
     "type_local": "municipality",
     "level": 3,
     "parent_id": null,
-    "latitude": "20.75000000",
-    "longitude": "83.25000000",
+    "latitude": "20.70419000",
+    "longitude": "83.49029000",
     "native": "बलांगीर",
     "population": 98238,
     "timezone": "Asia/Kolkata",
@@ -10057,7 +10055,6 @@
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Plat bambouz",
-      "ko": "대나무 플랫",
       "pt-BR": "Bambu Flat",
       "pt": "Bambu Flat",
       "nl": "Bamboe plat",
@@ -10066,15 +10063,11 @@
       "de": "Bambus flach",
       "es": "Bambú plano",
       "fr": "Bambou plat",
-      "ja": "竹フラット",
       "it": "Bambù piatto",
-      "zh-CN": "竹子平地",
-      "tr": "Bambu Düz",
-      "ru": "Бамбуковая квартира",
-      "uk": "Бамбукова плоска",
+      "zh-CN": "博姆博夫拉特",
+      "tr": "Bamboo Flat",
       "pl": "Bambusowy płaski",
-      "hi": "बांस फ्लैट",
-      "ar": "شقة الخيزران"
+      "hi": "बांस फ्लैट"
     },
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T14:39:31",
@@ -10292,7 +10285,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q13434378",
     "population_year": 2011
   },
   {
@@ -10758,7 +10751,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q43097",
+    "wikiDataId": "Q1609246",
     "population_year": 2011
   },
   {
@@ -11010,7 +11003,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q712433"
   },
   {
     "id": 57861,
@@ -11138,7 +11131,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q1816726",
     "population_year": 2011
   },
   {
@@ -11863,7 +11856,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q712388",
     "population_year": 2011
   },
   {
@@ -12167,7 +12160,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2126754",
+    "wikiDataId": "Q809660",
     "population_year": 2011
   },
   {
@@ -12405,7 +12398,7 @@
     "population": 26029,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Diazezoù",
+      "br": "Basi",
       "ko": "바시",
       "pt-BR": "Básico",
       "pt": "Básico",
@@ -12809,7 +12802,7 @@
       "tr": "Baud",
       "ru": "Бод",
       "uk": "Бод",
-      "pl": "Szybkość transmisji",
+      "pl": "Baud",
       "hi": "बॉड",
       "ar": "بود"
     },
@@ -13323,7 +13316,7 @@
     "created_at": "2019-10-06T09:53:44",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q815097"
   },
   {
     "id": 57921,
@@ -14825,7 +14818,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791707"
+    "wikiDataId": "Q760193"
   },
   {
     "id": 57959,
@@ -15009,8 +15002,8 @@
     "type_local": "municipal corporation",
     "level": 3,
     "parent_id": null,
-    "latitude": "27.21000000",
-    "longitude": "77.29000000",
+    "latitude": "27.21722222",
+    "longitude": "77.49000000",
     "native": "भरतपुर",
     "population": 252342,
     "timezone": "Asia/Kolkata",
@@ -15038,7 +15031,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q854846",
+    "wikiDataId": "Q559834",
     "population_year": 2011
   },
   {
@@ -15212,7 +15205,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791337",
+    "wikiDataId": "Q796779",
     "population_year": 2011
   },
   {
@@ -15470,7 +15463,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q4901597"
+    "wikiDataId": "Q113464178"
   },
   {
     "id": 57975,
@@ -15683,7 +15676,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791344"
+    "wikiDataId": "Q24895718"
   },
   {
     "id": 57980,
@@ -15813,7 +15806,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q2341700",
+    "wikiDataId": "Q796501",
     "population_year": 2011
   },
   {
@@ -16030,7 +16023,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q31856876"
+    "wikiDataId": "Q645725"
   },
   {
     "id": 57988,
@@ -16534,7 +16527,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791355"
+    "wikiDataId": "Q862083"
   },
   {
     "id": 58002,
@@ -16831,7 +16824,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q49155",
+    "wikiDataId": "Q760714",
     "population_year": 2011
   },
   {
@@ -17225,7 +17218,7 @@
     "created_at": "2019-10-06T09:53:45",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q41991",
+    "wikiDataId": "Q760146",
     "population_year": 2011
   },
   {
@@ -18633,7 +18626,7 @@
     "created_at": "2019-10-06T10:03:48",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q100157"
+    "wikiDataId": "Q860452"
   },
   {
     "id": 58057,
@@ -19486,7 +19479,7 @@
     "created_at": "2019-10-06T10:03:48",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2295925"
+    "wikiDataId": "Q861827"
   },
   {
     "id": 58077,
@@ -19571,7 +19564,7 @@
     "created_at": "2019-10-06T10:03:48",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q26791392"
   },
   {
     "id": 58080,
@@ -20883,8 +20876,8 @@
     "type_local": "municipality",
     "level": 3,
     "parent_id": null,
-    "latitude": "21.96667000",
-    "longitude": "80.33333000",
+    "latitude": "21.81560000",
+    "longitude": "80.18845000",
     "native": "बालाघाट",
     "population": 84261,
     "timezone": "Asia/Kolkata",
@@ -20912,7 +20905,7 @@
     "created_at": "2019-10-06T10:03:49",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q641904",
+    "wikiDataId": "Q640943",
     "population_year": 2011
   },
   {
@@ -21041,7 +21034,7 @@
     "created_at": "2019-10-06T10:03:49",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q622611"
+    "wikiDataId": null
   },
   {
     "id": 58123,
@@ -21897,7 +21890,7 @@
     "created_at": "2019-10-06T10:03:49",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q42016",
+    "wikiDataId": "Q808365",
     "population_year": 2011
   },
   {
@@ -24811,7 +24804,7 @@
     "created_at": "2019-10-06T10:38:35",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q888665"
+    "wikiDataId": "Q5094191"
   },
   {
     "id": 131523,
@@ -25189,7 +25182,7 @@
     "created_at": "2019-10-06T10:38:35",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791112"
+    "wikiDataId": "Q885492"
   },
   {
     "id": 131533,
@@ -26005,7 +25998,7 @@
     "created_at": "2019-10-06T10:38:35",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q1072629"
+    "wikiDataId": null
   },
   {
     "id": 131552,
@@ -26046,7 +26039,7 @@
     "created_at": "2019-10-06T10:38:35",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q743077"
+    "wikiDataId": "Q980917"
   },
   {
     "id": 131554,
@@ -26820,7 +26813,7 @@
     "created_at": "2019-10-06T10:38:35",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q165264"
+    "wikiDataId": "Q46415"
   },
   {
     "id": 131572,
@@ -27417,7 +27410,7 @@
     "created_at": "2019-10-06T10:38:35",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2577281"
+    "wikiDataId": "Q11680729"
   },
   {
     "id": 131588,
@@ -29194,13 +29187,13 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "20.50000000",
-    "longitude": "86.25000000",
+    "latitude": "20.46497000",
+    "longitude": "85.87927000",
     "native": "कटक",
     "population": 606007,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Troc'hañ",
+      "br": "Cuttack",
       "ko": "커택",
       "pt-BR": "Cuttack",
       "pt": "Cuttack",
@@ -29223,7 +29216,7 @@
     "created_at": "2019-10-06T10:38:36",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2022256"
+    "wikiDataId": "Q207324"
   },
   {
     "id": 131635,
@@ -29476,7 +29469,7 @@
     "created_at": "2019-10-06T10:38:36",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q10752928"
+    "wikiDataId": "Q46107"
   },
   {
     "id": 131641,
@@ -30717,7 +30710,7 @@
     "created_at": "2019-10-06T10:38:36",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791189"
+    "wikiDataId": "Q1190862"
   },
   {
     "id": 131676,
@@ -31226,7 +31219,7 @@
     "created_at": "2019-10-06T10:38:36",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q2735418",
     "population_year": 2011
   },
   {
@@ -33076,7 +33069,7 @@
     "created_at": "2019-10-06T10:38:36",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26790326"
+    "wikiDataId": "Q1258440"
   },
   {
     "id": 131732,
@@ -34198,7 +34191,7 @@
     "created_at": "2019-10-06T10:38:37",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q42479"
+    "wikiDataId": "Q1266637"
   },
   {
     "id": 131763,
@@ -35006,7 +34999,7 @@
     "created_at": "2019-10-06T10:38:37",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26789856"
+    "wikiDataId": "Q1264572"
   },
   {
     "id": 131787,
@@ -35473,7 +35466,7 @@
     "created_at": "2019-10-06T10:38:37",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2577657"
+    "wikiDataId": "Q1389472"
   },
   {
     "id": 131798,
@@ -35645,7 +35638,7 @@
     "created_at": "2019-10-06T10:38:37",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q100182",
+    "wikiDataId": "Q956602",
     "population_year": 2011
   },
   {
@@ -36181,25 +36174,20 @@
     "population": 44999,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Toullañ",
-      "ko": "파기",
-      "pt-BR": "Escavação",
-      "pt": "Escavação",
-      "nl": "Graven",
-      "hr": "Kopati",
-      "fa": "حفاری",
-      "de": "Graben",
-      "es": "Excavar",
-      "fr": "Creuser",
-      "ja": "掘る",
-      "it": "Scavare",
-      "zh-CN": "挖",
-      "tr": "Kazmak",
-      "ru": "Копать",
-      "uk": "Копати",
-      "pl": "Kopać",
-      "hi": "खोदना",
-      "ar": "حفر"
+      "br": "Dig",
+      "pt-BR": "Dig",
+      "pt": "Dig",
+      "nl": "Dig",
+      "hr": "Dig",
+      "de": "Dig",
+      "es": "Dig",
+      "fr": "Dig",
+      "ja": "ディーグ",
+      "it": "Dig",
+      "zh-CN": "德埃格",
+      "tr": "Dig",
+      "pl": "Dig",
+      "hi": "डीग"
     },
     "created_at": "2019-10-06T10:38:37",
     "updated_at": "2025-12-02T14:39:31",
@@ -36333,7 +36321,7 @@
     "created_at": "2019-10-06T10:38:37",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q31856848"
+    "wikiDataId": "Q1192618"
   },
   {
     "id": 131818,
@@ -37106,36 +37094,36 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "11.34000000",
-    "longitude": "77.55000000",
+    "latitude": "11.34280000",
+    "longitude": "77.72741000",
     "native": "इरोड",
     "population": 151184,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Erode",
-      "ko": "좀먹다",
+      "ko": "에로드",
       "pt-BR": "Erodir",
       "pt": "Erodir",
       "nl": "Eroderen",
       "hr": "Erodirati",
-      "fa": "فرسایش",
+      "fa": "ارود",
       "de": "Erodieren",
-      "es": "Erosionar",
+      "es": "Erode",
       "fr": "Éroder",
-      "ja": "侵食する",
+      "ja": "イーロードゥ",
       "it": "Erodere",
-      "zh-CN": "侵蚀",
-      "tr": "Aşındırmak",
-      "ru": "Разъедать",
+      "zh-CN": "埃罗德",
+      "tr": "Erode",
+      "ru": "Ироду",
       "uk": "Ерод",
       "pl": "Erodować",
       "hi": "इरोड",
-      "ar": "تآكل"
+      "ar": "ارود"
     },
     "created_at": "2019-10-06T10:38:37",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q15155"
+    "wikiDataId": "Q9824"
   },
   {
     "id": 131842,
@@ -37277,8 +37265,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "27.50000000",
-    "longitude": "78.75000000",
+    "latitude": "27.55879000",
+    "longitude": "78.65692000",
     "native": "एटा",
     "population": 145601,
     "timezone": "Asia/Kolkata",
@@ -37942,7 +37930,7 @@
     "created_at": "2019-10-06T10:38:37",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26789979"
+    "wikiDataId": "Q1525479"
   },
   {
     "id": 131864,
@@ -38561,25 +38549,22 @@
     "population": 20399,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Roc'hioù gall",
+      "br": "French Rocks",
       "ko": "프렌치 록스",
-      "pt-BR": "Rochas Francesas",
-      "pt": "Rochas Francesas",
+      "pt-BR": "French Rocks",
+      "pt": "French Rocks",
       "nl": "Franse rotsen",
-      "hr": "Francusko kamenje",
-      "fa": "سنگ‌های فرانسوی",
-      "de": "Französische Felsen",
-      "es": "Rocas francesas",
-      "fr": "Rochers français",
+      "hr": "French Rocks",
+      "de": "French Rocks",
+      "es": "French Rocks",
+      "fr": "French Rocks",
       "ja": "フレンチロックス",
-      "it": "Rocce francesi",
-      "zh-CN": "法国摇滚",
-      "tr": "Fransız Kayaları",
+      "it": "French Rocks",
+      "zh-CN": "帕恩达瓦普拉",
+      "tr": "French Rocks",
       "ru": "Френч-Рокс",
-      "uk": "Французькі скелі",
-      "pl": "Francuskie skały",
-      "hi": "फ्रांसीसी चट्टानें",
-      "ar": "الصخور الفرنسية"
+      "pl": "French Rocks",
+      "hi": "पांडवपुरा"
     },
     "created_at": "2019-10-06T10:38:38",
     "updated_at": "2025-12-02T14:39:31",
@@ -40168,7 +40153,7 @@
     "created_at": "2019-10-06T10:38:38",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26789435"
+    "wikiDataId": "Q1654883"
   },
   {
     "id": 131921,
@@ -40424,7 +40409,7 @@
     "created_at": "2019-10-06T10:38:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5523278"
   },
   {
     "id": 131927,
@@ -41033,7 +41018,7 @@
     "created_at": "2019-10-06T10:38:38",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26789451"
+    "wikiDataId": "Q1708635"
   },
   {
     "id": 131942,
@@ -41288,7 +41273,7 @@
     "created_at": "2019-10-06T10:38:38",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26789453"
+    "wikiDataId": "Q1706839"
   },
   {
     "id": 131948,
@@ -42456,7 +42441,7 @@
     "created_at": "2019-10-06T10:38:38",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q42517",
+    "wikiDataId": "Q1708160",
     "population_year": 2011
   },
   {
@@ -42540,7 +42525,7 @@
     "created_at": "2019-10-06T10:38:38",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1708160"
+    "wikiDataId": null
   },
   {
     "id": 131980,
@@ -43325,7 +43310,8 @@
     "latitude": "27.50423000",
     "longitude": "76.99938000",
     "native": "गोविन्दगढ़",
-    "population": 10547,
+    "population": 11552,
+    "population_year": 2011,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Govindgarh",
@@ -44816,7 +44802,7 @@
     "created_at": "2019-10-06T10:38:39",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1657026"
+    "wikiDataId": "Q5520711"
   },
   {
     "id": 132046,
@@ -45010,7 +44996,7 @@
       "ko": "구두르",
       "pt-BR": "Gudur",
       "pt": "Gudur",
-      "nl": "Goedertierenheid",
+      "nl": "Gudur",
       "hr": "Gudur",
       "fa": "گودور",
       "de": "Gudur",
@@ -46238,8 +46224,8 @@
     "type_local": "city corporation",
     "level": 3,
     "parent_id": null,
-    "latitude": "12.95000000",
-    "longitude": "76.08333000",
+    "latitude": "13.00715000",
+    "longitude": "76.09620000",
     "native": "हसन",
     "population": 133436,
     "timezone": "Asia/Kolkata",
@@ -46267,7 +46253,7 @@
     "created_at": "2019-10-06T10:38:39",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q956732",
+    "wikiDataId": "Q47264",
     "population_year": 2011
   },
   {
@@ -48943,7 +48929,7 @@
     "created_at": "2019-10-06T10:38:39",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q301821"
+    "wikiDataId": "Q1756169"
   },
   {
     "id": 132155,
@@ -49368,7 +49354,7 @@
     "created_at": "2019-10-06T10:38:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1753651"
+    "wikiDataId": null
   },
   {
     "id": 132165,
@@ -49473,7 +49459,7 @@
     "latitude": "18.30000000",
     "longitude": "73.25000000",
     "native": "इंदापुर",
-    "population": 25515,
+    "population": null,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Indapur",
@@ -50058,7 +50044,7 @@
     "created_at": "2019-10-06T10:38:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q632093"
+    "wikiDataId": "Q200878"
   },
   {
     "id": 132182,
@@ -50189,7 +50175,7 @@
     "created_at": "2019-10-06T10:38:40",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q971581",
+    "wikiDataId": "Q2670444",
     "population_year": 2011
   },
   {
@@ -50403,7 +50389,7 @@
     "created_at": "2019-10-06T10:38:40",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26788831"
+    "wikiDataId": "Q2007114"
   },
   {
     "id": 132192,
@@ -51433,7 +51419,7 @@
     "created_at": "2019-10-06T10:38:40",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q1025468",
     "population_year": 2011
   },
   {
@@ -51604,7 +51590,7 @@
     "created_at": "2019-10-06T10:38:40",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1981913"
   },
   {
     "id": 132223,
@@ -56581,7 +56567,7 @@
     "created_at": "2019-10-06T10:38:41",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26788279",
+    "wikiDataId": "Q2317479",
     "population_year": 2011
   },
   {
@@ -57030,7 +57016,7 @@
     "population": 1253938,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Kêr-benn Kamrup",
+      "br": "Kamrup Metropolitan",
       "ko": "캄럽 메트로폴리탄",
       "pt-BR": "Kamrup Metropolitan",
       "pt": "Kamrup Metropolitan",
@@ -57655,7 +57641,7 @@
     "created_at": "2019-10-06T10:38:41",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q31856807"
+    "wikiDataId": "Q66568"
   },
   {
     "id": 132386,
@@ -58303,7 +58289,7 @@
     "created_at": "2019-10-06T10:38:41",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q42542",
+    "wikiDataId": "Q1729385",
     "population_year": 2011
   },
   {
@@ -59154,7 +59140,7 @@
     "created_at": "2019-10-06T10:38:41",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q746441"
+    "wikiDataId": null
   },
   {
     "id": 132425,
@@ -59885,7 +59871,7 @@
     "created_at": "2019-10-06T10:38:41",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q2299172",
+    "wikiDataId": "Q2082443",
     "population_year": 2011
   },
   {
@@ -61172,7 +61158,7 @@
     "created_at": "2019-10-06T10:38:42",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2273900"
+    "wikiDataId": "Q1949134"
   },
   {
     "id": 132475,
@@ -61861,7 +61847,7 @@
     "created_at": "2019-10-06T10:38:42",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26787510"
+    "wikiDataId": "Q2232961"
   },
   {
     "id": 132491,
@@ -61974,7 +61960,7 @@
       "fa": "خیری سمپلا",
       "de": "Kheri Sampla",
       "es": "Kheri Sampla",
-      "fr": "Échantillon de Kheri",
+      "fr": "Kheri Sampla",
       "ja": "ケリ・サンプラ",
       "it": "Kheri Sampla",
       "zh-CN": "凯里·桑普拉",
@@ -63582,7 +63568,7 @@
     "created_at": "2019-10-06T10:38:42",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q26787532"
+    "wikiDataId": "Q12419686"
   },
   {
     "id": 132532,
@@ -63666,7 +63652,7 @@
     "created_at": "2019-10-06T10:38:43",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26787533"
+    "wikiDataId": "Q2234640"
   },
   {
     "id": 132536,
@@ -63707,7 +63693,7 @@
     "created_at": "2019-10-06T10:38:43",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q861830"
   },
   {
     "id": 132537,
@@ -64007,7 +63993,7 @@
     "created_at": "2019-10-06T10:38:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2237032"
+    "wikiDataId": "Q108933936"
   },
   {
     "id": 132544,
@@ -64305,7 +64291,7 @@
     "created_at": "2019-10-06T10:38:43",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q42618",
+    "wikiDataId": "Q2728994",
     "population_year": 2011
   },
   {
@@ -64543,7 +64529,7 @@
     "population": 57149,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Lezennel",
+      "br": "Kollegal",
       "ko": "콜레갈",
       "pt-BR": "Colegial",
       "pt": "Colegial",
@@ -65471,7 +65457,7 @@
     "created_at": "2019-10-06T10:38:43",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2299121"
+    "wikiDataId": "Q2008189"
   },
   {
     "id": 132582,
@@ -65488,7 +65474,8 @@
     "latitude": "18.64573000",
     "longitude": "74.05909000",
     "native": "कोरेगांव",
-    "population": 24690,
+    "population": 13116,
+    "population_year": 2011,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Koregaon",
@@ -65684,7 +65671,7 @@
     "created_at": "2019-10-06T10:38:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q26786422",
     "population_year": 2011
   },
   {
@@ -66626,7 +66613,7 @@
     "created_at": "2019-10-06T10:38:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2231837"
+    "wikiDataId": null
   },
   {
     "id": 132612,
@@ -69098,8 +69085,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "19.66781000",
-    "longitude": "78.52890000",
+    "latitude": "18.92862000",
+    "longitude": "79.45712000",
     "native": "क्याथमपल्ले",
     "population": 42275,
     "timezone": "Asia/Kolkata",
@@ -70533,7 +70520,7 @@
     "created_at": "2019-10-06T10:38:44",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1748620"
   },
   {
     "id": 132712,
@@ -71689,7 +71676,7 @@
     "created_at": "2019-10-06T10:38:44",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q2446370",
     "population_year": 2011
   },
   {
@@ -72368,7 +72355,7 @@
     "created_at": "2019-10-06T10:38:44",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2241519"
   },
   {
     "id": 132761,
@@ -72478,7 +72465,7 @@
       "nl": "Leteri",
       "hr": "Leteri",
       "fa": "لتری",
-      "de": "Briefe",
+      "de": "Leteri",
       "es": "Letras",
       "fr": "Lettres",
       "ja": "レテリ",
@@ -72707,7 +72694,7 @@
     "created_at": "2019-10-06T10:38:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26786371"
+    "wikiDataId": "Q4991869"
   },
   {
     "id": 132772,
@@ -73262,7 +73249,7 @@
     "created_at": "2019-10-06T10:38:45",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1947352",
+    "wikiDataId": "Q2182763",
     "population_year": 2011
   },
   {
@@ -73867,7 +73854,7 @@
     "created_at": "2019-10-06T10:38:45",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q3827464"
+    "wikiDataId": "Q2240989"
   },
   {
     "id": 132803,
@@ -74982,7 +74969,7 @@
     "created_at": "2019-10-06T10:38:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q736251"
   },
   {
     "id": 132836,
@@ -75293,8 +75280,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "17.56000000",
-    "longitude": "73.40000000",
+    "latitude": "17.92500000",
+    "longitude": "73.65750000",
     "native": "महाबलेश्वर",
     "population": 13598,
     "timezone": "Asia/Kolkata",
@@ -75450,7 +75437,7 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2237479",
+    "wikiDataId": null,
     "population_year": 2011
   },
   {
@@ -76273,7 +76260,7 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q24932356"
   },
   {
     "id": 132873,
@@ -77739,7 +77726,7 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26783828"
+    "wikiDataId": "Q2551277"
   },
   {
     "id": 132911,
@@ -79539,7 +79526,7 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q15386"
+    "wikiDataId": "Q2330577"
   },
   {
     "id": 132956,
@@ -80224,7 +80211,7 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q26782291"
+    "wikiDataId": "Q2445514"
   },
   {
     "id": 132973,
@@ -80396,7 +80383,7 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q956371"
+    "wikiDataId": "Q888908"
   },
   {
     "id": 132977,
@@ -80437,7 +80424,7 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26782310"
+    "wikiDataId": "Q2544307"
   },
   {
     "id": 132978,
@@ -80862,7 +80849,7 @@
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2175311",
+    "wikiDataId": "Q2483909",
     "population_year": 2011
   },
   {
@@ -80881,30 +80868,29 @@
     "population": 26328,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Lun",
-      "ko": "월",
-      "pt-BR": "seg",
-      "pt": "seg",
-      "nl": "Ma",
+      "br": "Mon",
+      "ko": "몬",
+      "pt-BR": "Mon",
+      "pt": "Mon",
+      "nl": "Mon",
       "hr": "Pon",
       "fa": "مون",
       "de": "Mo",
-      "es": "Lun",
-      "fr": "Lun",
-      "ja": "月曜日",
-      "it": "lun",
-      "zh-CN": "星期一",
-      "tr": "Pazartesi",
-      "ru": "Пн",
-      "uk": "Пн",
-      "pl": "Poniedziałek",
-      "hi": "सोमवार",
-      "ar": "الاثنين"
+      "es": "Mon",
+      "fr": "Mon",
+      "ja": "モン",
+      "it": "Mon",
+      "zh-CN": "摩恩",
+      "tr": "Mon",
+      "ru": "Мон",
+      "uk": "Мон",
+      "pl": "Mon",
+      "hi": "मोन"
     },
     "created_at": "2019-10-06T10:38:46",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2339648",
+    "wikiDataId": "Q3860362",
     "population_year": 2011
   },
   {
@@ -80989,7 +80975,7 @@
     "created_at": "2019-10-06T10:38:47",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26782317"
+    "wikiDataId": "Q2546781"
   },
   {
     "id": 132993,
@@ -81071,7 +81057,7 @@
     "created_at": "2019-10-06T10:38:47",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q42737"
+    "wikiDataId": "Q2484039"
   },
   {
     "id": 132996,
@@ -81246,7 +81232,7 @@
     "created_at": "2019-10-06T10:38:47",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26782328",
+    "wikiDataId": "Q2546870",
     "population_year": 2011
   },
   {
@@ -81848,7 +81834,7 @@
     "created_at": "2019-10-06T10:38:47",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26782335"
+    "wikiDataId": "Q967663"
   },
   {
     "id": 133015,
@@ -82017,7 +82003,7 @@
     "created_at": "2019-10-06T10:38:47",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26782341"
+    "wikiDataId": "Q2725579"
   },
   {
     "id": 133019,
@@ -82291,7 +82277,7 @@
     "population": 9356962,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Kêr-benn Mumbai",
+      "br": "Mumbai Suburban",
       "ko": "뭄바이 교외",
       "pt-BR": "Subúrbio de Mumbai",
       "pt": "Subúrbio de Mumbai",
@@ -85038,7 +85024,7 @@
     "population": 5605,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Dereat",
+      "br": "Mattur",
       "ko": "마투르",
       "pt-BR": "Mattur",
       "pt": "Mattur",
@@ -85061,7 +85047,7 @@
     "created_at": "2019-10-06T10:38:48",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1155053"
+    "wikiDataId": null
   },
   {
     "id": 133092,
@@ -85400,7 +85386,7 @@
     "created_at": "2019-10-06T10:38:48",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q3824950",
+    "wikiDataId": "Q2768880",
     "population_year": 2011
   },
   {
@@ -87550,7 +87536,7 @@
     "created_at": "2019-10-06T10:38:48",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q17077386"
   },
   {
     "id": 133154,
@@ -88149,7 +88135,7 @@
     "created_at": "2019-10-06T10:38:50",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q15261015"
+    "wikiDataId": "Q12435116"
   },
   {
     "id": 133169,
@@ -88407,7 +88393,7 @@
     "created_at": "2019-10-06T10:38:50",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q2317356",
     "population_year": 2011
   },
   {
@@ -89043,7 +89029,7 @@
       "ja": "ナワンシャール",
       "it": "Nawanshahr",
       "zh-CN": "纳万沙尔",
-      "tr": "Nevşehir",
+      "tr": "Nawanshahr",
       "ru": "Наваншахр",
       "uk": "Наваншахр",
       "pl": "Nawanshahr",
@@ -89111,8 +89097,8 @@
     "type_local": "municipal council",
     "level": 3,
     "parent_id": null,
-    "latitude": "24.75000000",
-    "longitude": "85.50000000",
+    "latitude": "24.88670000",
+    "longitude": "85.54364000",
     "native": "नवादा",
     "population": 98029,
     "timezone": "Asia/Kolkata",
@@ -89140,7 +89126,7 @@
     "created_at": "2019-10-06T10:38:50",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q100067",
+    "wikiDataId": "Q1929549",
     "population_year": 2011
   },
   {
@@ -89742,7 +89728,7 @@
     "created_at": "2019-10-06T10:38:51",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q15383"
+    "wikiDataId": "Q61434"
   },
   {
     "id": 133207,
@@ -89785,7 +89771,7 @@
     "created_at": "2019-10-06T10:38:51",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2446357"
   },
   {
     "id": 133208,
@@ -90125,7 +90111,7 @@
     "created_at": "2019-10-06T10:38:51",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26780956"
+    "wikiDataId": "Q2542663"
   },
   {
     "id": 133216,
@@ -90903,7 +90889,7 @@
     "created_at": "2019-10-06T10:38:51",
     "updated_at": "2025-12-02T17:29:56",
     "flag": 1,
-    "wikiDataId": "Q693367"
+    "wikiDataId": null
   },
   {
     "id": 133236,
@@ -92458,7 +92444,7 @@
     "created_at": "2019-10-06T10:38:51",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2228677"
+    "wikiDataId": "Q13001074"
   },
   {
     "id": 133275,
@@ -93768,8 +93754,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "18.25000000",
-    "longitude": "76.16667000",
+    "latitude": "18.16666667",
+    "longitude": "76.05000000",
     "native": "उस्मानाबाद",
     "population": null,
     "timezone": "Asia/Kolkata",
@@ -95251,7 +95237,7 @@
       "ja": "パラサ",
       "it": "Palasa",
       "zh-CN": "帕拉萨",
-      "tr": "Saray",
+      "tr": "Palasa",
       "ru": "Паласа",
       "uk": "Паласа",
       "pl": "Palasa",
@@ -96076,7 +96062,7 @@
     "created_at": "2019-10-06T10:38:52",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1797389"
+    "wikiDataId": null
   },
   {
     "id": 133362,
@@ -96204,7 +96190,7 @@
     "created_at": "2019-10-06T10:38:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q3786783",
+    "wikiDataId": "Q2764242",
     "population_year": 2011
   },
   {
@@ -96669,7 +96655,7 @@
     "created_at": "2019-10-06T10:38:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2720089"
+    "wikiDataId": null
   },
   {
     "id": 133376,
@@ -97515,7 +97501,7 @@
       "ja": "ポウニ",
       "it": "Pauni",
       "zh-CN": "保尼",
-      "tr": "Rehin",
+      "tr": "Pauni",
       "ru": "Пауни",
       "uk": "Павні",
       "pl": "Pawni",
@@ -97697,7 +97683,7 @@
     "created_at": "2019-10-06T10:38:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q7159047"
+    "wikiDataId": "Q7159046"
   },
   {
     "id": 133402,
@@ -98003,7 +97989,7 @@
     "created_at": "2019-10-06T10:38:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2716197",
+    "wikiDataId": null,
     "population_year": 2011
   },
   {
@@ -98286,7 +98272,7 @@
       "ko": "페렌",
       "pt-BR": "Peren",
       "pt": "Peren",
-      "nl": "Vasten",
+      "nl": "Peren",
       "hr": "Peren",
       "fa": "پرن",
       "de": "Peren",
@@ -99166,7 +99152,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26780840"
+    "wikiDataId": "Q1523018"
   },
   {
     "id": 133439,
@@ -101104,7 +101090,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q1636939"
+    "wikiDataId": null
   },
   {
     "id": 133489,
@@ -101232,7 +101218,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q15190",
+    "wikiDataId": "Q921719",
     "population_year": 2011
   },
   {
@@ -101288,8 +101274,8 @@
     "type_local": "town panchayat",
     "level": 3,
     "parent_id": null,
-    "latitude": "13.33015000",
-    "longitude": "80.14577000",
+    "latitude": "10.10338000",
+    "longitude": "78.84624000",
     "native": "पुदुवायल",
     "population": 11284,
     "timezone": "Asia/Kolkata",
@@ -101317,7 +101303,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q2229546",
     "population_year": 2011
   },
   {
@@ -101808,7 +101794,6 @@
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Rannvro Pune",
-      "ko": "푸네 지부",
       "pt-BR": "Divisão de Pune",
       "pt": "Divisão de Pune",
       "nl": "Pune-divisie",
@@ -101819,11 +101804,9 @@
       "fr": "Division de Pune",
       "ja": "プネ地区",
       "it": "Divisione di Pune",
-      "zh-CN": "浦那分部",
       "tr": "Pune Bölümü",
-      "ru": "Дивизион Пуна",
-      "uk": "Дивізіон Пуне",
-      "pl": "Dywizja Pune",
+      "uk": "Пуне",
+      "pl": "Pune Division",
       "hi": "पुणे डिवीजन",
       "ar": "قسم بوني"
     },
@@ -102056,8 +102039,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "25.81614000",
-    "longitude": "87.40708000",
+    "latitude": "25.78000000",
+    "longitude": "87.47000000",
     "native": "पूर्णिया",
     "population": 310817,
     "timezone": "Asia/Kolkata",
@@ -102085,7 +102068,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q100082"
+    "wikiDataId": "Q1771762"
   },
   {
     "id": 133513,
@@ -102362,7 +102345,8 @@
     "latitude": "13.44189000",
     "longitude": "79.55314000",
     "native": "पुत्तूर",
-    "population": 53061,
+    "population": 54092,
+    "population_year": 2011,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Puttur",
@@ -102993,7 +102977,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q15132884"
   },
   {
     "id": 133534,
@@ -103781,7 +103765,8 @@
     "latitude": "23.28636000",
     "longitude": "79.68962000",
     "native": "पाटन",
-    "population": 13779,
+    "population": 14624,
+    "population_year": 2011,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Patan",
@@ -104103,7 +104088,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q26780851"
   },
   {
     "id": 133564,
@@ -104144,7 +104129,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q26780853"
   },
   {
     "id": 133565,
@@ -105097,7 +105082,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2286310"
+    "wikiDataId": "Q1922254"
   },
   {
     "id": 133588,
@@ -105112,7 +105097,7 @@
     "latitude": "18.57000000",
     "longitude": "73.13000000",
     "native": "रायगढ़",
-    "population": 150019,
+    "population": null,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Raigarh",
@@ -105138,7 +105123,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2286310"
+    "wikiDataId": null
   },
   {
     "id": 133589,
@@ -105222,7 +105207,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q1815223",
+    "wikiDataId": "Q2350113",
     "population_year": 2011
   },
   {
@@ -105481,7 +105466,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q427679",
+    "wikiDataId": null,
     "population_year": 2011
   },
   {
@@ -105741,7 +105726,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2010452"
+    "wikiDataId": "Q58658337"
   },
   {
     "id": 133606,
@@ -107544,7 +107529,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1805059"
+    "wikiDataId": "Q2087566"
   },
   {
     "id": 133654,
@@ -107756,7 +107741,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q583739"
   },
   {
     "id": 133661,
@@ -108966,7 +108951,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q542856",
+    "wikiDataId": "Q721277",
     "population_year": 2011
   },
   {
@@ -109237,7 +109222,8 @@
     "latitude": "27.16371000",
     "longitude": "84.32342000",
     "native": "रामनगर",
-    "population": 51244,
+    "population": 48411,
+    "population_year": 2011,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Ramnagar",
@@ -109362,7 +109348,8 @@
     "latitude": "25.26907000",
     "longitude": "83.02971000",
     "native": "रामनगर",
-    "population": 51244,
+    "population": 49132,
+    "population_year": 2011,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Ramnagar",
@@ -109725,7 +109712,7 @@
     "created_at": "2019-10-06T10:38:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1605050"
+    "wikiDataId": null
   },
   {
     "id": 133714,
@@ -110070,7 +110057,7 @@
     "created_at": "2019-10-06T10:38:55",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q733323",
     "population_year": 2011
   },
   {
@@ -110312,19 +110299,18 @@
       "ko": "레이",
       "pt-BR": "Raio",
       "pt": "Raio",
-      "nl": "Straal",
+      "nl": "Rāy",
       "hr": "Zraka",
       "fa": "ری",
-      "de": "Strahl",
+      "de": "Ray",
       "es": "Rayo",
       "fr": "Rayon",
       "ja": "レイ",
-      "it": "Raggio",
-      "zh-CN": "射线",
-      "tr": "Işın",
+      "it": "Ray",
+      "tr": "Ray",
       "ru": "Рэй",
       "uk": "Рей",
-      "pl": "Promień",
+      "pl": "Ray",
       "hi": "रे",
       "ar": "راي"
     },
@@ -110486,11 +110472,11 @@
       "ko": "레이백",
       "pt-BR": "Raybag",
       "pt": "Raybag",
-      "nl": "Straalzak",
+      "nl": "Raybag",
       "hr": "Raybag",
       "fa": "ری‌بگ",
       "de": "Raybag",
-      "es": "Bolsa de rayos",
+      "es": "Raybag",
       "fr": "Raybag",
       "ja": "レイバッグ",
       "it": "Raybag",
@@ -110498,7 +110484,7 @@
       "tr": "Raybag",
       "ru": "Рэйбаг",
       "uk": "Рейбег",
-      "pl": "Torba na promienie",
+      "pl": "Raybag",
       "hi": "रेबैग",
       "ar": "رايباغ"
     },
@@ -110548,7 +110534,7 @@
     "created_at": "2019-10-06T10:38:55",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q3537413"
+    "wikiDataId": "Q11102384"
   },
   {
     "id": 133733,
@@ -111642,20 +111628,15 @@
       "pt-BR": "Monte São Tomás",
       "pt": "Monte São Tomás",
       "nl": "Sint Thomasberg",
-      "hr": "Brdo Svetog Tome",
-      "fa": "کوه سنت توماس",
+      "hr": "Saint Thomas Mount",
       "de": "Saint Thomas Mount",
       "es": "Monte de Santo Tomás",
       "fr": "Mont Saint-Thomas",
       "ja": "セントトーマスマウント",
       "it": "Monte San Tommaso",
-      "zh-CN": "圣托马斯山",
       "tr": "Aziz Thomas Dağı",
-      "ru": "Гора Святого Фомы",
-      "uk": "Гора Святого Томаса",
       "pl": "Góra Świętego Tomasza",
-      "hi": "सेंट थॉमस माउंट",
-      "ar": "جبل القديس توماس"
+      "hi": "सेंट थॉमस माउंट"
     },
     "created_at": "2019-10-06T10:38:55",
     "updated_at": "2025-12-02T14:39:31",
@@ -112049,7 +112030,7 @@
     "created_at": "2019-10-06T10:38:55",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1925191"
   },
   {
     "id": 133768,
@@ -113031,7 +113012,7 @@
     "created_at": "2019-10-06T10:38:55",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q1945445"
+    "wikiDataId": null
   },
   {
     "id": 133794,
@@ -113421,7 +113402,7 @@
     "created_at": "2019-10-06T10:38:55",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26780575"
+    "wikiDataId": "Q567954"
   },
   {
     "id": 133803,
@@ -113695,8 +113676,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "26.20600000",
-    "longitude": "96.81000000",
+    "latitude": "26.19545833",
+    "longitude": "93.86240278",
     "native": "सरूपथार",
     "population": 9827,
     "timezone": "Asia/Kolkata",
@@ -113996,21 +113977,18 @@
     "translations": {
       "br": "Rann Satara",
       "ko": "사타라 디비전",
-      "pt-BR": "Divisão Satara",
-      "pt": "Divisão Satara",
+      "pt-BR": "Satara Division",
+      "pt": "Satara Division",
       "nl": "Satara-divisie",
-      "hr": "Divizija Satara",
+      "hr": "Satara Division",
       "fa": "بخش ساتارا",
       "de": "Satara-Division",
       "es": "División Satara",
       "fr": "Division de Satara",
       "ja": "サタラ地区",
       "it": "Divisione Satara",
-      "zh-CN": "萨塔拉师",
       "tr": "Satara Bölümü",
-      "ru": "Дивизия Сатара",
-      "uk": "Дивізіон Сатара",
-      "pl": "Dywizja Satara",
+      "pl": "Satara Division",
       "hi": "सतारा डिवीजन",
       "ar": "قسم ساتارا"
     },
@@ -114409,7 +114387,7 @@
     "created_at": "2019-10-06T10:38:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1006355"
   },
   {
     "id": 133827,
@@ -115946,7 +115924,7 @@
     "created_at": "2019-10-06T10:38:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q1122693",
     "population_year": 2011
   },
   {
@@ -116201,7 +116179,7 @@
     "created_at": "2019-10-06T10:38:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q26795347"
+    "wikiDataId": "Q7498229"
   },
   {
     "id": 133874,
@@ -116288,7 +116266,7 @@
     "created_at": "2019-10-06T10:38:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q26780636",
+    "wikiDataId": "Q7498566",
     "population_year": 2011
   },
   {
@@ -117122,7 +117100,7 @@
     "latitude": "21.23742000",
     "longitude": "76.22558000",
     "native": "शाहपुर",
-    "population": 17767,
+    "population": null,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Shahpur",
@@ -117208,7 +117186,8 @@
     "latitude": "29.35010000",
     "longitude": "77.55160000",
     "native": "शाहपुर",
-    "population": 17767,
+    "population": 20154,
+    "population_year": 2011,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Shahpur",
@@ -117586,8 +117565,8 @@
     "type_local": "municipality",
     "level": 3,
     "parent_id": null,
-    "latitude": "23.50000000",
-    "longitude": "76.25000000",
+    "latitude": "23.42637000",
+    "longitude": "76.27775000",
     "native": "शाजापुर",
     "population": 69263,
     "timezone": "Asia/Kolkata",
@@ -117615,7 +117594,7 @@
     "created_at": "2019-10-06T10:38:56",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2449803",
+    "wikiDataId": "Q2349914",
     "population_year": 2011
   },
   {
@@ -117916,7 +117895,7 @@
     "created_at": "2019-10-06T10:38:57",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q15261172"
+    "wikiDataId": null
   },
   {
     "id": 133919,
@@ -118301,7 +118280,7 @@
     "created_at": "2019-10-06T10:38:57",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26780648"
+    "wikiDataId": "Q3960453"
   },
   {
     "id": 133929,
@@ -119405,7 +119384,7 @@
       "ko": "시노르",
       "pt-BR": "Sinor",
       "pt": "Sinor",
-      "nl": "Zonde",
+      "nl": "Sinor",
       "hr": "Sinor",
       "fa": "سینور",
       "de": "Sinor",
@@ -120157,7 +120136,7 @@
     "created_at": "2019-10-06T10:38:57",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2231220"
   },
   {
     "id": 133973,
@@ -120210,8 +120189,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "9.92762000",
-    "longitude": "78.53763000",
+    "latitude": "9.84869700",
+    "longitude": "78.48277500",
     "native": "शिवगंगा",
     "population": 40129,
     "timezone": "Asia/Kolkata",
@@ -120239,7 +120218,7 @@
     "created_at": "2019-10-06T10:38:57",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q15195"
+    "wikiDataId": "Q1025396"
   },
   {
     "id": 133975,
@@ -121297,12 +121276,12 @@
       "fr": "Sorbhog",
       "ja": "ソルボグ",
       "it": "Sorbo",
-      "zh-CN": "山梨树",
+      "zh-CN": "萨尔博格",
       "tr": "Sorbhog",
       "ru": "Сорбхог",
       "uk": "Сорбхог",
-      "pl": "Jarząb",
-      "hi": "शर्बत",
+      "pl": "Sorbhog",
+      "hi": "सरभोग",
       "ar": "سوربوج"
     },
     "created_at": "2019-10-06T10:38:58",
@@ -121518,7 +121497,7 @@
     "created_at": "2019-10-06T10:38:58",
     "updated_at": "2025-12-02T17:03:53",
     "flag": 1,
-    "wikiDataId": "Q2061938"
+    "wikiDataId": null
   },
   {
     "id": 134011,
@@ -121704,7 +121683,7 @@
     "created_at": "2019-10-06T10:38:58",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26780029"
+    "wikiDataId": "Q7553482"
   },
   {
     "id": 134016,
@@ -122579,7 +122558,7 @@
     "latitude": "29.75534000",
     "longitude": "78.11034000",
     "native": "सुल्तानपुर",
-    "population": 10268,
+    "population": null,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Sultanpur",
@@ -123483,7 +123462,7 @@
       "pt-BR": "Sagar",
       "pt": "Sagar",
       "nl": "Sagar",
-      "hr": "Šećer",
+      "hr": "Sagar",
       "fa": "ساگار",
       "de": "Sagar",
       "es": "Sagar",
@@ -123493,7 +123472,6 @@
       "zh-CN": "萨加尔",
       "tr": "Sagar",
       "ru": "Сагар",
-      "uk": "Цукор",
       "pl": "Sagar",
       "hi": "सागर",
       "ar": "ساجار"
@@ -123525,7 +123503,7 @@
       "pt-BR": "Sagar",
       "pt": "Sagar",
       "nl": "Sagar",
-      "hr": "Šećer",
+      "hr": "Sagar",
       "fa": "ساگار",
       "de": "Sagar",
       "es": "Sagar",
@@ -123535,7 +123513,6 @@
       "zh-CN": "萨加尔",
       "tr": "Sagar",
       "ru": "Сагар",
-      "uk": "Цукор",
       "pl": "Sagar",
       "hi": "सागर",
       "ar": "ساجار"
@@ -123543,7 +123520,7 @@
     "created_at": "2019-10-06T10:38:58",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1854670"
+    "wikiDataId": null
   },
   {
     "id": 134063,
@@ -123584,7 +123561,7 @@
     "created_at": "2019-10-06T10:38:58",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2726255"
+    "wikiDataId": null
   },
   {
     "id": 134064,
@@ -125403,7 +125380,7 @@
     "created_at": "2019-10-06T10:38:58",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2301717",
+    "wikiDataId": "Q633446",
     "population_year": 2011
   },
   {
@@ -126504,22 +126481,22 @@
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Thane",
-      "ko": "토 반",
+      "ko": "타네",
       "pt-BR": "Thane",
       "pt": "Thane",
       "nl": "Thane",
-      "hr": "Ratnik",
+      "hr": "Thane",
       "fa": "تان",
       "de": "Thane",
       "es": "Thane",
       "fr": "Thane",
       "ja": "タネー",
       "it": "Thane",
-      "zh-CN": "领主",
+      "zh-CN": "塔那",
       "tr": "Thane",
       "ru": "Тане",
       "uk": "Тане",
-      "pl": "Szlachcic angielski",
+      "pl": "Thane",
       "hi": "थाइन",
       "ar": "ثين"
     },
@@ -126802,14 +126779,14 @@
     "translations": {
       "br": "Theni",
       "ko": "테니",
-      "pt-BR": "Então",
-      "pt": "Então",
+      "pt-BR": "Theni",
+      "pt": "Theni",
       "nl": "Theni",
       "hr": "Theni",
       "fa": "تنی",
       "de": "Theni",
-      "es": "Entonces",
-      "fr": "Alors",
+      "es": "Theni",
+      "fr": "Theni",
       "ja": "テニ",
       "it": "Theni",
       "zh-CN": "泰尼",
@@ -126817,7 +126794,6 @@
       "ru": "Тени",
       "uk": "Тені",
       "pl": "Theni",
-      "hi": "तब मैं",
       "ar": "ثيني"
     },
     "created_at": "2019-10-06T10:38:59",
@@ -127299,7 +127275,7 @@
     "created_at": "2019-10-06T10:38:59",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q2086198",
+    "wikiDataId": "Q2299080",
     "population_year": 2011
   },
   {
@@ -127643,7 +127619,7 @@
     "created_at": "2019-10-06T10:38:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26780117"
+    "wikiDataId": "Q952853"
   },
   {
     "id": 134171,
@@ -129012,7 +128988,7 @@
       "tr": "Tonk",
       "ru": "Тонк",
       "uk": "Тонк",
-      "pl": "Grzmocić",
+      "pl": "Tonk",
       "hi": "टोंक",
       "ar": "تونك"
     },
@@ -129148,7 +129124,7 @@
     "created_at": "2019-10-06T10:38:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q26778822",
+    "wikiDataId": "Q2719283",
     "population_year": 2011
   },
   {
@@ -129190,7 +129166,7 @@
     "created_at": "2019-10-06T10:38:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q2483323",
+    "wikiDataId": "Q123256412",
     "population_year": 2011
   },
   {
@@ -130971,8 +130947,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "13.50000000",
-    "longitude": "74.87000000",
+    "latitude": "13.33467000",
+    "longitude": "74.74617000",
     "native": "उडुपी",
     "population": 165401,
     "timezone": "Asia/Kolkata",
@@ -131000,7 +130976,7 @@
     "created_at": "2019-10-06T10:39:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1483337"
+    "wikiDataId": "Q584295"
   },
   {
     "id": 134261,
@@ -131127,7 +131103,7 @@
     "created_at": "2019-10-06T10:39:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q735101",
+    "wikiDataId": "Q1025291",
     "population_year": 2011
   },
   {
@@ -131152,12 +131128,12 @@
       "ko": "우클라나",
       "pt-BR": "Uklana",
       "pt": "Uklana",
-      "nl": "Oekraïne",
+      "nl": "Uklana",
       "hr": "Ukrajina",
       "fa": "اوکلانا",
       "de": "Uklana",
       "es": "Uklana",
-      "fr": "Royaume-Uni",
+      "fr": "Uklana",
       "ja": "ウクラナ",
       "it": "Uklana",
       "zh-CN": "乌克拉纳",
@@ -131851,14 +131827,14 @@
       "fa": "آنهل",
       "de": "Unhel",
       "es": "Unhel",
-      "fr": "Désactiver",
+      "fr": "Unhel",
       "ja": "ウンヘル",
       "it": "Unhel",
       "zh-CN": "安赫尔",
       "tr": "Unhel",
       "ru": "Унхел",
       "uk": "Унхель",
-      "pl": "Niezrozumiany",
+      "pl": "Unhel",
       "hi": "उन्हेल",
       "ar": "أونهل"
     },
@@ -133051,11 +133027,10 @@
       "fr": "Vagator",
       "ja": "ヴァガトール",
       "it": "Vagatore",
-      "zh-CN": "流浪者",
       "tr": "Vagator",
       "ru": "Вагатор",
       "uk": "Вагатор",
-      "pl": "Wędrownik",
+      "pl": "Vagator",
       "hi": "वागाटोर",
       "ar": "فاجاتور"
     },
@@ -134309,7 +134284,7 @@
     "created_at": "2019-10-06T10:39:00",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q15206"
+    "wikiDataId": "Q300577"
   },
   {
     "id": 134342,
@@ -135364,7 +135339,7 @@
     "population": 48289,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Gweladenniñ",
+      "br": "Vite",
       "ko": "비테",
       "pt-BR": "Vite",
       "pt": "Vite",
@@ -135470,7 +135445,7 @@
     "created_at": "2019-10-06T10:39:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2465654"
   },
   {
     "id": 134376,
@@ -136249,7 +136224,7 @@
     "created_at": "2019-10-06T10:39:01",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q15399"
+    "wikiDataId": "Q25563103"
   },
   {
     "id": 134396,
@@ -136524,16 +136499,16 @@
     "translations": {
       "br": "Weir",
       "ko": "워",
-      "pt-BR": "Nós",
-      "pt": "Nós",
+      "pt-BR": "Weir",
+      "pt": "Weir",
       "nl": "Weir",
       "hr": "Weir",
       "fa": "ور",
       "de": "Weir",
-      "es": "Nosotros",
-      "fr": "Nous",
+      "es": "Weir",
+      "fr": "Weir",
       "ja": "ワー",
-      "it": "Chi",
+      "it": "Weir",
       "zh-CN": "韦尔",
       "tr": "Weir",
       "ru": "Вер",
@@ -136621,7 +136596,7 @@
     "created_at": "2019-10-06T10:39:01",
     "updated_at": "2025-12-02T17:03:53",
     "flag": 1,
-    "wikiDataId": "Q549807"
+    "wikiDataId": null
   },
   {
     "id": 134406,
@@ -137432,7 +137407,7 @@
     "created_at": "2019-10-06T10:39:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q26777777"
   },
   {
     "id": 134438,
@@ -137517,7 +137492,7 @@
     "created_at": "2019-10-06T10:39:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q8064255"
   },
   {
     "id": 134440,
@@ -137964,25 +137939,24 @@
     "population_year": 2011,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Hent Abu",
+      "br": "Abu Road",
       "ko": "아부 로드",
-      "pt-BR": "Estrada Abu",
-      "pt": "Estrada Abu",
+      "pt-BR": "Abu Road",
+      "pt": "Abu Road",
       "nl": "Abu Road",
       "hr": "Abu Road",
-      "fa": "جاده ابو",
+      "fa": "ابو رواد",
       "de": "Abu-Straße",
-      "es": "Carretera de Abu",
-      "fr": "Route d'Abou",
+      "es": "Abu Road",
+      "fr": "Abu Road",
       "ja": "アブロード",
-      "it": "Strada di Abu",
-      "zh-CN": "阿布路",
-      "tr": "Ebu Yolu",
+      "it": "Abu Road",
+      "zh-CN": "阿布罗德",
+      "tr": "Abu Road",
       "ru": "Абу-роуд",
       "uk": "Абу-роуд",
       "pl": "Abu Road",
-      "hi": "अबू रोड",
-      "ar": "طريق أبو"
+      "hi": "अबू रोड"
     },
     "created_at": "2019-10-06T10:39:01",
     "updated_at": "2025-12-02T14:38:56",
@@ -139144,9 +139118,7 @@
       "fr": "Bloc de développement communautaire d'Arambagh",
       "ja": "アラムバグコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Arambagh",
-      "zh-CN": "Arambagh 社区发展街区",
       "tr": "Arambagh topluluk geliştirme bloğu",
-      "ru": "квартал развития общины Арамбаг",
       "uk": "Блок розвитку громади Арамбах",
       "pl": "Blok rozwoju społeczności Arambagh",
       "hi": "आरामबाग सामुदायिक विकास खंड",
@@ -139752,9 +139724,8 @@
       "fr": "Bloc de développement communautaire de Bamangola",
       "ja": "バマンゴラコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità Bamangola",
-      "zh-CN": "巴曼戈拉社区发展街区",
       "tr": "Bamangola topluluk geliştirme bloğu",
-      "ru": "квартал развития сообщества Бамангола",
+      "ru": "Бамангола",
       "uk": "Блок розвитку громади Бамангола",
       "pl": "Blok rozwoju społeczności Bamangola",
       "hi": "बामनगोला सामुदायिक विकास खंड",
@@ -139777,8 +139748,8 @@
     "type_local": "census town",
     "level": 4,
     "parent_id": null,
-    "latitude": "26.65000000",
-    "longitude": "89.81666667",
+    "latitude": "26.39436300",
+    "longitude": "89.49583500",
     "native": "बनेश्वर",
     "population": 4841,
     "timezone": "Asia/Kolkata",
@@ -140012,9 +139983,7 @@
       "fr": "Bloc de développement communautaire de Bansihari",
       "ja": "バンシハリコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità Bansihari",
-      "zh-CN": "班西哈里社区发展街区",
       "tr": "Bansihari topluluk geliştirme bloğu",
-      "ru": "квартал развития общины Бансихари",
       "uk": "Блок розвитку громади Бансіхарі",
       "pl": "Blok rozwoju społeczności Bansihari",
       "hi": "बंसीहारी सामुदायिक विकास खंड",
@@ -140125,8 +140094,8 @@
     "type_local": "municipality",
     "level": 3,
     "parent_id": null,
-    "latitude": "22.23333333",
-    "longitude": "88.45000000",
+    "latitude": "22.72154000",
+    "longitude": "88.48198000",
     "native": "बरसात",
     "population": 278435,
     "timezone": "Asia/Kolkata",
@@ -141675,7 +141644,7 @@
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26789881"
+    "wikiDataId": "Q649955"
   },
   {
     "id": 141921,
@@ -141877,7 +141846,6 @@
       "de": "Gemeindeentwicklungsblock Dhaniakhali",
       "es": "Bloque de desarrollo comunitario de Dhaniakhali",
       "fr": "Bloc de développement communautaire de Dhaniakhali",
-      "ja": "ダニアハリ地域開発街区",
       "it": "Blocco di sviluppo della comunità di Dhaniakhali",
       "zh-CN": "Dhaniakhali 社区发展区",
       "tr": "Dhaniakhali topluluk geliştirme bloğu",
@@ -142481,9 +142449,7 @@
       "fr": "Bloc de développement communautaire de Gaighata",
       "ja": "ガイガタコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Gaighata",
-      "zh-CN": "Gaighata 社区发展街区",
       "tr": "Gaighata topluluk geliştirme bloğu",
-      "ru": "квартал развития сообщества Гайгхата",
       "uk": "Блок розвитку громади Гайгата",
       "pl": "Blok rozwoju społeczności Gaighata",
       "hi": "गायघाटा सामुदायिक विकास खंड",
@@ -142945,7 +142911,7 @@
     "latitude": "22.61845000",
     "longitude": "88.75119000",
     "native": "गोपालपुर",
-    "population": 7221,
+    "population": null,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Gopalpur",
@@ -143183,7 +143149,7 @@
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26788928"
+    "wikiDataId": "Q1706592"
   },
   {
     "id": 141956,
@@ -143551,23 +143517,20 @@
     "translations": {
       "br": "Kêr kabloù Hindusthan",
       "ko": "힌두스탄 케이블 타운",
-      "pt-BR": "Cidade dos Cabos de Hindusthan",
-      "pt": "Cidade dos Cabos de Hindusthan",
+      "pt-BR": "Hindusthan Cables Town",
+      "pt": "Hindusthan Cables Town",
       "nl": "Hindusthan Cables Town",
       "hr": "Hindusthan Cables Town",
-      "fa": "شهر کابل‌های هندوستان",
       "de": "Hindusthan Cables Town",
-      "es": "Ciudad de los cables de Hindusthan",
-      "fr": "Ville des câbles de l'Hindoustan",
+      "es": "Hindusthan Cables Town",
+      "fr": "Hindusthan Cables Town",
       "ja": "ヒンドゥスタン・ケーブルタウン",
       "it": "Città di Hindusthan Cables",
-      "zh-CN": "印度斯坦电缆城",
+      "zh-CN": "欣杜斯坦恰布莱镇",
       "tr": "Hindusthan Kabloları Kasabası",
-      "ru": "Город кабелей Хиндустана",
       "uk": "Хіндустан Кейблс Таун",
       "pl": "Hindusthan Cables Town",
-      "hi": "हिंदुस्तान केबल्स टाउन",
-      "ar": "مدينة كابلات هندوستان"
+      "hi": "हिंदुस्तान केबल्स टाउन"
     },
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T16:59:27",
@@ -143729,7 +143692,6 @@
       "fr": "Bloc de développement communautaire d'Indpur",
       "ja": "インドプールコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Indpur",
-      "zh-CN": "Indpur 社区发展街区",
       "tr": "Indpur topluluk geliştirme bloğu",
       "ru": "Блок развития сообщества Индпур",
       "uk": "Блок розвитку громади Індпур",
@@ -144171,7 +144133,7 @@
     "created_at": "2020-05-25T03:04:26",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26788218"
+    "wikiDataId": "Q971904"
   },
   {
     "id": 141979,
@@ -145810,9 +145772,7 @@
       "fr": "Bloc de développement communautaire de Mahishadal",
       "ja": "マヒシャダルコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Mahishadal",
-      "zh-CN": "Mahishadal 社区发展街区",
       "tr": "Mahishadal topluluk geliştirme bloğu",
-      "ru": "квартал развития общины Махишадал",
       "uk": "Блок розвитку громади Махішадал",
       "pl": "Blok rozwoju społeczności Mahishadal",
       "hi": "महिषादल सामुदायिक विकास खंड",
@@ -146026,9 +145986,7 @@
       "fr": "Bloc de développement communautaire de Matiali",
       "ja": "マティアリコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Matiali",
-      "zh-CN": "Matiali 社区发展街区",
       "tr": "Matiali topluluk geliştirme bloğu",
-      "ru": "квартал развития сообщества Матиали",
       "uk": "Блок розвитку громади Матіалі",
       "pl": "Blok rozwoju społeczności Matiali",
       "hi": "मटियाली सामुदायिक विकास खंड",
@@ -146067,7 +146025,6 @@
       "fr": "Bloc de développement communautaire de Matigara",
       "ja": "マティガラコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Matigara",
-      "zh-CN": "Matigara 社区发展街区",
       "tr": "Matigara topluluk geliştirme bloğu",
       "ru": "квартал развития сообщества Матигара",
       "uk": "Блок розвитку громади Матігара",
@@ -146151,9 +146108,7 @@
       "fr": "Bloc de développement communautaire Mejia",
       "ja": "メヒアコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Mejia",
-      "zh-CN": "梅希亚社区发展街区",
       "tr": "Mejia topluluk geliştirme bloğu",
-      "ru": "квартал развития сообщества Мехия",
       "uk": "Блок розвитку громади Мехія",
       "pl": "Blok rozwoju społeczności Mejia",
       "hi": "मेजिया सामुदायिक विकास खंड",
@@ -146509,7 +146464,7 @@
     "created_at": "2020-05-25T03:04:27",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q2733965"
+    "wikiDataId": "Q60624889"
   },
   {
     "id": 142035,
@@ -146797,9 +146752,7 @@
       "fr": "Bloc de développement communautaire de Namkhana",
       "ja": "ナムカナコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità Namkhana",
-      "zh-CN": "Namkhana 社区发展街区",
       "tr": "Namkhana topluluk geliştirme bloğu",
-      "ru": "квартал развития общины Намхана",
       "uk": "Блок розвитку громади Намхана",
       "pl": "Blok rozwoju społeczności Namkhana",
       "hi": "नामखाना सामुदायिक विकास खंड",
@@ -146893,7 +146846,7 @@
     "created_at": "2020-05-25T03:04:27",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q26792206"
+    "wikiDataId": "Q6468093"
   },
   {
     "id": 142044,
@@ -146923,9 +146876,7 @@
       "fr": "Bloc de développement communautaire de Nayagram",
       "ja": "ナヤグラムコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Nayagram",
-      "zh-CN": "Nayagram 社区发展街区",
       "tr": "Nayagram topluluk geliştirme bloğu",
-      "ru": "Блок развития сообщества Nayagram",
       "uk": "Блок розвитку громади Наяграм",
       "pl": "Blok rozwoju społeczności Nayagram",
       "hi": "नयाग्राम सामुदायिक विकास खंड",
@@ -147526,9 +147477,7 @@
       "fr": "Bloc de développement communautaire de Puncha",
       "ja": "パンチャコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Puncha",
-      "zh-CN": "Puncha社区发展街区",
       "tr": "Puncha topluluk geliştirme bloğu",
-      "ru": "квартал развития сообщества Пунча",
       "uk": "Блок розвитку громади Пунча",
       "pl": "Blok rozwoju społeczności Puncha",
       "hi": "पुंचा सामुदायिक विकास खंड",
@@ -147827,9 +147776,7 @@
       "fr": "Bloc de développement communautaire de Rajnagar",
       "ja": "ラジナガルコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Rajnagar",
-      "zh-CN": "Rajnagar 社区发展街区",
       "tr": "Rajnagar topluluk geliştirme bloğu",
-      "ru": "Блок развития сообщества Раджнагар",
       "uk": "Блок розвитку громади Раджнагар",
       "pl": "Blok rozwoju społeczności Rajnagar",
       "hi": "राजनगर सामुदायिक विकास खंड",
@@ -148185,7 +148132,7 @@
     "created_at": "2020-05-25T03:04:27",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q26792211"
   },
   {
     "id": 142076,
@@ -148303,9 +148250,7 @@
       "fr": "Bloc de développement communautaire de Salanpur",
       "ja": "サランプルコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Salanpur",
-      "zh-CN": "萨兰普尔社区发展街区",
       "tr": "Salanpur toplum kalkınma bloğu",
-      "ru": "квартал развития сообщества Саланпур",
       "uk": "Блок розвитку громади Саланпур",
       "pl": "Blok rozwoju społeczności Salanpur",
       "hi": "सालनपुर सामुदायिक विकास खंड",
@@ -148518,9 +148463,7 @@
       "fr": "Bloc de développement communautaire de Santuri",
       "ja": "サントゥリコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Santuri",
-      "zh-CN": "Santuri 社区发展街区",
       "tr": "Santuri topluluk geliştirme bloğu",
-      "ru": "квартал развития сообщества Сантури",
       "uk": "Блок розвитку громади Сантурі",
       "pl": "Blok rozwoju społeczności Santuri",
       "hi": "संतुरी सामुदायिक विकास खंड",
@@ -148827,7 +148770,7 @@
     "created_at": "2020-05-25T03:04:27",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26779999"
+    "wikiDataId": "Q7553252"
   },
   {
     "id": 142091,
@@ -148882,8 +148825,8 @@
     "type_local": "census town",
     "level": 4,
     "parent_id": null,
-    "latitude": "27.00000000",
-    "longitude": "88.14000000",
+    "latitude": "26.96199700",
+    "longitude": "88.26836700",
     "native": "सोनादा",
     "population": 11635,
     "timezone": "Asia/Kolkata",
@@ -148985,9 +148928,7 @@
       "fr": "Bloc de développement communautaire de Sonarpur",
       "ja": "ソナープルコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Sonarpur",
-      "zh-CN": "Sonarpur 社区发展街区",
       "tr": "Sonarpur toplum geliştirme bloğu",
-      "ru": "квартал развития сообщества Сонарпур",
       "uk": "Блок розвитку громади Сонарпур",
       "pl": "Blok rozwoju społeczności Sonarpur",
       "hi": "सोनारपुर सामुदायिक विकास खंड",
@@ -149198,9 +149139,7 @@
       "fr": "Bloc de développement communautaire de Swarupnagar",
       "ja": "スワルプナガルコミュニティ開発ブロック",
       "it": "Blocco di sviluppo della comunità di Swarupnagar",
-      "zh-CN": "Swarupnagar 社区发展街区",
       "tr": "Swarupnagar topluluk geliştirme bloğu",
-      "ru": "Блок развития сообщества Сварупнагар",
       "uk": "Блок розвитку громади Сварупнагар",
       "pl": "Blok rozwoju społeczności Swarupnagar",
       "hi": "स्वरूपनगर सामुदायिक विकास खंड",
@@ -150487,7 +150426,7 @@
     "created_at": "2020-07-05T04:34:12",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q26791353"
+    "wikiDataId": "Q796509"
   },
   {
     "id": 143762,
@@ -152275,7 +152214,7 @@
       "es": "Gaini",
       "fr": "Gaini",
       "ja": "ガイニ",
-      "it": "Guadagnare",
+      "it": "Gaini",
       "zh-CN": "盖尼",
       "tr": "Gaini",
       "ru": "Гайни",
@@ -152587,8 +152526,8 @@
   {
     "id": 147484,
     "name": "Indragarh",
-    "state_id": 4022,
-    "state_code": "UP",
+    "state_id": 4014,
+    "state_code": "RJ",
     "country_id": 101,
     "country_code": "IN",
     "type": "city",
@@ -153802,8 +153741,8 @@
   {
     "id": 147522,
     "name": "Munsyari",
-    "state_id": 4022,
-    "state_code": "UP",
+    "state_id": 4016,
+    "state_code": "UK",
     "country_id": 101,
     "country_code": "IN",
     "type": "city",
@@ -153925,8 +153864,8 @@
   {
     "id": 147525,
     "name": "Nagla",
-    "state_id": 4022,
-    "state_code": "UP",
+    "state_id": 4016,
+    "state_code": "UK",
     "country_id": 101,
     "country_code": "IN",
     "type": "city",
@@ -155722,7 +155661,7 @@
     "created_at": "2021-06-06T22:56:16",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q4693323"
+    "wikiDataId": "Q2723356"
   },
   {
     "id": 147573,
@@ -156020,7 +155959,7 @@
     "created_at": "2021-06-06T22:56:16",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q625706"
+    "wikiDataId": null
   },
   {
     "id": 147581,
@@ -156446,7 +156385,7 @@
     "created_at": "2021-06-06T22:56:16",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1026197"
+    "wikiDataId": "Q2760604"
   },
   {
     "id": 147591,
@@ -156657,7 +156596,7 @@
     "created_at": "2021-06-06T22:56:16",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q5269418"
+    "wikiDataId": "Q15121082"
   },
   {
     "id": 147596,
@@ -158321,8 +158260,8 @@
   {
     "id": 147637,
     "name": "Nagwa",
-    "state_id": 4030,
-    "state_code": "GJ",
+    "state_id": 4022,
+    "state_code": "UP",
     "country_id": 101,
     "country_code": "IN",
     "type": "city",
@@ -158994,7 +158933,7 @@
     "created_at": "2021-06-06T22:56:17",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q7423512"
+    "wikiDataId": "Q2774707"
   },
   {
     "id": 147654,
@@ -160101,7 +160040,7 @@
     "created_at": "2021-06-07T00:17:48",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q4760315"
+    "wikiDataId": null
   },
   {
     "id": 147682,
@@ -161777,7 +161716,7 @@
     "created_at": "2021-06-07T00:17:48",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q5099456"
+    "wikiDataId": "Q2747733"
   },
   {
     "id": 147727,
@@ -162422,25 +162361,22 @@
     "population": null,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Kreñvlec'h",
-      "ko": "요새",
+      "br": "Fort",
       "pt-BR": "Forte",
       "pt": "Forte",
       "nl": "Fort",
-      "hr": "Tvrđava",
+      "hr": "Fort",
       "fa": "فورت",
       "de": "Fort",
       "es": "Fuerte",
       "fr": "Fort",
-      "ja": "砦",
+      "ja": "フォート",
       "it": "Forte",
-      "zh-CN": "堡",
-      "tr": "Kale",
+      "tr": "Fort",
       "ru": "Форт",
       "uk": "Форт",
       "pl": "Fort",
-      "hi": "किला",
-      "ar": "حصن"
+      "hi": "फोर्ट"
     },
     "created_at": "2021-06-07T00:17:48",
     "updated_at": "2025-12-02T17:11:50",
@@ -164190,7 +164126,7 @@
     "latitude": "17.26111111",
     "longitude": "74.70166667",
     "native": "खानपुर",
-    "population": 19309,
+    "population": null,
     "timezone": "Asia/Kolkata",
     "translations": {
       "br": "Khanapur",
@@ -164257,7 +164193,7 @@
     "created_at": "2021-06-07T00:17:48",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q3595887"
+    "wikiDataId": "Q6400213"
   },
   {
     "id": 147791,
@@ -165260,7 +165196,7 @@
     "created_at": "2021-06-07T00:17:48",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q15246932"
+    "wikiDataId": "Q13119929"
   },
   {
     "id": 147818,
@@ -169065,8 +169001,8 @@
     "type_local": "municipality",
     "level": 3,
     "parent_id": null,
-    "latitude": "21.56074167",
-    "longitude": "74.83000000",
+    "latitude": "21.56138889",
+    "longitude": "74.21250000",
     "native": "तालोदे",
     "population": 26363,
     "timezone": "Asia/Kolkata",
@@ -170248,18 +170184,17 @@
       "ko": "샹델",
       "pt-BR": "Candelabro",
       "pt": "Candelabro",
-      "nl": "Kroonluchter",
-      "hr": "Luster",
+      "nl": "Chandel",
+      "hr": "Chandel",
       "fa": "شاندل",
-      "de": "Kronleuchter",
+      "de": "Chandel",
       "es": "Candelabro",
       "fr": "Chandel",
       "ja": "シャンデル",
-      "it": "Lampadario",
+      "it": "Chandel",
       "zh-CN": "钱德尔",
-      "tr": "Şamdan",
+      "tr": "Chandel",
       "ru": "Чандел",
-      "uk": "Люстра",
       "pl": "Chandel",
       "hi": "चंदेल",
       "ar": "شاندل"
@@ -170349,7 +170284,7 @@
     "created_at": "2014-01-01T16:01:01",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q706488"
+    "wikiDataId": "Q7699819"
   },
   {
     "id": 153525,
@@ -170431,7 +170366,7 @@
     "created_at": "2014-01-01T16:01:01",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q28419390"
+    "wikiDataId": "Q24940200"
   },
   {
     "id": 153527,
@@ -170474,7 +170409,7 @@
     "created_at": "2014-01-01T16:01:01",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q1478078",
     "population_year": 2011
   },
   {
@@ -170493,20 +170428,19 @@
     "population": null,
     "timezone": "Asia/Kolkata",
     "translations": {
-      "br": "Netra",
+      "br": "Noney",
       "ko": "노니",
-      "pt-BR": "Nenhum",
-      "pt": "Nenhum",
-      "nl": "Niemand",
+      "pt-BR": "Noney",
+      "pt": "Noney",
+      "nl": "Noney",
       "hr": "Noney",
-      "fa": "هیچی",
       "de": "Noney",
-      "es": "Ninguno",
+      "es": "Noney",
       "fr": "Noney",
       "ja": "ノーニー",
       "it": "Noney",
       "zh-CN": "诺尼",
-      "tr": "Hiçbir şey",
+      "tr": "Noney",
       "ru": "Нони",
       "uk": "Ноні",
       "pl": "Noney",
@@ -170516,7 +170450,7 @@
     "created_at": "2014-01-01T16:01:01",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q28419389"
+    "wikiDataId": "Q28174144"
   },
   {
     "id": 153628,
@@ -176548,7 +176482,7 @@
     "created_at": "2019-10-06T10:03:48",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q3639888",
     "population_year": 2011
   },
   {
@@ -177224,7 +177158,7 @@
     "created_at": "2019-10-06T10:38:38",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2352208"
   },
   {
     "id": 167533,
@@ -177335,7 +177269,7 @@
       "ko": "골파라",
       "pt-BR": "Goalpara",
       "pt": "Goalpara",
-      "nl": "Doelpunt",
+      "nl": "Goalpara",
       "hr": "Goalpara",
       "fa": "گلپارا",
       "de": "Goalpara",
@@ -178422,7 +178356,7 @@
     "created_at": "2019-10-06T10:38:45",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q1929621",
     "population_year": 2011
   },
   {
@@ -179286,7 +179220,7 @@
     "created_at": "2019-10-06T10:38:53",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q1636939",
     "population_year": 2011
   },
   {
@@ -179580,10 +179514,9 @@
       "es": "Serchhip",
       "fr": "Recherche",
       "ja": "サーチヒップ",
-      "it": "Ricerca",
+      "it": "Serchhip",
       "zh-CN": "瑟奇普",
       "tr": "Serchhip",
-      "ru": "Поиск",
       "uk": "Серчхіп",
       "pl": "Serchhip",
       "hi": "सेरछिप",
@@ -179748,7 +179681,7 @@
       "pt-BR": "Solan",
       "pt": "Solan",
       "nl": "Zon",
-      "hr": "Ptica nalik na gusku",
+      "hr": "Solan",
       "fa": "سولان",
       "de": "Solan",
       "es": "Solan",
@@ -179760,7 +179693,7 @@
       "ru": "Солан",
       "uk": "Солан",
       "pl": "Solan",
-      "hi": "एक प्रकार का हंस",
+      "hi": "सोलन",
       "ar": "سولان"
     },
     "created_at": "2019-10-06T10:38:57",
@@ -180399,7 +180332,7 @@
     "created_at": "2019-10-06T10:39:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1807929"
   },
   {
     "id": 167871,
@@ -189806,7 +189739,8 @@
     "translations": {},
     "created_at": "2026-12-24T15:44:43",
     "updated_at": "2026-12-24T15:44:43",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q19359257"
   },
   {
     "id": 226392,
@@ -191645,7 +191579,8 @@
     "translations": {},
     "created_at": "2026-12-24T15:44:43",
     "updated_at": "2026-12-24T15:44:43",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q2446953"
   },
   {
     "id": 226472,
@@ -192085,7 +192020,8 @@
     "translations": {},
     "created_at": "2026-12-24T15:44:43",
     "updated_at": "2026-12-24T15:44:43",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q2718797"
   },
   {
     "id": 226491,
@@ -192917,7 +192853,8 @@
     "translations": {},
     "created_at": "2026-12-24T15:44:43",
     "updated_at": "2026-12-24T15:44:43",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q858497"
   },
   {
     "id": 226527,
@@ -200372,7 +200309,8 @@
     "translations": {},
     "created_at": "2026-12-24T15:44:43",
     "updated_at": "2026-12-24T15:44:43",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q322059"
   },
   {
     "id": 226855,
@@ -200656,7 +200594,8 @@
     "translations": {},
     "created_at": "2026-12-24T15:44:43",
     "updated_at": "2026-12-24T15:44:43",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q963667"
   },
   {
     "id": 226867,
@@ -222975,7 +222914,8 @@
     "translations": {},
     "created_at": "2026-12-24T15:44:43",
     "updated_at": "2026-12-24T15:44:43",
-    "flag": 1
+    "flag": 1,
+    "wikiDataId": "Q708564"
   },
   {
     "id": 227842,

@@ -165,7 +165,7 @@
     "created_at": "2019-10-06T10:07:48",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q622740"
+    "wikiDataId": "Q6354066"
   },
   {
     "id": 65598,
@@ -518,8 +518,8 @@
     "type_local": "ауыл",
     "level": 4,
     "parent_id": null,
-    "latitude": "48.16667000",
-    "longitude": "75.30000000",
+    "latitude": "48.31444444",
+    "longitude": "74.97694444",
     "native": "Ақтоғай",
     "population": 3741,
     "timezone": "Asia/Almaty",
@@ -674,7 +674,7 @@
     "created_at": "2019-10-06T10:07:48",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27350591"
+    "wikiDataId": "Q4056543"
   },
   {
     "id": 65610,
@@ -688,8 +688,8 @@
     "type_local": "ауыл",
     "level": 3,
     "parent_id": null,
-    "latitude": "45.00000000",
-    "longitude": "72.78333000",
+    "latitude": "45.12564167",
+    "longitude": "72.67322222",
     "native": "Ақбақай",
     "population": 1804,
     "timezone": "Asia/Almaty",
@@ -809,8 +809,8 @@
   {
     "id": 65613,
     "name": "Aqtoghay",
-    "state_id": 154,
-    "state_code": "63",
+    "state_id": 5455,
+    "state_code": "10",
     "country_id": 112,
     "country_code": "KZ",
     "type": "city",
@@ -845,7 +845,7 @@
     "created_at": "2019-10-06T10:07:48",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2753561"
   },
   {
     "id": 65614,
@@ -1073,7 +1073,7 @@
     "parent_id": null,
     "latitude": "51.53092000",
     "longitude": "69.79684000",
-    "native": "Астрахань",
+    "native": "Астраханка",
     "population": 6459,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -1361,8 +1361,8 @@
   {
     "id": 65626,
     "name": "Auezov",
-    "state_id": 154,
-    "state_code": "63",
+    "state_id": 5455,
+    "state_code": "10",
     "country_id": 112,
     "country_code": "KZ",
     "type": "city",
@@ -1397,7 +1397,7 @@
     "created_at": "2019-10-06T10:07:48",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q17486757"
   },
   {
     "id": 65627,
@@ -2226,8 +2226,8 @@
     "translations": {
       "br": "Bestobe",
       "ko": "베스토베",
-      "pt-BR": "Melhor ser",
-      "pt": "Melhor ser",
+      "pt-BR": "Bestobe",
+      "pt": "Bestobe",
       "nl": "Bestobe",
       "hr": "Bestobe",
       "fa": "بستوب",
@@ -2334,7 +2334,7 @@
     "created_at": "2019-10-06T10:07:48",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27357540"
+    "wikiDataId": "Q13576652"
   },
   {
     "id": 65650,
@@ -2383,8 +2383,8 @@
   {
     "id": 65651,
     "name": "Borodulikha",
-    "state_id": 154,
-    "state_code": "63",
+    "state_id": 5455,
+    "state_code": "10",
     "country_id": 112,
     "country_code": "KZ",
     "type": "adm2",
@@ -2419,7 +2419,7 @@
     "created_at": "2019-10-06T10:07:48",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4094623"
   },
   {
     "id": 65652,
@@ -2546,7 +2546,7 @@
     "created_at": "2019-10-06T10:07:49",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4099708"
   },
   {
     "id": 65656,
@@ -2562,7 +2562,7 @@
     "parent_id": null,
     "latitude": "43.35567000",
     "longitude": "76.85477000",
-    "native": "Бурунда",
+    "native": "Боралдай",
     "population": 20996,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -2861,7 +2861,7 @@
     "parent_id": null,
     "latitude": "43.60334000",
     "longitude": "73.75919000",
-    "native": "Чу",
+    "native": "Шу",
     "population": 45123,
     "population_year": 2026,
     "timezone": "Asia/Almaty",
@@ -2904,7 +2904,7 @@
     "parent_id": null,
     "latitude": "43.76453000",
     "longitude": "69.17856000",
-    "native": "Шұлаққорған",
+    "native": "Шолаққорған",
     "population": null,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -3059,7 +3059,7 @@
     "created_at": "2019-10-06T10:07:49",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4167209"
   },
   {
     "id": 65668,
@@ -3159,7 +3159,7 @@
     "parent_id": null,
     "latitude": "50.25676000",
     "longitude": "52.59895000",
-    "native": "Жамбылы",
+    "native": "Жымпиты",
     "population": null,
     "timezone": "Asia/Oral",
     "translations": {
@@ -3202,7 +3202,7 @@
     "parent_id": null,
     "latitude": "52.19019000",
     "longitude": "61.19894000",
-    "native": "Жетіғара",
+    "native": "Жітіқара",
     "population": 43104,
     "timezone": "Asia/Qostanay",
     "translations": {
@@ -3575,7 +3575,7 @@
     "created_at": "2019-10-06T10:07:49",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1752299"
   },
   {
     "id": 65680,
@@ -3661,7 +3661,7 @@
     "created_at": "2019-10-06T10:07:49",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4209183"
   },
   {
     "id": 65682,
@@ -3785,7 +3785,7 @@
       "tr": "Inderbor",
       "ru": "Индербор",
       "uk": "Індербор",
-      "pl": "Podziemny",
+      "pl": "Inderbor",
       "hi": "इंदरबोर",
       "ar": "إندربور"
     },
@@ -3937,7 +3937,7 @@
     "parent_id": 65695,
     "latitude": "43.52786000",
     "longitude": "68.58287000",
-    "native": "Қантағы",
+    "native": "Хантағы",
     "population": 10186,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -4091,7 +4091,7 @@
     "created_at": "2019-10-06T10:07:49",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1956509"
   },
   {
     "id": 65692,
@@ -4477,7 +4477,7 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q12551053"
+    "wikiDataId": "Q16664647"
   },
   {
     "id": 65701,
@@ -4863,7 +4863,7 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q27352124"
+    "wikiDataId": "Q16669424"
   },
   {
     "id": 65710,
@@ -4940,7 +4940,7 @@
       "tr": "Kievka",
       "ru": "Киевка",
       "uk": "Київка",
-      "pl": "Kijów",
+      "pl": "Kīevka",
       "hi": "कीवका",
       "ar": "كيفكا"
     },
@@ -5081,8 +5081,8 @@
   {
     "id": 65715,
     "name": "Lepsi",
-    "state_id": 143,
-    "state_code": "19",
+    "state_id": 5456,
+    "state_code": "33",
     "country_id": 112,
     "country_code": "KZ",
     "type": "city",
@@ -5090,7 +5090,7 @@
     "parent_id": null,
     "latitude": "46.23500000",
     "longitude": "78.94556000",
-    "native": "Лепси",
+    "native": "Лепсі",
     "population": null,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -5507,8 +5507,8 @@
   {
     "id": 65726,
     "name": "Matay",
-    "state_id": 143,
-    "state_code": "19",
+    "state_id": 5456,
+    "state_code": "33",
     "country_id": 112,
     "country_code": "KZ",
     "type": "city",
@@ -5543,7 +5543,7 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4284469"
   },
   {
     "id": 65727,
@@ -5563,7 +5563,7 @@
     "population": 7695,
     "timezone": "Asia/Almaty",
     "translations": {
-      "br": "Marteze",
+      "br": "Mayqayyng",
       "ko": "메이카잉",
       "pt-BR": "Mayqayyng",
       "pt": "Mayqayyng",
@@ -6612,8 +6612,8 @@
   {
     "id": 65752,
     "name": "Qarazhal",
-    "state_id": 150,
-    "state_code": "35",
+    "state_id": 5457,
+    "state_code": "62",
     "country_id": 112,
     "country_code": "KZ",
     "type": "adm2",
@@ -6648,7 +6648,7 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q27352595"
+    "wikiDataId": "Q1010149"
   },
   {
     "id": 65753,
@@ -6775,7 +6775,7 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q27352596"
+    "wikiDataId": "Q963258"
   },
   {
     "id": 65756,
@@ -6817,7 +6817,7 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q27351374"
+    "wikiDataId": "Q4217988"
   },
   {
     "id": 65757,
@@ -7091,7 +7091,7 @@
     "parent_id": null,
     "latitude": "45.41126000",
     "longitude": "79.91545000",
-    "native": "Сарқанд",
+    "native": "Сарқан",
     "population": 76919,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -7346,8 +7346,8 @@
     "type_local": "кент",
     "level": 3,
     "parent_id": 65634,
-    "latitude": "47.00000000",
-    "longitude": "77.26667000",
+    "latitude": "46.90805555",
+    "longitude": "77.35388889",
     "native": "Саяқ",
     "population": 4500,
     "timezone": "Asia/Almaty",
@@ -7474,7 +7474,7 @@
     "parent_id": null,
     "latitude": "47.09000000",
     "longitude": "61.15194000",
-    "native": "Сексуіл",
+    "native": "Сексеуіл",
     "population": null,
     "timezone": "Asia/Qyzylorda",
     "translations": {
@@ -7486,11 +7486,10 @@
       "hr": "Sekseūil",
       "fa": "سکسوئیل",
       "de": "Sekseūil",
-      "es": "Sexo",
+      "es": "Sekseūil",
       "fr": "Sexe",
       "ja": "セクセイル",
       "it": "Sekseūil",
-      "zh-CN": "性感",
       "tr": "Sekseūil",
       "ru": "Сексеуил",
       "uk": "Сексеуїл",
@@ -7847,8 +7846,8 @@
   {
     "id": 65782,
     "name": "Shar",
-    "state_id": 154,
-    "state_code": "63",
+    "state_id": 5455,
+    "state_code": "10",
     "country_id": 112,
     "country_code": "KZ",
     "type": "adm2",
@@ -8072,12 +8071,12 @@
     "population": 6025,
     "timezone": "Asia/Almaty",
     "translations": {
-      "br": "Berrskridoù",
+      "br": "Shortandy",
       "ko": "쇼탠디",
       "pt-BR": "Shortandy",
       "pt": "Shortandy",
       "nl": "Shortandy",
-      "hr": "Kratkoća",
+      "hr": "Shortandy",
       "fa": "شورتندی",
       "de": "Shortandy",
       "es": "Shortandy",
@@ -8085,7 +8084,7 @@
       "ja": "ショータンディ",
       "it": "Shortandy",
       "zh-CN": "肖坦迪",
-      "tr": "Kısa boylu",
+      "tr": "Shortandy",
       "ru": "Шортанды",
       "uk": "Шортенді",
       "pl": "Shortandy",
@@ -8095,7 +8094,7 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3811195"
   },
   {
     "id": 65788,
@@ -8220,7 +8219,7 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4527129"
   },
   {
     "id": 65791,
@@ -8474,13 +8473,13 @@
     "created_at": "2019-10-06T10:07:50",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q27352739"
+    "wikiDataId": "Q4442183"
   },
   {
     "id": 65798,
     "name": "Suykbulak",
-    "state_id": 154,
-    "state_code": "63",
+    "state_id": 5455,
+    "state_code": "10",
     "country_id": 112,
     "country_code": "KZ",
     "type": "city",
@@ -8964,7 +8963,7 @@
     "parent_id": null,
     "latitude": "42.59998000",
     "longitude": "69.25836000",
-    "native": "Темірлановка",
+    "native": "Темірлан",
     "population": 12245,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -9475,7 +9474,7 @@
     "parent_id": null,
     "latitude": "47.72521000",
     "longitude": "84.20629000",
-    "native": "Туғыл",
+    "native": "Тұғыл",
     "population": 6696,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -9550,8 +9549,8 @@
   {
     "id": 65823,
     "name": "Ushtobe",
-    "state_id": 143,
-    "state_code": "19",
+    "state_id": 5456,
+    "state_code": "33",
     "country_id": 112,
     "country_code": "KZ",
     "type": "adm2",
@@ -10199,7 +10198,7 @@
     "parent_id": null,
     "latitude": "49.62950000",
     "longitude": "83.52475000",
-    "native": "Жанға Бұқтырма",
+    "native": "Жаңа Бұқтырма",
     "population": null,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -10242,7 +10241,7 @@
     "parent_id": null,
     "latitude": "43.56222000",
     "longitude": "69.73428000",
-    "native": "Жанғатас",
+    "native": "Жаңатас",
     "population": null,
     "timezone": "Asia/Almaty",
     "translations": {
@@ -10485,13 +10484,13 @@
     "created_at": "2019-10-06T10:07:51",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4179772"
   },
   {
     "id": 65845,
     "name": "Zhezkent",
-    "state_id": 154,
-    "state_code": "63",
+    "state_id": 5455,
+    "state_code": "10",
     "country_id": 112,
     "country_code": "KZ",
     "type": "city",
@@ -10531,8 +10530,8 @@
   {
     "id": 65846,
     "name": "Zhezqazghan",
-    "state_id": 150,
-    "state_code": "35",
+    "state_id": 5457,
+    "state_code": "62",
     "country_id": 112,
     "country_code": "KZ",
     "type": "city",
@@ -10778,7 +10777,7 @@
     "created_at": "2019-10-06T10:07:51",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q769028"
   },
   {
     "id": 65852,
@@ -10836,7 +10835,7 @@
     "parent_id": null,
     "latitude": "50.54927000",
     "longitude": "81.84997000",
-    "native": "Шст-Таловка",
+    "native": "Усть-Таловка",
     "population": 6122,
     "timezone": "Asia/Almaty",
     "translations": {

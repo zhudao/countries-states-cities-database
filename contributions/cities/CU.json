@@ -120,7 +120,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23805305"
+    "wikiDataId": "Q20573183"
   },
   {
     "id": 21803,
@@ -741,7 +741,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23803811"
+    "wikiDataId": "Q20580382"
   },
   {
     "id": 21818,
@@ -990,7 +990,7 @@
     "created_at": "2019-10-06T09:40:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q12888378"
   },
   {
     "id": 21824,
@@ -1337,7 +1337,7 @@
     "parent_id": null,
     "latitude": "22.19534000",
     "longitude": "-78.91230000",
-    "native": "Chamas",
+    "native": "Chambas",
     "population": 24114,
     "timezone": "America/Havana",
     "translations": {
@@ -2064,7 +2064,7 @@
     "created_at": "2019-10-06T09:40:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23797650"
+    "wikiDataId": "Q12889951"
   },
   {
     "id": 21850,
@@ -2105,7 +2105,7 @@
     "created_at": "2019-10-06T09:40:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q20593168"
   },
   {
     "id": 21851,
@@ -2928,7 +2928,7 @@
     "created_at": "2019-10-06T09:40:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2573456"
   },
   {
     "id": 21871,
@@ -2983,7 +2983,7 @@
     "parent_id": null,
     "latitude": "23.04419000",
     "longitude": "-82.00919000",
-    "native": "Jaruk",
+    "native": "Jaruco",
     "population": 20207,
     "timezone": "America/Havana",
     "translations": {
@@ -3134,7 +3134,7 @@
     "created_at": "2019-10-06T09:40:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2234347"
   },
   {
     "id": 21876,
@@ -3217,7 +3217,7 @@
     "created_at": "2019-10-06T09:40:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q20598287"
   },
   {
     "id": 21878,
@@ -4281,7 +4281,7 @@
       "fr": "Municipalité d'Abreus",
       "ja": "アブレウス市",
       "it": "Municipio de Abreus",
-      "zh-CN": "阿布雷乌斯市政府",
+      "zh-CN": "阿布雷乌斯",
       "tr": "Abreus Belediyesi",
       "ru": "Муниципалитет Абреус",
       "uk": "Муніципалітет Абреус",
@@ -4699,7 +4699,7 @@
       "fr": "Municipio de Florida",
       "ja": "フロリダ市",
       "it": "Municipio de Florida",
-      "zh-CN": "佛罗里达市政府",
+      "zh-CN": "佛罗里达",
       "tr": "Florida Belediyesi",
       "ru": "Муниципалитет Флориды",
       "uk": "Муніципалітет Флориди",
@@ -5023,7 +5023,7 @@
     "population": 25703,
     "timezone": "America/Havana",
     "translations": {
-      "br": "Kumun ar Palezioù",
+      "br": "Municipio de Los Palacios",
       "ko": "무니시피오 데 로스 팔라시오스",
       "pt-BR": "Município de Los Palacios",
       "pt": "Município de Los Palacios",
@@ -5035,7 +5035,7 @@
       "fr": "Municipalité de Los Palacios",
       "ja": "ロス・パラシオス市",
       "it": "Municipio de Los Palacios",
-      "zh-CN": "洛斯帕拉西奥斯市政府",
+      "zh-CN": "洛斯帕拉西奥斯",
       "tr": "Los Palacios Belediyesi",
       "ru": "Муниципалитет Лос-Паласиос",
       "uk": "Муніципалітет Лос-Паласіос",
@@ -5329,7 +5329,7 @@
       "fr": "Municipalité de Nuevitas",
       "ja": "ヌエビタス市",
       "it": "Municipio de Nuevitas",
-      "zh-CN": "新维塔斯市政府",
+      "zh-CN": "努埃维塔斯",
       "tr": "Nuevitas Belediyesi",
       "ru": "Муниципалитет Нуэвитас",
       "uk": "Муніципалітет Нуевітас",
@@ -5397,7 +5397,7 @@
     "parent_id": null,
     "latitude": "22.22248000",
     "longitude": "-79.74268000",
-    "native": "Municipio de los Pacetas",
+    "native": "Municipio de Placetas",
     "population": null,
     "timezone": "America/Havana",
     "translations": {
@@ -5413,7 +5413,7 @@
       "fr": "Municipio de Placetas",
       "ja": "プラセタス市",
       "it": "Municipio de Placetas",
-      "zh-CN": "普拉塞塔斯市政府",
+      "zh-CN": "普拉塞塔斯",
       "tr": "Placetas Belediyesi",
       "ru": "Муниципалитет Пласетас",
       "uk": "Муніципалітет Пласетас",
@@ -6582,7 +6582,7 @@
     "created_at": "2019-10-06T09:40:02",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null,
+    "wikiDataId": "Q167235",
     "type_local": "municipio"
   },
   {
@@ -6707,7 +6707,7 @@
     "created_at": "2019-10-06T09:40:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23789756"
+    "wikiDataId": "Q12896677"
   },
   {
     "id": 21962,
@@ -7256,7 +7256,7 @@
     "parent_id": null,
     "latitude": "21.23631000",
     "longitude": "-77.52561000",
-    "native": "Sibanúc",
+    "native": "Sibanicú",
     "population": 16856,
     "timezone": "America/Havana",
     "translations": {
@@ -7298,7 +7298,7 @@
     "parent_id": null,
     "latitude": "22.80000000",
     "longitude": "-83.01667000",
-    "native": "Sora",
+    "native": "Soroa",
     "population": 7205,
     "timezone": "America/Havana",
     "translations": {
@@ -7366,7 +7366,7 @@
     "created_at": "2019-10-06T09:40:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23787154"
+    "wikiDataId": "Q1330400"
   },
   {
     "id": 21978,
@@ -9145,7 +9145,7 @@
     "created_at": "2026-10-29T00:00:00",
     "updated_at": "2026-10-29T00:00:00",
     "flag": 1,
-    "wikiDataId": "Q9046572"
+    "wikiDataId": "Q862092"
   },
   {
     "id": 174036,

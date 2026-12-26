@@ -120,7 +120,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q4805192"
+    "wikiDataId": "Q1026731"
   },
   {
     "id": 53,
@@ -257,7 +257,7 @@
     "parent_id": null,
     "latitude": "33.96744000",
     "longitude": "68.94920000",
-    "native": "برکي بارک",
+    "native": "برکی برک",
     "population": 22305,
     "timezone": "Asia/Kabul",
     "translations": {
@@ -407,7 +407,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q4875129"
+    "wikiDataId": "Q1982148"
   },
   {
     "id": 60,
@@ -530,7 +530,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q21760615"
+    "wikiDataId": "Q5101860"
   },
   {
     "id": 63,
@@ -708,7 +708,7 @@
     "parent_id": null,
     "latitude": "34.51952000",
     "longitude": "65.25093000",
-    "native": "فایروز کوه",
+    "native": "فیروزکوه",
     "population": 15000,
     "timezone": "Asia/Kabul",
     "translations": {
@@ -831,7 +831,7 @@
     "parent_id": null,
     "latitude": "31.82089000",
     "longitude": "64.57005000",
-    "native": "ګریشک",
+    "native": "گرشک",
     "population": 43588,
     "timezone": "Asia/Kabul",
     "translations": {
@@ -1159,7 +1159,7 @@
     "parent_id": null,
     "latitude": "36.86477000",
     "longitude": "70.83421000",
-    "native": "جم",
+    "native": "جرم",
     "population": 12106,
     "timezone": "Asia/Kabul",
     "translations": {
@@ -1856,7 +1856,7 @@
     "parent_id": null,
     "latitude": "35.92139000",
     "longitude": "64.78361000",
-    "native": "میمانا",
+    "native": "میمنه",
     "population": 75900,
     "timezone": "Asia/Kabul",
     "translations": {
@@ -2498,7 +2498,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q3918423"
+    "wikiDataId": "Q21750174"
   },
   {
     "id": 112,
@@ -2744,7 +2744,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q3695802"
+    "wikiDataId": "Q21748359"
   },
   {
     "id": 118,
@@ -2758,7 +2758,7 @@
     "parent_id": null,
     "latitude": "32.07275000",
     "longitude": "64.83590000",
-    "native": "سنګین",
+    "native": "سنگین",
     "population": 13579,
     "timezone": "Asia/Kabul",
     "translations": {
@@ -2990,7 +2990,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q3944388"
+    "wikiDataId": "Q2497882"
   },
   {
     "id": 124,
@@ -3236,7 +3236,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q21740029"
+    "wikiDataId": "Q10952134"
   },
   {
     "id": 130,
@@ -3373,7 +3373,7 @@
     "parent_id": null,
     "latitude": "32.84734000",
     "longitude": "68.44573000",
-    "native": "زرغون ښار",
+    "native": "زرغون‌شهر",
     "population": 13737,
     "timezone": "Asia/Kabul",
     "translations": {
@@ -3400,7 +3400,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q21737614"
+    "wikiDataId": "Q8066758"
   },
   {
     "id": 134,
@@ -3660,7 +3660,7 @@
     "parent_id": null,
     "latitude": "35.90617000",
     "longitude": "68.48869000",
-    "native": "شکومتی دهنه- یی غوری",
+    "native": "دهنه غوری",
     "population": 3307,
     "timezone": "Asia/Kabul",
     "translations": {
@@ -3933,7 +3933,7 @@
     "created_at": "2025-10-16T23:15:57",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q7429446"
+    "wikiDataId": "Q48769517"
   },
   {
     "id": 157064,

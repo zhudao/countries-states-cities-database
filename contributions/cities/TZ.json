@@ -161,7 +161,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4624506"
   },
   {
     "id": 109046,
@@ -284,7 +284,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q15941811"
+    "wikiDataId": "Q6273464"
   },
   {
     "id": 109049,
@@ -407,7 +407,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q34783997"
   },
   {
     "id": 109052,
@@ -489,7 +489,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q34784023"
   },
   {
     "id": 109054,
@@ -858,7 +858,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q34793168"
   },
   {
     "id": 109063,
@@ -872,7 +872,7 @@
     "parent_id": null,
     "latitude": "-6.82349000",
     "longitude": "39.26951000",
-    "native": "Dar ni salaam",
+    "native": "Dar es Salaam",
     "population": 4715000,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -1473,7 +1473,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q49354361"
   },
   {
     "id": 109078,
@@ -1514,7 +1514,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q10995812"
   },
   {
     "id": 109079,
@@ -2130,7 +2130,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q13123248"
   },
   {
     "id": 109094,
@@ -2294,7 +2294,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q14220376"
   },
   {
     "id": 109098,
@@ -2499,7 +2499,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35695676"
   },
   {
     "id": 109103,
@@ -2581,7 +2581,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35695687"
   },
   {
     "id": 109105,
@@ -2622,7 +2622,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q11051645"
   },
   {
     "id": 109106,
@@ -2704,7 +2704,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35695751"
   },
   {
     "id": 109108,
@@ -2786,7 +2786,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6405967"
   },
   {
     "id": 109110,
@@ -2800,7 +2800,7 @@
     "parent_id": null,
     "latitude": "-2.58333000",
     "longitude": "33.35000000",
-    "native": "Khangira",
+    "native": "Kihangara",
     "population": 19082,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -2827,7 +2827,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35696144"
   },
   {
     "id": 109112,
@@ -2868,7 +2868,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q13123403"
   },
   {
     "id": 109113,
@@ -3196,7 +3196,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35696481"
   },
   {
     "id": 109121,
@@ -3210,7 +3210,7 @@
     "parent_id": null,
     "latitude": "-3.33333000",
     "longitude": "35.66667000",
-    "native": "Kiraetu",
+    "native": "Kiratu",
     "population": 20000,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -3319,7 +3319,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35696625"
   },
   {
     "id": 109124,
@@ -3360,7 +3360,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35696632"
   },
   {
     "id": 109125,
@@ -3483,7 +3483,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35696655"
   },
   {
     "id": 109129,
@@ -3565,7 +3565,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35696800"
   },
   {
     "id": 109131,
@@ -3853,7 +3853,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35710248"
   },
   {
     "id": 109140,
@@ -3867,7 +3867,7 @@
     "parent_id": null,
     "latitude": "-3.45000000",
     "longitude": "33.95000000",
-    "native": "Laga",
+    "native": "Lalago",
     "population": 22551,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -4031,7 +4031,7 @@
     "parent_id": null,
     "latitude": "-10.90000000",
     "longitude": "39.33333000",
-    "native": "Luchilums",
+    "native": "Luchingu",
     "population": 25145,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -4058,7 +4058,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35720662"
   },
   {
     "id": 109146,
@@ -4099,7 +4099,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35720900"
   },
   {
     "id": 109147,
@@ -4113,7 +4113,7 @@
     "parent_id": null,
     "latitude": "-10.56667000",
     "longitude": "38.80000000",
-    "native": "Lunguledi",
+    "native": "Lukuledi",
     "population": 29699,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -4181,7 +4181,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35721050"
   },
   {
     "id": 109149,
@@ -4222,7 +4222,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35721156"
   },
   {
     "id": 109150,
@@ -4263,7 +4263,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q612627"
   },
   {
     "id": 109151,
@@ -4304,7 +4304,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35721976"
   },
   {
     "id": 109152,
@@ -4509,7 +4509,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35722642"
   },
   {
     "id": 109157,
@@ -4673,7 +4673,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q20619206"
   },
   {
     "id": 109161,
@@ -4714,7 +4714,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6734767"
   },
   {
     "id": 109162,
@@ -4755,7 +4755,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35722717"
   },
   {
     "id": 109163,
@@ -4796,7 +4796,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35722953"
   },
   {
     "id": 109164,
@@ -4892,7 +4892,7 @@
     "parent_id": null,
     "latitude": "-8.73333000",
     "longitude": "35.28333000",
-    "native": "Matungu",
+    "native": "Makungu",
     "population": 10291,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -4919,7 +4919,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723164"
   },
   {
     "id": 109167,
@@ -4960,7 +4960,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723172"
   },
   {
     "id": 109168,
@@ -5083,7 +5083,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723513"
   },
   {
     "id": 109171,
@@ -5124,7 +5124,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723703"
   },
   {
     "id": 109172,
@@ -5206,7 +5206,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35723962"
   },
   {
     "id": 109174,
@@ -5288,7 +5288,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35724265"
   },
   {
     "id": 109176,
@@ -5329,7 +5329,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q25619252"
   },
   {
     "id": 109177,
@@ -5493,7 +5493,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35726123"
   },
   {
     "id": 109181,
@@ -5534,7 +5534,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q13123967"
   },
   {
     "id": 109182,
@@ -5575,7 +5575,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35726160"
   },
   {
     "id": 109183,
@@ -5589,7 +5589,7 @@
     "parent_id": null,
     "latitude": "-2.38333000",
     "longitude": "34.08333000",
-    "native": "Thatona",
+    "native": "Matonga",
     "population": 11828,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -5657,7 +5657,7 @@
     "created_at": "2019-10-06T10:31:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35726228"
   },
   {
     "id": 109185,
@@ -5897,7 +5897,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q17472898"
   },
   {
     "id": 109191,
@@ -5938,7 +5938,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35727173"
   },
   {
     "id": 109192,
@@ -5952,7 +5952,7 @@
     "parent_id": null,
     "latitude": "-3.56182000",
     "longitude": "36.97895000",
-    "native": "Melangrani",
+    "native": "Merelani",
     "population": 50000,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -6102,7 +6102,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35728501"
   },
   {
     "id": 109196,
@@ -6266,7 +6266,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35730642"
   },
   {
     "id": 109200,
@@ -6472,7 +6472,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35731227"
   },
   {
     "id": 109205,
@@ -6513,7 +6513,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6885673"
   },
   {
     "id": 109206,
@@ -6800,7 +6800,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35735310"
   },
   {
     "id": 109213,
@@ -6841,7 +6841,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35735324"
   },
   {
     "id": 109214,
@@ -6923,7 +6923,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35735389"
   },
   {
     "id": 109216,
@@ -6964,7 +6964,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35735397"
   },
   {
     "id": 109217,
@@ -7169,7 +7169,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35735453"
   },
   {
     "id": 109222,
@@ -7415,7 +7415,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35736045"
   },
   {
     "id": 109228,
@@ -7498,7 +7498,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35736054"
   },
   {
     "id": 109230,
@@ -7580,7 +7580,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q35736067"
   },
   {
     "id": 109232,
@@ -8564,7 +8564,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4623904"
   },
   {
     "id": 109257,
@@ -8769,7 +8769,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3376139"
   },
   {
     "id": 109262,
@@ -9577,7 +9577,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q49367991"
   },
   {
     "id": 109282,
@@ -9960,7 +9960,7 @@
     "parent_id": null,
     "latitude": "-11.30000000",
     "longitude": "35.03333000",
-    "native": "Tingan",
+    "native": "Tingi",
     "population": 16315,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -10001,7 +10001,7 @@
     "parent_id": null,
     "latitude": "-5.06667000",
     "longitude": "32.73333000",
-    "native": "Tumbo",
+    "native": "Tumbi",
     "population": 32900,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -10558,8 +10558,8 @@
   {
     "id": 149032,
     "name": "Ibaba",
-    "state_id": 4955,
-    "state_code": "14",
+    "state_id": 4956,
+    "state_code": "31",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -10608,7 +10608,7 @@
     "parent_id": null,
     "latitude": "-9.26666667",
     "longitude": "33.83333333",
-    "native": "Kuma",
+    "native": "Ikama",
     "population": 4732,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -10640,8 +10640,8 @@
   {
     "id": 149034,
     "name": "Ikinga",
-    "state_id": 4955,
-    "state_code": "14",
+    "state_id": 4956,
+    "state_code": "31",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -11009,8 +11009,8 @@
   {
     "id": 149043,
     "name": "Kihurio",
-    "state_id": 4955,
-    "state_code": "14",
+    "state_id": 1467,
+    "state_code": "09",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -11050,8 +11050,8 @@
   {
     "id": 149044,
     "name": "Kisiwani",
-    "state_id": 4955,
-    "state_code": "14",
+    "state_id": 1467,
+    "state_code": "09",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -11132,8 +11132,8 @@
   {
     "id": 149046,
     "name": "Kwakoa",
-    "state_id": 4955,
-    "state_code": "14",
+    "state_id": 1467,
+    "state_code": "09",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -11141,7 +11141,7 @@
     "parent_id": null,
     "latitude": "-3.76666667",
     "longitude": "37.71666667",
-    "native": "Kwaaka",
+    "native": "Kwakoa",
     "population": 7514,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -11337,8 +11337,8 @@
   {
     "id": 149051,
     "name": "Makanya",
-    "state_id": 4955,
-    "state_code": "14",
+    "state_id": 1467,
+    "state_code": "09",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -11665,8 +11665,8 @@
   {
     "id": 149060,
     "name": "Mwembe",
-    "state_id": 4955,
-    "state_code": "14",
+    "state_id": 1467,
+    "state_code": "09",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -11701,7 +11701,7 @@
     "created_at": "2021-10-11T20:36:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q20621835"
+    "wikiDataId": "Q35736081"
   },
   {
     "id": 149061,
@@ -11715,29 +11715,22 @@
     "parent_id": null,
     "latitude": "-4.06666667",
     "longitude": "37.78333333",
-    "native": "Sawa",
+    "native": "Same",
     "population": 16819,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
-      "br": "Heñvel",
-      "ko": "같은",
-      "pt-BR": "Mesmo",
-      "pt": "Mesmo",
-      "nl": "Dezelfde",
-      "hr": "Isti",
-      "fa": "همان",
-      "de": "Dasselbe",
-      "es": "Mismo",
+      "br": "Same",
+      "pt-BR": "Same",
+      "pt": "Same",
+      "nl": "Same",
+      "hr": "Same",
+      "de": "Same",
+      "es": "Same",
       "fr": "Même",
-      "ja": "同じ",
-      "it": "Stesso",
-      "zh-CN": "相同的",
-      "tr": "Aynı",
-      "ru": "Такой же",
-      "uk": "Те саме",
-      "pl": "To samo",
-      "hi": "वही",
-      "ar": "نفس"
+      "ja": "サメ",
+      "it": "Same",
+      "tr": "Same",
+      "pl": "To samo"
     },
     "created_at": "2021-10-11T20:36:43",
     "updated_at": "2025-12-02T17:11:50",

@@ -448,7 +448,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q830983"
   },
   {
     "id": 9836,
@@ -489,7 +489,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q785395"
+    "wikiDataId": "Q891707"
   },
   {
     "id": 9837,
@@ -584,7 +584,7 @@
     "parent_id": null,
     "latitude": "-20.64064000",
     "longitude": "-65.20893000",
-    "native": "Camarico",
+    "native": "Camargo",
     "population": 4502,
     "timezone": "America/La_Paz",
     "translations": {
@@ -666,7 +666,7 @@
     "parent_id": null,
     "latitude": "-17.71113000",
     "longitude": "-66.26082000",
-    "native": "Capiota",
+    "native": "Capinota",
     "population": 5157,
     "timezone": "America/La_Paz",
     "translations": {
@@ -734,7 +734,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1014468"
   },
   {
     "id": 9843,
@@ -1021,7 +1021,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q183124"
   },
   {
     "id": 9850,
@@ -1363,7 +1363,7 @@
     "parent_id": null,
     "latitude": "-16.19386000",
     "longitude": "-67.72998000",
-    "native": "Quórico",
+    "native": "Coroico",
     "population": 2319,
     "timezone": "America/La_Paz",
     "translations": {
@@ -1436,8 +1436,8 @@
   {
     "id": 9860,
     "name": "Curahuara de Carangas",
-    "state_id": 3380,
-    "state_code": "L",
+    "state_id": 3376,
+    "state_code": "O",
     "country_id": 27,
     "country_code": "BO",
     "type": "city",
@@ -1568,7 +1568,7 @@
     "parent_id": null,
     "latitude": "-17.58333000",
     "longitude": "-67.51667000",
-    "native": "Eucalipto",
+    "native": "Eucaliptus",
     "population": 2373,
     "timezone": "America/La_Paz",
     "translations": {
@@ -1882,7 +1882,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q21801004"
+    "wikiDataId": "Q1307617"
   },
   {
     "id": 9871,
@@ -2264,7 +2264,7 @@
     "parent_id": null,
     "latitude": "-18.42426000",
     "longitude": "-66.58388000",
-    "native": "Laldagua",
+    "native": "Llallagua",
     "population": 41104,
     "timezone": "America/La_Paz",
     "translations": {
@@ -2633,7 +2633,7 @@
     "parent_id": null,
     "latitude": "-17.83750000",
     "longitude": "-67.94330000",
-    "native": "Ni provincia de Carangas",
+    "native": "Nor Carangas",
     "population": 5502,
     "timezone": "America/La_Paz",
     "translations": {
@@ -2701,7 +2701,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1108266"
+    "wikiDataId": "Q1319313"
   },
   {
     "id": 9891,
@@ -3252,25 +3252,23 @@
     "population": 98205,
     "timezone": "America/La_Paz",
     "translations": {
-      "br": "C'hwezh ar broviñs",
+      "br": "Provincia Aroma",
       "ko": "프로빈시아 아로마",
       "pt-BR": "Província Aroma",
       "pt": "Província Aroma",
       "nl": "Provincia Aroma",
       "hr": "Aroma pokrajine",
-      "fa": "عطر استان",
+      "fa": "استان آروما",
       "de": "Provincia Aroma",
       "es": "Provincia Aroma",
       "fr": "Arôme de province",
       "ja": "プロビンシアアロマ",
       "it": "Provincia Aroma",
-      "zh-CN": "普罗文西亚香气",
+      "zh-CN": "阿罗马县",
       "tr": "Provincia Aroma",
       "ru": "Provincia Aroma",
       "uk": "Провінція Арома",
-      "pl": "Aromat Prowincji",
-      "hi": "प्रांत सुगंध",
-      "ar": "رائحة المقاطعة"
+      "pl": "Aromat Prowincji"
     },
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T16:59:27",
@@ -3798,7 +3796,7 @@
       "ja": "プロビンシア・セルカド",
       "it": "Provincia Cercado",
       "zh-CN": "塞卡多省",
-      "tr": "Yakın Bölge",
+      "tr": "Provincia Cercado",
       "ru": "Провинция Серкадо",
       "uk": "Провінція Серкадо",
       "pl": "Prowincja Cercado",
@@ -3839,7 +3837,7 @@
       "ja": "プロビンシア・セルカド",
       "it": "Provincia Cercado",
       "zh-CN": "塞卡多省",
-      "tr": "Yakın Bölge",
+      "tr": "Provincia Cercado",
       "ru": "Провинция Серкадо",
       "uk": "Провінція Серкадо",
       "pl": "Prowincja Cercado",
@@ -3880,7 +3878,7 @@
       "ja": "プロビンシア・セルカド",
       "it": "Provincia Cercado",
       "zh-CN": "塞卡多省",
-      "tr": "Yakın Bölge",
+      "tr": "Provincia Cercado",
       "ru": "Провинция Серкадо",
       "uk": "Провінція Серкадо",
       "pl": "Prowincja Cercado",
@@ -3921,7 +3919,7 @@
       "ja": "プロビンシア・セルカド",
       "it": "Provincia Cercado",
       "zh-CN": "塞卡多省",
-      "tr": "Yakın Bölge",
+      "tr": "Provincia Cercado",
       "ru": "Провинция Серкадо",
       "uk": "Провінція Серкадо",
       "pl": "Prowincja Cercado",
@@ -4027,7 +4025,7 @@
     "parent_id": null,
     "latitude": "-18.91667000",
     "longitude": "-66.00000000",
-    "native": "La provincia de Chayanta",
+    "native": "Provincia Chayanta",
     "population": 74739,
     "timezone": "America/La_Paz",
     "translations": {
@@ -4319,7 +4317,6 @@
     "timezone": "America/La_Paz",
     "translations": {
       "br": "Proviñs Meur Bilbao",
-      "ko": "빌바오 주 총독부",
       "pt-BR": "Província Geral de Bilbau",
       "pt": "Província Geral de Bilbau",
       "nl": "Provincie Generaal Bilbao",
@@ -4328,15 +4325,10 @@
       "de": "Generalprovinz Bilbao",
       "es": "Provincia General Bilbao",
       "fr": "Province générale de Bilbao",
-      "ja": "ビルバオ州知事",
       "it": "Provincia Generale Bilbao",
-      "zh-CN": "毕尔巴鄂总省",
-      "tr": "Bilbao Genel İl",
-      "ru": "Генеральная провинция Бильбао",
-      "uk": "Генеральська провінція Більбао",
+      "tr": "Provincia General Bilbao",
       "pl": "Prowincja Generalna Bilbao",
-      "hi": "प्रोविंसिया जनरल बिलबाओ",
-      "ar": "مقاطعة بلباو العامة"
+      "hi": "प्रोविंसिया जनरल बिलबाओ"
     },
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T16:59:27",
@@ -4683,7 +4675,7 @@
     "parent_id": null,
     "latitude": "-17.00000000",
     "longitude": "-67.08333000",
-    "native": "Provincias de políticas",
+    "native": "Provincia Inquisivi",
     "population": 48804,
     "timezone": "America/La_Paz",
     "translations": {
@@ -4724,7 +4716,7 @@
     "parent_id": null,
     "latitude": "-13.00000000",
     "longitude": "-68.00000000",
-    "native": "Provincia Irurralde",
+    "native": "Provincia Iturralde",
     "population": null,
     "timezone": "America/La_Paz",
     "translations": {
@@ -5339,7 +5331,7 @@
     "parent_id": null,
     "latitude": "-21.91667000",
     "longitude": "-65.58333000",
-    "native": "Propiedad de Provincia Modesto",
+    "native": "Provincia Modesto Omiste",
     "population": 44906,
     "timezone": "America/La_Paz",
     "translations": {
@@ -5817,7 +5809,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q21799670"
+    "wikiDataId": "Q1420303"
   },
   {
     "id": 9967,
@@ -5872,7 +5864,7 @@
     "parent_id": null,
     "latitude": "-17.50000000",
     "longitude": "-69.00000000",
-    "native": "La Paz Pahachjes Phujesis",
+    "native": "Provincia Pacajes",
     "population": 51824,
     "timezone": "America/La_Paz",
     "translations": {
@@ -5995,7 +5987,7 @@
     "parent_id": null,
     "latitude": "-17.50000000",
     "longitude": "-65.91667000",
-    "native": "Provincia castigada",
+    "native": "Provincia Punata",
     "population": 54655,
     "timezone": "America/La_Paz",
     "translations": {
@@ -6241,7 +6233,7 @@
     "parent_id": null,
     "latitude": "-18.20000000",
     "longitude": "-68.55000000",
-    "native": "La provincia de la provincia de Sajama",
+    "native": "Provincia Sajama",
     "population": 9391,
     "timezone": "America/La_Paz",
     "translations": {
@@ -6268,7 +6260,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q1427724"
+    "wikiDataId": "Q1425459"
   },
   {
     "id": 9978,
@@ -6684,8 +6676,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-17.83333000",
-    "longitude": "-68.25000000",
+    "latitude": "-17.61666667",
+    "longitude": "-67.45000000",
     "native": "Provincia Tomás Barron",
     "population": 5267,
     "timezone": "America/La_Paz",
@@ -7135,8 +7127,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-17.78333000",
-    "longitude": "-57.76667000",
+    "latitude": "-19.00387300",
+    "longitude": "-57.71375700",
     "native": "Puerto Quijarro",
     "population": 10392,
     "timezone": "America/La_Paz",
@@ -8189,7 +8181,7 @@
     "created_at": "2019-10-06T09:34:54",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q122130"
   },
   {
     "id": 10025,
@@ -8312,7 +8304,7 @@
     "created_at": "2019-10-06T09:34:54",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q21794389"
+    "wikiDataId": "Q1002076"
   },
   {
     "id": 10028,
@@ -8488,8 +8480,8 @@
     "type": "province",
     "level": null,
     "parent_id": null,
-    "latitude": "-18.50000000",
-    "longitude": "-68.25000000",
+    "latitude": "-18.83333000",
+    "longitude": "-67.50000000",
     "native": "Provincia de Sud Carangas",
     "population": 7232,
     "timezone": "America/La_Paz",
@@ -8609,7 +8601,7 @@
     "parent_id": null,
     "latitude": "-21.53549000",
     "longitude": "-64.72956000",
-    "native": "Taria",
+    "native": "Tarija",
     "population": 179528,
     "timezone": "America/La_Paz",
     "translations": {
@@ -8841,7 +8833,7 @@
     "created_at": "2019-10-06T09:34:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1662701"
   },
   {
     "id": 10041,
@@ -9333,7 +9325,7 @@
     "created_at": "2019-10-06T09:34:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q21801305"
+    "wikiDataId": "Q14565726"
   },
   {
     "id": 164509,

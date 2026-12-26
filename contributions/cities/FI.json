@@ -1645,8 +1645,8 @@
   {
     "id": 38769,
     "name": "Heinävesi",
-    "state_id": 1495,
-    "state_code": "04",
+    "state_id": 1504,
+    "state_code": "13",
     "country_id": 74,
     "country_code": "FI",
     "type": "adm3",
@@ -1879,7 +1879,7 @@
       "es": "Hollola",
       "fr": "Hollola",
       "ja": "ホロラ",
-      "it": "Ciao",
+      "it": "Hollola",
       "zh-CN": "霍洛拉",
       "tr": "Hollola",
       "ru": "Холлола",
@@ -1905,7 +1905,7 @@
     "parent_id": null,
     "latitude": "60.22284000",
     "longitude": "21.37218000",
-    "native": "Houtshker",
+    "native": "Houtskär",
     "population": 633,
     "timezone": "Europe/Helsinki",
     "translations": {
@@ -2075,7 +2075,7 @@
     "parent_id": null,
     "latitude": "60.63333000",
     "longitude": "24.86667000",
-    "native": "Hyvini",
+    "native": "Hyvinkää",
     "population": 47015,
     "population_year": 2025,
     "timezone": "Europe/Helsinki",
@@ -2235,8 +2235,8 @@
   {
     "id": 38784,
     "name": "Iitti",
-    "state_id": 1512,
-    "state_code": "09",
+    "state_id": 1502,
+    "state_code": "16",
     "country_id": 74,
     "country_code": "FI",
     "type": "adm3",
@@ -2314,7 +2314,7 @@
     "created_at": "2019-10-06T09:47:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5985"
   },
   {
     "id": 38786,
@@ -2573,8 +2573,8 @@
   {
     "id": 38792,
     "name": "Isokyrö",
-    "state_id": 1508,
-    "state_code": "12",
+    "state_id": 1498,
+    "state_code": "03",
     "country_id": 74,
     "country_code": "FI",
     "type": "adm3",
@@ -2909,8 +2909,8 @@
   {
     "id": 38800,
     "name": "Joroinen",
-    "state_id": 1495,
-    "state_code": "04",
+    "state_id": 1503,
+    "state_code": "15",
     "country_id": 74,
     "country_code": "FI",
     "type": "adm3",
@@ -3706,7 +3706,7 @@
     "created_at": "2019-10-06T09:47:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1580024"
+    "wikiDataId": "Q1025714"
   },
   {
     "id": 38822,
@@ -4860,7 +4860,7 @@
     "parent_id": null,
     "latitude": "60.46667000",
     "longitude": "23.56667000",
-    "native": "Kakila",
+    "native": "Kiikala",
     "population": 1810,
     "timezone": "Europe/Helsinki",
     "translations": {
@@ -5360,8 +5360,8 @@
     "type_local": "kaupunki",
     "level": 2,
     "parent_id": null,
-    "latitude": "63.85414000",
-    "longitude": "23.58562000",
+    "latitude": "63.83758310",
+    "longitude": "23.13196170",
     "native": "Kokkola",
     "population": 48338,
     "population_year": 2025,
@@ -5944,8 +5944,8 @@
   {
     "id": 38878,
     "name": "Kuhmoinen",
-    "state_id": 1511,
-    "state_code": "08",
+    "state_id": 1506,
+    "state_code": "11",
     "country_id": 74,
     "country_code": "FI",
     "type": "adm3",
@@ -6735,7 +6735,7 @@
     "created_at": "2019-10-06T09:47:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6020"
   },
   {
     "id": 38899,
@@ -7336,7 +7336,7 @@
     "parent_id": null,
     "latitude": "60.57346000",
     "longitude": "26.05257000",
-    "native": "Lilvendaali",
+    "native": "Liljendal",
     "population": 1469,
     "timezone": "Europe/Helsinki",
     "translations": {
@@ -7871,7 +7871,7 @@
     "created_at": "2019-10-06T09:47:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1886842"
   },
   {
     "id": 38928,
@@ -7914,7 +7914,7 @@
     "created_at": "2019-10-06T09:47:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q678811"
   },
   {
     "id": 38929,
@@ -8138,7 +8138,7 @@
     "parent_id": null,
     "latitude": "60.48333000",
     "longitude": "21.86667000",
-    "native": "Merimaski",
+    "native": "Merimasku",
     "population": 1620,
     "timezone": "Europe/Helsinki",
     "translations": {
@@ -9444,7 +9444,7 @@
     "parent_id": null,
     "latitude": "65.01236000",
     "longitude": "25.46816000",
-    "native": "Oula",
+    "native": "Oulu",
     "population": 217469,
     "population_year": 2025,
     "timezone": "Europe/Helsinki",
@@ -11029,7 +11029,7 @@
     "created_at": "2019-10-06T09:47:39",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q24316807"
   },
   {
     "id": 39005,
@@ -12876,7 +12876,7 @@
     "created_at": "2019-10-06T09:47:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q984931"
   },
   {
     "id": 39052,
@@ -13297,7 +13297,7 @@
     "created_at": "2019-10-06T09:47:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q988280"
   },
   {
     "id": 39064,
@@ -14237,7 +14237,7 @@
     "parent_id": null,
     "latitude": "63.60000000",
     "longitude": "24.08333000",
-    "native": "Ulllava",
+    "native": "Ullava",
     "population": 1048,
     "timezone": "Europe/Helsinki",
     "translations": {
@@ -15040,7 +15040,7 @@
     "parent_id": null,
     "latitude": "60.57940000",
     "longitude": "27.70354000",
-    "native": "Virjoki",
+    "native": "Virojoki",
     "population": 1328,
     "timezone": "Europe/Helsinki",
     "translations": {
@@ -15246,7 +15246,7 @@
     "parent_id": null,
     "latitude": "63.05635000",
     "longitude": "22.10584000",
-    "native": "Vtkäyrö",
+    "native": "Vähäkyrö",
     "population": 4638,
     "timezone": "Europe/Helsinki",
     "translations": {
@@ -17454,8 +17454,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "61.35403000",
-    "longitude": "24.51912000",
+    "latitude": "61.33888889",
+    "longitude": "24.26805556",
     "native": "Pälkäne",
     "population": 6146,
     "population_year": 2025,
@@ -17748,7 +17748,7 @@
     "parent_id": null,
     "latitude": "61.49805556",
     "longitude": "23.76000000",
-    "native": "Tampperi",
+    "native": "Tampere",
     "population": 263337,
     "population_year": 2025,
     "timezone": "Europe/Helsinki",

@@ -817,7 +817,7 @@
     "created_at": "2019-10-06T10:18:08",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3111678"
   },
   {
     "id": 105136,
@@ -899,7 +899,7 @@
     "created_at": "2019-10-06T10:18:08",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q3112862"
+    "wikiDataId": "Q49351948"
   },
   {
     "id": 105138,
@@ -913,7 +913,7 @@
     "parent_id": null,
     "latitude": "10.91762000",
     "longitude": "15.55011000",
-    "native": "Guelendeg",
+    "native": "Guelendeng",
     "population": 23320,
     "timezone": "Africa/Ndjamena",
     "translations": {
@@ -1104,7 +1104,7 @@
     "created_at": "2019-10-06T10:18:08",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3200878"
   },
   {
     "id": 105143,
@@ -1765,8 +1765,8 @@
   {
     "id": 153259,
     "name": "Dababa",
-    "state_id": 5114,
-    "state_code": "CB",
+    "state_id": 3573,
+    "state_code": "HL",
     "country_id": 43,
     "country_code": "TD",
     "type": "city",
@@ -1774,7 +1774,7 @@
     "parent_id": null,
     "latitude": "12.38000000",
     "longitude": "17.06000000",
-    "native": "Alors",
+    "native": "Dababa",
     "population": 26095,
     "timezone": "Africa/Ndjamena",
     "translations": {
@@ -1897,7 +1897,7 @@
     "parent_id": null,
     "latitude": "11.19861111",
     "longitude": "15.36111111",
-    "native": "Amande",
+    "native": "Mandjafa",
     "population": null,
     "timezone": "Africa/Ndjamena",
     "translations": {

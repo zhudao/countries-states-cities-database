@@ -211,8 +211,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "18.32086530",
-    "longitude": "-64.96932630",
+    "latitude": "18.32078900",
+    "longitude": "-64.95125700",
     "native": "Water Island",
     "population": null,
     "timezone": "America/St_Thomas",
@@ -248,8 +248,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "18.37243670",
-    "longitude": "-65.06490130",
+    "latitude": "18.35527800",
+    "longitude": "-65.01250000",
     "native": "West End",
     "population": null,
     "timezone": "America/St_Thomas",
@@ -296,7 +296,6 @@
     "timezone": "America/St_Thomas",
     "translations": {
       "br": "Kreiz",
-      "ko": "본부",
       "pt-BR": "Central",
       "pt": "Central",
       "nl": "Centraal",
@@ -354,7 +353,7 @@
     "created_at": "2022-05-09T03:37:40",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q31908423"
+    "wikiDataId": "Q5169446"
   },
   {
     "id": 149570,
@@ -392,7 +391,7 @@
     "created_at": "2022-05-09T03:37:40",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q31908720"
+    "wikiDataId": "Q2663801"
   },
   {
     "id": 149571,
@@ -430,7 +429,7 @@
     "created_at": "2022-05-09T03:37:40",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q31912957"
+    "wikiDataId": "Q5328288"
   },
   {
     "id": 149572,
@@ -442,31 +441,25 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "17.72234420",
-    "longitude": "-64.71724940",
+    "latitude": "17.69361111",
+    "longitude": "-64.84861111",
     "native": "Good Hope",
     "population": null,
     "timezone": "America/St_Thomas",
     "translations": {
-      "br": "Spered vat",
-      "ko": "좋은 희망",
-      "pt-BR": "Boa Esperança",
-      "pt": "Boa Esperança",
+      "br": "Good Hope",
+      "pt-BR": "Good Hope",
+      "pt": "Good Hope",
       "nl": "Goede Hoop",
-      "hr": "Dobra nada",
-      "fa": "امید نیک",
-      "de": "Gute Hoffnung",
-      "es": "Buena Esperanza",
-      "fr": "Bonne Espérance",
+      "hr": "Good Hope",
+      "de": "Good Hope",
+      "es": "Good Hope",
+      "fr": "Good Hope",
       "ja": "グッドホープ",
-      "it": "Buona Speranza",
-      "zh-CN": "好望角",
-      "tr": "İyi Umut",
-      "ru": "Добрая Надежда",
-      "uk": "Добра Надія",
-      "pl": "Dobra Nadzieja",
-      "hi": "गुड होप",
-      "ar": "أمل جيد"
+      "it": "Good Hope",
+      "tr": "Good Hope",
+      "pl": "Good Hope",
+      "hi": "गुड होप"
     },
     "created_at": "2022-05-09T03:37:40",
     "updated_at": "2025-12-02T16:59:27",
@@ -603,8 +596,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "17.75011450",
-    "longitude": "-64.82384910",
+    "latitude": "17.75330000",
+    "longitude": "-64.79238000",
     "native": "NorthCentral",
     "population": null,
     "timezone": "America/St_Thomas",
@@ -637,8 +630,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "17.73827820",
-    "longitude": "-64.89063470",
+    "latitude": "17.73732000",
+    "longitude": "-64.85333000",
     "native": "Northwest",
     "population": null,
     "timezone": "America/St_Thomas",
@@ -658,7 +651,7 @@
     "created_at": "2022-05-09T03:37:40",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q11114344"
+    "wikiDataId": "Q31972269"
   },
   {
     "id": 149578,
@@ -670,8 +663,8 @@
     "type": "adm1",
     "level": null,
     "parent_id": null,
-    "latitude": "17.75432760",
-    "longitude": "-64.77946110",
+    "latitude": "17.74111100",
+    "longitude": "-64.74722200",
     "native": "Sion Farm",
     "population": null,
     "timezone": "America/St_Thomas",
@@ -775,6 +768,6 @@
     "created_at": "2022-05-09T03:37:40",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q11114344"
+    "wikiDataId": "Q65041146"
   }
 ]

@@ -4943,3 +4943,185 @@ Rights: PRC Copyright Law Article 5(1), official administrative facts.
 Fields: type_local on 33 rows, cited row by row in cn_linked_v6x.jsonl. No population or coordinates.
 Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 24 December 2026.
 Fields: wikiDataId on 169 rows, also used to match the 33 county links.
+
+ph_towns_v6x — 39 missing Philippine cities and towns added, 9 names corrected
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), read 24 December 2026. Fields: wikiDataId, population and population_year (Philippine 2024 census counts as recorded there), latitude and longitude on 32 added rows, translated names on the corrected rows.
+Dataset: OpenStreetMap town nodes, ODbL 1.0 (https://www.openstreetmap.org/copyright). Credit: © OpenStreetMap contributors. Fields: latitude, longitude on rows 230003, 230010, 230014, 230017, 230019, 230033, 230036.
+Dataset: English, German, French, Italian, Dutch and Portuguese Wikipedia (https://www.wikipedia.org/), article titles only. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Fields: name (English); translations de, fr, it, nl and pt on row 82736.
+City rows: 82367, 82736, 83093, 83217, 83481, 83731, 84859, 85096, 85202, 230000, 230001, 230002, 230003, 230004, 230005, 230006, 230007, 230008, 230009, 230010, 230011, 230012, 230013, 230014, 230015, 230016, 230017, 230018, 230019, 230020, 230021, 230022, 230023, 230024, 230025, 230026, 230027, 230028, 230029, 230030, 230031, 230032, 230033, 230034, 230035, 230036, 230037, 230038.
+
+in_tail_v6x — 41 Indian towns given their own item, point or census count
+Dataset: GeoNames cities1000, 14 November 2026. Data URL: https://download.geonames.org/export/dump/cities1000.zip
+Terms URL: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC. Fields: latitude, longitude on rows 57835, 58119, 132086, 133192, 133493, 133910, 141883.
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 24 December 2026. Field: wikiDataId on 25 rows.
+Dataset: Census of India 2011, national town Primary Census Abstract, https://censusindia.gov.in/nada/index.php/catalog/42559. Terms URL: https://www.data.gov.in/Godl
+Credit: Office of the Registrar General & Census Commissioner, India, Census of India 2011, Government Open Data Licence - India. Fields: population, population_year on rows 132003, 132582, 133519, 133555, 133701, 133704, 133901.
+City rows: 57797, 57835, 57842, 57854, 57888, 57920, 57982, 58009, 58019, 58119, 58143, 131801, 132003, 132086, 132168, 132185, 132217, 132402, 132441, 132582, 132787, 133192, 133488, 133491, 133493, 133519, 133555, 133588, 133591, 133660, 133701, 133704, 133899, 133901, 133910, 134038, 134264, 141883, 141950, 147789, 167580.
+
+China cn_pref_v6x — Ministry of Civil Affairs 2023 county-and-above code register
+Data: https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html
+Terms: https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html
+Credit: Ministry of Civil Affairs of the People's Republic of China, 2023 edition.
+Rights: PRC Copyright Law Article 5(1), official administrative facts.
+Fields: native, type_local and level on 49 added county rows, and the 495 county links. No population or coordinates.
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 24 December 2026.
+Fields: wikiDataId, latitude and longitude on the 49 added county rows; also used to match the county links.
+Dataset: English Wikipedia (https://en.wikipedia.org/), article titles only. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Field: name on the 49 added county rows.
+County rows: 27000 to 27048.
+
+cn_towns_v6x — 43 Chinese towns and street offices given their own item, and 7 cities given theirs back
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 24 and 25 December 2026. Field: wikiDataId on 50 rows.
+The Ministry of Civil Affairs 2023 code list (https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html) was used to check only.
+City rows: 19273, 19312, 19321, 19328, 19388, 19390, 19392, 19394, 19452, 19468, 19476, 19490, 19559, 19670, 19671, 19673, 19701, 19769, 19782, 19807, 19822, 19866, 19881, 19923, 19927, 19928, 20044, 20054, 20102, 20137, 20218, 20220, 20298, 20307, 20310, 20319, 20338, 20362, 20375, 20376, 20443, 20447, 20465, 158921, 158524, 158019, 158939, 158567, 159400, 158057.
+
+China cn_units_v6x — Ministry of Civil Affairs 2023 county-and-above code register
+Data: https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html
+Terms: https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html
+Credit: Ministry of Civil Affairs of the People's Republic of China, 2023 edition.
+Rights: PRC Copyright Law Article 5(1), official administrative facts.
+Fields: native, type_local, level and parent_id on 874 added county rows, and 950 county links. No population or coordinates.
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 25 December 2026.
+Fields: wikiDataId, latitude and longitude on the added county rows, except the 5 points below; also used to match the county links.
+Dataset: GeoNames, China file, 25 December 2026. Data URL: https://download.geonames.org/export/dump/CN.zip. Terms URL: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.
+Fields: latitude and longitude on 3 added county rows: 27141, 27448, 27619. Two more, 27525 and 27890, take our own city row's point.
+Dataset: English Wikipedia (https://en.wikipedia.org/), article titles only. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Field: name on the added county rows.
+County rows: 27100 to 27973.
+
+China cn_ctyitems_v6x — Wikidata items on existing county rows
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 24 and 25 December 2026.
+Fields: wikiDataId on 673 county rows.
+Matched with: Ministry of Civil Affairs of the People's Republic of China, 2023 county-and-above code register, https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html. No stored value comes from it.
+
+China cn_ptfix_v6x — 20 corrected points
+Dataset: GeoNames, China file, 25 December 2026. Data URL: https://download.geonames.org/export/dump/CN.zip
+Terms URL: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.
+Fields: latitude and longitude on city rows 157111, 157153, 158773; county rows 12664.
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 25 December 2026. Fields: latitude and longitude on city rows 157090, 157093, 157094, 157095, 157102, 157106, 157110, 157112, 157113, 157146, 157157, 157192, 157208, 157215, 157243; county rows 12685.
+
+China cn_seats_v6x — 617 points moved to the main town
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 25 December 2026. Fields: latitude and longitude on 617 city rows, listed in the cn_seats_v6x ledger, and on county row 27594.
+Dataset: GeoNames, China file, 25 December 2026. Data URL: https://download.geonames.org/export/dump/CN.zip. Terms URL: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC. Fields: latitude and longitude on county row 27559.
+GeoNames' seat towns, OpenStreetMap boundaries (https://www.openstreetmap.org/copyright, ODbL) and the seat towns named in Chinese Wikipedia (https://zh.wikipedia.org/) were used to check only.
+
+copied_pop_v6x — 2020 populations for 2 Chinese places
+Source: Wikidata, https://www.wikidata.org/, population statements dated 2020
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: population, population_year=2020. City rows: 157111, 158616. Census documents are compared only and supply no stored value.
+
+stale_items_v6x — current Wikidata numbers for 2,169 rows
+Source: Wikidata, https://www.wikidata.org/, item redirects read on 2026-12-25
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: wikiDataId. The rows are listed in .github/fixes-docs/ledgers/stale_items_v6x.jsonl.
+
+own_items2_v6x — Wikidata items for 86 city rows and points for 11
+Source: Wikidata, https://www.wikidata.org/, read on 2026-12-25
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/own_items2_v6x.jsonl.
+Dataset: GeoNames, Russia file, retrieved 2026-12-20. Data URL: https://download.geonames.org/export/dump/RU.zip. Terms URL: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC. Fields: latitude and longitude on city row 99441.
+OpenStreetMap outlines (https://www.openstreetmap.org/copyright, ODbL) were used to check only.
+
+ph_namesake_pop_v6x — 2024 populations for seven Philippine municipalities
+Source: Philippine Statistics Authority (PSA), 2024 Census of Population (2024 POPCEN), resident population on 1 July 2024
+https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president
+Licence: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/ ; terms: https://psa.gov.ph/terms-of-use
+Fields: population, population_year=2024. City rows: 81861, 83173, 84564, 84663, 85275, 145045, 145214. Changes: selected the municipal totals; no endorsement by the PSA.
+The wikiDataId values on the same rows come from Wikidata, https://www.wikidata.org/, CC0 1.0.
+
+city_states_v6x — state of 199 city rows
+Fields: state_id, state_code. The rows, and the source that confirms each one, are listed in .github/fixes-docs/ledgers/city_states_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) and GeoNames, https://download.geonames.org/export/dump/allCountries.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/) were compared for every row.
+OpenStreetMap boundaries (https://www.openstreetmap.org/copyright, ODbL) were used to check only.
+
+main_town_points_v6x — points of 1,582 city rows
+Fields: latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/main_town_points_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the new points.
+GeoNames, https://download.geonames.org/export/dump/allCountries.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), OpenStreetMap (https://www.openstreetmap.org/copyright, ODbL) and the sources named in the ledger were used to check only.
+
+local_names_v6x — local names of 1,297 city rows
+Fields: native, and the same-language key of translations. The rows are listed in .github/fixes-docs/ledgers/local_names_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): most of the new names.
+GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): 38 of the new names, marked in the ledger.
+The other sources named in the ledger were used to check only.
+
+town_items_v6x — Wikidata items of 109 city rows and points of 38
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/town_items_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the new items and points.
+GeoNames, https://www.geonames.org/ (CC BY 4.0), OpenStreetMap, https://www.openstreetmap.org/copyright (ODbL), and the other sources named in the ledger were used to check only.
+
+fill_items_v6x — Wikidata items of 1,211 city rows that had none
+Fields: wikiDataId. The rows are listed in .github/fixes-docs/ledgers/fill_items_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the items.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the links between its places and Wikidata items, used to find them.
+
+fill_items2_v6x — Wikidata items of 503 city rows that had none, and 10 map points
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/fill_items2_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the items, and the points of 9 rows.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the links between its places and Wikidata items, used to find them, and the point of Sobolivka (110496).
+
+wider_items_v6x — Wikidata items of 74 towns and 26 Indian districts, and 27 map points
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/wider_items_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the items, and the points of 24 rows.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the points of Almora (57643), Bageshwar (57800) and Cuttack (131633). Also used to check the other points, except the 7 below.
+Wikipedia, https://www.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): used only to check 7 points (Abalak, Erode, Fria, Qeshm, Shibam, Udupi, Yarīm). Nothing from it is stored.
+
+in_districts_v6x — Wikidata items of 51 Indian districts and 10 towns, and one map point
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/in_districts_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the items, and the point of Sivaganga (133974).
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): used only to check that point. Nothing from it is stored.
+
+town_items2_v6x — Wikidata items of 29 towns, and 6 map points in Costa Rica
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/town_items2_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the items.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the points of Bagaces, Naranjo, Orotina, San Mateo, San Rafael, Siquirres.
+Decree 29267-G of Costa Rica, in a copy published by Coalición Floresta, https://docs.coalicionfloresta.org/norm-46594: used only to check 6 points. Nothing from it is stored.
+
+shared_items_v6x — Wikidata items of 91 city rows, and one map point
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/shared_items_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the items.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the point of Mornag in Tunisia.
+French Wikipedia, https://fr.wikipedia.org/wiki/Mornag: used only to check that point. Nothing from it is stored.
+
+state_items_v6x — Wikidata items for 149 state rows and 4 city rows, and points for 109 state rows
+Source: Wikidata, https://www.wikidata.org/, read on 2026-12-25
+Licence: Creative Commons CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/state_items_v6x.jsonl.
+Dataset: GeoNames, all countries. Data URL: https://download.geonames.org/export/dump/allCountries.zip. Terms URL: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC. Fields: latitude and longitude on 17 state rows: Sikasso (254, record 2451184), Mopti (255, record 2453348), Gulu (413, record 443331), Vientiane (980, record 1655124), Cotabato (1320, record 1697559), Klaipėda (1604, record 598095), Federal Dependencies (2046, record 3640846), Halton (2466, record 2633954), Exuma (3612, record 3572349), Qeqertalik (5381, record 3424901), West Northamptonshire (5462, record 13192427), North Aegean (5464, record 6697806), Ásahreppur (5557, record 3418486), Húnabyggð (5577, record 12504066), Ísafjörður (5581, record 3415669), Ile Perseverance I (5695, record 12200079), Ile Perseverance II (5696, record 12200080).
+OpenStreetMap boundaries (https://www.openstreetmap.org/copyright, ODbL) were used to check only.
+
+local_names2_v6x — local names of 1,947 city rows and 45 county rows
+Fields: native, and the matching keys of translations. The rows are listed in .github/fixes-docs/ledgers/local_names2_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): names.
+GeoNames, https://download.geonames.org/export/dump/allCountries.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): names.
+The ledger names the source of each row.
+
+not_places_v6x — Wikidata items of 164 rows, and 9 map points
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/not_places_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the items and most of the points.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the points marked geonames.org in the ledger, and a check of the others.
+
+literal_translations_v6x — translations of 637 city rows and 196 county rows
+Fields: translations. The rows and languages are listed in .github/fixes-docs/ledgers/literal_translations_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 922 labels.
+
+far_links_v6x — Wikidata items of 136 rows
+Fields: wikiDataId. The rows are listed in .github/fixes-docs/ledgers/far_links_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/).
+Checked against GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+
+shifted_points_v6x — points of 1,412 places
+Fields: latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/shifted_points_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 1,320 points.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): 92 points, and a check on the others.
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.
+
+far_points_v6x — points of 81 places and Wikidata items of 66 rows
+Fields: latitude, longitude, wikiDataId, and the state of two rows. The rows are listed in .github/fixes-docs/ledgers/far_points_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 72 points and all 66 items.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): 9 points, and a check on others.
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.

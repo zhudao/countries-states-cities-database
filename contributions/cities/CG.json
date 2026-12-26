@@ -202,7 +202,7 @@
     "created_at": "2019-10-06T09:35:51",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22624469"
+    "wikiDataId": "Q3307123"
   },
   {
     "id": 17344,
@@ -421,7 +421,7 @@
     "parent_id": null,
     "latitude": "0.00694000",
     "longitude": "15.63333000",
-    "native": "Makouua",
+    "native": "Makoua",
     "population": 20038,
     "timezone": "Africa/Brazzaville",
     "translations": {
@@ -626,7 +626,7 @@
     "parent_id": null,
     "latitude": "-3.68192000",
     "longitude": "13.34985000",
-    "native": "Siti",
+    "native": "Sibiti",
     "population": 32296,
     "timezone": "Africa/Brazzaville",
     "translations": {
@@ -653,7 +653,7 @@
     "created_at": "2019-10-06T09:35:51",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q739308"
   },
   {
     "id": 17355,
@@ -694,7 +694,7 @@
     "created_at": "2019-10-06T09:35:51",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3124883"
   },
   {
     "id": 164549,

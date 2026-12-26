@@ -9,8 +9,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "23.90453420",
-    "longitude": "52.58710260",
+    "latitude": "23.84250000",
+    "longitude": "52.81000000",
     "native": "غياثي",
     "population": null,
     "timezone": "Asia/Dubai",
@@ -214,8 +214,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "22.86972550",
-    "longitude": "53.24086080",
+    "latitude": "23.13333333",
+    "longitude": "53.78333333",
     "native": "واحة ليوا",
     "population": null,
     "timezone": "Asia/Dubai",
@@ -913,7 +913,7 @@
     "parent_id": null,
     "latitude": "25.10097000",
     "longitude": "55.91282000",
-    "native": "ميلها",
+    "native": "مليحة",
     "population": null,
     "timezone": "Asia/Dubai",
     "translations": {
@@ -1075,8 +1075,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "25.46116000",
-    "longitude": "56.04058000",
+    "latitude": "25.78510000",
+    "longitude": "55.94790000",
     "native": "رأس الخيمة",
     "population": null,
     "timezone": "Asia/Dubai",
@@ -1157,8 +1157,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "25.49326000",
-    "longitude": "55.73520000",
+    "latitude": "25.55980000",
+    "longitude": "55.55720000",
     "native": "أم القيوين",
     "population": null,
     "timezone": "Asia/Dubai",
@@ -1227,7 +1227,7 @@
     "created_at": "2019-10-06T09:28:07",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q62269911"
+    "wikiDataId": "Q12241857"
   },
   {
     "id": 163965,
@@ -1269,7 +1269,7 @@
     "created_at": "2026-09-28T16:16:58",
     "updated_at": "2026-09-28T16:16:58",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4117483"
   },
   {
     "id": 163967,
@@ -1353,7 +1353,7 @@
     "created_at": "2026-09-28T16:16:58",
     "updated_at": "2026-09-28T16:16:58",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3021334"
   },
   {
     "id": 163971,
@@ -1374,7 +1374,7 @@
     "created_at": "2026-09-28T16:16:58",
     "updated_at": "2026-09-28T16:16:58",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q140673"
   },
   {
     "id": 163972,
@@ -1416,7 +1416,7 @@
     "created_at": "2026-09-28T16:16:58",
     "updated_at": "2026-09-28T16:16:58",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1142971"
   },
   {
     "id": 163974,

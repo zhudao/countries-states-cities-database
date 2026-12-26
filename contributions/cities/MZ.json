@@ -175,7 +175,7 @@
     "parent_id": null,
     "latitude": "-24.68667000",
     "longitude": "33.53056000",
-    "native": "Chutono",
+    "native": "Chibuto",
     "population": 73393,
     "timezone": "Africa/Maputo",
     "translations": {
@@ -708,7 +708,7 @@
     "parent_id": null,
     "latitude": "-25.02389000",
     "longitude": "32.65150000",
-    "native": "Distrito de Maguude",
+    "native": "Magude",
     "population": 12419,
     "timezone": "Africa/Maputo",
     "translations": {
@@ -776,7 +776,7 @@
     "created_at": "2019-10-06T10:10:39",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6748076"
   },
   {
     "id": 76607,
@@ -954,7 +954,7 @@
     "parent_id": null,
     "latitude": "-26.43418000",
     "longitude": "32.58820000",
-    "native": "Matutação distrital",
+    "native": "Matutuíne",
     "population": null,
     "timezone": "Africa/Maputo",
     "translations": {
@@ -1186,7 +1186,7 @@
     "created_at": "2019-10-06T10:10:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6451321"
   },
   {
     "id": 76617,
@@ -1227,7 +1227,7 @@
     "created_at": "2019-10-06T10:10:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q990080"
   },
   {
     "id": 76618,

@@ -161,7 +161,7 @@
     "created_at": "2019-10-06T10:12:24",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q3710607"
+    "wikiDataId": "Q568137"
   },
   {
     "id": 81028,
@@ -361,7 +361,7 @@
     "created_at": "2019-10-06T10:12:24",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q251975"
+    "wikiDataId": "Q34784403"
   },
   {
     "id": 81033,
@@ -949,7 +949,7 @@
     "parent_id": null,
     "latitude": "-6.28208000",
     "longitude": "143.99354000",
-    "native": "IAalibu",
+    "native": "Ialibu",
     "population": 6915,
     "timezone": "Pacific/Port_Moresby",
     "translations": {
@@ -976,7 +976,7 @@
     "created_at": "2019-10-06T10:12:24",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4352076"
   },
   {
     "id": 81048,
@@ -990,7 +990,7 @@
     "parent_id": null,
     "latitude": "-6.38401880",
     "longitude": "144.08381900",
-    "native": "Ilipu",
+    "native": "Ialibu Pangia",
     "population": null,
     "timezone": "Pacific/Port_Moresby",
     "translations": {
@@ -1222,7 +1222,7 @@
     "created_at": "2019-10-06T10:12:24",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q3711023"
+    "wikiDataId": "Q4208534"
   },
   {
     "id": 81055,
@@ -1236,7 +1236,7 @@
     "parent_id": null,
     "latitude": "-9.13648000",
     "longitude": "147.27905000",
-    "native": "Seal-seal",
+    "native": "Kairuku-Hiri",
     "population": 78784,
     "timezone": "Pacific/Port_Moresby",
     "translations": {
@@ -1359,7 +1359,7 @@
     "parent_id": null,
     "latitude": "-6.08333000",
     "longitude": "149.91667000",
-    "native": "Kandrian Goucester",
+    "native": "Kandrian Gloucester",
     "population": null,
     "timezone": "Pacific/Port_Moresby",
     "translations": {
@@ -1441,7 +1441,7 @@
     "parent_id": null,
     "latitude": "-3.00000000",
     "longitude": "151.41667000",
-    "native": "Kavaveng",
+    "native": "Kavieng",
     "population": 19849,
     "timezone": "Pacific/Port_Moresby",
     "translations": {
@@ -1509,7 +1509,7 @@
     "created_at": "2019-10-06T10:12:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q1776146"
+    "wikiDataId": "Q1280242"
   },
   {
     "id": 81062,
@@ -1933,7 +1933,7 @@
     "parent_id": null,
     "latitude": "-5.41667000",
     "longitude": "142.50000000",
-    "native": "Koroba-Lak Kopiago",
+    "native": "Koroba-Lake Kopiago",
     "population": null,
     "timezone": "Pacific/Port_Moresby",
     "translations": {
@@ -2005,8 +2005,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-6.50000000",
-    "longitude": "146.83333000",
+    "latitude": "-6.73027778",
+    "longitude": "147.00083333",
     "native": "Lae",
     "population": 100677,
     "timezone": "Pacific/Port_Moresby",
@@ -2034,7 +2034,7 @@
     "created_at": "2019-10-06T10:12:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q3711095"
+    "wikiDataId": "Q612250"
   },
   {
     "id": 81075,
@@ -2539,7 +2539,7 @@
     "parent_id": null,
     "latitude": "-4.33333000",
     "longitude": "152.83333000",
-    "native": "NATTONAIA",
+    "native": "Namatanai",
     "population": null,
     "timezone": "Pacific/Port_Moresby",
     "translations": {
@@ -3537,7 +3537,7 @@
     "parent_id": null,
     "latitude": "-5.66667000",
     "longitude": "149.58333000",
-    "native": "Thalassea",
+    "native": "Talasea",
     "population": 128792,
     "timezone": "Pacific/Port_Moresby",
     "translations": {
@@ -3701,7 +3701,7 @@
     "parent_id": null,
     "latitude": "-4.91667000",
     "longitude": "141.66667000",
-    "native": "Telephomine",
+    "native": "Telefomin",
     "population": null,
     "timezone": "Pacific/Port_Moresby",
     "translations": {

@@ -708,7 +708,7 @@
     "parent_id": null,
     "latitude": "10.61216000",
     "longitude": "-66.85192000",
-    "native": "El Araballe",
+    "native": "Caraballeda",
     "population": 37824,
     "timezone": "America/Caracas",
     "translations": {
@@ -735,7 +735,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q8262813"
   },
   {
     "id": 130056,
@@ -858,7 +858,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2940279"
   },
   {
     "id": 130059,
@@ -913,7 +913,7 @@
     "parent_id": null,
     "latitude": "10.60545000",
     "longitude": "-67.03238000",
-    "native": "Catia en mar",
+    "native": "Catia La Mar",
     "population": 106822,
     "timezone": "America/Caracas",
     "translations": {
@@ -1022,7 +1022,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q34790494"
   },
   {
     "id": 130063,
@@ -1077,7 +1077,7 @@
     "parent_id": null,
     "latitude": "10.24247000",
     "longitude": "-66.85723000",
-    "native": "Charlave",
+    "native": "Charallave",
     "population": 117707,
     "timezone": "America/Caracas",
     "translations": {
@@ -1431,7 +1431,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q319476"
   },
   {
     "id": 130073,
@@ -1513,7 +1513,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q641706"
   },
   {
     "id": 130075,
@@ -1759,7 +1759,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q746387"
   },
   {
     "id": 130081,
@@ -2005,7 +2005,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2919041"
   },
   {
     "id": 130087,
@@ -2087,7 +2087,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q860689"
   },
   {
     "id": 130089,
@@ -2374,7 +2374,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q9020046"
   },
   {
     "id": 130096,
@@ -2919,7 +2919,7 @@
     "parent_id": null,
     "latitude": "8.41667000",
     "longitude": "-71.13333000",
-    "native": "Mumpiz",
+    "native": "Mucumpiz",
     "population": null,
     "timezone": "America/Caracas",
     "translations": {
@@ -4791,7 +4791,7 @@
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1027004"
+    "wikiDataId": "Q976847"
   },
   {
     "id": 130155,
@@ -5051,7 +5051,7 @@
     "parent_id": null,
     "latitude": "9.05806000",
     "longitude": "-62.05000000",
-    "native": "Tucupito",
+    "native": "Tucupita",
     "population": 99778,
     "timezone": "America/Caracas",
     "translations": {

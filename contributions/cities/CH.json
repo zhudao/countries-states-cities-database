@@ -391,7 +391,7 @@
     "created_at": "2019-10-06T09:35:51",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q68210"
   },
   {
     "id": 17365,
@@ -1123,7 +1123,7 @@
     "created_at": "2019-10-06T09:35:51",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q43195"
   },
   {
     "id": 17383,
@@ -1559,7 +1559,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q65679"
   },
   {
     "id": 17395,
@@ -1646,7 +1646,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64019"
   },
   {
     "id": 17399,
@@ -1935,7 +1935,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q581647"
   },
   {
     "id": 17409,
@@ -1979,7 +1979,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q63954"
   },
   {
     "id": 17410,
@@ -3020,7 +3020,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q65508"
   },
   {
     "id": 17436,
@@ -3931,7 +3931,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69186"
   },
   {
     "id": 17462,
@@ -4018,7 +4018,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22397978"
+    "wikiDataId": "Q65259"
   },
   {
     "id": 17465,
@@ -4688,7 +4688,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22409160"
+    "wikiDataId": "Q1034"
   },
   {
     "id": 17528,
@@ -5384,7 +5384,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22580002"
+    "wikiDataId": "Q64473"
   },
   {
     "id": 17548,
@@ -5472,7 +5472,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64529"
   },
   {
     "id": 17551,
@@ -5614,7 +5614,7 @@
     "parent_id": null,
     "latitude": "46.94594000",
     "longitude": "6.82842000",
-    "native": "Distrikt Boudry",
+    "native": "District de Boudry",
     "population": null,
     "timezone": "Europe/Zurich",
     "translations": {
@@ -5685,7 +5685,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69380"
   },
   {
     "id": 17557,
@@ -5729,7 +5729,7 @@
     "created_at": "2019-10-06T09:35:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66672"
   },
   {
     "id": 17558,
@@ -5817,7 +5817,7 @@
     "created_at": "2019-10-06T09:35:53",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22592231"
+    "wikiDataId": "Q64920"
   },
   {
     "id": 17560,
@@ -6161,7 +6161,7 @@
     "created_at": "2019-10-06T09:35:53",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69455"
   },
   {
     "id": 17574,
@@ -6554,7 +6554,7 @@
     "created_at": "2019-10-06T09:35:53",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66393"
   },
   {
     "id": 17585,
@@ -6686,7 +6686,7 @@
     "created_at": "2019-10-06T09:35:53",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7132"
   },
   {
     "id": 17588,
@@ -6730,7 +6730,7 @@
     "created_at": "2019-10-06T09:35:53",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64792"
   },
   {
     "id": 17590,
@@ -10032,7 +10032,7 @@
     "created_at": "2019-10-06T09:35:53",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69471"
   },
   {
     "id": 17677,
@@ -10076,7 +10076,7 @@
     "created_at": "2019-10-06T09:35:53",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q68097"
   },
   {
     "id": 17678,
@@ -12408,7 +12408,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69438"
   },
   {
     "id": 17750,
@@ -12451,7 +12451,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64108"
   },
   {
     "id": 17751,
@@ -12537,7 +12537,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q14547"
   },
   {
     "id": 17754,
@@ -13058,7 +13058,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q67636"
   },
   {
     "id": 17768,
@@ -13189,7 +13189,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22421820"
+    "wikiDataId": "Q65026"
   },
   {
     "id": 17772,
@@ -13404,7 +13404,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q70093"
   },
   {
     "id": 17778,
@@ -13580,7 +13580,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q70369"
   },
   {
     "id": 17782,
@@ -14311,7 +14311,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q167627"
+    "wikiDataId": "Q10317"
   },
   {
     "id": 17803,
@@ -14530,7 +14530,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22511682"
+    "wikiDataId": "Q36378"
   },
   {
     "id": 17811,
@@ -14618,7 +14618,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66208"
   },
   {
     "id": 17814,
@@ -15086,7 +15086,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22638501"
+    "wikiDataId": "Q66476"
   },
   {
     "id": 17835,
@@ -15908,7 +15908,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66302"
   },
   {
     "id": 17859,
@@ -15948,7 +15948,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q67048"
   },
   {
     "id": 17861,
@@ -16550,7 +16550,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q70097"
   },
   {
     "id": 17880,
@@ -16594,7 +16594,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64267"
   },
   {
     "id": 17881,
@@ -18357,7 +18357,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22640420"
+    "wikiDataId": "Q66195"
   },
   {
     "id": 17935,
@@ -18963,7 +18963,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7097"
   },
   {
     "id": 17956,
@@ -19007,7 +19007,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66537"
   },
   {
     "id": 17957,
@@ -19051,7 +19051,7 @@
     "created_at": "2019-10-06T09:35:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q10341"
   },
   {
     "id": 17958,
@@ -19400,7 +19400,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22535153"
+    "wikiDataId": "Q65924"
   },
   {
     "id": 17972,
@@ -20526,7 +20526,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66211"
   },
   {
     "id": 18003,
@@ -20570,7 +20570,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66668"
   },
   {
     "id": 18004,
@@ -21089,7 +21089,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22565182"
+    "wikiDataId": "Q68124"
   },
   {
     "id": 18022,
@@ -21568,7 +21568,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69726"
   },
   {
     "id": 18037,
@@ -22046,7 +22046,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q67238"
   },
   {
     "id": 18048,
@@ -22134,7 +22134,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22374830"
+    "wikiDataId": "Q64011"
   },
   {
     "id": 18053,
@@ -22305,7 +22305,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22385481"
+    "wikiDataId": "Q64093"
   },
   {
     "id": 18058,
@@ -22907,7 +22907,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69590"
   },
   {
     "id": 18076,
@@ -23164,7 +23164,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22426676"
+    "wikiDataId": "Q68972"
   },
   {
     "id": 18084,
@@ -23940,7 +23940,7 @@
     "created_at": "2019-10-06T09:35:55",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22614554"
+    "wikiDataId": "Q66373"
   },
   {
     "id": 18111,
@@ -24203,7 +24203,7 @@
     "created_at": "2019-10-06T09:35:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69053"
   },
   {
     "id": 18118,
@@ -24923,7 +24923,7 @@
     "created_at": "2019-10-06T09:35:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69914"
   },
   {
     "id": 18143,
@@ -25054,7 +25054,7 @@
     "created_at": "2019-10-06T09:35:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66879"
   },
   {
     "id": 18147,
@@ -25229,7 +25229,7 @@
     "created_at": "2019-10-06T09:35:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22496025"
+    "wikiDataId": "Q66050"
   },
   {
     "id": 18154,
@@ -25273,7 +25273,7 @@
     "created_at": "2019-10-06T09:35:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64755"
   },
   {
     "id": 18155,
@@ -25289,7 +25289,7 @@
     "parent_id": null,
     "latitude": "46.39390000",
     "longitude": "9.23333000",
-    "native": "Mesokko",
+    "native": "Mesocco",
     "population": 1432,
     "population_year": 2025,
     "timezone": "Europe/Zurich",
@@ -26013,8 +26013,8 @@
   {
     "id": 18175,
     "name": "Moutier",
-    "state_id": 1645,
-    "state_code": "BE",
+    "state_id": 1658,
+    "state_code": "JU",
     "country_id": 214,
     "country_code": "CH",
     "type": "adm3",
@@ -26751,7 +26751,7 @@
     "parent_id": 18040,
     "latitude": "47.28306000",
     "longitude": "8.53386000",
-    "native": "Mühlenhalde",
+    "native": "Mühlehalde",
     "population": 1220,
     "timezone": "Europe/Zurich",
     "translations": {
@@ -27041,7 +27041,7 @@
     "created_at": "2019-10-06T09:35:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69783"
   },
   {
     "id": 18205,
@@ -27085,7 +27085,7 @@
     "created_at": "2019-10-06T09:35:58",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69233"
   },
   {
     "id": 18206,
@@ -27315,7 +27315,7 @@
     "parent_id": null,
     "latitude": "47.01799000",
     "longitude": "6.99337000",
-    "native": "Distrikt neuâtel",
+    "native": "District de Neuchâtel",
     "population": null,
     "timezone": "Europe/Zurich",
     "translations": {
@@ -27427,7 +27427,7 @@
     "created_at": "2019-10-06T09:35:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22597053"
+    "wikiDataId": "Q69372"
   },
   {
     "id": 18219,
@@ -27646,7 +27646,7 @@
     "created_at": "2019-10-06T09:35:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66714"
   },
   {
     "id": 18227,
@@ -27690,7 +27690,7 @@
     "created_at": "2019-10-06T09:35:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64732"
   },
   {
     "id": 18229,
@@ -30155,7 +30155,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22535395"
+    "wikiDataId": "Q68269"
   },
   {
     "id": 18312,
@@ -30632,7 +30632,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22562729"
+    "wikiDataId": "Q1385179"
   },
   {
     "id": 18324,
@@ -30763,7 +30763,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69757"
   },
   {
     "id": 18327,
@@ -31669,7 +31669,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69745"
   },
   {
     "id": 18365,
@@ -32358,7 +32358,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22459385"
+    "wikiDataId": "Q68015"
   },
   {
     "id": 18384,
@@ -32665,7 +32665,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22462138"
+    "wikiDataId": "Q68250"
   },
   {
     "id": 18395,
@@ -32707,7 +32707,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22467400"
+    "wikiDataId": "Q1630904"
   },
   {
     "id": 18396,
@@ -33500,7 +33500,7 @@
     "parent_id": null,
     "latitude": "46.12281000",
     "longitude": "7.93651000",
-    "native": "Saas-Boden",
+    "native": "Saas-Grund",
     "population": 1000,
     "timezone": "Europe/Zurich",
     "translations": {
@@ -33913,7 +33913,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22383039"
+    "wikiDataId": "Q69545"
   },
   {
     "id": 18431,
@@ -33957,7 +33957,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22383687"
+    "wikiDataId": "Q70090"
   },
   {
     "id": 18432,
@@ -34274,7 +34274,7 @@
     "parent_id": null,
     "latitude": "47.45253000",
     "longitude": "9.63741000",
-    "native": "Saint Margrethen",
+    "native": "Sankt Margrethen",
     "population": 6731,
     "population_year": 2025,
     "timezone": "Europe/Zurich",
@@ -34474,7 +34474,7 @@
     "created_at": "2019-10-06T09:35:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22425870"
+    "wikiDataId": "Q63964"
   },
   {
     "id": 18450,
@@ -34865,7 +34865,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7143"
   },
   {
     "id": 18460,
@@ -35906,7 +35906,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q14559"
   },
   {
     "id": 18490,
@@ -36980,7 +36980,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69135"
   },
   {
     "id": 18522,
@@ -37112,7 +37112,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66554"
   },
   {
     "id": 18527,
@@ -37456,7 +37456,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64210"
   },
   {
     "id": 18535,
@@ -38191,7 +38191,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22390227"
+    "wikiDataId": "Q69180"
   },
   {
     "id": 18558,
@@ -38662,7 +38662,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22389567"
+    "wikiDataId": "Q67736"
   },
   {
     "id": 18571,
@@ -38966,7 +38966,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64255"
   },
   {
     "id": 18578,
@@ -39438,7 +39438,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66040"
   },
   {
     "id": 18591,
@@ -40169,7 +40169,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69114"
   },
   {
     "id": 18610,
@@ -40490,7 +40490,7 @@
     "parent_id": 18758,
     "latitude": "47.48727000",
     "longitude": "8.70740000",
-    "native": "Tös (Kreis 4) / Eichliacker",
+    "native": "Töss (Kreis 4) / Eichliacker",
     "population": 3626,
     "timezone": "Europe/Zurich",
     "translations": {
@@ -40533,7 +40533,7 @@
     "parent_id": 18758,
     "latitude": "47.49279000",
     "longitude": "8.70223000",
-    "native": "Tös (Kreis 4) / Schlosstal",
+    "native": "Töss (Kreis 4) / Schlosstal",
     "population": 2762,
     "timezone": "Europe/Zurich",
     "translations": {
@@ -40860,7 +40860,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q64824"
   },
   {
     "id": 18633,
@@ -40904,7 +40904,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q65140"
   },
   {
     "id": 18635,
@@ -40944,7 +40944,7 @@
     "created_at": "2019-10-06T09:36:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22388614"
+    "wikiDataId": "Q67097"
   },
   {
     "id": 18637,
@@ -44048,7 +44048,7 @@
     "created_at": "2019-10-06T09:36:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q22559926"
+    "wikiDataId": "Q66376"
   },
   {
     "id": 18735,
@@ -44480,7 +44480,7 @@
     "created_at": "2019-10-06T09:36:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22614385"
+    "wikiDataId": "Q65945"
   },
   {
     "id": 18745,
@@ -44696,7 +44696,7 @@
     "created_at": "2019-10-06T09:36:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q69164"
   },
   {
     "id": 18752,
@@ -46084,7 +46084,7 @@
     "created_at": "2019-10-06T09:36:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q12174841"
+    "wikiDataId": "Q63946"
   },
   {
     "id": 18791,
@@ -46128,7 +46128,7 @@
     "created_at": "2019-10-06T09:36:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q15964301"
+    "wikiDataId": "Q68492"
   },
   {
     "id": 18793,
@@ -46433,7 +46433,7 @@
     "created_at": "2019-10-06T09:36:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q218691"
   },
   {
     "id": 18800,
@@ -46649,7 +46649,7 @@
     "created_at": "2019-10-06T09:36:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q22659075"
+    "wikiDataId": "Q69417"
   },
   {
     "id": 18808,
@@ -46693,7 +46693,7 @@
     "created_at": "2019-10-06T09:36:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q66924"
   },
   {
     "id": 18809,
@@ -48983,8 +48983,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "46.93335790",
-    "longitude": "7.39606840",
+    "latitude": "46.93305600",
+    "longitude": "7.41666700",
     "native": "Liebefeld",
     "population": null,
     "timezone": "Europe/Zurich",
@@ -49156,7 +49156,7 @@
     "parent_id": null,
     "latitude": "47.43855000",
     "longitude": "9.27436000",
-    "native": "Und wil",
+    "native": "Andwil",
     "population": 2117,
     "population_year": 2025,
     "timezone": "Europe/Zurich",
@@ -50338,7 +50338,7 @@
     "parent_id": null,
     "latitude": "46.31682000",
     "longitude": "6.19114000",
-    "native": "Koppet",
+    "native": "Coppet",
     "population": 3236,
     "population_year": 2025,
     "timezone": "Europe/Zurich",
@@ -53837,7 +53837,7 @@
     "parent_id": null,
     "latitude": "47.47139000",
     "longitude": "7.76030000",
-    "native": "Laussen",
+    "native": "Lausen",
     "population": 5996,
     "population_year": 2025,
     "timezone": "Europe/Zurich",
@@ -55199,7 +55199,7 @@
     "parent_id": null,
     "latitude": "47.09989000",
     "longitude": "8.20416000",
-    "native": "Neukirch",
+    "native": "Neuenkirch",
     "population": 7243,
     "population_year": 2025,
     "timezone": "Europe/Zurich",

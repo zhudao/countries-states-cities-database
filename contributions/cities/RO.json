@@ -13759,7 +13759,7 @@
     "latitude": "46.63333000",
     "longitude": "23.13333000",
     "native": "Bogdănești",
-    "population": 2399,
+    "population": null,
     "timezone": "Europe/Bucharest",
     "translations": {
       "br": "Bogdănești",
@@ -23546,7 +23546,7 @@
     "parent_id": null,
     "latitude": "45.31667000",
     "longitude": "26.35000000",
-    "native": "Burueneste",
+    "native": "Buruenești",
     "population": 8101,
     "timezone": "Europe/Bucharest",
     "translations": {
@@ -50988,7 +50988,7 @@
     "created_at": "2019-10-06T10:14:48",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q16426675"
+    "wikiDataId": "Q12684310"
   },
   {
     "id": 91114,
@@ -56580,7 +56580,7 @@
     "created_at": "2019-10-06T10:14:50",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q12724624"
+    "wikiDataId": "Q12684906"
   },
   {
     "id": 91280,
@@ -97013,7 +97013,7 @@
     "created_at": "2019-10-06T10:15:01",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q16425676"
+    "wikiDataId": "Q12698925"
   },
   {
     "id": 92453,
@@ -118667,7 +118667,7 @@
     "created_at": "2019-10-06T10:15:07",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q12725193"
+    "wikiDataId": "Q10812185"
   },
   {
     "id": 93083,
@@ -135664,7 +135664,7 @@
     "created_at": "2019-10-06T10:15:12",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q16427704"
+    "wikiDataId": "Q4847426"
   },
   {
     "id": 93576,
@@ -142334,7 +142334,7 @@
     "created_at": "2019-10-06T10:15:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q20846765"
   },
   {
     "id": 93734,
@@ -149710,7 +149710,7 @@
     "created_at": "2019-10-06T10:15:15",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q4969410"
+    "wikiDataId": "Q903230"
   },
   {
     "id": 93907,
@@ -158300,7 +158300,7 @@
     "created_at": "2019-10-06T10:15:17",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q12101080"
   },
   {
     "id": 94108,
@@ -187875,7 +187875,7 @@
     "created_at": "2019-10-06T10:15:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q12119676"
   },
   {
     "id": 94798,
@@ -206133,8 +206133,8 @@
     "type_local": "sat",
     "level": 3,
     "parent_id": 175042,
-    "latitude": "46.43953540",
-    "longitude": "25.58133810",
+    "latitude": "46.50000000",
+    "longitude": "25.75000000",
     "native": "Mădăraș",
     "population": 2093,
     "population_year": 2021,
@@ -207708,7 +207708,7 @@
     "created_at": "2019-10-06T10:15:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q20846856"
   },
   {
     "id": 95272,
@@ -260935,7 +260935,7 @@
     "parent_id": null,
     "latitude": "45.70000000",
     "longitude": "25.85000000",
-    "native": "Tunel-teliu",
+    "native": "Tunelu-Teliu",
     "population": 3610,
     "timezone": "Europe/Bucharest",
     "translations": {
@@ -294225,7 +294225,7 @@
     "created_at": "2019-10-06T10:30:54",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q12163058"
   },
   {
     "id": 106170,
@@ -295213,7 +295213,7 @@
     "created_at": "2021-05-03T03:42:59",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q31893250"
+    "wikiDataId": "Q964632"
   },
   {
     "id": 146241,
@@ -298599,7 +298599,7 @@
     "created_at": "2021-05-03T03:42:59",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q33665801"
+    "wikiDataId": "Q5065023"
   },
   {
     "id": 146320,
@@ -298642,7 +298642,7 @@
     "created_at": "2021-05-03T03:42:59",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q33666976"
+    "wikiDataId": "Q5058764"
   },
   {
     "id": 146321,

@@ -1362,7 +1362,7 @@
     "parent_id": null,
     "latitude": "33.69631000",
     "longitude": "45.07782000",
-    "native": "بالادروز",
+    "native": "بلدروز",
     "population": null,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -1384,7 +1384,7 @@
       "uk": "Баладрус",
       "pl": "Baladrūz",
       "hi": "बालाद्रूज़",
-      "ar": "بالادروز"
+      "ar": "بلدروز"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -1512,7 +1512,7 @@
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3666300"
   },
   {
     "id": 134510,
@@ -1526,7 +1526,7 @@
     "parent_id": null,
     "latitude": "34.92915000",
     "longitude": "43.48878000",
-    "native": "بايجي",
+    "native": "بيجي",
     "population": 36454,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -1548,7 +1548,7 @@
       "uk": "Байджі",
       "pl": "Bayjī",
       "hi": "बायजी",
-      "ar": "بايجي"
+      "ar": "بيجي"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -2016,7 +2016,7 @@
     "parent_id": null,
     "latitude": "36.08289000",
     "longitude": "44.62873000",
-    "native": "كويسينسيق",
+    "native": "كوي سنجق",
     "population": 44987,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -2038,7 +2038,7 @@
       "uk": "Койсінке",
       "pl": "Koysinceq",
       "hi": "कोयसिन्सेक",
-      "ar": "كويسينسيق"
+      "ar": "كوي سنجق"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -2508,7 +2508,7 @@
     "parent_id": null,
     "latitude": "36.61207000",
     "longitude": "44.52372000",
-    "native": "روانديز",
+    "native": "رواندز",
     "population": 22943,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -2530,7 +2530,7 @@
       "uk": "Рувандіз",
       "pl": "Ruwāndiz",
       "hi": "रुवांडिज़",
-      "ar": "روانديز"
+      "ar": "رواندز"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -2699,7 +2699,7 @@
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q955690"
+    "wikiDataId": "Q7563286"
   },
   {
     "id": 134540,
@@ -2993,7 +2993,7 @@
     "parent_id": null,
     "latitude": "37.14871000",
     "longitude": "42.68591000",
-    "native": "زاكسو",
+    "native": "زاخو",
     "population": 95052,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -3015,7 +3015,7 @@
       "uk": "Заксо",
       "pl": "Zaxo",
       "hi": "ज़ैक्सो",
-      "ar": "زاكسو"
+      "ar": "زاخو"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -3034,7 +3034,7 @@
     "parent_id": null,
     "latitude": "34.13661000",
     "longitude": "42.37727000",
-    "native": "حديث",
+    "native": "حديثة",
     "population": 30925,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -3056,7 +3056,7 @@
       "uk": "Хадіта",
       "pl": "Ḩadīthah",
       "hi": "Hadithah",
-      "ar": "حديث"
+      "ar": "حديثة"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -3116,7 +3116,7 @@
     "parent_id": null,
     "latitude": "32.06430000",
     "longitude": "45.24743000",
-    "native": "عفاك",
+    "native": "عفك",
     "population": 21888,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -3138,7 +3138,7 @@
       "uk": "Афак",
       "pl": "‘Afak",
       "hi": "‘अफ़ाक",
-      "ar": "عفاك"
+      "ar": "عفك"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -3266,7 +3266,7 @@
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2627750"
+    "wikiDataId": "Q26840669"
   },
   {
     "id": 134554,
@@ -3319,8 +3319,8 @@
     "type": "adm2",
     "level": null,
     "parent_id": null,
-    "latitude": "33.36917800",
-    "longitude": "44.33955940",
+    "latitude": "33.36841667",
+    "longitude": "44.36213889",
     "native": "آدمية",
     "population": null,
     "timezone": "Asia/Baghdad",
@@ -3348,7 +3348,7 @@
     "created_at": "2022-08-31T16:32:38",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q12215048"
+    "wikiDataId": "Q3348058"
   },
   {
     "id": 153203,
@@ -3362,7 +3362,7 @@
     "parent_id": null,
     "latitude": "33.35912830",
     "longitude": "44.28138680",
-    "native": "العادل",
+    "native": "العدل",
     "population": null,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -3384,7 +3384,7 @@
       "uk": "Аль-Адель",
       "pl": "Al Adel",
       "hi": "अल अदेल",
-      "ar": "العادل"
+      "ar": "العدل"
     },
     "created_at": "2022-08-31T16:32:38",
     "updated_at": "2025-12-02T16:59:27",
@@ -3635,7 +3635,7 @@
     "created_at": "2022-08-31T16:32:38",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q2118592"
+    "wikiDataId": "Q4703307"
   },
   {
     "id": 153210,
@@ -4051,7 +4051,7 @@
     "parent_id": null,
     "latitude": "33.32112350",
     "longitude": "44.40855680",
-    "native": "باتاوين",
+    "native": "البتاوين",
     "population": null,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -4459,8 +4459,8 @@
     "type": "adm2",
     "level": null,
     "parent_id": null,
-    "latitude": "33.31376100",
-    "longitude": "44.35900560",
+    "latitude": "33.30757700",
+    "longitude": "44.39025900",
     "native": "المنطقة الخضراء",
     "population": null,
     "timezone": "Asia/Baghdad",
@@ -4830,7 +4830,7 @@
     "parent_id": null,
     "latitude": "33.35008480",
     "longitude": "44.50894110",
-    "native": "كمالية",
+    "native": "الكمالية",
     "population": null,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -4852,7 +4852,7 @@
       "uk": "Камалія",
       "pl": "Kamaliyah",
       "hi": "कमालियाह",
-      "ar": "كمالية"
+      "ar": "الكمالية"
     },
     "created_at": "2022-08-31T16:32:38",
     "updated_at": "2025-12-02T16:59:27",
@@ -5115,8 +5115,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "33.37692330",
-    "longitude": "44.40446380",
+    "latitude": "33.38888900",
+    "longitude": "44.45833300",
     "native": "مدينة الصدر",
     "population": 3500000,
     "timezone": "Asia/Baghdad",
@@ -5660,7 +5660,7 @@
     "created_at": "2026-10-05T14:45:49",
     "updated_at": "2026-10-05T14:45:49",
     "flag": 1,
-    "wikiDataId": "Q2353905"
+    "wikiDataId": "Q4119520"
   },
   {
     "id": 165090,

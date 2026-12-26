@@ -54,7 +54,7 @@
     "parent_id": null,
     "latitude": "-34.20544000",
     "longitude": "21.58001000",
-    "native": "Albertine",
+    "native": "Albertina",
     "population": 7634,
     "timezone": "Africa/Johannesburg",
     "translations": {
@@ -541,7 +541,7 @@
     "created_at": "2019-10-06T10:37:23",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q805287"
   },
   {
     "id": 131028,
@@ -2426,7 +2426,7 @@
       "nl": "Tshwane Metropolitan Municipality",
       "hr": "Gradska općina Tshwane",
       "fa": "شهرداری کلان‌شهر تشوان",
-      "de": "Stadtverwaltung Tshwane",
+      "de": "City of Tshwane Metropolitan Municipality",
       "es": "Municipio Metropolitano de la Ciudad de Tshwane",
       "fr": "Municipalité métropolitaine de la ville de Tshwane",
       "ja": "ツワネ市都市圏自治体",
@@ -3407,8 +3407,7 @@
       "ru": "Муниципалитет района Эден",
       "uk": "Муніципалітет Еденського району",
       "pl": "Gmina Dystrykt Eden",
-      "hi": "ईडन जिला नगर पालिका",
-      "ar": "بلدية منطقة عدن"
+      "hi": "ईडन जिला नगर पालिका"
     },
     "created_at": "2019-10-06T10:37:23",
     "updated_at": "2025-12-02T17:16:15",
@@ -3548,7 +3547,7 @@
     "parent_id": null,
     "latitude": "-25.35100000",
     "longitude": "31.36100000",
-    "native": "Prevention District",
+    "native": "Ehlanzeni",
     "population": 1754931,
     "timezone": "Africa/Johannesburg",
     "translations": {
@@ -3616,7 +3615,7 @@
     "created_at": "2019-10-06T10:37:23",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q31913215"
+    "wikiDataId": "Q2683075"
   },
   {
     "id": 131101,
@@ -4554,24 +4553,17 @@
     "timezone": "Africa/Johannesburg",
     "translations": {
       "br": "Eñvorennoù Hardy eus Afrika",
-      "ko": "하디의 아프리카 추억",
       "pt-BR": "Memórias de Hardys da África",
       "pt": "Memórias de Hardys da África",
       "nl": "Hardys Herinneringen aan Afrika",
       "hr": "Hardyjeva sjećanja na Afriku",
-      "fa": "خاطرات هاردی از آفریقا",
       "de": "Hardys Erinnerungen an Afrika",
-      "es": "Los recuerdos de África de Hardy",
-      "fr": "Les souvenirs d'Afrique de Hardy",
-      "ja": "ハーディのアフリカの思い出",
-      "it": "Ricordi d'Africa di Hardy",
-      "zh-CN": "哈代的非洲回忆录",
+      "es": "Hardys Memories of Africa",
+      "fr": "Hardys Memories of Africa",
+      "it": "Hardys Memories of Africa",
       "tr": "Hardy'nin Afrika Anıları",
-      "ru": "Воспоминания Харди об Африке",
-      "uk": "Спогади Харді про Африку",
       "pl": "Wspomnienia Hardy'ego z Afryki",
-      "hi": "हार्डीज़ मेमोरीज़ ऑफ़ अफ़्रीका",
-      "ar": "ذكريات هاردي عن أفريقيا"
+      "hi": "हार्डीज़ मेमोरीज़ ऑफ़ अफ़्रीका"
     },
     "created_at": "2019-10-06T10:37:23",
     "updated_at": "2025-12-02T16:59:27",
@@ -5356,7 +5348,7 @@
     "parent_id": null,
     "latitude": "-26.85213000",
     "longitude": "26.66672000",
-    "native": "Clerksdorp",
+    "native": "Klerksdorp",
     "population": 227039,
     "timezone": "Africa/Johannesburg",
     "translations": {
@@ -5682,7 +5674,7 @@
     "created_at": "2019-10-06T10:37:23",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q31935641"
+    "wikiDataId": "Q1870711"
   },
   {
     "id": 131150,
@@ -6856,7 +6848,7 @@
     "created_at": "2019-10-06T10:37:24",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31955273"
   },
   {
     "id": 131178,
@@ -6981,7 +6973,7 @@
     "created_at": "2019-10-06T10:37:24",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1111613"
   },
   {
     "id": 131181,
@@ -7506,7 +7498,7 @@
     "parent_id": null,
     "latitude": "-26.03673000",
     "longitude": "27.83798000",
-    "native": "Muldersriseloop",
+    "native": "Muldersdriseloop",
     "population": 1500,
     "timezone": "Africa/Johannesburg",
     "translations": {
@@ -8346,7 +8338,7 @@
     "parent_id": null,
     "latitude": "-27.78324000",
     "longitude": "24.68768000",
-    "native": "Pampiestad",
+    "native": "Pampierstad",
     "population": 21707,
     "timezone": "Africa/Johannesburg",
     "translations": {
@@ -8432,7 +8424,7 @@
     "parent_id": null,
     "latitude": "-23.94299000",
     "longitude": "31.14107000",
-    "native": "Phalaberwa",
+    "native": "Phalaborwa",
     "population": 109468,
     "timezone": "Africa/Johannesburg",
     "translations": {
@@ -11324,7 +11316,7 @@
     "created_at": "2019-10-06T10:37:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2315287"
   },
   {
     "id": 131284,
@@ -12294,7 +12286,7 @@
     "created_at": "2019-10-06T10:37:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2671197"
   },
   {
     "id": 131307,
@@ -13016,7 +13008,7 @@
     "parent_id": null,
     "latitude": "-29.50927000",
     "longitude": "30.19838000",
-    "native": "Pietermaritzburg",
+    "native": "uMgungundlovu",
     "population": null,
     "timezone": "Africa/Johannesburg",
     "translations": {

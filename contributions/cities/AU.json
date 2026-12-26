@@ -3243,7 +3243,7 @@
     "created_at": "2019-10-06T09:28:36",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q16868939"
   },
   {
     "id": 3978,
@@ -4349,8 +4349,8 @@
     "type_local": "City",
     "level": 2,
     "parent_id": null,
-    "latitude": "-32.17887000",
-    "longitude": "116.12750000",
+    "latitude": "-32.15305600",
+    "longitude": "116.01500000",
     "native": "Armadale",
     "population": 94184,
     "population_year": 2021,
@@ -6168,7 +6168,7 @@
     "created_at": "2019-10-06T09:28:37",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4821179"
   },
   {
     "id": 4045,
@@ -10394,7 +10394,7 @@
     "created_at": "2019-10-06T09:28:37",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q786795"
+    "wikiDataId": "Q63175465"
   },
   {
     "id": 4143,
@@ -19683,8 +19683,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-22.27908000",
-    "longitude": "139.62534000",
+    "latitude": "-22.90000000",
+    "longitude": "139.90000000",
     "native": "Boulia",
     "population": 489,
     "population_year": 2025,
@@ -20324,8 +20324,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-33.88555000",
-    "longitude": "116.51885000",
+    "latitude": "-33.83400000",
+    "longitude": "116.38800000",
     "native": "Boyup Brook",
     "population": 2000,
     "population_year": 2025,
@@ -23118,8 +23118,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-31.96651000",
-    "longitude": "118.02385000",
+    "latitude": "-31.88100000",
+    "longitude": "118.14800000",
     "native": "Bruce Rock",
     "population": 979,
     "population_year": 2021,
@@ -24232,7 +24232,7 @@
     "created_at": "2019-10-06T09:28:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q24185560"
   },
   {
     "id": 4463,
@@ -24309,7 +24309,7 @@
     "created_at": "2019-10-06T09:28:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q24189517"
   },
   {
     "id": 4465,
@@ -24350,7 +24350,7 @@
     "created_at": "2019-10-06T09:28:39",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q24189515"
   },
   {
     "id": 4466,
@@ -24965,7 +24965,7 @@
     "created_at": "2019-10-06T09:28:39",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q30979764"
   },
   {
     "id": 4480,
@@ -30208,8 +30208,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-29.80411000",
-    "longitude": "115.59402000",
+    "latitude": "-29.68700000",
+    "longitude": "115.89200000",
     "native": "Carnamah",
     "population": 598,
     "population_year": 2025,
@@ -37216,7 +37216,7 @@
     "created_at": "2019-10-06T09:28:41",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5142560"
   },
   {
     "id": 4768,
@@ -39557,7 +39557,7 @@
     "created_at": "2019-10-06T09:28:42",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5167948"
   },
   {
     "id": 4822,
@@ -41601,8 +41601,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-34.33414000",
-    "longitude": "117.32898000",
+    "latitude": "-34.29700000",
+    "longitude": "117.55400000",
     "native": "Cranbrook",
     "population": 1100,
     "population_year": 2021,
@@ -42862,8 +42862,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-27.22633000",
-    "longitude": "118.00496000",
+    "latitude": "-27.42100000",
+    "longitude": "117.89600000",
     "native": "Cue",
     "population": 234,
     "population_year": 2025,
@@ -42932,7 +42932,7 @@
     "created_at": "2019-10-06T09:28:42",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5192876"
   },
   {
     "id": 4900,
@@ -43074,8 +43074,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-31.61259000",
-    "longitude": "117.11803000",
+    "latitude": "-31.65600000",
+    "longitude": "117.24400000",
     "native": "Cunderdin",
     "population": 1302,
     "population_year": 2021,
@@ -44075,8 +44075,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-30.12998000",
-    "longitude": "116.98401000",
+    "latitude": "-30.27100000",
+    "longitude": "116.66100000",
     "native": "Dalwallinu",
     "population": 1455,
     "population_year": 2025,
@@ -48272,8 +48272,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-31.11328000",
-    "longitude": "117.10566000",
+    "latitude": "-31.19200000",
+    "longitude": "117.03400000",
     "native": "Dowerin",
     "population": 715,
     "population_year": 2021,
@@ -61811,8 +61811,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-31.18435000",
-    "longitude": "115.65944000",
+    "latitude": "-31.34100000",
+    "longitude": "115.90800000",
     "native": "Gingin",
     "population": 5576,
     "population_year": 2021,
@@ -62664,7 +62664,7 @@
     "created_at": "2019-10-06T09:28:45",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5567817"
   },
   {
     "id": 5359,
@@ -64361,8 +64361,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-34.08658000",
-    "longitude": "118.29832000",
+    "latitude": "-33.93800000",
+    "longitude": "118.00800000",
     "native": "Gnowangerup",
     "population": 568,
     "timezone": "Australia/Perth",
@@ -69672,7 +69672,7 @@
     "created_at": "2019-10-06T09:28:50",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5646144"
   },
   {
     "id": 5521,
@@ -73948,7 +73948,7 @@
     "created_at": "2019-10-06T09:28:53",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q141564459"
   },
   {
     "id": 5620,
@@ -77563,7 +77563,7 @@
     "created_at": "2019-10-06T09:28:56",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31676025"
   },
   {
     "id": 5704,
@@ -78665,8 +78665,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-34.03050000",
-    "longitude": "119.11369000",
+    "latitude": "-33.94200000",
+    "longitude": "118.91600000",
     "native": "Jerramungup",
     "population": 1160,
     "population_year": 2021,
@@ -80010,8 +80010,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-30.77632000",
-    "longitude": "124.92347000",
+    "latitude": "-30.74900000",
+    "longitude": "121.46600000",
     "native": "Kalgoorlie/Boulder",
     "population": 31268,
     "population_year": 2025,
@@ -80085,7 +80085,7 @@
     "created_at": "2019-10-06T09:28:57",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31675550"
   },
   {
     "id": 5762,
@@ -80129,7 +80129,7 @@
     "created_at": "2019-10-06T09:28:57",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q43606972"
   },
   {
     "id": 5763,
@@ -80173,7 +80173,7 @@
     "created_at": "2019-10-06T09:28:57",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q24185561"
   },
   {
     "id": 5764,
@@ -82352,8 +82352,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-31.57709000",
-    "longitude": "117.80561000",
+    "latitude": "-31.63200000",
+    "longitude": "117.70800000",
     "native": "Kellerberrin",
     "population": 1138,
     "population_year": 2021,
@@ -84433,8 +84433,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-33.04817000",
-    "longitude": "136.31797000",
+    "latitude": "-33.13333333",
+    "longitude": "136.41666667",
     "native": "Kimba",
     "population": 1064,
     "population_year": 2025,
@@ -84551,7 +84551,7 @@
     "created_at": "2019-10-06T09:29:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31403766"
   },
   {
     "id": 5865,
@@ -85339,8 +85339,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-36.64083000",
-    "longitude": "140.05093000",
+    "latitude": "-36.83333333",
+    "longitude": "139.85000000",
     "native": "Kingston",
     "population": 2420,
     "population_year": 2025,
@@ -86242,8 +86242,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-32.48431000",
-    "longitude": "119.02420000",
+    "latitude": "-32.49400000",
+    "longitude": "118.26800000",
     "native": "Kondinin",
     "population": 874,
     "population_year": 2025,
@@ -86505,8 +86505,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-30.60412000",
-    "longitude": "117.40736000",
+    "latitude": "-30.83100000",
+    "longitude": "117.48400000",
     "native": "Koorda",
     "population": 377,
     "population_year": 2025,
@@ -86889,8 +86889,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-15.27882000",
-    "longitude": "141.81287000",
+    "latitude": "-15.47960000",
+    "longitude": "141.74200000",
     "native": "Kowanyama",
     "population": 1079,
     "population_year": 2021,
@@ -86976,8 +86976,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-32.66096000",
-    "longitude": "118.57544000",
+    "latitude": "-32.67100000",
+    "longitude": "118.15300000",
     "native": "Kulin",
     "population": 769,
     "population_year": 2021,
@@ -87742,7 +87742,7 @@
     "created_at": "2019-10-06T09:29:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6467584"
   },
   {
     "id": 5939,
@@ -87990,8 +87990,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-33.12910000",
-    "longitude": "119.42041000",
+    "latitude": "-33.10000000",
+    "longitude": "118.46100000",
     "native": "Lake Grace",
     "population": 1337,
     "population_year": 2025,
@@ -88059,7 +88059,7 @@
     "created_at": "2019-10-06T09:29:02",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6476117"
   },
   {
     "id": 5947,
@@ -89787,7 +89787,7 @@
     "created_at": "2019-10-06T09:29:03",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q14935191"
   },
   {
     "id": 5988,
@@ -92174,7 +92174,7 @@
     "created_at": "2019-10-06T09:29:03",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31405482"
   },
   {
     "id": 6043,
@@ -93822,7 +93822,7 @@
     "created_at": "2019-10-06T09:29:04",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q30973024"
   },
   {
     "id": 6083,
@@ -96152,8 +96152,8 @@
     "type_local": "Council",
     "level": 2,
     "parent_id": null,
-    "latitude": "-34.51035000",
-    "longitude": "138.42783000",
+    "latitude": "-34.43790278",
+    "longitude": "138.51246944",
     "native": "Mallala",
     "population": 1042,
     "timezone": "Australia/Adelaide",
@@ -96217,7 +96217,7 @@
     "created_at": "2019-10-06T09:29:04",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2205207"
   },
   {
     "id": 6140,
@@ -97204,7 +97204,7 @@
     "created_at": "2019-10-06T09:29:05",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q10791163"
   },
   {
     "id": 6163,
@@ -97248,7 +97248,7 @@
     "created_at": "2019-10-06T09:29:05",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31049999"
   },
   {
     "id": 6164,
@@ -100253,8 +100253,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-25.30330000",
-    "longitude": "118.99974000",
+    "latitude": "-26.59300000",
+    "longitude": "118.49100000",
     "native": "Meekatharra",
     "population": 1292,
     "population_year": 2025,
@@ -100971,7 +100971,7 @@
     "created_at": "2019-10-06T09:29:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31202270"
   },
   {
     "id": 6250,
@@ -106482,8 +106482,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-29.03545000",
-    "longitude": "116.05643000",
+    "latitude": "-29.21100000",
+    "longitude": "116.00900000",
     "native": "Morawa",
     "population": 660,
     "population_year": 2021,
@@ -109029,8 +109029,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-28.29082000",
-    "longitude": "117.96655000",
+    "latitude": "-28.06000000",
+    "longitude": "117.84600000",
     "native": "Mount Magnet",
     "population": 706,
     "population_year": 2025,
@@ -109693,7 +109693,7 @@
     "created_at": "2019-10-06T09:29:08",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6923218"
   },
   {
     "id": 6456,
@@ -109734,7 +109734,7 @@
     "created_at": "2019-10-06T09:29:08",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q14934920"
   },
   {
     "id": 6457,
@@ -110410,8 +110410,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-30.63684000",
-    "longitude": "118.28648000",
+    "latitude": "-30.91400000",
+    "longitude": "118.20700000",
     "native": "Mukinbudin",
     "population": 579,
     "population_year": 2021,
@@ -110484,7 +110484,7 @@
     "created_at": "2019-10-06T09:29:08",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q30760811"
   },
   {
     "id": 6475,
@@ -111093,7 +111093,7 @@
     "created_at": "2019-10-06T09:29:08",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6936918"
   },
   {
     "id": 6489,
@@ -112414,8 +112414,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-34.13466000",
-    "longitude": "115.67375000",
+    "latitude": "-33.98200000",
+    "longitude": "115.76500000",
     "native": "Nannup",
     "population": 1538,
     "population_year": 2021,
@@ -112488,7 +112488,7 @@
     "created_at": "2019-10-06T09:29:08",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6964426"
   },
   {
     "id": 6521,
@@ -112806,8 +112806,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-32.02206000",
-    "longitude": "118.68990000",
+    "latitude": "-32.06300000",
+    "longitude": "118.39600000",
     "native": "Narembeen",
     "population": 853,
     "population_year": 2025,
@@ -115157,7 +115157,7 @@
     "created_at": "2019-10-06T09:29:09",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q21074864"
   },
   {
     "id": 6583,
@@ -116919,7 +116919,7 @@
     "created_at": "2019-10-06T09:29:09",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q14935888"
   },
   {
     "id": 6625,
@@ -118478,7 +118478,7 @@
     "created_at": "2019-10-06T09:29:10",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7057712"
   },
   {
     "id": 6664,
@@ -120850,7 +120850,7 @@
     "created_at": "2019-10-06T09:29:10",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7084622"
   },
   {
     "id": 6719,
@@ -121145,7 +121145,7 @@
     "created_at": "2019-10-06T09:29:10",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7093975"
   },
   {
     "id": 6726,
@@ -125186,7 +125186,7 @@
     "latitude": "-31.66667000",
     "longitude": "116.01667000",
     "native": "Pearce",
-    "population": 2687,
+    "population": null,
     "timezone": "Australia/Perth",
     "translations": {
       "br": "Pearce",
@@ -126004,8 +126004,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-29.39784000",
-    "longitude": "116.53543000",
+    "latitude": "-29.44300000",
+    "longitude": "116.28500000",
     "native": "Perenjori",
     "population": 629,
     "population_year": 2021,
@@ -126892,8 +126892,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-32.53174000",
-    "longitude": "117.20004000",
+    "latitude": "-32.53400000",
+    "longitude": "117.08600000",
     "native": "Pingelly",
     "population": 1037,
     "population_year": 2021,
@@ -127849,8 +127849,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-14.65705000",
-    "longitude": "141.83354000",
+    "latitude": "-14.89810000",
+    "longitude": "141.61900000",
     "native": "Pormpuraaw",
     "population": 650,
     "population_year": 2025,
@@ -133487,7 +133487,7 @@
     "created_at": "2019-10-06T09:29:13",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7332754"
   },
   {
     "id": 7013,
@@ -134785,7 +134785,7 @@
     "created_at": "2019-10-06T09:29:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q1430843"
+    "wikiDataId": "Q3400385"
   },
   {
     "id": 7043,
@@ -135431,7 +135431,7 @@
     "created_at": "2019-10-06T09:29:13",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7366748"
   },
   {
     "id": 7058,
@@ -138305,7 +138305,7 @@
     "created_at": "2019-10-06T09:29:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7404788"
   },
   {
     "id": 7125,
@@ -141187,8 +141187,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-26.38916000",
-    "longitude": "114.21845000",
+    "latitude": "-25.92700000",
+    "longitude": "113.53400000",
     "native": "Shark Bay",
     "population": 1194,
     "population_year": 2025,
@@ -142425,7 +142425,7 @@
     "created_at": "2019-10-06T09:29:15",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31401080"
   },
   {
     "id": 7221,
@@ -142467,7 +142467,7 @@
     "created_at": "2019-10-06T09:29:15",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7524656"
   },
   {
     "id": 7222,
@@ -143518,8 +143518,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-42.78908000",
-    "longitude": "147.69488000",
+    "latitude": "-42.78472200",
+    "longitude": "147.56194400",
     "native": "Sorell",
     "population": 16734,
     "population_year": 2021,
@@ -147817,8 +147817,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-30.86667000",
-    "longitude": "121.76667000",
+    "latitude": "-31.87800000",
+    "longitude": "116.16900000",
     "native": "Stoneville",
     "population": 2489,
     "timezone": "Australia/Perth",
@@ -147846,7 +147846,7 @@
     "created_at": "2019-10-06T09:29:16",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q21882882"
   },
   {
     "id": 7352,
@@ -148153,7 +148153,7 @@
     "created_at": "2019-10-06T09:29:16",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31033230"
   },
   {
     "id": 7359,
@@ -156463,7 +156463,7 @@
     "created_at": "2019-10-06T09:29:18",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31202387"
   },
   {
     "id": 7552,
@@ -161214,7 +161214,7 @@
     "created_at": "2019-10-06T09:29:19",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q12743834"
   },
   {
     "id": 7662,
@@ -162535,8 +162535,8 @@
     "type_local": "City",
     "level": 2,
     "parent_id": null,
-    "latitude": "-31.65293000",
-    "longitude": "115.72211000",
+    "latitude": "-31.74700000",
+    "longitude": "115.80300000",
     "native": "Wanneroo",
     "population": 209111,
     "population_year": 2021,
@@ -167668,7 +167668,7 @@
     "created_at": "2019-10-06T09:29:20",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q30890410"
   },
   {
     "id": 7813,
@@ -167932,8 +167932,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-26.80000000",
-    "longitude": "150.15000000",
+    "latitude": "-16.93044000",
+    "longitude": "145.75296000",
     "native": "Westcourt",
     "population": 3841,
     "timezone": "Australia/Brisbane",
@@ -168004,7 +168004,7 @@
     "created_at": "2019-10-06T09:29:20",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31398447"
   },
   {
     "id": 7821,
@@ -168438,7 +168438,7 @@
     "created_at": "2019-10-06T09:29:20",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q12743876"
   },
   {
     "id": 7831,
@@ -168481,7 +168481,7 @@
     "created_at": "2019-10-06T09:29:20",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7992221"
   },
   {
     "id": 7832,
@@ -168911,7 +168911,7 @@
     "created_at": "2019-10-06T09:29:21",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q7996900"
   },
   {
     "id": 7842,
@@ -169186,8 +169186,8 @@
     "type_local": "Shire",
     "level": 2,
     "parent_id": null,
-    "latitude": "-32.82211000",
-    "longitude": "117.63996000",
+    "latitude": "-32.78000000",
+    "longitude": "117.50500000",
     "native": "Wickepin",
     "population": 690,
     "population_year": 2021,
@@ -169533,8 +169533,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-33.05217000",
-    "longitude": "116.70943000",
+    "latitude": "-33.02500000",
+    "longitude": "116.88100000",
     "native": "Williams",
     "population": 1021,
     "population_year": 2021,
@@ -170269,8 +170269,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-25.36630000",
-    "longitude": "121.93243000",
+    "latitude": "-26.59500000",
+    "longitude": "120.22500000",
     "native": "Wiluna",
     "population": 567,
     "population_year": 2025,
@@ -173869,8 +173869,8 @@
     "type": "municipality",
     "level": 2,
     "parent_id": null,
-    "latitude": "-32.97747000",
-    "longitude": "135.39170000",
+    "latitude": "-33.04700000",
+    "longitude": "135.46000000",
     "native": "Wudinna",
     "population": 1171,
     "population_year": 2025,
@@ -174598,7 +174598,7 @@
     "created_at": "2019-10-06T09:29:22",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q8040186"
   },
   {
     "id": 7973,
@@ -177432,8 +177432,8 @@
     "type_local": "gazetted locality",
     "level": 3,
     "parent_id": null,
-    "latitude": "-34.53375780",
-    "longitude": "150.77768450",
+    "latitude": "-34.53305600",
+    "longitude": "150.79083300",
     "native": "Yallah",
     "population": 122,
     "timezone": "Australia/Sydney",
@@ -177732,8 +177732,8 @@
     "type_local": "locality",
     "level": 3,
     "parent_id": 4700,
-    "latitude": "-31.54936380",
-    "longitude": "115.87036200",
+    "latitude": "-31.57900000",
+    "longitude": "115.96800000",
     "native": "Muchea",
     "population": 921,
     "population_year": 2021,
@@ -178097,7 +178097,7 @@
     "created_at": "2022-03-29T08:07:54",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q3135649"
+    "wikiDataId": "Q55448766"
   },
   {
     "id": 160614,

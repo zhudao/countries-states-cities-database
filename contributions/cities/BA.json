@@ -134,7 +134,7 @@
     "parent_id": null,
     "latitude": "44.54065000",
     "longitude": "18.48069000",
-    "native": "Barica",
+    "native": "Barice",
     "population": 3697,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -216,7 +216,7 @@
     "parent_id": null,
     "latitude": "43.60871000",
     "longitude": "17.95078000",
-    "native": "Bijeli",
+    "native": "Bijela",
     "population": 3484,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -325,7 +325,7 @@
     "created_at": "2019-10-06T09:29:23",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2902635"
   },
   {
     "id": 8223,
@@ -653,7 +653,7 @@
     "created_at": "2019-10-06T09:29:23",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2925809"
   },
   {
     "id": 8231,
@@ -694,7 +694,7 @@
     "created_at": "2019-10-06T09:29:23",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q194482"
   },
   {
     "id": 8232,
@@ -981,7 +981,7 @@
     "created_at": "2019-10-06T09:29:23",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1026605"
   },
   {
     "id": 8239,
@@ -1569,7 +1569,7 @@
     "parent_id": null,
     "latitude": "44.48060000",
     "longitude": "18.69709000",
-    "native": "Dubrave Donja",
+    "native": "Dubrave Donje",
     "population": 3811,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -1924,7 +1924,7 @@
     "created_at": "2019-10-06T09:29:23",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3049526"
   },
   {
     "id": 8262,
@@ -2143,7 +2143,7 @@
     "parent_id": null,
     "latitude": "44.01911000",
     "longitude": "18.15477000",
-    "native": "Gornja Mostre",
+    "native": "Gornje Moštre",
     "population": 4009,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -2717,7 +2717,7 @@
     "parent_id": null,
     "latitude": "43.34765000",
     "longitude": "17.76848000",
-    "native": "Iliic",
+    "native": "Ilići",
     "population": 3688,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -3031,7 +3031,7 @@
     "created_at": "2019-10-06T09:29:23",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3039219"
   },
   {
     "id": 8289,
@@ -3086,7 +3086,7 @@
     "parent_id": null,
     "latitude": "44.94673000",
     "longitude": "17.83785000",
-    "native": "Kalender Donji",
+    "native": "Kalenderovci Donji",
     "population": 226,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -3400,7 +3400,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q431305"
   },
   {
     "id": 8298,
@@ -3646,7 +3646,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q180758"
   },
   {
     "id": 8304,
@@ -3865,7 +3865,7 @@
     "parent_id": null,
     "latitude": "44.92018000",
     "longitude": "16.89933000",
-    "native": "Lamina",
+    "native": "Lamovita",
     "population": 4582,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -3906,7 +3906,7 @@
     "parent_id": null,
     "latitude": "44.49497000",
     "longitude": "18.07644000",
-    "native": "Ljesnica",
+    "native": "Liješnica",
     "population": 3559,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -4630,7 +4630,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q428571"
   },
   {
     "id": 8328,
@@ -5040,7 +5040,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2013255"
   },
   {
     "id": 8338,
@@ -5136,7 +5136,7 @@
     "parent_id": null,
     "latitude": "44.69831000",
     "longitude": "17.95757000",
-    "native": "Omans",
+    "native": "Omanjska",
     "population": 4,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -5218,7 +5218,7 @@
     "parent_id": null,
     "latitude": "44.73278000",
     "longitude": "16.82861000",
-    "native": "Opština Ottra Luka",
+    "native": "Opština Oštra Luka",
     "population": null,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -5368,7 +5368,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3039015"
   },
   {
     "id": 8346,
@@ -5409,7 +5409,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q994255"
   },
   {
     "id": 8347,
@@ -6118,7 +6118,7 @@
     "parent_id": null,
     "latitude": "43.63299000",
     "longitude": "17.97216000",
-    "native": "Polje-bijelo",
+    "native": "Polje Bijela",
     "population": 1078,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -6145,7 +6145,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3114485"
   },
   {
     "id": 8365,
@@ -7416,7 +7416,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q180753"
   },
   {
     "id": 8396,
@@ -7744,7 +7744,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2987407"
   },
   {
     "id": 8404,
@@ -7799,7 +7799,7 @@
     "parent_id": null,
     "latitude": "44.24352000",
     "longitude": "17.57499000",
-    "native": "Turbur",
+    "native": "Turbe",
     "population": 4767,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -8004,7 +8004,7 @@
     "parent_id": null,
     "latitude": "45.08936000",
     "longitude": "16.01906000",
-    "native": "Reka Varoška",
+    "native": "Varoška Rijeka",
     "population": 6573,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -8291,7 +8291,7 @@
     "parent_id": null,
     "latitude": "43.23750000",
     "longitude": "17.48389000",
-    "native": "Vinina",
+    "native": "Vitina",
     "population": 4384,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -8496,7 +8496,7 @@
     "parent_id": null,
     "latitude": "45.16369000",
     "longitude": "15.95444000",
-    "native": "Vrnograf",
+    "native": "Vrnograč",
     "population": 6860,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -8646,7 +8646,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q994239"
   },
   {
     "id": 8426,
@@ -8933,7 +8933,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q338457"
   },
   {
     "id": 8433,
@@ -8988,7 +8988,7 @@
     "parent_id": null,
     "latitude": "44.67961000",
     "longitude": "17.75780000",
-    "native": "Čáčava",
+    "native": "Čečava",
     "population": 3847,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -9056,7 +9056,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q8079790"
+    "wikiDataId": "Q341585"
   },
   {
     "id": 8436,
@@ -9220,7 +9220,7 @@
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q185660"
   },
   {
     "id": 8440,

@@ -93,29 +93,21 @@
     "parent_id": null,
     "latitude": "-9.02730000",
     "longitude": "125.78680000",
-    "native": "Infelizmente",
+    "native": "Alas",
     "population": 6463,
     "timezone": "Asia/Dili",
     "translations": {
-      "ar": "للأسف",
-      "br": "Siwazh",
-      "de": "Ach",
-      "es": "Ay",
-      "fa": "افسوس",
+      "br": "Alas",
+      "de": "Alas",
+      "es": "Alas",
       "fr": "Hélas",
-      "hi": "हाय",
       "hr": "Nažalost",
-      "it": "Ahimè",
-      "ja": "ああ",
-      "ko": "아아",
+      "it": "Alas",
       "nl": "Helaas",
       "pl": "Niestety",
-      "pt": "Ai de mim",
-      "pt-BR": "Ai de mim",
-      "ru": "Увы",
-      "tr": "Ne yazık ki",
-      "uk": "На жаль",
-      "zh-CN": "唉"
+      "pt": "Alas",
+      "pt-BR": "Alas",
+      "tr": "Alas"
     },
     "created_at": "2019-10-05T23:31:08",
     "updated_at": "2025-12-02T16:59:27",
@@ -216,7 +208,7 @@
     "parent_id": null,
     "latitude": "-8.85472000",
     "longitude": "126.06556000",
-    "native": "Barril",
+    "native": "Barique",
     "population": 5438,
     "timezone": "Asia/Dili",
     "translations": {
@@ -257,7 +249,7 @@
     "parent_id": null,
     "latitude": "-8.46667000",
     "longitude": "126.45000000",
-    "native": "Bauau",
+    "native": "Baucau",
     "population": 14961,
     "timezone": "Asia/Dili",
     "translations": {
@@ -298,7 +290,7 @@
     "parent_id": null,
     "latitude": "-8.47572000",
     "longitude": "126.45633000",
-    "native": "Bano",
+    "native": "Baucau",
     "population": 16000,
     "timezone": "Asia/Dili",
     "translations": {
@@ -667,7 +659,7 @@
     "parent_id": null,
     "latitude": "-9.12036000",
     "longitude": "125.58935000",
-    "native": "H-in",
+    "native": "Hato-Udo",
     "population": null,
     "timezone": "Asia/Dili",
     "translations": {
@@ -708,7 +700,7 @@
     "parent_id": null,
     "latitude": "-8.81667000",
     "longitude": "125.31667000",
-    "native": "Não é",
+    "native": "Hatulia",
     "population": null,
     "timezone": "Asia/Dili",
     "translations": {
@@ -913,7 +905,7 @@
     "parent_id": null,
     "latitude": "-8.47411000",
     "longitude": "126.59228000",
-    "native": "Consideração",
+    "native": "Laga",
     "population": null,
     "timezone": "Asia/Dili",
     "translations": {
@@ -954,7 +946,7 @@
     "parent_id": null,
     "latitude": "-8.36514000",
     "longitude": "126.90389000",
-    "native": "Alto",
+    "native": "Lautem",
     "population": null,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1036,7 +1028,7 @@
     "parent_id": null,
     "latitude": "-8.83444000",
     "longitude": "125.42639000",
-    "native": "O sapo",
+    "native": "Letefoho",
     "population": 20030,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1077,7 +1069,7 @@
     "parent_id": null,
     "latitude": "-8.58750000",
     "longitude": "125.34194000",
-    "native": "Vidente",
+    "native": "Likisá",
     "population": 19000,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1241,7 +1233,7 @@
     "parent_id": null,
     "latitude": "-8.52207000",
     "longitude": "126.01516000",
-    "native": "Manatsuto",
+    "native": "Manatuto",
     "population": 1924,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1282,7 +1274,7 @@
     "parent_id": null,
     "latitude": "-8.51139000",
     "longitude": "126.01306000",
-    "native": "PUIGHTER",
+    "native": "Manatuto",
     "population": 1924,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1350,7 +1342,7 @@
     "created_at": "2019-10-05T23:31:08",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q471072"
   },
   {
     "id": 106863,
@@ -1405,7 +1397,7 @@
     "parent_id": null,
     "latitude": "-8.53007000",
     "longitude": "125.74163000",
-    "native": "De um ano -Volto",
+    "native": "Metinaro",
     "population": 4000,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1446,7 +1438,7 @@
     "parent_id": null,
     "latitude": "-8.73477000",
     "longitude": "126.38324000",
-    "native": "Osso",
+    "native": "Ossu",
     "population": null,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1610,34 +1602,33 @@
     "parent_id": null,
     "latitude": "-9.00000000",
     "longitude": "125.65000000",
-    "native": "Mesmo",
+    "native": "Same",
     "population": 7500,
     "timezone": "Asia/Dili",
     "translations": {
-      "ar": "نفس",
-      "br": "Heñvel",
-      "de": "Dasselbe",
+      "ar": "سيم",
+      "br": "Same",
+      "de": "Same",
       "es": "Mismo",
-      "fa": "همان",
       "fr": "Même",
-      "hi": "वही",
-      "hr": "Isti",
+      "hi": "सामे",
+      "hr": "Same",
       "it": "Stesso",
-      "ja": "同じ",
-      "ko": "같은",
-      "nl": "Dezelfde",
+      "ja": "サメ",
+      "ko": "사므",
+      "nl": "Same",
       "pl": "To samo",
-      "pt": "Mesmo",
-      "pt-BR": "Mesmo",
-      "ru": "Такой же",
-      "tr": "Aynı",
-      "uk": "Те саме",
-      "zh-CN": "相同的"
+      "pt": "Same",
+      "pt-BR": "Same",
+      "ru": "Саме",
+      "tr": "Same",
+      "uk": "Саме",
+      "zh-CN": "萨姆"
     },
     "created_at": "2019-10-05T23:31:08",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q932640"
   },
   {
     "id": 106870,
@@ -1651,7 +1642,7 @@
     "parent_id": null,
     "latitude": "-8.86000000",
     "longitude": "125.94000000",
-    "native": "Sauda",
+    "native": "Soibada",
     "population": 2926,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1692,7 +1683,7 @@
     "parent_id": null,
     "latitude": "-9.30000000",
     "longitude": "125.25000000",
-    "native": "Repleto",
+    "native": "Suai",
     "population": 21539,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1815,7 +1806,7 @@
     "parent_id": null,
     "latitude": "-8.39597000",
     "longitude": "127.25923000",
-    "native": "Luvas",
+    "native": "Tutuala",
     "population": 3707,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1897,7 +1888,7 @@
     "parent_id": null,
     "latitude": "-8.76277000",
     "longitude": "126.57353000",
-    "native": "Uatos",
+    "native": "Uato-Lari",
     "population": null,
     "timezone": "Asia/Dili",
     "translations": {
@@ -1924,7 +1915,7 @@
     "created_at": "2019-10-05T23:31:09",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q2472571"
+    "wikiDataId": "Q19678047"
   },
   {
     "id": 106877,
@@ -1938,7 +1929,7 @@
     "parent_id": null,
     "latitude": "-8.51036000",
     "longitude": "126.20823000",
-    "native": "Para a cerca",
+    "native": "Vemasse",
     "population": 4074,
     "timezone": "Asia/Dili",
     "translations": {
@@ -2047,7 +2038,7 @@
     "created_at": "2019-10-05T23:31:09",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1011863"
   },
   {
     "id": 160122,
@@ -2203,7 +2194,7 @@
       "ja": "パッサベ",
       "it": "Passabe",
       "zh-CN": "帕萨贝",
-      "tr": "Geçti",
+      "tr": "Passabe",
       "ru": "Пассабе",
       "uk": "Пассабе",
       "pl": "Passabe",

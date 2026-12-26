@@ -52,7 +52,7 @@
     "parent_id": null,
     "latitude": "-0.52545000",
     "longitude": "166.91247000",
-    "native": "Aria",
+    "native": "Arijejen",
     "population": 2381,
     "timezone": "Pacific/Nauru",
     "translations": {
@@ -216,7 +216,7 @@
     "parent_id": null,
     "latitude": "-0.51393000",
     "longitude": "166.92384000",
-    "native": "Uabee",
+    "native": "Uaboe",
     "population": 330,
     "timezone": "Pacific/Nauru",
     "translations": {
@@ -284,6 +284,6 @@
     "created_at": "2019-10-06T10:12:15",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q31026"
   }
 ]

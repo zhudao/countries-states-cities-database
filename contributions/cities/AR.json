@@ -1038,7 +1038,7 @@
     "parent_id": null,
     "latitude": "-36.52567000",
     "longitude": "-64.01025000",
-    "native": "Angulio",
+    "native": "Anguil",
     "population": 1977,
     "timezone": "America/Argentina/Salta",
     "translations": {
@@ -2518,7 +2518,7 @@
     "parent_id": null,
     "latitude": "-34.72263000",
     "longitude": "-63.50920000",
-    "native": "Bucardo",
+    "native": "Buchardo",
     "population": 1756,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -2682,7 +2682,7 @@
     "parent_id": null,
     "latitude": "-25.12033000",
     "longitude": "-66.16519000",
-    "native": "Caché",
+    "native": "Cachi",
     "population": 2189,
     "timezone": "America/Argentina/Salta",
     "translations": {
@@ -2932,7 +2932,7 @@
     "parent_id": null,
     "latitude": "-31.33394000",
     "longitude": "-69.42080000",
-    "native": "Caliningasta",
+    "native": "Calingasta",
     "population": 8176,
     "timezone": "America/Argentina/San_Juan",
     "translations": {
@@ -3303,7 +3303,7 @@
     "parent_id": null,
     "latitude": "-33.56542000",
     "longitude": "-62.88927000",
-    "native": "Canales",
+    "native": "Canals",
     "population": 8343,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -4955,7 +4955,7 @@
     "parent_id": null,
     "latitude": "-39.16482000",
     "longitude": "-66.14236000",
-    "native": "Chimpancín",
+    "native": "Chimpay",
     "population": 3905,
     "timezone": "America/Argentina/Salta",
     "translations": {
@@ -5037,7 +5037,7 @@
     "parent_id": null,
     "latitude": "-27.91578000",
     "longitude": "-61.39982000",
-    "native": "Corotis",
+    "native": "Chorotis",
     "population": 1445,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -5203,7 +5203,7 @@
     "parent_id": null,
     "latitude": "-32.30673000",
     "longitude": "-62.65214000",
-    "native": "Cinta",
+    "native": "Cintra",
     "population": 1054,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -5367,7 +5367,7 @@
     "parent_id": null,
     "latitude": "-27.47428000",
     "longitude": "-54.52498000",
-    "native": "Colonia de aurora",
+    "native": "Colonia Aurora",
     "population": 8407,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -5820,7 +5820,7 @@
     "parent_id": null,
     "latitude": "-25.33453000",
     "longitude": "-59.68212000",
-    "native": "Comandante de fontana",
+    "native": "Comandante Fontana",
     "population": 5655,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -6397,7 +6397,7 @@
     "parent_id": null,
     "latitude": "-27.68038000",
     "longitude": "-60.91462000",
-    "native": "Coronel de gratízal",
+    "native": "Coronel Du Graty",
     "population": 9140,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -7134,7 +7134,7 @@
     "created_at": "2019-10-06T09:28:14",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q21841723"
+    "wikiDataId": "Q5797678"
   },
   {
     "id": 817,
@@ -7257,7 +7257,7 @@
     "created_at": "2019-10-06T09:28:14",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q1190331"
+    "wikiDataId": null
   },
   {
     "id": 827,
@@ -7503,7 +7503,7 @@
     "created_at": "2019-10-06T09:28:16",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q731983"
+    "wikiDataId": "Q1190620"
   },
   {
     "id": 926,
@@ -11609,7 +11609,7 @@
     "parent_id": null,
     "latitude": "-33.46149000",
     "longitude": "-62.43844000",
-    "native": "GuaaMozina",
+    "native": "Guatimozín",
     "population": 2524,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -11650,7 +11650,7 @@
     "parent_id": null,
     "latitude": "-37.66776000",
     "longitude": "-63.53021000",
-    "native": "Guatraque",
+    "native": "Guatraché",
     "population": 5271,
     "timezone": "America/Argentina/Salta",
     "translations": {
@@ -11964,7 +11964,7 @@
     "created_at": "2019-10-06T09:28:18",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q21840340"
+    "wikiDataId": "Q10295197"
   },
   {
     "id": 1138,
@@ -12214,7 +12214,7 @@
     "created_at": "2019-10-06T09:28:18",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q21840489"
+    "wikiDataId": "Q5903879"
   },
   {
     "id": 1144,
@@ -12478,7 +12478,7 @@
     "parent_id": null,
     "latitude": "-32.81411000",
     "longitude": "-63.03252000",
-    "native": "Rydiazabal",
+    "native": "Idiazábal",
     "population": 1567,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -13637,7 +13637,7 @@
     "parent_id": null,
     "latitude": "-27.13333000",
     "longitude": "-60.66667000",
-    "native": "En Clotilde",
+    "native": "La Clotilde",
     "population": 3625,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -13844,7 +13844,7 @@
     "parent_id": null,
     "latitude": "-26.83607000",
     "longitude": "-59.06211000",
-    "native": "El eduvigis",
+    "native": "La Eduvigis",
     "population": 3816,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -16000,7 +16000,7 @@
     "parent_id": null,
     "latitude": "-38.07284000",
     "longitude": "-70.61609000",
-    "native": "Longopué",
+    "native": "Loncopué",
     "population": 4323,
     "timezone": "America/Argentina/Salta",
     "translations": {
@@ -16443,7 +16443,7 @@
     "created_at": "2019-10-06T09:28:19",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q21839069"
+    "wikiDataId": "Q5979637"
   },
   {
     "id": 1249,
@@ -17445,7 +17445,7 @@
     "parent_id": null,
     "latitude": "-30.99471000",
     "longitude": "-62.82576000",
-    "native": "Marillo",
+    "native": "Marull",
     "population": 1765,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -18091,7 +18091,7 @@
     "created_at": "2019-10-06T09:28:19",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q21837558"
+    "wikiDataId": "Q9034733"
   },
   {
     "id": 1289,
@@ -19470,7 +19470,7 @@
     "parent_id": null,
     "latitude": "-32.74733000",
     "longitude": "-63.34232000",
-    "native": "Pasto",
+    "native": "Pasco",
     "population": 1072,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -21325,7 +21325,7 @@
     "parent_id": null,
     "latitude": "-30.21397000",
     "longitude": "-64.50063000",
-    "native": "Kilino",
+    "native": "Quilino",
     "population": 4534,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -21532,7 +21532,7 @@
     "parent_id": null,
     "latitude": "-35.06862000",
     "longitude": "-64.68107000",
-    "native": "Rance",
+    "native": "Rancul",
     "population": 3699,
     "timezone": "America/Argentina/Salta",
     "translations": {
@@ -21727,7 +21727,7 @@
     "created_at": "2019-10-06T09:28:20",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q21833265"
+    "wikiDataId": "Q2498446"
   },
   {
     "id": 1378,
@@ -21868,7 +21868,7 @@
     "parent_id": null,
     "latitude": "-27.58191000",
     "longitude": "-58.74497000",
-    "native": "Riacho",
+    "native": "Riachuelo",
     "population": 3668,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -22649,7 +22649,7 @@
     "parent_id": null,
     "latitude": "-31.31842000",
     "longitude": "-65.09003000",
-    "native": "Salsacato",
+    "native": "Salsacate",
     "population": 1275,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -24088,7 +24088,7 @@
     "created_at": "2019-10-06T09:28:20",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q21827757"
+    "wikiDataId": "Q9073547"
   },
   {
     "id": 1436,
@@ -24722,8 +24722,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-26.61667000",
-    "longitude": "-54.13333000",
+    "latitude": "-26.99305830",
+    "longitude": "-54.48686410",
     "native": "San Vicente",
     "population": 38247,
     "timezone": "America/Argentina/Cordoba",
@@ -24751,7 +24751,7 @@
     "created_at": "2019-10-06T09:28:20",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q21827849"
+    "wikiDataId": "Q3115657"
   },
   {
     "id": 1453,
@@ -26007,7 +26007,7 @@
     "parent_id": null,
     "latitude": "-39.01412000",
     "longitude": "-68.43281000",
-    "native": "Senilosa",
+    "native": "Senillosa",
     "population": 6394,
     "timezone": "America/Argentina/Salta",
     "translations": {
@@ -26339,7 +26339,7 @@
     "parent_id": null,
     "latitude": "-27.93357000",
     "longitude": "-63.42938000",
-    "native": "Sundo Corral",
+    "native": "Suncho Corral",
     "population": 6087,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -26960,7 +26960,7 @@
     "parent_id": null,
     "latitude": "-27.02687000",
     "longitude": "-62.70643000",
-    "native": "Tintia",
+    "native": "Tintina",
     "population": 3868,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -27208,7 +27208,7 @@
     "parent_id": null,
     "latitude": "-43.24895000",
     "longitude": "-65.30505000",
-    "native": "Treleo",
+    "native": "Trelew",
     "population": 97915,
     "timezone": "America/Argentina/Catamarca",
     "translations": {
@@ -27374,7 +27374,7 @@
     "parent_id": null,
     "latitude": "-43.08580000",
     "longitude": "-71.46386000",
-    "native": "Trevelón",
+    "native": "Trevelin",
     "population": 6353,
     "timezone": "America/Argentina/Catamarca",
     "translations": {
@@ -27497,7 +27497,7 @@
     "parent_id": null,
     "latitude": "-33.03203000",
     "longitude": "-63.50666000",
-    "native": "Ucacá",
+    "native": "Ucacha",
     "population": 4747,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -29224,7 +29224,7 @@
     "parent_id": null,
     "latitude": "-32.39727000",
     "longitude": "-58.74596000",
-    "native": "Villa Montero",
+    "native": "Villa Mantero",
     "population": 1526,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -29623,7 +29623,7 @@
     "created_at": "2019-10-06T09:28:21",
     "updated_at": "2025-12-02T14:39:55",
     "flag": 1,
-    "wikiDataId": "Q21832403"
+    "wikiDataId": "Q3558706"
   },
   {
     "id": 1573,
@@ -30525,7 +30525,7 @@
     "created_at": "2019-10-06T09:28:21",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q21825635"
+    "wikiDataId": "Q6169831"
   },
   {
     "id": 1596,
@@ -30785,8 +30785,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.60928550",
-    "longitude": "-58.42375890",
+    "latitude": "-34.61050000",
+    "longitude": "-58.39760000",
     "native": "Balvanera",
     "population": 138926,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -30867,8 +30867,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.55543270",
-    "longitude": "-58.47138570",
+    "latitude": "-34.56250000",
+    "longitude": "-58.45833300",
     "native": "Belgrano",
     "population": 126831,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -30990,8 +30990,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.58802750",
-    "longitude": "-58.47332730",
+    "latitude": "-34.58700000",
+    "longitude": "-58.45420000",
     "native": "Chacarita",
     "population": 27761,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -31072,8 +31072,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.57463180",
-    "longitude": "-58.46194700",
+    "latitude": "-34.57416700",
+    "longitude": "-58.44916700",
     "native": "Colegiales",
     "population": 52551,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -31236,8 +31236,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.63755140",
-    "longitude": "-58.38229510",
+    "latitude": "-34.63555600",
+    "longitude": "-58.36472200",
     "native": "La Boca",
     "population": 45113,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -31318,8 +31318,8 @@
     "type": "adm2",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.64494830",
-    "longitude": "-58.53670290",
+    "latitude": "-34.64360000",
+    "longitude": "-58.51640000",
     "native": "Liniers",
     "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -31604,8 +31604,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.65075370",
-    "longitude": "-58.49842840",
+    "latitude": "-34.64472200",
+    "longitude": "-58.47944400",
     "native": "Parque Avellaneda",
     "population": 53229,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -31809,8 +31809,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.58479060",
-    "longitude": "-58.41694250",
+    "latitude": "-34.59055600",
+    "longitude": "-58.39055600",
     "native": "Recoleta",
     "population": 48231,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -31850,8 +31850,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.58936080",
-    "longitude": "-58.39738800",
+    "latitude": "-34.59472200",
+    "longitude": "-58.37583300",
     "native": "Retiro",
     "population": 152198,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -31932,8 +31932,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.62423930",
-    "longitude": "-58.41215650",
+    "latitude": "-34.62350000",
+    "longitude": "-58.39770000",
     "native": "San Cristóbal",
     "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -31973,8 +31973,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.60390370",
-    "longitude": "-58.39059120",
+    "latitude": "-34.60527800",
+    "longitude": "-58.37583300",
     "native": "San Nicolás",
     "population": 28667,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -32547,8 +32547,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.61636020",
-    "longitude": "-58.49350310",
+    "latitude": "-34.61240000",
+    "longitude": "-58.48110000",
     "native": "Villa Santa Rita",
     "population": 33325,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -32629,8 +32629,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.57192410",
-    "longitude": "-58.50934640",
+    "latitude": "-34.57333300",
+    "longitude": "-58.49694400",
     "native": "Villa Urquiza",
     "population": 91563,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -32770,8 +32770,8 @@
     "type_local": "Componente de localidad compuesta",
     "level": 3,
     "parent_id": null,
-    "latitude": "-34.66134140",
-    "longitude": "-58.38802660",
+    "latitude": "-34.66250000",
+    "longitude": "-58.36777800",
     "native": "Avellaneda",
     "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -33126,9 +33126,9 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-35.02574040",
-    "longitude": "-61.25370530",
-    "native": "Que",
+    "latitude": "-35.11666667",
+    "longitude": "-60.50000000",
+    "native": "Bragado",
     "population": 33222,
     "timezone": "America/Argentina/Buenos_Aires",
     "translations": {
@@ -33139,13 +33139,13 @@
       "nl": "Bragado",
       "hr": "Bragado",
       "fa": "براگادو",
-      "de": "Großspurigkeit",
+      "de": "Bragado",
       "es": "Bragado",
       "fr": "Bragado",
       "ja": "ブラガド",
       "it": "Bragado",
       "zh-CN": "布拉加多",
-      "tr": "Övünen",
+      "tr": "Bragado",
       "ru": "Брагадо",
       "uk": "Брагадо",
       "pl": "Bragado",
@@ -33155,7 +33155,7 @@
     "created_at": "2024-10-19T04:22:13",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q268491"
+    "wikiDataId": "Q1222265"
   },
   {
     "id": 154327,
@@ -33167,8 +33167,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-35.19510090",
-    "longitude": "-58.49818770",
+    "latitude": "-35.16777800",
+    "longitude": "-58.23722200",
     "native": "Brandsen",
     "population": 30026,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -34463,8 +34463,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-36.66068710",
-    "longitude": "-57.40162530",
+    "latitude": "-36.56666667",
+    "longitude": "-56.68333333",
     "native": "La Costa",
     "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -34473,7 +34473,7 @@
       "ko": "라 코스타",
       "pt-BR": "A Costa",
       "pt": "A Costa",
-      "nl": "De kust",
+      "nl": "La Costa",
       "hr": "Costa",
       "fa": "لا کوستا",
       "de": "La Costa",
@@ -34531,8 +34531,8 @@
     "type_local": "Componente de localidad compuesta",
     "level": 3,
     "parent_id": null,
-    "latitude": "-34.70198040",
-    "longitude": "-58.47261230",
+    "latitude": "-34.70000000",
+    "longitude": "-58.40000000",
     "native": "Lanús",
     "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -35414,9 +35414,9 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-36.21422440",
-    "longitude": "-59.05999650",
-    "native": "póngase en fila",
+    "latitude": "-36.00418000",
+    "longitude": "-58.14107000",
+    "native": "Pila",
     "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
     "translations": {
@@ -36465,13 +36465,11 @@
       "fr": "Tres de Febrero",
       "ja": "トレス・デ・フェブレロ",
       "it": "Tres de Febrero",
-      "zh-CN": "二月三日",
       "tr": "Tres de Febrero",
       "ru": "Трес де Фебреро",
       "uk": "Трес-де-Фебреро",
-      "pl": "Trzy lutego",
-      "hi": "ट्रेस डे फेब्रेरो",
-      "ar": "ثلاثة فبراير"
+      "pl": "Tres de Febrero",
+      "hi": "ट्रेस डे फेब्रेरो"
     },
     "created_at": "2024-10-19T04:22:13",
     "updated_at": "2025-12-02T17:11:50",
@@ -36518,8 +36516,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-35.55138480",
-    "longitude": "-60.84646650",
+    "latitude": "-35.41666667",
+    "longitude": "-60.16666667",
     "native": "Veinticinco de Mayo",
     "population": 30891,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -36559,8 +36557,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.52931400",
-    "longitude": "-58.58906610",
+    "latitude": "-34.51666700",
+    "longitude": "-58.48333300",
     "native": "Vicente López",
     "population": 24078,
     "timezone": "America/Argentina/Buenos_Aires",

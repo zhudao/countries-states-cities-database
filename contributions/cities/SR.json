@@ -52,7 +52,7 @@
     "parent_id": null,
     "latitude": "5.05594000",
     "longitude": "-54.98043000",
-    "native": "Brocopondo",
+    "native": "Brokopondo",
     "population": 14662,
     "timezone": "America/Paramaribo",
     "translations": {
@@ -93,7 +93,7 @@
     "parent_id": null,
     "latitude": "5.00435000",
     "longitude": "-55.15333000",
-    "native": "Bruinsweg",
+    "native": "Brownsweg",
     "population": 2696,
     "timezone": "America/Paramaribo",
     "translations": {
@@ -325,7 +325,7 @@
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q762619"
   },
   {
     "id": 104829,
@@ -503,7 +503,7 @@
     "parent_id": null,
     "latitude": "5.76010000",
     "longitude": "-56.66523000",
-    "native": "Waggen",
+    "native": "Wageningen",
     "population": 4145,
     "timezone": "America/Paramaribo",
     "translations": {

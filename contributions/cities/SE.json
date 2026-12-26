@@ -79,7 +79,7 @@
     "created_at": "2019-10-06T10:17:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2558407"
   },
   {
     "id": 102987,
@@ -93,7 +93,7 @@
     "parent_id": null,
     "latitude": "57.92579000",
     "longitude": "12.07835000",
-    "native": "Alvors",
+    "native": "Alafors",
     "population": null,
     "timezone": "Europe/Stockholm",
     "translations": {
@@ -245,7 +245,7 @@
     "created_at": "2019-10-06T10:17:55",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q54743"
   },
   {
     "id": 102993,
@@ -300,8 +300,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "60.26667000",
-    "longitude": "18.40000000",
+    "latitude": "60.06637403",
+    "longitude": "18.07661811",
     "native": "Alunda",
     "population": 2677,
     "timezone": "Europe/Stockholm",
@@ -579,7 +579,7 @@
     "created_at": "2019-10-06T10:17:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1940596"
   },
   {
     "id": 103003,
@@ -612,7 +612,7 @@
     "created_at": "2019-10-06T10:17:55",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q503167"
+    "wikiDataId": "Q3274356"
   },
   {
     "id": 103004,
@@ -1788,7 +1788,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q820231"
   },
   {
     "id": 103039,
@@ -1802,7 +1802,7 @@
     "parent_id": null,
     "latitude": "65.30000000",
     "longitude": "21.38333000",
-    "native": "Bergviken",
+    "native": "Bergsviken",
     "population": 2352,
     "timezone": "Europe/Stockholm",
     "translations": {
@@ -2036,7 +2036,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q879471"
   },
   {
     "id": 103046,
@@ -2333,7 +2333,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2429843"
   },
   {
     "id": 103054,
@@ -2374,7 +2374,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4919690"
   },
   {
     "id": 103055,
@@ -2898,7 +2898,7 @@
     "parent_id": null,
     "latitude": "59.33333000",
     "longitude": "18.28333000",
-    "native": "Bua",
+    "native": "Boo",
     "population": 24052,
     "timezone": "Europe/Stockholm",
     "translations": {
@@ -2940,7 +2940,7 @@
     "parent_id": null,
     "latitude": "57.11667000",
     "longitude": "14.16667000",
-    "native": "Bar",
+    "native": "Bor",
     "population": 1289,
     "population_year": 2025,
     "timezone": "Europe/Stockholm",
@@ -3605,7 +3605,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q514830"
+    "wikiDataId": "Q2636132"
   },
   {
     "id": 103092,
@@ -3687,7 +3687,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1987306"
+    "wikiDataId": "Q32228373"
   },
   {
     "id": 103094,
@@ -4027,7 +4027,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2333236"
   },
   {
     "id": 103103,
@@ -4278,7 +4278,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1157822"
   },
   {
     "id": 103110,
@@ -4954,7 +4954,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q83647"
   },
   {
     "id": 103131,
@@ -5335,7 +5335,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q509452"
+    "wikiDataId": "Q2636944"
   },
   {
     "id": 103143,
@@ -5434,7 +5434,7 @@
     "parent_id": null,
     "latitude": "59.63607000",
     "longitude": "17.07768000",
-    "native": "Enkäting",
+    "native": "Enköping",
     "population": 26635,
     "population_year": 2025,
     "timezone": "Europe/Stockholm",
@@ -7159,7 +7159,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2642771"
+    "wikiDataId": "Q579854"
   },
   {
     "id": 103200,
@@ -7342,7 +7342,7 @@
     "parent_id": null,
     "latitude": "59.30429000",
     "longitude": "14.94623000",
-    "native": "Garfytan",
+    "native": "Garphyttan",
     "population": 1571,
     "population_year": 2025,
     "timezone": "Europe/Stockholm",
@@ -7583,7 +7583,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1021557"
   },
   {
     "id": 103211,
@@ -8279,7 +8279,7 @@
     "parent_id": null,
     "latitude": "56.70000000",
     "longitude": "12.73333000",
-    "native": "Guldbrandstorp",
+    "native": "Gullbrandstorp",
     "population": 1885,
     "population_year": 2025,
     "timezone": "Europe/Stockholm",
@@ -8688,7 +8688,7 @@
     "created_at": "2019-10-06T10:17:56",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q18290343"
   },
   {
     "id": 103244,
@@ -10098,7 +10098,7 @@
     "parent_id": null,
     "latitude": "57.70167000",
     "longitude": "11.71639000",
-    "native": "Hjulik",
+    "native": "Hjuvik",
     "population": 3928,
     "timezone": "Europe/Stockholm",
     "translations": {
@@ -11982,7 +11982,7 @@
     "created_at": "2019-10-06T10:17:57",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q255578"
+    "wikiDataId": null
   },
   {
     "id": 103349,
@@ -12328,7 +12328,7 @@
     "parent_id": null,
     "latitude": "58.65764340",
     "longitude": "16.16024780",
-    "native": "Jursa",
+    "native": "Jursla",
     "population": 1692,
     "timezone": "Europe/Stockholm",
     "translations": {
@@ -12566,7 +12566,7 @@
     "created_at": "2019-10-06T10:17:57",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q1456393"
+    "wikiDataId": "Q2298003"
   },
   {
     "id": 103365,
@@ -13545,7 +13545,7 @@
     "created_at": "2019-10-06T10:17:58",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1018739"
   },
   {
     "id": 103401,
@@ -13730,7 +13730,7 @@
     "parent_id": null,
     "latitude": "57.94263000",
     "longitude": "11.85051000",
-    "native": "Koda",
+    "native": "Kode",
     "population": 1600,
     "population_year": 2025,
     "timezone": "Europe/Stockholm",
@@ -14943,7 +14943,7 @@
     "created_at": "2019-10-06T10:17:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q174126"
   },
   {
     "id": 103443,
@@ -15452,7 +15452,7 @@
     "created_at": "2019-10-06T10:17:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q988275"
   },
   {
     "id": 103461,
@@ -16300,7 +16300,7 @@
     "created_at": "2019-10-06T10:17:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q514739"
+    "wikiDataId": "Q145648"
   },
   {
     "id": 103489,
@@ -18159,7 +18159,7 @@
     "created_at": "2019-10-06T10:17:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q849874"
   },
   {
     "id": 103547,
@@ -18286,7 +18286,7 @@
     "created_at": "2019-10-06T10:17:58",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q508108"
+    "wikiDataId": "Q505076"
   },
   {
     "id": 103552,
@@ -19425,7 +19425,7 @@
     "created_at": "2019-10-06T10:17:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q214048"
+    "wikiDataId": "Q507644"
   },
   {
     "id": 103592,
@@ -20312,7 +20312,7 @@
     "created_at": "2019-10-06T10:17:59",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q504630"
+    "wikiDataId": "Q338752"
   },
   {
     "id": 103621,
@@ -20610,7 +20610,7 @@
     "created_at": "2019-10-06T10:17:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q186230"
+    "wikiDataId": "Q125222"
   },
   {
     "id": 103634,
@@ -20923,7 +20923,7 @@
     "parent_id": null,
     "latitude": "57.80236000",
     "longitude": "12.07131000",
-    "native": "Ranbergen",
+    "native": "Rannebergen",
     "population": 4364,
     "timezone": "Europe/Stockholm",
     "translations": {
@@ -21626,7 +21626,7 @@
     "created_at": "2019-10-06T10:17:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2784057"
+    "wikiDataId": "Q49364623"
   },
   {
     "id": 103662,
@@ -21726,7 +21726,7 @@
     "parent_id": null,
     "latitude": "55.47285000",
     "longitude": "13.58829000",
-    "native": "Rydgård",
+    "native": "Rydsgård",
     "population": 1540,
     "population_year": 2025,
     "timezone": "Europe/Stockholm",
@@ -22172,7 +22172,7 @@
     "created_at": "2019-10-06T10:17:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q930262"
   },
   {
     "id": 103678,
@@ -23950,7 +23950,7 @@
     "created_at": "2019-10-06T10:17:59",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2490965"
+    "wikiDataId": "Q49367935"
   },
   {
     "id": 103729,
@@ -24247,7 +24247,7 @@
     "created_at": "2019-10-06T10:17:59",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q221990"
+    "wikiDataId": "Q503746"
   },
   {
     "id": 103739,
@@ -25135,7 +25135,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q499415"
+    "wikiDataId": "Q49368362"
   },
   {
     "id": 103768,
@@ -25849,7 +25849,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q504994"
+    "wikiDataId": "Q501205"
   },
   {
     "id": 103790,
@@ -26784,7 +26784,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2393606"
+    "wikiDataId": "Q49368646"
   },
   {
     "id": 103819,
@@ -26911,7 +26911,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q515680"
+    "wikiDataId": "Q740149"
   },
   {
     "id": 103824,
@@ -27036,7 +27036,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q569800"
+    "wikiDataId": "Q49368648"
   },
   {
     "id": 103828,
@@ -27548,7 +27548,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q642080"
   },
   {
     "id": 103842,
@@ -28271,7 +28271,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1016705"
   },
   {
     "id": 103868,
@@ -28285,7 +28285,7 @@
     "parent_id": null,
     "latitude": "56.95663000",
     "longitude": "13.07725000",
-    "native": "Törn",
+    "native": "Torup",
     "population": 1268,
     "timezone": "Europe/Stockholm",
     "translations": {
@@ -28312,7 +28312,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q515551"
+    "wikiDataId": "Q2481233"
   },
   {
     "id": 103869,
@@ -29034,7 +29034,7 @@
     "created_at": "2019-10-06T10:18:00",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3235942"
   },
   {
     "id": 103892,
@@ -29799,7 +29799,7 @@
     "created_at": "2019-10-06T10:18:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q501551"
+    "wikiDataId": "Q501428"
   },
   {
     "id": 103924,
@@ -30477,7 +30477,7 @@
     "created_at": "2019-10-06T10:18:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q18334640"
+    "wikiDataId": "Q2193830"
   },
   {
     "id": 103944,
@@ -30561,7 +30561,7 @@
     "created_at": "2019-10-06T10:18:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1760456"
   },
   {
     "id": 103947,
@@ -32554,7 +32554,7 @@
     "created_at": "2019-10-06T10:18:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q2777887"
+    "wikiDataId": "Q1782644"
   },
   {
     "id": 104014,
@@ -32632,7 +32632,7 @@
     "created_at": "2019-10-06T10:18:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q49371727"
   },
   {
     "id": 104016,
@@ -33013,7 +33013,7 @@
     "created_at": "2019-10-06T10:18:01",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q293970"
+    "wikiDataId": "Q2209102"
   },
   {
     "id": 104030,
@@ -33564,7 +33564,7 @@
     "created_at": "2019-10-06T10:18:01",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q298489"
   },
   {
     "id": 104046,

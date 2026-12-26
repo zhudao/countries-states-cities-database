@@ -18947,7 +18947,7 @@
     "parent_id": null,
     "latitude": "42.20578000",
     "longitude": "-7.73707000",
-    "native": "Ambiente",
+    "native": "Ambía",
     "population": 1885,
     "timezone": "Europe/Madrid",
     "translations": {
@@ -24274,7 +24274,7 @@
     "created_at": "2019-10-06T09:45:35",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23987573",
+    "wikiDataId": "Q12682849",
     "county_id": 14155
   },
   {
@@ -42430,7 +42430,7 @@
     "parent_id": 152813,
     "latitude": "40.71603000",
     "longitude": "-3.91656000",
-    "native": "Boalalogía",
+    "native": "Boalo",
     "population": 5094,
     "timezone": "Europe/Madrid",
     "translations": {
@@ -46983,7 +46983,7 @@
     "created_at": "2019-10-06T09:45:38",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q24010572"
+    "wikiDataId": "Q9580"
   },
   {
     "id": 33027,
@@ -72179,7 +72179,7 @@
     "created_at": "2019-10-06T09:45:41",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23986898"
+    "wikiDataId": "Q24011890"
   },
   {
     "id": 33633,
@@ -74816,7 +74816,7 @@
     "parent_id": 35186,
     "latitude": "40.41831000",
     "longitude": "-3.70275000",
-    "native": "Centro de la ciudad",
+    "native": "Centro",
     "population": 149718,
     "timezone": "Europe/Madrid",
     "translations": {
@@ -74828,7 +74828,7 @@
       "hr": "Centar grada",
       "fa": "مرکز شهر",
       "de": "Stadtzentrum",
-      "es": "Centro de la ciudad",
+      "es": "Centro",
       "fr": "Centre-ville",
       "ja": "市内中心部",
       "it": "Centro città",
@@ -74837,7 +74837,6 @@
       "ru": "Центр города",
       "uk": "Центр міста",
       "pl": "Centrum miasta",
-      "hi": "का केंद्र",
       "ar": "وسط المدينة"
     },
     "created_at": "2019-10-06T09:45:42",
@@ -75077,24 +75076,16 @@
     "timezone": "Europe/Madrid",
     "translations": {
       "br": "Maer Cizur",
-      "ko": "치주르 시장",
       "pt-BR": "Cizur Prefeito",
       "pt": "Cizur Prefeito",
-      "nl": "Burgemeester van Cizur",
-      "hr": "Gradonačelnik Cizura",
-      "fa": "شهردار جیزور",
-      "de": "Bürgermeister von Cizur",
+      "nl": "Cizur Mayor",
+      "hr": "Cizur Mayor",
+      "de": "Cizur Mayor",
       "es": "Cizur Mayor",
       "fr": "Maire de Cizur",
-      "ja": "シズール市長",
-      "it": "Sindaco di Cizur",
-      "zh-CN": "西祖尔市长",
-      "tr": "Cizur Belediye Başkanı",
-      "ru": "Мэр Чизура",
-      "uk": "Мер Джизура",
-      "pl": "Burmistrz Cizur",
-      "hi": "सिज़ूर मेयर",
-      "ar": "عمدة سيزور"
+      "it": "Cizur Mayor",
+      "tr": "Cizur Mayor",
+      "pl": "Cizur Mayor"
     },
     "created_at": "2019-10-06T09:45:42",
     "updated_at": "2025-12-02T14:38:56",
@@ -80868,15 +80859,11 @@
       "de": "Kubas",
       "es": "Cubas",
       "fr": "Cubas",
-      "ja": "キューバ",
       "it": "Cubas",
       "zh-CN": "古巴斯",
-      "tr": "Kübalılar",
+      "tr": "Cubas",
       "ru": "Кубас",
-      "uk": "Куба",
-      "pl": "Kuba",
-      "hi": "क्यूबा",
-      "ar": "كوبا"
+      "pl": "Kuba"
     },
     "created_at": "2019-10-06T09:45:42",
     "updated_at": "2025-12-02T14:39:31",
@@ -81698,7 +81685,7 @@
     "created_at": "2019-10-06T09:45:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q61963154"
+    "wikiDataId": "Q24011583"
   },
   {
     "id": 33865,
@@ -84228,11 +84215,10 @@
       "ja": "デリシアス",
       "it": "Delicias",
       "zh-CN": "德利西亚斯",
-      "tr": "Lezzetler",
+      "tr": "Delicias",
       "ru": "Делицияс",
       "uk": "Делісіас",
       "pl": "Delicias",
-      "hi": "स्वादिष्ट व्यंजन",
       "ar": "ديليسياس"
     },
     "created_at": "2019-10-06T09:45:43",
@@ -90092,7 +90078,7 @@
     "parent_id": null,
     "latitude": "38.03333000",
     "longitude": "-1.08333000",
-    "native": "Estructura",
+    "native": "Esparragal",
     "population": 6420,
     "timezone": "Europe/Madrid",
     "translations": {
@@ -94387,7 +94373,7 @@
     "created_at": "2019-10-06T09:45:45",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23985864"
+    "wikiDataId": "Q120172165"
   },
   {
     "id": 34206,
@@ -96125,7 +96111,7 @@
     "parent_id": null,
     "latitude": "40.48704000",
     "longitude": "-4.17146000",
-    "native": "Frescas",
+    "native": "Fresnedillas",
     "population": 1131,
     "timezone": "Europe/Madrid",
     "translations": {
@@ -106758,7 +106744,7 @@
     "parent_id": null,
     "latitude": "39.64167000",
     "longitude": "-0.23889000",
-    "native": "Grado de Murviedro",
+    "native": "Grao de Murviedro",
     "population": 62368,
     "timezone": "Europe/Madrid",
     "translations": {
@@ -107387,7 +107373,7 @@
     "created_at": "2019-10-06T09:45:48",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q55990972"
+    "wikiDataId": "Q12833394"
   },
   {
     "id": 34521,
@@ -108270,21 +108256,20 @@
       "ko": "기아",
       "pt-BR": "Guia",
       "pt": "Guia",
-      "nl": "Gids",
+      "nl": "Santa María de Guía",
       "hr": "Gvaja",
       "fa": "گویا",
       "de": "Guia",
       "es": "Guia",
-      "fr": "Guide",
+      "fr": "Santa María de Guía",
       "ja": "ギア",
       "it": "Guida",
       "zh-CN": "吉亚",
-      "tr": "Kılavuz",
+      "tr": "Santa María de Guía",
       "ru": "Гия",
       "uk": "Гія",
-      "pl": "Przewodnik",
-      "hi": "गुइया",
-      "ar": "دليل"
+      "pl": "Santa María de Guía",
+      "hi": "गुइया"
     },
     "created_at": "2019-10-06T09:45:49",
     "updated_at": "2025-12-02T14:39:31",
@@ -114381,7 +114366,7 @@
       "pt-BR": "Huerta del Rey",
       "pt": "Huerta de Rey",
       "nl": "Huerta de Rey",
-      "hr": "Kraljevi hram",
+      "hr": "Huerta de Rey",
       "fa": "هوئرتا د ری",
       "de": "Huerta de Rey",
       "es": "Huerta de Rey",
@@ -119175,7 +119160,7 @@
     "created_at": "2019-10-06T09:45:53",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23984892"
+    "wikiDataId": null
   },
   {
     "id": 34809,
@@ -121883,7 +121868,7 @@
       "tr": "Torrecilla",
       "ru": "Ла Торресилья",
       "uk": "Ла-Торресілья",
-      "pl": "Wieża",
+      "pl": "La Torrecilla",
       "hi": "ला टोरेसीला",
       "ar": "لا توريسيلا"
     },
@@ -126737,7 +126722,7 @@
       "fa": "لیزوآین",
       "de": "Lizoáin",
       "es": "Lizoáin-Arriasgoiti",
-      "fr": "Lizoain-Arriasgoiti - Lizoainibar-Arriasgoiti",
+      "fr": "Lizoain",
       "ja": "リゾアン",
       "it": "Lizoáin",
       "zh-CN": "利佐安",
@@ -128110,7 +128095,7 @@
     "parent_id": null,
     "latitude": "42.40746000",
     "longitude": "-7.53164000",
-    "native": "Lobo",
+    "native": "Lobios",
     "population": 2512,
     "timezone": "Europe/Madrid",
     "translations": {
@@ -144926,7 +144911,7 @@
     "created_at": "2019-10-06T09:45:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23994672"
+    "wikiDataId": "Q20545774"
   },
   {
     "id": 35506,
@@ -145270,7 +145255,7 @@
     "created_at": "2019-10-06T09:45:58",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q24012806"
+    "wikiDataId": "Q12393479"
   },
   {
     "id": 35514,
@@ -146434,7 +146419,7 @@
     "created_at": "2019-10-06T09:45:58",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q24015322"
+    "wikiDataId": "Q837210"
   },
   {
     "id": 35543,
@@ -159221,8 +159206,8 @@
     "type_local": "municipio",
     "level": 3,
     "parent_id": null,
-    "latitude": "42.95000000",
-    "longitude": "-7.30000000",
+    "latitude": "42.82756130",
+    "longitude": "-7.51493900",
     "native": "O Páramo",
     "population": 1265,
     "population_year": 2025,
@@ -168467,7 +168452,7 @@
     "created_at": "2019-10-06T09:46:03",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q24012711"
+    "wikiDataId": "Q824651"
   },
   {
     "id": 36071,
@@ -183179,8 +183164,7 @@
       "fr": "Punta de Mujeres",
       "ja": "プンタ・デ・ムヘーレス",
       "it": "Punta de Mujeres",
-      "zh-CN": "女人角",
-      "tr": "Kadınlar Punta'sı",
+      "tr": "Punta de Mujeres",
       "ru": "Пунта-де-Мухерес",
       "uk": "Пунта-де-Мухерес",
       "pl": "Punta de Mujeres",
@@ -186637,7 +186621,7 @@
     "created_at": "2019-10-06T09:46:07",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23983386",
+    "wikiDataId": "Q20018122",
     "county_id": 14162
   },
   {
@@ -188575,7 +188559,7 @@
     "created_at": "2019-10-06T09:46:07",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q31922207"
+    "wikiDataId": "Q835537"
   },
   {
     "id": 36601,
@@ -189148,7 +189132,7 @@
     "parent_id": null,
     "latitude": "42.74611000",
     "longitude": "-8.44392000",
-    "native": "Banco",
+    "native": "Ribeira",
     "population": null,
     "population_year": null,
     "timezone": "Europe/Madrid",
@@ -198517,7 +198501,7 @@
     "created_at": "2019-10-06T09:46:09",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23980292",
+    "wikiDataId": "Q6118899",
     "county_id": 14162
   },
   {
@@ -200875,7 +200859,7 @@
       "tr": "San Nicolas",
       "ru": "Сан-Николас",
       "uk": "Сан-Ніколас",
-      "pl": "Święty Mikołaj",
+      "pl": "La Aldea de San Nicolás",
       "hi": "सैन निकोलस",
       "ar": "سان نيكولاس"
     },
@@ -212640,7 +212624,7 @@
     "created_at": "2019-10-06T09:46:12",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q23992605"
+    "wikiDataId": "Q15684"
   },
   {
     "id": 37193,
@@ -212664,7 +212648,7 @@
       "pt-BR": "Segundo Ensanche",
       "pt": "Segundo Ensanche",
       "nl": "Tweede Ensanche",
-      "hr": "Drugi dan",
+      "hr": "Segundo Ensanche",
       "fa": "سگوندو انسانچه",
       "de": "Segundo Ensanche",
       "es": "Segundo Ensanche",
@@ -218990,8 +218974,8 @@
     "type_local": "entidad singular de población",
     "level": 4,
     "parent_id": 203376,
-    "latitude": "42.69900000",
-    "longitude": "-7.82298000",
+    "latitude": "42.71346389",
+    "longitude": "-7.76226944",
     "native": "Taboada",
     "population": 797,
     "population_year": 2025,
@@ -219020,7 +219004,7 @@
     "created_at": "2019-10-06T09:46:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q23992081"
+    "wikiDataId": "Q20550305"
   },
   {
     "id": 37345,
@@ -220037,12 +220021,10 @@
       "fa": "تانکه",
       "de": "Tanque",
       "es": "Tanque",
-      "fr": "Réservoir",
+      "fr": "Tanque",
       "ja": "タンケ",
-      "it": "Serbatoio",
-      "zh-CN": "坦克",
+      "it": "Tanque",
       "tr": "Tank",
-      "ru": "Танк",
       "uk": "Танке",
       "pl": "Tanque",
       "hi": "टैंक",
@@ -223203,7 +223185,7 @@
     "created_at": "2019-10-06T09:46:14",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q51275630"
+    "wikiDataId": "Q5836"
   },
   {
     "id": 37444,
@@ -274147,7 +274129,7 @@
     "created_at": "2022-08-29T05:09:23",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120171314"
+    "wikiDataId": "Q24008809"
   },
   {
     "id": 151172,
@@ -274276,7 +274258,7 @@
     "created_at": "2022-08-29T05:09:23",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120171097"
+    "wikiDataId": "Q24008780"
   },
   {
     "id": 151175,
@@ -274448,7 +274430,7 @@
     "created_at": "2022-08-29T05:09:23",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171170"
+    "wikiDataId": "Q24008769"
   },
   {
     "id": 151179,
@@ -275134,7 +275116,7 @@
     "created_at": "2022-08-29T05:12:22",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172765"
+    "wikiDataId": "Q78020684"
   },
   {
     "id": 151195,
@@ -275564,7 +275546,7 @@
     "created_at": "2022-08-29T05:12:22",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120173307"
+    "wikiDataId": "Q24010190"
   },
   {
     "id": 151205,
@@ -282428,7 +282410,7 @@
     "created_at": "2022-08-29T05:44:29",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172312"
+    "wikiDataId": "Q24011943"
   },
   {
     "id": 151364,
@@ -282631,7 +282613,7 @@
     "created_at": "2022-08-29T05:49:38",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172024"
+    "wikiDataId": "Q23987917"
   },
   {
     "id": 151369,
@@ -282760,7 +282742,7 @@
     "created_at": "2022-08-29T05:49:38",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120172299"
+    "wikiDataId": "Q24011715"
   },
   {
     "id": 151372,
@@ -284050,7 +284032,7 @@
     "created_at": "2022-08-29T05:52:58",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120171183"
+    "wikiDataId": "Q24011298"
   },
   {
     "id": 151402,
@@ -285148,7 +285130,7 @@
     "created_at": "2022-08-29T06:00:43",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120171522"
+    "wikiDataId": "Q24013478"
   },
   {
     "id": 151428,
@@ -285578,7 +285560,7 @@
     "created_at": "2022-08-29T06:04:30",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172612"
+    "wikiDataId": "Q24013237"
   },
   {
     "id": 151438,
@@ -285963,7 +285945,7 @@
     "created_at": "2022-08-29T06:06:52",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172448"
+    "wikiDataId": "Q23987958"
   },
   {
     "id": 151447,
@@ -286263,7 +286245,7 @@
     "created_at": "2022-08-29T06:08:49",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120173630"
+    "wikiDataId": "Q24014389"
   },
   {
     "id": 151454,
@@ -286349,7 +286331,7 @@
     "created_at": "2022-08-29T06:08:49",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172325"
+    "wikiDataId": "Q24014379"
   },
   {
     "id": 151456,
@@ -286680,7 +286662,7 @@
     "created_at": "2022-08-29T06:08:49",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120174162"
+    "wikiDataId": "Q24014351"
   },
   {
     "id": 151464,
@@ -286766,7 +286748,7 @@
     "created_at": "2022-08-29T06:08:49",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120170958"
+    "wikiDataId": "Q24014345"
   },
   {
     "id": 151466,
@@ -286852,7 +286834,7 @@
     "created_at": "2022-08-29T06:08:49",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172110"
+    "wikiDataId": "Q24014340"
   },
   {
     "id": 151468,
@@ -287196,7 +287178,7 @@
     "created_at": "2022-08-29T06:08:49",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172178"
+    "wikiDataId": "Q24014327"
   },
   {
     "id": 151476,
@@ -287239,7 +287221,7 @@
     "created_at": "2022-08-29T06:08:49",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172026"
+    "wikiDataId": "Q24015557"
   },
   {
     "id": 151477,
@@ -288699,7 +288681,7 @@
     "population_year": 2025,
     "timezone": "Europe/Madrid",
     "translations": {
-      "br": "Skeudennoù",
+      "br": "Fígols",
       "ko": "피골스",
       "pt-BR": "Fígols",
       "pt": "Fígols",
@@ -306632,7 +306614,7 @@
     "population": null,
     "timezone": "Europe/Madrid",
     "translations": {
-      "br": "Kazh-koad",
+      "br": "Catllar",
       "ko": "카틀라르",
       "pt-BR": "Catllar",
       "pt": "Catllar",
@@ -306655,7 +306637,7 @@
     "created_at": "2022-08-29T21:57:32",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q197689"
+    "wikiDataId": "Q126596653"
   },
   {
     "id": 151920,
@@ -309871,20 +309853,18 @@
       "pt-BR": "Torre de Espanyol",
       "pt": "La Torre de l'Espanyol",
       "nl": "La Torre de l'Espanyol",
-      "hr": "Španjolski toranj",
+      "hr": "La Torre de l'Espanyol",
       "fa": "لا تره د لا اسپانیل",
       "de": "La Torre de l’Espanyol",
       "es": "Torre del Español",
       "fr": "La Torre de l'Espanyol",
-      "ja": "エスパニョールの塔",
       "it": "La Torre de l'Espanyol",
       "zh-CN": "拉托雷德莱斯帕尼奥尔",
       "tr": "La Torre de l'Espanyol",
       "ru": "Ла-Торре-дель-Эспаньоль",
       "uk": "Торре де Еспаньйол",
       "pl": "La Torre de l'Espanyol",
-      "hi": "टोरे डी एस्पेनयोल",
-      "ar": "برج إسبانيول"
+      "hi": "टोरे डी एस्पेनयोल"
     },
     "created_at": "2022-08-29T21:57:33",
     "updated_at": "2025-12-02T17:11:50",
@@ -310034,7 +310014,7 @@
     "population_year": 2025,
     "timezone": "Europe/Madrid",
     "translations": {
-      "br": "Gwerzher",
+      "br": "El Vendrell",
       "ko": "벤드렐",
       "pt-BR": "El Vendrell",
       "pt": "El Vendrell",
@@ -311331,21 +311311,18 @@
     "timezone": "Europe/Madrid",
     "translations": {
       "br": "Retuerta del Bullaque",
-      "ko": "불라케의 귀환",
       "pt-BR": "Retuerta del Bullaque",
       "pt": "Retuerta del Bullaque",
       "nl": "Retuerta del Bullaque",
       "hr": "Povratak Bullaquea",
-      "fa": "صندوق پستی بولاک",
       "de": "Retuerta del Bullaque",
       "es": "Retuerta del Bullaque",
       "fr": "Retuerta del Bullaque",
-      "ja": "ブラーケの帰還",
       "it": "Retuerta del Bullaque",
       "zh-CN": "雷图埃尔塔·德尔·布拉克",
       "tr": "Bullaque'ın Retuerta'sı",
       "ru": "Retuerta del Bullaque",
-      "uk": "Повернення Буллаке",
+      "uk": "Ретуерта-дель-Бульяке",
       "pl": "Retuerta del Bullaque",
       "hi": "रेटुएर्ता डेल बुल्लाके",
       "ar": "Retuerta del Bullaque"
@@ -312554,7 +312531,7 @@
     "created_at": "2022-08-29T22:05:01",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120170942"
+    "wikiDataId": "Q24011517"
   },
   {
     "id": 152056,
@@ -315216,7 +315193,7 @@
     "created_at": "2022-08-29T22:08:29",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172777"
+    "wikiDataId": "Q24017548"
   },
   {
     "id": 152118,
@@ -315247,7 +315224,7 @@
     "created_at": "2022-08-29T22:08:29",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120173607"
+    "wikiDataId": "Q24017541"
   },
   {
     "id": 152119,
@@ -315290,7 +315267,7 @@
     "created_at": "2022-08-29T22:08:29",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171009"
+    "wikiDataId": "Q24017522"
   },
   {
     "id": 152120,
@@ -315419,7 +315396,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172593"
+    "wikiDataId": "Q24017516"
   },
   {
     "id": 152123,
@@ -315441,7 +315418,7 @@
     "translations": {
       "br": "La Iglesuela",
       "ko": "이글레수엘라 라",
-      "pt-BR": "La Igreja",
+      "pt-BR": "La Iglesuela del Tiétar",
       "pt": "La Iglesuela del Tiétar",
       "nl": "La Iglesuela",
       "hr": "La Iglesuela",
@@ -315677,7 +315654,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120170929"
+    "wikiDataId": "Q24017323"
   },
   {
     "id": 152129,
@@ -315703,14 +315680,14 @@
       "zh-CN": "纳瓦尔莫拉莱斯·洛斯",
       "ru": "Навальморалес Лос",
       "uk": "Навальморалес Лос",
-      "pl": "Morales marynarki wojennej Los",
+      "pl": "Los Navalmorales",
       "hi": "नवलमोरालेस लॉस",
       "ar": "نافالموراليس لوس"
     },
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120172247"
+    "wikiDataId": "Q24017319"
   },
   {
     "id": 152130,
@@ -315741,7 +315718,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120172425"
+    "wikiDataId": "Q24017318"
   },
   {
     "id": 152131,
@@ -315827,7 +315804,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171239"
+    "wikiDataId": "Q24017298"
   },
   {
     "id": 152133,
@@ -315913,7 +315890,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172442"
+    "wikiDataId": "Q24017296"
   },
   {
     "id": 152135,
@@ -315956,7 +315933,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120172438"
+    "wikiDataId": "Q24017295"
   },
   {
     "id": 152136,
@@ -315999,7 +315976,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120171042"
+    "wikiDataId": "Q24017291"
   },
   {
     "id": 152137,
@@ -316257,7 +316234,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120172423"
+    "wikiDataId": "Q24017270"
   },
   {
     "id": 152143,
@@ -316343,7 +316320,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120172476"
+    "wikiDataId": "Q23977843"
   },
   {
     "id": 152145,
@@ -316386,7 +316363,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172779"
+    "wikiDataId": "Q24017256"
   },
   {
     "id": 152146,
@@ -316429,7 +316406,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120172507"
+    "wikiDataId": "Q24017255"
   },
   {
     "id": 152147,
@@ -316472,7 +316449,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172477"
+    "wikiDataId": "Q24017253"
   },
   {
     "id": 152148,
@@ -316634,7 +316611,7 @@
     "created_at": "2022-08-29T22:08:30",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120172473"
+    "wikiDataId": "Q24017238"
   },
   {
     "id": 152152,
@@ -318107,7 +318084,7 @@
     "parent_id": null,
     "latitude": "38.36383810",
     "longitude": "-0.48059240",
-    "native": "El Dalcalà Valley",
+    "native": "La Vall d'Alcalà",
     "population": null,
     "timezone": "Europe/Madrid",
     "translations": {
@@ -318252,7 +318229,7 @@
     "created_at": "2022-08-29T22:15:48",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120173556"
+    "wikiDataId": "Q24009364"
   },
   {
     "id": 152202,
@@ -318854,7 +318831,7 @@
     "created_at": "2022-08-29T22:18:03",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120171072"
+    "wikiDataId": "Q24008376"
   },
   {
     "id": 152216,
@@ -321090,7 +321067,7 @@
     "created_at": "2022-08-29T22:18:03",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171085"
+    "wikiDataId": "Q24008453"
   },
   {
     "id": 152268,
@@ -322139,25 +322116,17 @@
     "population": null,
     "timezone": "Europe/Madrid",
     "translations": {
-      "br": "Altos Los",
-      "ko": "알토스 로스",
-      "pt-BR": "Altos Los",
-      "pt": "Altos Los",
-      "nl": "Altos Los",
-      "hr": "Altos Los",
-      "fa": "آلتوس لوس",
-      "de": "Altos Los",
-      "es": "Los Altos",
-      "fr": "Altos Los",
-      "ja": "アルトス・ロス",
-      "it": "Altos Los",
-      "zh-CN": "阿尔托斯洛斯",
-      "tr": "Altos Los",
-      "ru": "Альтос Лос",
-      "uk": "Альтос Лос",
-      "pl": "Altos Los",
-      "hi": "अल्टोस लॉस",
-      "ar": "ألتوس لوس"
+      "br": "Dobro",
+      "pt-BR": "Dobro",
+      "pt": "Dobro",
+      "nl": "Dobro",
+      "hr": "Dobro",
+      "de": "Dobro",
+      "es": "Dobro",
+      "fr": "Dobro",
+      "it": "Dobro",
+      "tr": "Dobro",
+      "pl": "Dobro"
     },
     "created_at": "2022-08-29T22:24:19",
     "updated_at": "2025-12-02T16:59:27",
@@ -322277,7 +322246,7 @@
     "created_at": "2022-08-29T22:24:19",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120172436"
+    "wikiDataId": "Q24013968"
   },
   {
     "id": 152296,
@@ -322745,7 +322714,7 @@
     "created_at": "2022-08-29T22:24:20",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171991"
+    "wikiDataId": "Q24010530"
   },
   {
     "id": 152307,
@@ -323002,7 +322971,7 @@
     "created_at": "2022-08-29T22:24:20",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172511"
+    "wikiDataId": "Q24010492"
   },
   {
     "id": 152314,
@@ -324719,7 +324688,7 @@
     "created_at": "2022-08-29T22:24:21",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172641"
+    "wikiDataId": "Q6460948"
   },
   {
     "id": 152354,
@@ -327669,7 +327638,7 @@
     "created_at": "2022-08-29T22:29:44",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172986"
+    "wikiDataId": "Q24015055"
   },
   {
     "id": 152438,
@@ -327798,7 +327767,7 @@
     "created_at": "2022-08-29T22:29:44",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171000"
+    "wikiDataId": "Q24015050"
   },
   {
     "id": 152441,
@@ -328317,7 +328286,7 @@
     "created_at": "2022-08-29T22:31:13",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120171270"
+    "wikiDataId": "Q107607570"
   },
   {
     "id": 152460,
@@ -328346,7 +328315,7 @@
       "fa": "تانکه ال",
       "de": "El Tanque",
       "es": "El Tanque",
-      "fr": "El Réservoir",
+      "fr": "El Tanque",
       "ja": "タンクエル",
       "it": "El Tanque",
       "zh-CN": "坦克埃尔",
@@ -328963,7 +328932,7 @@
     "created_at": "2022-08-29T22:42:54",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172561"
+    "wikiDataId": "Q24016464"
   },
   {
     "id": 152476,
@@ -329123,7 +329092,7 @@
     "created_at": "2022-08-29T22:42:54",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120172714"
+    "wikiDataId": "Q24019968"
   },
   {
     "id": 152480,
@@ -330369,7 +330338,7 @@
     "created_at": "2022-08-29T22:44:50",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171155"
+    "wikiDataId": "Q24014186"
   },
   {
     "id": 152513,
@@ -330541,7 +330510,7 @@
     "created_at": "2022-08-29T22:44:51",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171094"
+    "wikiDataId": "Q24014167"
   },
   {
     "id": 152517,
@@ -331143,7 +331112,7 @@
     "created_at": "2022-08-29T22:44:51",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172910"
+    "wikiDataId": "Q24014083"
   },
   {
     "id": 152532,
@@ -331702,7 +331671,7 @@
     "created_at": "2022-08-29T22:44:51",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172995"
+    "wikiDataId": "Q24014218"
   },
   {
     "id": 152545,
@@ -332087,7 +332056,7 @@
     "created_at": "2022-08-29T22:44:52",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172760"
+    "wikiDataId": "Q24014718"
   },
   {
     "id": 152554,
@@ -332130,7 +332099,7 @@
     "created_at": "2022-08-29T22:44:52",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120173467"
+    "wikiDataId": "Q24014698"
   },
   {
     "id": 152555,
@@ -332431,7 +332400,7 @@
     "created_at": "2022-08-29T22:45:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120173512"
+    "wikiDataId": "Q23995870"
   },
   {
     "id": 152562,
@@ -332516,7 +332485,7 @@
     "created_at": "2022-08-29T22:45:45",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120173506"
+    "wikiDataId": "Q24012147"
   },
   {
     "id": 152564,
@@ -338831,7 +338800,7 @@
     "created_at": "2022-08-29T22:49:56",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172487"
+    "wikiDataId": "Q24009213"
   },
   {
     "id": 152714,
@@ -339421,7 +339390,7 @@
       "ja": "ロサル・デル・バルコ・エル",
       "it": "El Losar del Barco",
       "zh-CN": "洛萨尔·德尔·巴科·埃尔",
-      "tr": "Barco El'in Kaybı",
+      "tr": "El Losar del Barco",
       "ru": "Лосар дель Барко Эль",
       "uk": "Лосар-дель-Барко-Ель",
       "pl": "El Losar del Barco",
@@ -339431,7 +339400,7 @@
     "created_at": "2022-08-29T22:49:56",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120170988"
+    "wikiDataId": "Q24001645"
   },
   {
     "id": 152728,
@@ -340365,7 +340334,7 @@
     "created_at": "2022-08-29T22:49:57",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171504"
+    "wikiDataId": "Q24008919"
   },
   {
     "id": 152750,
@@ -341126,7 +341095,7 @@
     "created_at": "2022-08-29T22:50:42",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120173540"
+    "wikiDataId": "Q24014513"
   },
   {
     "id": 152768,
@@ -341255,7 +341224,7 @@
     "created_at": "2022-08-29T22:50:42",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120173653"
+    "wikiDataId": "Q24014503"
   },
   {
     "id": 152771,
@@ -341986,7 +341955,7 @@
     "created_at": "2022-08-29T22:51:22",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171419"
+    "wikiDataId": "Q24015542"
   },
   {
     "id": 152789,
@@ -342287,7 +342256,7 @@
     "created_at": "2022-08-29T22:51:23",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171481"
+    "wikiDataId": "Q24015304"
   },
   {
     "id": 152796,
@@ -342500,7 +342469,7 @@
     "created_at": "2022-08-29T22:51:23",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120173626"
+    "wikiDataId": "Q24015290"
   },
   {
     "id": 152801,
@@ -342789,7 +342758,7 @@
     "created_at": "2022-08-29T22:51:23",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120171487"
+    "wikiDataId": "Q24015247"
   },
   {
     "id": 152808,
@@ -342875,7 +342844,7 @@
     "created_at": "2022-08-29T22:52:46",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120173342"
+    "wikiDataId": "Q24012778"
   },
   {
     "id": 152812,
@@ -342918,7 +342887,7 @@
     "created_at": "2022-08-29T22:52:46",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171218"
+    "wikiDataId": "Q24012773"
   },
   {
     "id": 152813,
@@ -343691,7 +343660,7 @@
     "created_at": "2022-08-29T22:52:46",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120171092"
+    "wikiDataId": "Q16570634"
   },
   {
     "id": 152835,
@@ -346437,7 +346406,7 @@
     "created_at": "2022-08-29T22:54:47",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120172865"
+    "wikiDataId": "Q24001506"
   },
   {
     "id": 152903,
@@ -346480,7 +346449,7 @@
     "created_at": "2022-08-29T22:54:47",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172834"
+    "wikiDataId": "Q24012872"
   },
   {
     "id": 152904,
@@ -347031,9 +347000,8 @@
       "it": "Salines Ses",
       "zh-CN": "萨利内斯塞斯",
       "tr": "Tuzlu Sesler",
-      "ru": "Соляные растворы",
       "uk": "Салінес Сес",
-      "pl": "Solanki Ses",
+      "pl": "Ses Salines",
       "hi": "सलाइन्स सेस",
       "ar": "سالينز سيس"
     },
@@ -347557,7 +347525,7 @@
     "created_at": "2022-08-29T22:56:40",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120173659"
+    "wikiDataId": "Q24017169"
   },
   {
     "id": 152937,
@@ -348912,17 +348880,16 @@
       "ko": "바리오스 데 루나 로스",
       "fa": "باریوس د لونا لوس",
       "ja": "バリオス・デ・ルナ・ロス",
-      "zh-CN": "卢纳洛斯区",
       "tr": "Luna Los Barrios",
       "ru": "Барриос де Луна Лос",
       "uk": "Барріос-де-Луна-Лос",
-      "pl": "Dzielnice Luna Los",
+      "pl": "Los Barrios de Luna",
       "ar": "باريوس دي لونا لوس"
     },
     "created_at": "2022-08-29T22:58:06",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120173613"
+    "wikiDataId": "Q24013208"
   },
   {
     "id": 152981,
@@ -348965,7 +348932,7 @@
     "created_at": "2022-08-29T22:58:06",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120173615"
+    "wikiDataId": "Q24013200"
   },
   {
     "id": 152982,
@@ -349396,7 +349363,7 @@
     "created_at": "2022-08-29T22:58:07",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172187"
+    "wikiDataId": "Q24013139"
   },
   {
     "id": 152992,
@@ -350170,7 +350137,7 @@
     "created_at": "2022-08-29T22:59:44",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120172798"
+    "wikiDataId": "Q24012519"
   },
   {
     "id": 153011,
@@ -350901,7 +350868,7 @@
     "created_at": "2022-08-29T22:59:44",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172682"
+    "wikiDataId": "Q24012488"
   },
   {
     "id": 153032,
@@ -351758,7 +351725,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120173669"
+    "wikiDataId": "Q24012448"
   },
   {
     "id": 153057,
@@ -352100,7 +352067,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120173397"
+    "wikiDataId": "Q24012435"
   },
   {
     "id": 153066,
@@ -352831,7 +352798,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120173474"
+    "wikiDataId": "Q24012406"
   },
   {
     "id": 153083,
@@ -353002,7 +352969,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120173387"
+    "wikiDataId": "Q24012396"
   },
   {
     "id": 153088,
@@ -353196,7 +353163,7 @@
     "translations": {
       "br": "Ollo",
       "ko": "올로",
-      "pt-BR": "Olá",
+      "pt-BR": "Valle de Ollo/Ollaran",
       "pt": "Valle de Ollo-Ollaran",
       "nl": "Valle de Ollo-Ollaran",
       "hr": "Ollo",
@@ -353518,7 +353485,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172891"
+    "wikiDataId": "Q24012375"
   },
   {
     "id": 153107,
@@ -353862,7 +353829,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120172857"
+    "wikiDataId": "Q24012359"
   },
   {
     "id": 153115,
@@ -354077,7 +354044,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": "Q120172886"
+    "wikiDataId": "Q24012356"
   },
   {
     "id": 153120,
@@ -354163,7 +354130,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q120172888"
+    "wikiDataId": "Q24012355"
   },
   {
     "id": 153122,
@@ -354334,7 +354301,7 @@
     "created_at": "2022-08-29T22:59:45",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120172797"
+    "wikiDataId": "Q24012350"
   },
   {
     "id": 153126,
@@ -355750,7 +355717,7 @@
     "created_at": "2022-08-29T23:00:33",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q120173286"
+    "wikiDataId": "Q3573654"
   },
   {
     "id": 153163,
@@ -357255,7 +357222,7 @@
     "created_at": "2022-08-29T23:02:33",
     "updated_at": "2025-12-02T14:38:56",
     "flag": 1,
-    "wikiDataId": "Q120171119",
+    "wikiDataId": "Q24013884",
     "county_id": 14159
   },
   {
@@ -373161,7 +373128,7 @@
     "population": 2122,
     "population_year": 2025,
     "timezone": "Europe/Madrid",
-    "wikiDataId": null,
+    "wikiDataId": "Q2735639",
     "created_at": "2026-12-07T09:23:57",
     "updated_at": "2026-12-07T09:23:57",
     "flag": 1
@@ -374140,7 +374107,7 @@
     "population": 1510,
     "population_year": 2025,
     "timezone": "Europe/Madrid",
-    "wikiDataId": null,
+    "wikiDataId": "Q97620691",
     "created_at": "2026-12-07T09:23:57",
     "updated_at": "2026-12-07T09:23:57",
     "flag": 1
@@ -374272,7 +374239,7 @@
     "population": 40632,
     "population_year": 2025,
     "timezone": "Europe/Madrid",
-    "wikiDataId": null,
+    "wikiDataId": "Q992775",
     "created_at": "2026-12-24T15:44:40",
     "updated_at": "2026-12-24T15:44:40",
     "flag": 1
