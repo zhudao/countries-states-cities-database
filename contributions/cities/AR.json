@@ -811,7 +811,7 @@
       "ru": "Альтос де Чипион",
       "uk": "Альтос-де-Чіпіон",
       "pl": "Altos de Chipión",
-      "hi": "Altos de Chipión",
+      "hi": "अल्तोस दे चिपियोन",
       "ar": "Altos de Chipión"
     },
     "created_at": "2019-10-06T09:28:12",
@@ -2457,7 +2457,7 @@
       "ru": "Боврил",
       "uk": "Бовріль",
       "pl": "Bovril",
-      "hi": "Bovril",
+      "hi": "बोवरिल",
       "ar": "بوفريل"
     },
     "created_at": "2019-10-06T09:28:13",
@@ -2498,7 +2498,7 @@
       "ru": "Бринкманн",
       "uk": "Брінкманн",
       "pl": "Brinkmann",
-      "hi": "Brinkmann",
+      "hi": "ब्रिंकमान",
       "ar": "برينكمان"
     },
     "created_at": "2019-10-06T09:28:13",
@@ -2703,7 +2703,7 @@
       "ru": "Качи",
       "uk": "Качі",
       "pl": "Cachi",
-      "hi": "cachi",
+      "hi": "काची",
       "ar": "كاتشي"
     },
     "created_at": "2019-10-06T09:28:13",
@@ -2933,7 +2933,7 @@
     "latitude": "-31.33394000",
     "longitude": "-69.42080000",
     "native": "Calingasta",
-    "population": 8176,
+    "population": null,
     "timezone": "America/Argentina/San_Juan",
     "translations": {
       "br": "Calingasta",
@@ -3367,7 +3367,7 @@
       "ru": "Канделария",
       "uk": "Канделарія",
       "pl": "Candelaria",
-      "hi": "Candelaria",
+      "hi": "कैंडेलारिया",
       "ar": "كانديلاريا"
     },
     "created_at": "2019-10-06T09:28:13",
@@ -3408,7 +3408,7 @@
       "ru": "Канделария",
       "uk": "Канделарія",
       "pl": "Candelaria",
-      "hi": "Candelaria",
+      "hi": "कैंडेलारिया",
       "ar": "كانديلاريا"
     },
     "created_at": "2019-10-06T09:28:13",
@@ -3697,7 +3697,7 @@
       "ru": "Каркаранья",
       "uk": "Каркаранья",
       "pl": "Carcarañá",
-      "hi": "Carcarana",
+      "hi": "कार्कारान्या",
       "ar": "كاركارانا"
     },
     "created_at": "2019-10-06T09:28:13",
@@ -3820,7 +3820,7 @@
       "ru": "Касерос",
       "uk": "Касерос",
       "pl": "Caseros",
-      "hi": "Caseros",
+      "hi": "कासेरोस",
       "ar": "كاسيروس"
     },
     "created_at": "2019-10-06T09:28:14",
@@ -4210,8 +4210,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-33.43333000",
-    "longitude": "-58.75000000",
+    "latitude": "-33.49911000",
+    "longitude": "-58.80015000",
     "native": "Ceibas",
     "population": 1405,
     "timezone": "America/Argentina/Cordoba",
@@ -4438,7 +4438,7 @@
       "ru": "Сервантес",
       "uk": "Сервантес",
       "pl": "Cervantes",
-      "hi": "Cervantes",
+      "hi": "सर्वांटेस",
       "ar": "سرفانتس"
     },
     "created_at": "2019-10-06T09:28:14",
@@ -7045,7 +7045,7 @@
       "ru": "Кутраль-Ко",
       "uk": "Кутраль-Ко",
       "pl": "Cutral-Có",
-      "hi": "सांस्कृतिक-Có",
+      "hi": "कूटराइल क",
       "ar": "كوترال-كو"
     },
     "created_at": "2019-10-06T09:28:14",
@@ -7453,10 +7453,10 @@
       "it": "Departamento de Guaymallén",
       "zh-CN": "瓜伊马伦省",
       "tr": "Departamento de Guaymallén",
-      "ru": "Departamento de Guaymallén",
+      "ru": "Гуаймальен",
       "uk": "Департамент Гуаймаллен",
       "pl": "Departamento de Guaymallén",
-      "hi": "Departamento de Guaymallén",
+      "hi": "ग्वाइमालेन विभाग",
       "ar": "Departamento de Guaymallén"
     },
     "created_at": "2019-10-06T09:28:16",
@@ -7620,7 +7620,7 @@
       "ru": "Департамент Лухан",
       "uk": "Департамент Лухан",
       "pl": "Departamento de Luján",
-      "hi": "Departamento de Luján",
+      "hi": "लुहान दे कुयो विभाग",
       "ar": "Departamento de Luján"
     },
     "created_at": "2019-10-06T09:28:16",
@@ -7682,7 +7682,7 @@
     "latitude": "-34.00000000",
     "longitude": "-69.00000000",
     "native": "Departamento de San Carlos",
-    "population": 7798,
+    "population": null,
     "timezone": "America/Argentina/Mendoza",
     "translations": {
       "br": "Departamento de San Carlos",
@@ -7740,7 +7740,7 @@
       "it": "Departamento de Telsen",
       "zh-CN": "特尔森省",
       "tr": "Departamento de Telsen",
-      "ru": "Departamento de Telsen",
+      "ru": "Тельсен",
       "uk": "Департамент Тельсен",
       "pl": "Departamento de Telsen",
       "hi": "डिपार्टमेंटो डे टेल्सन",
@@ -7781,10 +7781,10 @@
       "it": "Departamento de Tupungato",
       "zh-CN": "图蓬加托省",
       "tr": "Departamento de Tupungato",
-      "ru": "Departamento de Tupungato",
+      "ru": "Тупунгато",
       "uk": "Департамент Тупунгато",
       "pl": "Departamento de Tupungato",
-      "hi": "Departamento de Tupungato",
+      "hi": "तुपुंगाटो विभाग",
       "ar": "Departamento de Tupungato"
     },
     "created_at": "2019-10-06T09:28:17",
@@ -8073,7 +8073,7 @@
       "ru": "Вилья-Домингес",
       "uk": "Вілья-Домінгес",
       "pl": "Villa Domínguez",
-      "hi": "Dominguez",
+      "hi": "विला डोमिंगेज़",
       "ar": "دومينغيز"
     },
     "created_at": "2019-10-06T09:28:17",
@@ -9151,7 +9151,7 @@
       "ru": "Эсперанса",
       "uk": "Есперанса",
       "pl": "Esperanza",
-      "hi": "Esperanza",
+      "hi": "एस्पेरांसा",
       "ar": "إسبيرانزا"
     },
     "created_at": "2019-10-06T09:28:17",
@@ -9526,7 +9526,7 @@
       "ru": "Фьямбала",
       "uk": "Ф'ямбала",
       "pl": "Fiambalá",
-      "hi": "Fiambala",
+      "hi": "फ़ियाम्बाला",
       "ar": "فيامبالا"
     },
     "created_at": "2019-10-06T09:28:17",
@@ -9585,8 +9585,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-27.56667000",
-    "longitude": "-55.13333000",
+    "latitude": "-27.63335000",
+    "longitude": "-55.08372000",
     "native": "Florentino Ameghino",
     "population": 1979,
     "timezone": "America/Argentina/Cordoba",
@@ -12940,7 +12940,7 @@
     "longitude": "-56.68231000",
     "native": "Ituzaingó",
     "population": 19575,
-    "timezone": "America/Argentina/Buenos_Aires",
+    "timezone": "America/Argentina/Cordoba",
     "translations": {
       "br": "Ituzaingó",
       "ko": "이투자잉고",
@@ -13927,7 +13927,7 @@
     "latitude": "-31.08841000",
     "longitude": "-64.48987000",
     "native": "La Falda",
-    "population": 5630,
+    "population": null,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
       "br": "La Falda",
@@ -17880,7 +17880,7 @@
       "ru": "Мирамар",
       "uk": "Мірамар",
       "pl": "Miramar",
-      "hi": "Miramar",
+      "hi": "मीरामार",
       "ar": "ميرامار"
     },
     "created_at": "2019-10-06T09:28:19",
@@ -19120,7 +19120,7 @@
       "ru": "Палпала",
       "uk": "Палпала",
       "pl": "Palpalá",
-      "hi": "Palpala",
+      "hi": "पालपाला",
       "ar": "بالبالا"
     },
     "created_at": "2019-10-06T09:28:19",
@@ -19576,7 +19576,7 @@
       "uk": "Пасо-де-лос-Лібрес",
       "pl": "Paso de los Libres",
       "hi": "पासो डे लॉस लिब्रेस",
-      "ar": "Paso de los Libres"
+      "ar": "باسو دي لوس ليبريس"
     },
     "created_at": "2019-10-06T09:28:19",
     "updated_at": "2025-12-02T14:39:55",
@@ -20194,7 +20194,7 @@
       "ru": "Поман",
       "uk": "Поман",
       "pl": "Pomán",
-      "hi": "Poman",
+      "hi": "विया दे पोमान",
       "ar": "بومان"
     },
     "created_at": "2019-10-06T09:28:20",
@@ -20235,7 +20235,7 @@
       "ru": "Портенья",
       "uk": "Портенья",
       "pl": "Porteña",
-      "hi": "Portena",
+      "hi": "पोर्तेनया",
       "ar": "بورتينا"
     },
     "created_at": "2019-10-06T09:28:20",
@@ -20604,7 +20604,7 @@
       "ru": "Puerta de Corral Quemado",
       "uk": "Пуерта-де-Коррал-Кемадо",
       "pl": "Puerta de Corral Quemado",
-      "hi": "Puerta de Corral Quemado",
+      "hi": "पुएर्ता दे कोराल केमाडो",
       "ar": "Puerta de Corral Quemado"
     },
     "created_at": "2019-10-06T09:28:20",
@@ -21680,7 +21680,7 @@
       "ru": "Реконкиста",
       "uk": "Реконкіста",
       "pl": "Reconquista",
-      "hi": "Reconquista",
+      "hi": "रेकोंक्विस्टा",
       "ar": "الاسترداد"
     },
     "created_at": "2019-10-06T09:28:20",
@@ -22629,7 +22629,7 @@
       "ru": "Салдан",
       "uk": "Салдан",
       "pl": "Saldán",
-      "hi": "Saldan",
+      "hi": "साल्दान",
       "ar": "سالدان"
     },
     "created_at": "2019-10-06T09:28:20",
@@ -23980,7 +23980,7 @@
     "latitude": "-31.53750000",
     "longitude": "-68.53639000",
     "native": "San Juan",
-    "population": 19092,
+    "population": null,
     "timezone": "America/Argentina/San_Juan",
     "translations": {
       "br": "San Juan",
@@ -24436,7 +24436,7 @@
     "longitude": "-65.16651000",
     "native": "San Pedro",
     "population": 390654,
-    "timezone": "America/Argentina/Buenos_Aires",
+    "timezone": "America/Argentina/Cordoba",
     "translations": {
       "br": "San Pedro",
       "ko": "산 페드로",
@@ -25843,7 +25843,7 @@
     "parent_id": null,
     "latitude": "-31.70287000",
     "longitude": "-62.48202000",
-    "native": "Saturnino M. LASPIUR",
+    "native": "Saturnino María Laspiur",
     "population": 2316,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
@@ -25987,7 +25987,7 @@
       "ru": "Сеги",
       "uk": "Сегі",
       "pl": "Seguí",
-      "hi": "Segui",
+      "hi": "सेगी",
       "ar": "تابع"
     },
     "created_at": "2019-10-06T09:28:20",
@@ -26774,7 +26774,7 @@
       "ru": "Termas de Río Hondo",
       "uk": "Термас-де-Ріо-Ондо",
       "pl": "Termas de Río Hondo",
-      "hi": "Termas de Río Hondo",
+      "hi": "तेर्मास दे रियो होंडो",
       "ar": "Termas de Río Hondo"
     },
     "created_at": "2019-10-06T09:28:20",
@@ -28197,7 +28197,7 @@
     "longitude": "-62.99668000",
     "native": "Viedma",
     "population": 59993,
-    "timezone": "America/Argentina/Buenos_Aires",
+    "timezone": "America/Argentina/Salta",
     "translations": {
       "br": "Viedma",
       "ko": "비에드마",
@@ -29020,7 +29020,7 @@
     "latitude": "-31.03333000",
     "longitude": "-64.48333000",
     "native": "Villa Giardino",
-    "population": 15112,
+    "population": null,
     "timezone": "America/Argentina/Cordoba",
     "translations": {
       "br": "Villa Giardino",
@@ -30418,7 +30418,7 @@
     "longitude": "-72.35080000",
     "native": "Yacimiento Río Turbio",
     "population": 6650,
-    "timezone": "America/Argentina/Buenos_Aires",
+    "timezone": "America/Argentina/Rio_Gallegos",
     "translations": {
       "br": "Yacimiento Río Turbio",
       "ko": "야시미엔토 리오 투르비오",
@@ -31297,7 +31297,7 @@
       "it": "La Paternal",
       "zh-CN": "父亲节",
       "tr": "La Paternal",
-      "ru": "La Paternal",
+      "ru": "Патерналь",
       "uk": "Ла Патернал",
       "pl": "La Paternal",
       "hi": "ला पैटरनल",
@@ -31648,7 +31648,7 @@
     "latitude": "-34.63713830",
     "longitude": "-58.45953460",
     "native": "Parque Chacabuco",
-    "population": 138942,
+    "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
     "translations": {
       "br": "Parque Chacabuco",
@@ -31812,7 +31812,7 @@
     "latitude": "-34.59055600",
     "longitude": "-58.39055600",
     "native": "Recoleta",
-    "population": 48231,
+    "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
     "translations": {
       "br": "Recoleta",
@@ -31853,7 +31853,7 @@
     "latitude": "-34.59472200",
     "longitude": "-58.37583300",
     "native": "Retiro",
-    "population": 152198,
+    "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
     "translations": {
       "br": "Retiro",
@@ -36447,8 +36447,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-34.59999320",
-    "longitude": "-58.66706300",
+    "latitude": "-34.59987000",
+    "longitude": "-58.56606000",
     "native": "Tres de Febrero",
     "population": null,
     "timezone": "America/Argentina/Buenos_Aires",
@@ -38350,7 +38350,7 @@
     "longitude": "-65.13333333",
     "native": "Frías",
     "population": null,
-    "timezone": "America/Argentina/Buenos_Aires",
+    "timezone": "America/Argentina/Cordoba",
     "translations": {
       "es": "Frías"
     },
@@ -38868,7 +38868,7 @@
     "longitude": "-55.13477370",
     "native": "San Javier",
     "population": null,
-    "timezone": "America/Argentina/Buenos_Aires",
+    "timezone": "America/Argentina/Cordoba",
     "translations": {
       "es": "San Javier"
     },

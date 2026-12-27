@@ -160693,3 +160693,862 @@ All 1,412 rows, with both sources for each, are in the shifted_points_v6x ledger
 | Yangiqo‘rg‘on, Uzbekistan (130021) | none | Yangiqoʻrgʻon, town, [Q4537936](https://www.wikidata.org/wiki/Q4537936) |
 | Củ Chi, Vietnam (130194) | none | Củ Chi, commune-level town of Vietnam, [Q10752739](https://www.wikidata.org/wiki/Q10752739) |
 | Chipinge District, Zimbabwe (131421) | none | Chipinge District, district of Zimbabwe, [Q16798851](https://www.wikidata.org/wiki/Q16798851) |
+
+## 94 points outside their own unit, 9 wrong states and 15 links (border_points_v6x)
+
+94 places had a point in the wrong place, 9 rows were filed under the wrong state, and 15 rows had a wrong Wikidata link or none.
+
+**The points.** I tested every one on a border map. The old point was outside the row's own district, council or town, and the new point is inside it. The biggest moves are Rokupr in Sierra Leone, 73 km; North 24 Parganas in India, 68 km; Provincia Nor Lípez in Bolivia, 67 km. 14 new points come from Wikidata and 80 from GeoNames. The border maps are only a check, and nothing is copied from them.
+
+**The states.** 9 rows move to the state they lie in. One of them, "Santa Luċija, Gozo" (67807), is really the town on Malta's main island, so ", Gozo" also comes off its name and translations. South Nutfield (51362) also gets its district, Tandridge.
+
+**The links.** 15 rows get the item of their own place. In Ukraine these are the districts as they were before the 2020 reform, because that is what the rows stand for.
+
+| Row | Moved | Old point was in | New point is in | New point from |
+|---|---|---|---|---|
+| Ceibas, Argentina (745) | 9 km | no unit on the map | Ceibas | [GeoNames 3435570](https://www.geonames.org/3435570) |
+| Florentino Ameghino, Argentina (1080) | 9 km | no unit on the map | Florentino Ameghino | [GeoNames 3433919](https://www.geonames.org/3433919) |
+| Tres de Febrero, Argentina (154439) | 9 km | Hurlingham | Tres de Febrero | [GeoNames 3427655](https://www.geonames.org/3427655) |
+| Röschitz, Austria (3225) | 6 km | Eggenburg | Röschitz | [GeoNames 2767221](https://www.geonames.org/2767221) |
+| Provincia Alonzo de Ibáñez, Bolivia (9900) | 41 km | Rafael Bustillo | Alonso de Ibáñez | [GeoNames 3924205](https://www.geonames.org/3924205) |
+| Provincia Aroma, Bolivia (9904) | 35 km | Gualberto Villarroel | Aroma | [GeoNames 3923690](https://www.geonames.org/3923690) |
+| Provincia Ingavi, Bolivia (9938) | 17 km | Pacajes | Ingavi | [GeoNames 3914178](https://www.geonames.org/3914178) |
+| Provincia Nicolás Suárez, Bolivia (9960) | 20 km | Manuripi | Nicolás Suárez | [GeoNames 3909533](https://www.geonames.org/3909533) |
+| Provincia Nor Lípez, Bolivia (9963) | 67 km | no unit on the map | Nor Lipez | [GeoNames 3909491](https://www.geonames.org/3909491) |
+| Provincia Nor Yungas, Bolivia (9964) | 31 km | Caranavi | Nor Yungas | [GeoNames 3909486](https://www.geonames.org/3909486) |
+| Municipio de Guantánamo, Cuba (21916) | 18 km | Manuel Tames | Guantánamo | [GeoNames 3557686](https://www.geonames.org/3557686) |
+| East Wellega Zone, Ethiopia (38628) | 40 km | Horo Guduru | East Wellega | [Q1109870](https://www.wikidata.org/wiki/Q1109870) |
+| Eystur, Faroe Islands (153748) | 7 km | Runavík | Eystur | [GeoNames 7798678](https://www.geonames.org/7798678) |
+| Kvívík, Faroe Islands (153760) | 8 km | no unit on the map | Kvívík | [GeoNames 2618085](https://www.geonames.org/2618085) |
+| Bourmont-entre-Meuse-et-Mouzon, France (155642) | 5 km | Illoud | Bourmont-entre-Meuse-et-Mouzon | [GeoNames 6449609](https://www.geonames.org/6449609) |
+| Casamaccioli, France (155241) | 9 km | Albertacce | Casamaccioli | [GeoNames 6448159](https://www.geonames.org/6448159) |
+| Castifao, France (155247) | 6 km | Vallica | Castifao | [GeoNames 6448162](https://www.geonames.org/6448162) |
+| Foce, France (155137) | 9 km | Sartène | Foce | [GeoNames 6453939](https://www.geonames.org/6453939) |
+| Le Born, France (155500) | 7 km | Chastel-Nouvel | Le Born | [GeoNames 6456936](https://www.geonames.org/6456936) |
+| Lozzi, France (155289) | 9 km | Manso | Lozzi | [GeoNames 6616399](https://www.geonames.org/6616399) |
+| Monts-de-Randon, France (155528) | 13 km | Peyre en Aubrac | Monts-de-Randon | [GeoNames 6614524](https://www.geonames.org/6614524) |
+| Pourcharesses, France (155539) | 9 km | Cubières | Pourcharesses | [GeoNames 2985769](https://www.geonames.org/2985769) |
+| Saint-Paul-le-Froid, France (155574) | 9 km | Saint-Alban-sur-Limagnole | Saint-Paul-le-Froid | [GeoNames 6435172](https://www.geonames.org/6435172) |
+| San-Giuliano, France (155384) | 5 km | Pietra-di-Verde | San-Giuliano | [GeoNames 6431249](https://www.geonames.org/6431249) |
+| Mahina, French Polynesia (154905) | 6 km | Pirae | Mahina | [GeoNames 4034307](https://www.geonames.org/4034307) |
+| Reao, French Polynesia (154898) | 6 km | no unit on the map | Reao | [GeoNames 11427336](https://www.geonames.org/11427336) |
+| Taputapuatea, French Polynesia (154876) | 11 km | Tumaraa | Taputapuatea | [GeoNames 10297427](https://www.geonames.org/10297427) |
+| Teva I Uta, French Polynesia (154914) | 8 km | Papara | Teva I Uta | [GeoNames 10297429](https://www.geonames.org/10297429) |
+| Krachi East, Ghana (149107) | 34 km | Krachi West | Krachi East Municipal | [GeoNames 7647501](https://www.geonames.org/7647501) |
+| Krachi West, Ghana (149109) | 42 km | Sene East | Krachi West | [GeoNames 7647502](https://www.geonames.org/7647502) |
+| Nkoranza North, Ghana (149079) | 15 km | Nkoranza South | Nkoranza North | [GeoNames 7647503](https://www.geonames.org/7647503) |
+| Nkoranza South, Ghana (149080) | 13 km | Nkoranza North | Nkoranza South | [GeoNames 7649018](https://www.geonames.org/7649018) |
+| Nkwanta North, Ghana (149110) | 35 km | Kpandai | Nkwanta North | [GeoNames 7647497](https://www.geonames.org/7647497) |
+| Tano South, Ghana (149068) | 16 km | Tano North Municipal | Tano South Municipal | [GeoNames 7649053](https://www.geonames.org/7649053) |
+| La Désirade, Guadeloupe (154969) | 12 km | no unit on the map | La Désirade | [GeoNames 3579423](https://www.geonames.org/3579423) |
+| Mahbubnagar, India (132828) | 29 km | Narayanpet | Mahabubnagar | [GeoNames 1264408](https://www.geonames.org/1264408) |
+| North 24 Parganas, India (142045) | 68 km | South Twenty Four Parganas | North Twenty Four Parganas | [GeoNames 8335144](https://www.geonames.org/8335144) |
+| Agrigento, Italy (135318) | 16 km | Sant'Angelo Muxaro | Agrigento | [GeoNames 6541860](https://www.geonames.org/6541860) |
+| Enna, Italy (138360) | 13 km | Assoro | Enna | [GeoNames 6541871](https://www.geonames.org/6541871) |
+| Kaptarakwa, Kenya (154647) | 6 km | Soy North | Kaptarakwa | [GeoNames 193964](https://www.geonames.org/193964) |
+| Baltoji Vokė, Lithuania (66586) | 17 km | Vilniaus rajono savivaldybė | Šalčininkų rajono savivaldybė | [GeoNames 600689](https://www.geonames.org/600689) |
+| Vilnius District Municipality, Lithuania (66704) | 8 km | Vilniaus miesto savivaldybė | Vilniaus rajono savivaldybė | [GeoNames 593120](https://www.geonames.org/593120) |
+| Lezayre, Man (Isle of) (154084) | 8 km | Ballaugh | Lezayre | [GeoNames 9782176](https://www.geonames.org/9782176) |
+| Lonan, Man (Isle of) (154085) | 4 km | Braddan | Lonan | [GeoNames 9782180](https://www.geonames.org/9782180) |
+| Onchan, Man (Isle of) (154087) | 7 km | Marown | Onchan | [GeoNames 9782186](https://www.geonames.org/9782186) |
+| Dar-Naim, Mauritania (150085) | 9 km | Arafat | Dar Naim | [GeoNames 11496397](https://www.geonames.org/11496397) |
+| Oujda-Angad, Morocco (67186) | 61 km | Jerada | Oujda-Angad | [Q1734717](https://www.wikidata.org/wiki/Q1734717) |
+| Le Mont-Dore, New Caledonia (153631) | 14 km | Dumbéa | Le Mont-Dore | [GeoNames 2140065](https://www.geonames.org/2140065) |
+| Essien Udim, Nigeria (161605) | 25 km | Uyo / Akwa Ibom | Essien Udim / Akwa Ibom | [GeoNames 8638452](https://www.geonames.org/8638452) |
+| Ibeno, Nigeria (161608) | 4 km | no unit on the map | Ibeno / Akwa Ibom | [GeoNames 8638468](https://www.geonames.org/8638468) |
+| Ifako-Ijaiye, Nigeria (153671) | 9 km | Ado Odo/Ota / Ogun | Ifako/Ijaye / Lagos | [GeoNames 9485475](https://www.geonames.org/9485475) |
+| Ika, Nigeria (161611) | 16 km | Ukanafun / Akwa Ibom | Ika / Akwa Ibom | [GeoNames 8638453](https://www.geonames.org/8638453) |
+| Ikono, Nigeria (161612) | 15 km | Essien Udim / Akwa Ibom | Ikono / Akwa Ibom | [GeoNames 8638448](https://www.geonames.org/8638448) |
+| Isiala-Ngwa North, Nigeria (174474) | 14 km | Isiala-Ngwa South / Abia | Isiala-Ngwa North / Abia | [GeoNames 9485480](https://www.geonames.org/9485480) |
+| Mbo, Nigeria (161615) | 27 km | no unit on the map | Mbo / Akwa Ibom | [GeoNames 8638469](https://www.geonames.org/8638469) |
+| Nsit-Atai, Nigeria (161617) | 43 km | Abak / Akwa Ibom | Nsit Atai / Akwa Ibom | [GeoNames 7730394](https://www.geonames.org/7730394) |
+| Nsit-Ibom, Nigeria (161618) | 14 km | Abak / Akwa Ibom | Nsit Ibom / Akwa Ibom | [GeoNames 8638460](https://www.geonames.org/8638460) |
+| Okobo, Nigeria (161621) | 31 km | Ibeno / Akwa Ibom | Okobo / Akwa Ibom | [GeoNames 8638478](https://www.geonames.org/8638478) |
+| Onna, Nigeria (161622) | 22 km | Nsit Ubium / Akwa Ibom | Onna / Akwa Ibom | [GeoNames 7730397](https://www.geonames.org/7730397) |
+| Oruk Anam, Nigeria (161624) | 20 km | Etim Ekpo / Akwa Ibom | Oruk Anam / Akwa Ibom | [GeoNames 7701383](https://www.geonames.org/7701383) |
+| Udung-Uko, Nigeria (161625) | 50 km | no unit on the map | Udung Uko / Akwa Ibom | [GeoNames 8638474](https://www.geonames.org/8638474) |
+| Ukanafun, Nigeria (161626) | 26 km | Abak / Akwa Ibom | Ukanafun / Akwa Ibom | [GeoNames 8638459](https://www.geonames.org/8638459) |
+| Warri South West, Nigeria (174769) | 13 km | Warri North / Delta | Warri South-West / Delta | [GeoNames 7729946](https://www.geonames.org/7729946) |
+| Distrito de Bugaba, Panama (80095) | 16 km | Tierras Altas | Bugaba | [GeoNames 3713665](https://www.geonames.org/3713665) |
+| Alfonso Lista, Philippines (154542) | 16 km | Aguinaldo / Ifugao | Alfonso Lista (Potia) / Ifugao | [GeoNames 1692845](https://www.geonames.org/1692845) |
+| Bacolod-Kalawi, Philippines (144615) | 6 km | Madalum / Lanao del Sur | Bacolod-Kalawi (Bacolod Grande) / Lanao del Sur | [Q273657](https://www.wikidata.org/wiki/Q273657) |
+| Datu Odin Sinsuat, Philippines (144685) | 24 km | Datu Blah T. Sinsuat / Maguindanao del Norte | Datu Odin Sinsuat (Dinaig) / Maguindanao del Norte | [GeoNames 1714782](https://www.geonames.org/1714782) |
+| Datu Paglas, Philippines (144686) | 5 km | Buluan / Maguindanao del Sur | Datu Paglas / Maguindanao del Sur | [Q212463](https://www.wikidata.org/wiki/Q212463) |
+| Dinalungan, Philippines (154486) | 20 km | Nagtipunan / Quirino | Dinalungan / Aurora | [GeoNames 1714770](https://www.geonames.org/1714770) |
+| Leon B. Postigo, Philippines (154850) | 12 km | Salug / Zamboanga del Norte | Bacungan (Leon T. Postigo) / Zamboanga del Norte | [Q132540](https://www.wikidata.org/wiki/Q132540) |
+| Nampicuan, Philippines (145576) | 2 km | Anao / Tarlac | Nampicuan / Nueva Ecija | [Q55560](https://www.wikidata.org/wiki/Q55560) |
+| Picong, Philippines (154675) | 20 km | no unit on the map | Picong (Sultan Gumander) / Lanao del Sur | [GeoNames 1685382](https://www.geonames.org/1685382) |
+| South Upi, Philippines (144726) | 6 km | Upi / Maguindanao del Norte | South Upi / Maguindanao del Sur | [Q212784](https://www.wikidata.org/wiki/Q212784) |
+| Sultan sa Barongis, Philippines (144730) | 9 km | Rajah Buayan / Maguindanao del Sur | Sultan Sa Barongis (Lambayong) / Maguindanao del Sur | [GeoNames 1685374](https://www.geonames.org/1685374) |
+| Taguitic, Philippines (84951) | 3 km | Aurora / Zamboanga del Sur | Kapatagan / Lanao del Norte | [GeoNames 12068581](https://www.geonames.org/12068581) |
+| Bras-Panon, Reunion (155014) | 14 km | Salazie | Bras-Panon | [Q691092](https://www.wikidata.org/wiki/Q691092) |
+| L'Étang-Salé, Reunion (155031) | 6 km | Saint-Leu | L'Étang-Salé | [Q1014771](https://www.wikidata.org/wiki/Q1014771) |
+| Mânăstirea Cașin, Romania (92369) | 6 km | Cașin | Mănăstirea Cașin | [Q2534782](https://www.wikidata.org/wiki/Q2534782) |
+| Gornomariyskiy Rayon, Russia (98530) | 16 km | Kilemarsky District | Gornomariysky District | [GeoNames 559774](https://www.geonames.org/559774) |
+| Nurimanovskiy Rayon, Russia (100369) | 63 km | Iglinsky District | Nurimanovsky District | [GeoNames 516722](https://www.geonames.org/516722) |
+| Petushinskiy Rayon, Russia (100667) | 33 km | Sobinsky District | Petushinsky District | [GeoNames 509702](https://www.geonames.org/509702) |
+| Prikubanskiy Rayon, Russia (100825) | 26 km | Ust-Dzhegutinsky District | Prikubansky District | [GeoNames 505340](https://www.geonames.org/505340) |
+| Sarpinskiy Rayon, Russia (101123) | 49 km | Maloderbetovsky District | Sarpinsky District | [GeoNames 498505](https://www.geonames.org/498505) |
+| Suzdal’skiy Rayon, Russia (101691) | 34 km | Vladimir | Suzdalsky District | [GeoNames 485819](https://www.geonames.org/485819) |
+| Rokupr, Sierra Leone (104674) | 73 km | Tonkolili | Kambia | [GeoNames 2404302](https://www.geonames.org/2404302) |
+| La Figuera, Spain (151928) | 45 km | Tarragona | La Figuera | [Q985602](https://www.wikidata.org/wiki/Q985602) |
+| La Torre de l'Espanyol, Spain (151993) | 52 km | Tarragona | La Torre de l'Espanyol | [Q1233485](https://www.wikidata.org/wiki/Q1233485) |
+| Mbozi, Tanzania (154661) | 60 km | Rungwe | Mbozi | [GeoNames 154331](https://www.geonames.org/154331) |
+| Ubungo, Tanzania (153779) | 6 km | Makurumla | Ubungo | [GeoNames 11003999](https://www.geonames.org/11003999) |
+| South Nutfield, United Kingdom (51362) | 23 km | West Sussex | Surrey | [Q24637509](https://www.wikidata.org/wiki/Q24637509) |
+| Atahualpa, Uruguay (153691) | 7 km | Colon Centro y Noroeste | Atahualpa | [GeoNames 10098015](https://www.geonames.org/10098015) |
+| Colón, Uruguay (153701) | 8 km | Brazo Oriental | Colon Centro y Noroeste | [Q984425](https://www.wikidata.org/wiki/Q984425) |
+| Paso de la Arena, Uruguay (153719) | 8 km | Tres Ombues, Victoria | Paso de la Arena | [GeoNames 10098244](https://www.geonames.org/10098244) |
+| Hoài Đức, Vietnam (154458) | 9 km | Thach That | Hoai Duc | [GeoNames 1905039](https://www.geonames.org/1905039) |
+
+| Row | State it had | Now | Why |
+|---|---|---|---|
+| Dukwe, Botswana (15732) | North-East | Central | Wikidata puts the village in Central District, and every other North-East town in this database lies east of 27.2 |
+| Baltoji Vokė, Lithuania (66586) | Vilnius | Šalčininkai | Wikidata and GeoNames both put the town in Šalčininkai district |
+| Imsida, Malta (67775) | Kirkop | Msida | Imsida is Msida: the row and the local council have the same Wikidata item |
+| Mġarr, Malta (67791) | Kalkara | Għajnsielem | Mġarr on Gozo is the harbour village of Għajnsielem |
+| Santa Luċija, Gozo, Malta (67807) | St. Paul's Bay | Santa Luċija | the point, population and GeoNames record are the town's on the main island |
+| Żebbuġ, Malta (67823) | Żebbuġ Malta | Żebbuġ Gozo | Żebbuġ on Gozo: the row and the local council have the same Wikidata item |
+| Buliok, Philippines (81876) | Autonomous Region in Muslim Mindanao | Special Geographic Area | the point is in the Special Geographic Area on the OCHA map |
+| Taguitic, Philippines (84951) | Zamboanga Sibugay | Lanao del Norte | the barangay is in Kapatagan, Lanao del Norte, on the OCHA map and in GeoNames |
+| South Nutfield, United Kingdom (51362) | Brighton and Hove | Surrey | South Nutfield is a village in Nutfield parish, Surrey |
+
+| Row | Item it had | Now |
+|---|---|---|
+| Dukwe, Botswana (15732) | no English name, item, [Q21858508](https://www.wikidata.org/wiki/Q21858508) (merged into Q170728) | Dukwi, village, [Q170728](https://www.wikidata.org/wiki/Q170728) |
+| Florencia, Colombia (20849) | Florencia, municipality of Colombia, [Q2308980](https://www.wikidata.org/wiki/Q2308980) | Florencia, big city, [Q849859](https://www.wikidata.org/wiki/Q849859) |
+| Bardaskan, Iran (134581) | Bardaskan, city of Iran, [Q4576750](https://www.wikidata.org/wiki/Q4576750) | Bardaskan County, county of Razavi Khorasan Province, [Q32084](https://www.wikidata.org/wiki/Q32084) |
+| Baltoji Vokė, Lithuania (66586) | none | Baltoji Vokė, city, [Q2045352](https://www.wikidata.org/wiki/Q2045352) |
+| Santa Luċija, Gozo, Malta (67807) | no English name, locality, [Q20922931](https://www.wikidata.org/wiki/Q20922931) | Santa Luċija, local council of Malta, [Q1087776](https://www.wikidata.org/wiki/Q1087776) |
+| Bras-Panon, Reunion (155014) | canton of Bras-Panon, canton of France, [Q1568055](https://www.wikidata.org/wiki/Q1568055) | Bras-Panon, commune of France, [Q691092](https://www.wikidata.org/wiki/Q691092) |
+| Rokupr, Sierra Leone (104674) | none | Rokupr, human settlement, [Q3012883](https://www.wikidata.org/wiki/Q3012883) |
+| Berdychivskyy Rayon, Ukraine (109371) | none | Berdychiv Raion, former raion of Ukraine, [Q962724](https://www.wikidata.org/wiki/Q962724) |
+| Borodyans’kyy Rayon, Ukraine (109429) | none | Borodianka Raion, former raion of Ukraine, [Q2883763](https://www.wikidata.org/wiki/Q2883763) |
+| Chernihiv Raion, Ukraine (109481) | Chernihiv, city of regional significance of Ukraine, [Q157053](https://www.wikidata.org/wiki/Q157053) | Chernihiv Raion, former raion of Ukraine, [Q2991543](https://www.wikidata.org/wiki/Q2991543) |
+| Chernyakhivskyy Rayon, Ukraine (109495) | none | Cherniakhiv Raion, former raion of Ukraine, [Q2620426](https://www.wikidata.org/wiki/Q2620426) |
+| Chudniv Raion, Ukraine (109521) | none | Chudniv Raion, former raion of Ukraine, [Q2620113](https://www.wikidata.org/wiki/Q2620113) |
+| Korostyshiv Raion, Ukraine (109803) | none | Korostyshiv Raion, former raion of Ukraine, [Q2995775](https://www.wikidata.org/wiki/Q2995775) |
+| Luhyny Raion, Ukraine (109942) | none | Luhyny Raion, former raion of Ukraine, [Q2620746](https://www.wikidata.org/wiki/Q2620746) |
+| South Nutfield, United Kingdom (51362) | none | South Nutfield, village, [Q24637509](https://www.wikidata.org/wiki/Q24637509) |
+
+## French overseas communes: class on 112 rows and 2023 population on 107 (fr_overseas_v6x)
+
+The communes of Guadeloupe, Martinique, French Guiana and Réunion now have the same type as communes in mainland France, and 107 rows get an official population they never had.
+
+**The type.** 112 rows become `municipality` with the local type `commune`. `level` stays empty, because the rules do not yet say how to count levels in these territories. Until now they were a mix of `city`, `capital`, `adm3`, `adm4` and `locality`, and all 22 in French Guiana had no type.
+
+**The population.** 107 rows had none, among them Saint-Denis, Saint-Paul, Saint-Pierre and Le Tampon. They get INSEE's 2023 count of residents (population municipale) with the year: 31 in Guadeloupe, 30 in Martinique, 22 in French Guiana, 22 in Réunion, 2 in Saint Pierre and Miquelon.
+
+**How I matched them.** INSEE's list has 32 communes in Guadeloupe, 34 in Martinique, 22 in French Guiana and 24 in Réunion, and so does this database. Every name matches one to one, and each row's Wikidata item carries the same INSEE code.
+
+**What stays.** Seven rows already hold a different figure with no year, and I left those alone. The two communes of Saint-Pierre and Miquelon get a population but no type change, because TYPE_FIELD.md leaves collectivities without departments unclassified for now.
+
+Four local names had a wrong capital letter and are corrected: Baillif, Anse-Bertrand and Saint-Joseph (Martinique and Réunion).
+
+## 419 towns filed under their own province, and 12 points (own_province_v6x)
+
+419 towns were filed under a whole region, or in a few cases the wrong state, although the database has their own province or county. They now sit in the smaller unit, which is what rule 1 of ADMINISTRATIVE_STRUCTURE.md asks for. Other towns in these countries are already filed this way: in Belgium 526 are, and these 13 were the last ones that could move. Brussels and Anderlecht stay under Brussels-Capital, which has no provinces.
+
+**What this means for users.** A list of cities by province now shows these towns. For example, Tallaght appears under County Dublin and Meknes under the prefecture of Meknès. A list by region alone no longer shows them, so use the region's provinces as well.
+
+| Country | Towns moved | Example |
+|---|---|---|
+| Ireland | 95 | Tallaght: Leinster to Dublin |
+| Philippines | 71 | Cambanugoy: Davao to Davao del Norte |
+| Uganda | 60 | Mbarara: Western to Mbarara |
+| Burkina Faso | 47 | Ouagadougou: Centre to Kadiogo |
+| Sri Lanka | 32 | Trincomalee: Eastern to Trincomalee |
+| Guinea | 31 | Nzérékoré: Nzérékoré (administrative region) to Nzérékoré (prefecture) |
+| Morocco | 31 | Meknes: Fès-Meknès to Meknès |
+| Azerbaijan | 14 | Ordubad: Nakhchivan to Ordubad |
+| Belgium | 13 | Deurne: Flanders to Antwerp |
+| Czech Republic | 6 | Jihlava: Kraj Vysočina to Jihlava |
+| Estonia | 6 | Kose: Harju to Tallinn |
+| Malawi | 4 | Liwonde: Southern to Machinga |
+| Russia | 3 | Semënovskoye: Moscow (administrative region) to Moscow (autonomous city) |
+| Lithuania | 2 | Anykščiai: Utena to Anykščiai |
+| Bangladesh | 1 | Mātuail: Dhaka (division) to Dhaka (district) |
+| Peru | 1 | San Luis: Lima to Municipalidad Metropolitana de Lima |
+| Saint Lucia | 1 | Canaries: Anse la Raye to Canaries |
+| India | 1 | Mukteshwar: Uttar Pradesh to Uttarakhand |
+
+**How I checked.** Every point lies inside the new province on a border map. GeoNames or Wikidata also puts the place in that province for all but three rows. Those three (98902, 101170 and 100788) lie inside the city of Moscow on the map, but GeoNames still lists them under the region around it. The border maps are only a check, and nothing is copied from them.
+
+**Points.** 12 places also had a point outside the town itself, often on the middle of their district, and move onto the town.
+
+| Row | Moved | New point from |
+|---|---|---|
+| Otaua, New Zealand (163964) | 19.0 km | [GeoNames 2185300](https://www.geonames.org/2185300) |
+| Yomou, Guinea (52373) | 13.0 km | [GeoNames 2414079](https://www.geonames.org/2414079) |
+| Dalaba, Guinea (52329) | 8.4 km | [GeoNames 2422383](https://www.geonames.org/2422383) |
+| Kilkenny, Ireland (57279) | 7.5 km | [Wikidata Q109092](https://www.wikidata.org/wiki/Q109092) |
+| Koubia, Guinea (52341) | 6.7 km | [GeoNames 2418764](https://www.geonames.org/2418764) |
+| Kouroussa, Guinea (52344) | 4.1 km | [GeoNames 2418437](https://www.geonames.org/2418437) |
+| Taebla, Estonia (31715) | 1.6 km | [Wikidata Q3458520](https://www.wikidata.org/wiki/Q3458520) |
+| Ignalina, Lithuania (66604) | 1.1 km | [GeoNames 598998](https://www.geonames.org/598998) |
+| Kõrveküla, Estonia (31646) | 1.0 km | [Wikidata Q6453800](https://www.wikidata.org/wiki/Q6453800) |
+| Turba, Estonia (31727) | 0.9 km | [Wikidata Q3058505](https://www.wikidata.org/wiki/Q3058505) |
+| Kurepalu, Estonia (31642) | 0.6 km | [Wikidata Q165937](https://www.wikidata.org/wiki/Q165937) |
+| Canaries, Saint Lucia (66040) | 0.3 km | [Wikidata Q1032796](https://www.wikidata.org/wiki/Q1032796) |
+
+**What stays.** Rows that would repeat a town the province already lists stay where they are, and so do towns whose sources disagree. Towns in Philippine cities that belong to no province, such as Davao City, stay under their region. Burkina Faso's towns use the provinces this database holds, which are the ones from before the 2025 reform.
+
+## Names of 51 French communes (fr_names_v6x)
+
+51 French communes were spelt differently from INSEE's official list, and now follow it. Many lacked an accent or a hyphen, such as "Ceret" for Céret and "Portvendres" for Port-Vendres. Five in Pyrénées-Orientales had only their Catalan name, such as "Cervera de la Marenda" for Cerbère. Others had a shorter or older name, such as Louhans for Louhans-Châteaurenaud.
+
+**How I checked.** Each row's Wikidata item carries an INSEE commune code, and the local name is INSEE's name for that code. The main name is the commune's English Wikipedia title, so it can differ slightly: Waldighofen is Waldighoffen in French.
+
+| Row | Name | Local name | INSEE code |
+|---|---|---|---|
+| 39422 | Annoeullin → Annœullin | Annoeullin → Annœullin | 59011 |
+| 40087 | Bois-de-Céné | Bois-de-Cené → Bois-de-Céné | 85024 |
+| 40645 | Ceret → Céret | Ceret → Céret | 66049 |
+| 40656 | Cervera de la Marenda → Cerbère | Cervera de la Marenda → Cerbère | 66048 |
+| 40937 | Château-Chinon(Ville) → Château-Chinon (Ville) | Château-Chinon(Ville) → Château-Chinon (Ville) | 58062 |
+| 41086 | Coise → Coise-Saint-Jean-Pied-Gauthier | Coise → Coise-Saint-Jean-Pied-Gauthier | 73089 |
+| 41296 | Cransac-les-Thermes | Cransac → Cransac-les-Thermes | 12083 |
+| 41396 | Céreste → Céreste-en-Luberon | Céreste → Céreste-en-Luberon | 04045 |
+| 41429 | Dannemarie-sur-Crête → Dannemarie-sur-Crète | Dannemarie-sur-Crête → Dannemarie-sur-Crète | 25195 |
+| 41682 | Entre-Deux-Guiers → Entre-deux-Guiers | Entre-Deux-Guiers → Entre-deux-Guiers | 38155 |
+| 41740 | Etaux → Eteaux | Etaux → Eteaux | 74116 |
+| 41748 | Exideuil-sur-Vienne | Exideuil → Exideuil-sur-Vienne | 16134 |
+| 42778 | La Génétouze → La Genétouze | La Génétouze → La Genétouze | 85098 |
+| 43070 | Larequille → Durdat-Larequille | Larequille → Durdat-Larequille | 03106 |
+| 43124 | Le Ban Saint-Martin → Le Ban-Saint-Martin | Le Ban Saint-Martin → Le Ban-Saint-Martin | 57049 |
+| 43334 | Le Vigan → Le Vigan-en-Quercy | Le Vigan → Le Vigan-en-Quercy | 46334 |
+| 43603 | Louhans → Louhans-Châteaurenaud | Louhans → Louhans-Châteaurenaud | 71263 |
+| 44210 | Montcourt-Fromonville → Moncourt-Fromonville | Montcourt-Fromonville → Moncourt-Fromonville | 77302 |
+| 44244 | Montgaillard → Montgailhard | Montgaillard → Montgailhard | 09207 |
+| 44356 | Morlaàs | Morlaas → Morlaàs | 64405 |
+| 44728 | Oissel-sur-Seine | Oissel → Oissel-sur-Seine | 76484 |
+| 44748 | Oppède le Vieux → Oppède | Oppède le Vieux → Oppède | 84086 |
+| 44828 | Paimboeuf → Paimbœuf | Paimboeuf → Paimbœuf | 44116 |
+| 45246 | Portvendres → Port-Vendres | Portvendres → Port-Vendres | 66148 |
+| 45278 | Prats de Molló → Prats-de-Mollo-la-Preste | Prats de Molló → Prats-de-Mollo-la-Preste | 66150 |
+| 45318 | Puicheric → Puichéric | Puicheric → Puichéric | 11301 |
+| 45385 | Quiers-sur-Bézonde → Quiers-sur-Bezonde | Quiers-sur-Bézonde → Quiers-sur-Bezonde | 45259 |
+| 45499 | Riec-sur-Belon → Riec-sur-Bélon | Riec-sur-Belon → Riec-sur-Bélon | 29236 |
+| 45556 | Roeschwoog → Rœschwoog | Roeschwoog → Rœschwoog | 67405 |
+| 45656 | Roézé-sur-Sarthe → Roëzé-sur-Sarthe | Roézé-sur-Sarthe → Roëzé-sur-Sarthe | 72253 |
+| 45773 | Saint-Antoine-l'Abbaye → Saint Antoine l'Abbaye | Saint-Antoine-l'Abbaye → Saint Antoine l'Abbaye | 38359 |
+| 45854 | Saint-Christol-lès-Alès | Saint-Christol-lès-Alès → Saint-Christol-lez-Alès | 30243 |
+| 45925 | Saint-Etienne-de-Cuines → Saint-Étienne-de-Cuines | Saint-Etienne-de-Cuines → Saint-Étienne-de-Cuines | 73231 |
+| 45926 | Saint-Etienne-de-Tulmont → Saint-Étienne-de-Tulmont | Saint-Etienne-de-Tulmont → Saint-Étienne-de-Tulmont | 82161 |
+| 46175 | Saint-Laurent-de-Brévedent → Saint-Laurent-de-Brèvedent | Saint-Laurent-de-Brévedent → Saint-Laurent-de-Brèvedent | 76596 |
+| 46372 | Saint-Nom-la-Bretêche → Saint-Nom-la-Bretèche | Saint-Nom-la-Bretêche → Saint-Nom-la-Bretèche | 78571 |
+| 46792 | Sant Andreu de Sureda → Saint-André | Sant Andreu de Sureda → Saint-André | 66168 |
+| 46794 | Sant Llorenç de Cerdans → Saint-Laurent-de-Cerdans | Sant Llorenç de Cerdans → Saint-Laurent-de-Cerdans | 66179 |
+| 46982 | Seyne-les-Alpes → Seyne | Seyne-les-Alpes → Seyne | 04205 |
+| 47237 | Thiron Gardais → Thiron-Gardais | Thiron Gardais → Thiron-Gardais | 28387 |
+| 47704 | Vilallonga dels Monts → Villelongue-dels-Monts | Vilallonga dels Monts → Villelongue-dels-Monts | 66225 |
+| 47920 | Vrigne-aux-Bois | Vrigne-aux-Bois → Vrigne aux Bois | 08491 |
+| 47938 | Waldighofen | Waldighofen → Waldighoffen | 68355 |
+| 47991 | Woerth → Wœrth | Woerth → Wœrth | 67550 |
+| 48089 | Éragny → Éragny-sur-Oise | Éragny → Éragny-sur-Oise | 95218 |
+| 155589 | Ventalon-en-Cévennes | Ventalon-en-Cévennes → Ventalon en Cévennes | 48152 |
+| 155633 | Blecourt → Blécourt | Blecourt → Blécourt | 52055 |
+| 155734 | Éclaron-Braucourt Sainte-Livière → Éclaron-Braucourt-Sainte-Livière | Éclaron-Braucourt Sainte-Livière → Éclaron-Braucourt-Sainte-Livière | 52182 |
+| 162120 | Montsinéry-Tonnegrande | Montsinéry-Tonnégrande → Montsinéry-Tonnegrande | 97313 |
+| 162122 | Papaichton | Papaïchton → Papaichton | 97362 |
+| 162124 | Remire-Montjoly | Rémire-Montjoly → Remire-Montjoly | 97309 |
+
+The French translation follows the local name. A translation in another language changes only where it repeated the old spelling.
+
+## Links for 139 rows and 25 points (unlinked_v6x)
+
+139 rows had no Wikidata link and now have their own item. 25 rows had a point outside the place, and it moves onto the place itself.
+
+**Links.** These rows are spread over 26 countries: Iran 40, Bolivia 19, France 15, Honduras 10, Zimbabwe 6, United States 6, and 43 in 20 others. Each item has the row's name among its labels, lies in the same country, and is no more than 15 km from the row's point. No other row held any of these items.
+
+**Points.** Each new point is GeoNames' point for that place. A second source agrees: Wikidata's own point where it isn't a copy of GeoNames, an official list, or a boundary map.
+
+| Row | Moved | New point from |
+|---|---|---|
+| Pithoragarh, India (133464) | 46.5 km | [GeoNames 1259503](https://www.geonames.org/1259503) |
+| Teocaltiche, Mexico (142910) | 44.0 km | [GeoNames 3982034](https://www.geonames.org/3982034) |
+| Pherzawl, India (153525) | 36.8 km | [GeoNames 11875591](https://www.geonames.org/11875591) |
+| Eqlid, Iran (134856) | 36.0 km | [GeoNames 135355](https://www.geonames.org/135355) |
+| Mabuhay, Philippines (144218) | 31.0 km | [GeoNames 7443319](https://www.geonames.org/7443319) |
+| Maidan Shahr, Afghanistan (157059) | 30.0 km | [GeoNames 1456960](https://www.geonames.org/1456960) |
+| Jolfa, Iran (134898) | 27.1 km | [GeoNames 130081](https://www.geonames.org/130081) |
+| Siahkal, Iran (135055) | 24.6 km | [GeoNames 114489](https://www.geonames.org/114489) |
+| Chebiemit, Kenya (154645) | 24.6 km | [GeoNames 199771](https://www.geonames.org/199771) |
+| Kapcherop, Kenya (154646) | 22.4 km | [GeoNames 10345085](https://www.geonames.org/10345085) |
+| Osku, Iran (134992) | 21.3 km | [GeoNames 121781](https://www.geonames.org/121781) |
+| Shahbaz, Iran (150970) | 19.2 km | [GeoNames 140982](https://www.geonames.org/140982) |
+| Maku, Iran (134967) | 17.6 km | [GeoNames 125205](https://www.geonames.org/125205) |
+| Kashan, Iran (134935) | 17.3 km | [GeoNames 128476](https://www.geonames.org/128476) |
+| Provincia Pantaleón Dalence, Bolivia (9969) | 15.6 km | [GeoNames 3908591](https://www.geonames.org/3908591) |
+| Izeh, Iran (135093) | 14.6 km | [GeoNames 130697](https://www.geonames.org/130697) |
+| Nueva Frontera, Honduras (54148) | 14.1 km | [GeoNames 8062438](https://www.geonames.org/8062438) |
+| Asaluyeh, Iran (135103) | 12.7 km | [GeoNames 142857](https://www.geonames.org/142857) |
+| Lali, Iran (134945) | 11.9 km | [GeoNames 125938](https://www.geonames.org/125938) |
+| Chesoi, Kenya (154649) | 11.4 km | [GeoNames 199425](https://www.geonames.org/199425) |
+| Shazand, Iran (135044) | 10.4 km | [GeoNames 142567](https://www.geonames.org/142567) |
+| Southwest, Virgin Islands (US) (149580) | 8.3 km | [GeoNames 9252023](https://www.geonames.org/9252023) |
+| Meru, Malaysia (161579) | 6.4 km | [GeoNames 1732902](https://www.geonames.org/1732902) |
+| Tuzi, Montenegro (67372) | 5.8 km | [GeoNames 3188584](https://www.geonames.org/3188584) |
+| El Juncal, Honduras (53957) | 5.6 km | [GeoNames 3611481](https://www.geonames.org/3611481) |
+
+**What stays.** I checked 817 rows whose point couldn't be tested before, mostly because they had no usable item. 202 of those points were already fine. Most of the others stay as they are, because the evidence doesn't settle them.
+
+## Wrong values on 120 country rows (countries_v6x)
+
+120 rows in the countries table had a wrong value. I compared every country's names, capital, currency, phone code and Wikidata link with Wikidata and with CLDR, Unicode's list of country names.
+
+**Translations.** 171 were wrong, misspelled or out of date, and 16 were missing and are now filled in. Examples:
+
+| Country | Language | Before | What it was | Now |
+|---|---|---|---|---|
+| Mexico | German | Mexibr | not a word | Mexiko |
+| Monaco | Polish | Monabr | not a word | Monako |
+| Jordan | Russian | Джордан | the first name Jordan | Иордания |
+| Reunion | Russian | Воссоединение | “reunification” | Реюньон |
+| Chile | Korean | 칠리 | “chilli” | 칠레 |
+| Vatican City State (Holy See) | French | voir Saint | “see Saint” | Vatican |
+| Guyana | French | Guyane | French Guiana | Guyana |
+| Man (Isle of) | Hindi | आदमी (आइल) | “man (isle)” | आइल ऑफ़ मैन |
+| Ecuador | Turkish | Ekvator | “equator” | Ekvador |
+| Dominica | Chinese | 多米尼加 | the Dominican Republic | 多米尼克 |
+
+Most of the Turkish ones had lost the dotless ı, for example "Hirvatistan" for Hırvatistan. I left other accepted spellings as they are.
+
+**Local names (10).** Bangladesh and the Maldives only had the English name. Bhutan, Cambodia and Sri Lanka were in Latin letters. All five are now in their own script. French Southern Territories was cut off in the middle of a word, and Eswatini still had its old name. Belarus and Yemen lose pronunciation marks, and Ivory Coast gets its accent.
+
+**Currency symbols (14).** Bouvet Island ko → kr; Norway ko → kr; Svalbard and Jan Mayen Islands ko → kr; Sweden ko → kr; Iceland ko → kr; Ethiopia Nkf → Br; Switzerland CHf → CHF; Liechtenstein CHf → CHF; Kazakhstan лв → ₸; Kyrgyzstan лв → сом; Uzbekistan лв → soʻm; Azerbaijan m → ₼; Cambodia KHR → ៛; Georgia ლ → ₾.
+
+**Capitals (7).** Equatorial Guinea Malabo → Ciudad de la Paz; Libya Tripolis → Tripoli; Singapore Singapur → Singapore; Mexico Ciudad de México → Mexico City; Mongolia Ulan Bator → Ulaanbaatar; Man (Isle of) Douglas, Isle of Man → Douglas; Palau Melekeok → Ngerulmud. Equatorial Guinea named Ciudad de la Paz its capital in [decree-law 1/2026](https://www.guineaecuatorialpress.com/noticias/decreto_ley_por_el_que_se_declara_la_ciudad_de_la_paz_djibloho_capital_de_la_republica_de_guinea_ecuatorial), and its offices have a year to move. The others had a German, Spanish or older spelling, an extra qualifier, or the name of the wider area. Spellings without accents, such as Brasilia, stay as they are.
+
+**Phone codes (2).** Bouvet Island had Brazil's code with 00 in front. I found no code of its own for it, so it now has Norway's, 47. Pitcairn uses New Zealand's, 64.
+
+**Links (3).** Réunion pointed at a disambiguation page. Pitcairn and Saint Helena pointed at the single island, and now point at the whole territory that the ISO code covers.
+
+**Nationality (2).** "Verdean" is now "Cape Verdean", and "Albanian" loses a space at the end.
+
+## Spelling of 413 place names (city_names_v6x)
+
+413 places had a name or local name with broken capitals, a misspelling, or in a few cases a machine translation. Examples are "MellaU" for Mellau in Austria, "Poggio A Caiano" for Poggio a Caiano in Italy, "Guajará Mirim" for Guajará-Mirim in Brazil and "Oyster bay" for Baie aux Huîtres in Mauritius.
+
+**How I checked.** In Austria, Italy and Brazil, 139 rows now use the official list's spelling, matched by the municipality code on the row's Wikidata item. I kept our spelling where the place's own Wikipedia uses it, and kept "Sankt" written out in Austria. For 240 rows the spelling comes from the row's own Wikidata item. For 33 more, the local name was broken or shortened, and it now matches the row's own name. The last one, the Swiss district of Sursee, uses the German name on Wikidata's item for the district.
+
+**Main names that change (79).** The other 334 rows change only in `native` or its copies.
+
+| Row | Country | Name |
+|---|---|---|
+| 11022 | Brazil | CanaBrava do Norte → Canabrava do Norte |
+| 11226 | Brazil | Ceará Mirim → Ceará-Mirim |
+| 11383 | Brazil | Conquista D'oeste → Conquista d'Oeste |
+| 11717 | Brazil | Ererê → Ereré |
+| 11865 | Brazil | Fortaleza do Tabocão → Tabocão |
+| 11980 | Brazil | Governador Dix Sept Rosado → Governador Dix-Sept Rosado |
+| 12019 | Brazil | Guajará Mirim → Guajará-Mirim |
+| 12182 | Brazil | Igarapé Açu → Igarapé-Açu |
+| 12184 | Brazil | Igarapé Miri → Igarapé-Miri |
+| 12629 | Brazil | Ji Paraná → Ji-Paraná |
+| 12804 | Brazil | Lauro Muller → Lauro Müller |
+| 13171 | Brazil | Mojuí Dos Campos → Mojuí dos Campos |
+| 13675 | Brazil | Pariquera Açu → Pariquera-Açu |
+| 13715 | Brazil | Pau D'arco do Piauí → Pau d'Arco do Piauí |
+| 14632 | Brazil | Santo Antônio do Leverger → Santo Antônio de Leverger |
+| 15520 | Brazil | Varjão de MInas → Varjão de Minas |
+| 15642 | Brazil | Xique Xique → Xique-Xique |
+| 142980 | Brazil | São Luís → São Luiz do Anauá |
+| 58750 | Italy | Poggio A Caiano → Poggio a Caiano |
+| 59028 | Italy | Prato Allo Stelvio → Prato allo Stelvio |
+| 59417 | Italy | Riva Presso Chieri → Riva presso Chieri |
+| 59457 | Italy | Robecchetto Con Induno → Robecchetto con Induno |
+| 59468 | Italy | Rocca De' Baldi → Rocca de' Baldi |
+| 59601 | Italy | Ronco All'Adige → Ronco all'Adige |
+| 59976 | Italy | San Giorgio la Molara → San Giorgio La Molara |
+| 59981 | Italy | San Giovanni A Piro → San Giovanni a Piro |
+| 60103 | Italy | San Maurizio D'Opaglio → San Maurizio d'Opaglio |
+| 60117 | Italy | San Michele All'Adige → San Michele all'Adige |
+| 60270 | Italy | San Vincenzo la Costa → San Vincenzo La Costa |
+| 60278 | Italy | San Vito Sullo Ionio → San Vito sullo Ionio |
+| 60333 | Italy | Sant'Alessio Con Vialone → Sant'Alessio con Vialone |
+| 60353 | Italy | Sant'Angelo A Cupolo → Sant'Angelo a Cupolo |
+| 60354 | Italy | Sant'Angelo A Fasanella → Sant'Angelo a Fasanella |
+| 60355 | Italy | Sant'Angelo A Scala → Sant'Angelo a Scala |
+| 60372 | Italy | Sant'Angelo le Fratte → Sant'Angelo Le Fratte |
+| 60457 | Italy | Santa Maria A Vico → Santa Maria a Vico |
+| 61377 | Italy | Torre le Nocelle → Torre Le Nocelle |
+| 61756 | Italy | Vaprio D'Agogna → Vaprio d'Agogna |
+| 61762 | Italy | Varano De' Melegari → Varano de' Melegari |
+| 61871 | Italy | Vertemate Con Minoprio → Vertemate con Minoprio |
+| 136094 | Italy | Boffalora Sopra Ticino → Boffalora sopra Ticino |
+| 136816 | Italy | Capriati A Volturno → Capriati a Volturno |
+| 137236 | Italy | Castelletto Sopra Ticino → Castelletto sopra Ticino |
+| 137373 | Italy | Castrignano De' Greci → Castrignano de' Greci |
+| 137423 | Italy | Cavaria Con Premezzo → Cavaria con Premezzo |
+| 137570 | Italy | Cerrina → Cerrina Monferrato |
+| 138100 | Italy | Costa di Serina → Costa Serina |
+| 138558 | Italy | Fiè Allo Sciliar → Fiè allo Sciliar |
+| 138602 | Italy | Fontaneto D'Agogna → Fontaneto d'Agogna |
+| 138688 | Italy | Fragneto L'Abate → Fragneto l'Abate |
+| 139431 | Italy | Lecce Nei Marsi → Lecce nei Marsi |
+| 140584 | Italy | Montorio Nei Frentani → Montorio nei Frentani |
+| 140631 | Italy | Morra de Sanctis → Morra De Sanctis |
+| 140913 | Italy | Oltre Il Colle → Oltre il Colle |
+| 1868 | Austria | Drassburg → Draßburg |
+| 1999 | Austria | Fliess → Fließ |
+| 2140 | Austria | Grossgmain → Großgmain |
+| 2141 | Austria | Grosshöflein → Großhöflein |
+| 2142 | Austria | Grosspetersdorf → Großpetersdorf |
+| 2143 | Austria | Grossraming → Großraming |
+| 2148 | Austria | Groß-Gerungs → Groß Gerungs |
+| 2552 | Austria | Lassnitzhöhe → Laßnitzhöhe |
+| 3380 | Austria | Schlüsslberg → Schlüßlberg |
+| 3456 | Austria | Sigless → Sigleß |
+| 3471 | Austria | Sooss → Sooß |
+| 3482 | Austria | St Anton am Arlberg → St. Anton am Arlberg |
+| 3545 | Austria | Strasswalchen → Straßwalchen |
+| 3771 | Austria | Weissenbach am Lech → Weißenbach am Lech |
+| 3773 | Austria | Weisskirchen an der Traun → Weißkirchen an der Traun |
+| 2146 | Austria | Groß-Engersdorf → Großengersdorf |
+| 7577 | Australia | Tumbi Vmbi → Tumbi Umbi |
+| 68295 | Mexico | Apas → Apaz |
+| 77199 | Nicaragua | LLano de La Cruz → Llano de La Cruz |
+| 87031 | Poland | Miedzno → Miedźno |
+| 149265 | China | XuZhou → Xuzhou |
+| 149270 | China | HuaiAn → Huai'an |
+| 104398 | Slovakia | HrochoťSlovakia → Hrochoť |
+| 151082 | Spain | Páramo O → O Páramo |
+| 11257 | India | MAUGANJ → Mauganj |
+
+Rows by country: Austria 90, Italy 40, Philippines 32, Brazil 27, Romania 26, Poland 24, Mexico 22, United States 21, Germany 20, Switzerland 17, Australia 14, Czech Republic 10, and 70 in 40 others.
+
+A translation changes only where it repeated the old spelling or had the same broken capitals.
+
+## Local names of 685 states and provinces (state_natives_v6x)
+
+685 states and provinces in 139 countries had a local name that was wrong, cut short or in English. Many of them look like an old machine translation, which turned place names into ordinary words. Some of those words are offensive.
+
+| Row | Place | Local name before | What it meant | Local name now |
+|---|---|---|---|---|
+| 415 | Mbarara, Uganda | Robbery | “robbery” | Mbarara |
+| 2687 | Télimélé, Guinea | Bord d'hiver | French for “winter edge” | Télimélé |
+| 3349 | Assaba, Mauritania | عصابة | Arabic for “gang” | لعصابة |
+| 3398 | Khatlon, Tajikistan | Вилоят | Tajik for “province” | Хатлон |
+| 4629 | Most, Czech Republic | Většina | Czech for “majority” | Most |
+| 1170 | Cantabria, Spain | Furtivo | Spanish for “furtive” | Cantabria |
+| 5265 | Hagåtña, Guam | snail | “snail” | Hagåtña |
+
+The others were cut short ("Nzérékor" for Nzérékoré), had broken capitals ("LERIBE"), or were in English where the country has its own name ("Kuyavia-Pomerania" for Kujawsko-pomorskie).
+
+**How I checked.** 675 of the new names are written on the row's own Wikidata item, as a label, alias or official name. I only removed words such as "province" where the country's other rows leave them out. The other 10 are short names in Serbia and Armenia. The items of the 8 Serbian districts have the short name in Latin letters, such as "Okrug Zapadna Bačka", and I wrote it in Cyrillic like the other districts. The 2 Armenian provinces take the name of the town or old region they are named after.
+
+**What stays.** Correct short names stay as they are, for example Калуга in Russia. Burkina Faso keeps the names from before its 2025 reform, like the rest of its rows. Five Hong Kong districts keep 區 ("district"), because without it their names are only ordinary words such as "east" or "outlying islands". Rows where the name or the territory is disputed are not in this change.
+
+**Translations.** 223 translations on these rows had the same fault, such as "zombie" in Chinese for Zombo in Uganda, and now have the right name. Some spelled out the old, wrong name, such as "Poltsamaa" for Põltsamaa in Estonia. 19 more had no name I could trust, so they are removed.
+
+**One link.** Kwun Tong in Hong Kong pointed at the neighbourhood of that name. It now points at the district.
+
+Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 20, Malawi 18, Hong Kong S.A.R. 18, Guinea 17, Slovenia 16, Poland 14, Finland 13, Iceland 13, and 440 in 127 others.
+
+## American county rows and missing populations (us_county_rows_v6x)
+
+72 American county rows had no local name, time zone or translations, and no Wikidata link. They include San Francisco, the Bronx and Manhattan's New York County, Virginia's independent cities and Connecticut's planning regions.
+
+- All 72 now have a local name and a time zone.
+- 71 have translations, 1,067 in all. For an independent city they are the ones its city row already uses. For the others they are Wikidata's names. I left out the ones that translate the words instead of the name.
+- 15 have a Wikidata link. I matched each by its official Census county code. The items of the other 57 are already on a city row, so those stay without a link for now.
+- Wrangell in Alaska had the item of City View, a village in South Carolina. I removed it.
+
+**Populations.** 32 places that had no population now have the official count of exactly that place, with its year: 22 towns in India (2011 census), 7 municipalities in Puerto Rico (2020 census), one province in Morocco (2024 census), Teresópolis district in Brazil (2022 census) and Warsaw's Wola district (June 2026). For the Indian towns it is the town's own count, without the settlements around it.
+
+## Country areas and other small fixes (small_fixes_v6x)
+
+**13 country areas were wrong or long out of date.** Eleven now have the World Bank's surface area for 2023. Bahrain and Monaco take Wikidata's figure, because the World Bank rounds Bahrain to 800 and gives Monaco 74.9, far more than its land.
+
+| Country | Area was, km² | Area now, km² |
+|---|---|---|
+| Bahrain | 665 | 786.5 |
+| Bhutan | 47,000 | 38,390 |
+| Botswana | 600,370 | 581,730 |
+| Ecuador | 283,560 | 256,370 |
+| Jordan | 92,300 | 89,318 |
+| Macau S.A.R. | 254 | 33.3 |
+| Monaco | 1.95 | 2.08 |
+| Oman | 212,460 | 309,500 |
+| Panama | 78,200 | 75,320 |
+| Samoa | 2,944 | 2,840 |
+| Saudi Arabia | 1,960,582 | 2,149,690 |
+| Singapore | 692.7 | 734.4 |
+| Sint Maarten (Dutch part) | 21 | 34 |
+
+**5 places.**
+- The Swiss districts of Entlebuch, Sursee and Willisau held the Wikidata item of a settlement with the same name. They now have the item of the district, and Entlebuch and Willisau have their German names.
+- "Untolovo" in Russia is Yuntolovo, in Saint Petersburg. It was filed in Leningrad Oblast and held the item of a district in Kirov Oblast. Its point was already right. Its translations had the old spelling too: Russian now takes Wikidata's label, languages in the Latin alphabet take "Yuntolovo", and the seven others are removed because Wikidata has no label for them.
+- Colón in Montevideo gets the accent in its local name.
+
+**16 translations.** Buena Vista and Buenavista were "good view" in Hindi, Colonial Heights had the Hindi word for "colonial", and Galax was "galaxy" in Korean. Those are removed. Lexington in Arabic and Portsmouth in Persian had a misspelling, and now read like our other rows with that name.
+
+**The District of Columbia.** Its county row had no translations. It now has the 18 that its state row holds, all but the Hindi one, which has a grammar mistake.
+
+## Translations of 604 states and provinces (state_translations_v6x)
+
+1,472 translations on 604 states and provinces in 157 countries were wrong. Some translate the word instead of naming the place. Others name a different place, leave the name in the wrong alphabet or misspell it.
+
+| Row | Place | Language | Old | What it meant | New |
+|---|---|---|---|---|---|
+| 5654 | Lib, Marshall Islands | Chinese | 图书馆 | library | 利布岛 |
+| 1985 | Northwestern, Zambia | Chinese | 西北大学 | Northwestern University | 西北省 |
+| 3761 | Canaries, Saint Lucia | Russian | Канарейки | canary birds | Канарис |
+| 268 | Orange Walk, Belize | Dutch | Oranjewandeling | an orange stroll | Orange Walk |
+| 4985 | Cher, France | Chinese | 雪儿 | Cher, the singer | 谢尔省 |
+| 1992 | Capital, Bahrain | Persian | سرمایه | capital, as in money | استان عاصمه |
+
+**What replaces them.** 1,202 now use the place's own Wikidata label or alias. I left out words such as "province" where most of the country's other names in that language do. 135 use the place's own name, because Wikidata has no label in that language that fits. That is only done for languages written in the Latin alphabet. 17 are corrected by hand. Wikidata's Korean label for Saint Peter in Montserrat has a spelling slip. Eight Czech regions have the same Portuguese label as the district or city inside them, so I added "Região de". Two of them get "Région de" in French for the same reason. The other 118 had no usable label, so I removed them. Six of those do have a label, but it names another place or only translates the word again. A missing translation is better than a wrong one.
+
+**How I found them.** I listed 2,675 translations on 1,225 states and provinces that looked unlike the place's name. Each one was read, together with the other translations on the same rows. Another 137 could not be settled, so they stay as they are. Rows where the name or the territory is disputed are not in this change.
+
+Rows by country: Slovenia 39, Czech Republic 30, France 24, Iceland 20, Vietnam 16, Malta 11, Turkey 11, Moldova 11, Anguilla 11, The Bahamas 10, and 421 in 147 others.
+
+## 722 city populations that belonged to another place, and 7 French towns (city_populations_v6x)
+
+722 cities, towns and villages in 93 countries showed a population that belongs to another place or doesn't fit the place at all, so I empty those figures. Seven towns in Guadeloupe, Martinique and Réunion get INSEE's 2023 count instead of a wrong one.
+
+None of the 722 figures had a year.
+
+- **303** are exactly the population GeoNames gives a different place within 20 km.
+- **74** are exactly the population of a place with the same name, at least 30 km away.
+- **30** match the whole district, province or atoll around the town, two of them only roughly.
+- **226** more belong to some other place, and **31** are only the main town's count on a row for a whole district or municipality.
+- **58** are far from every count I found for the place, and I couldn't find out whose they are.
+
+| Row | id | Figure removed | Whose it is | The place's own count |
+|---|---|---|---|---|
+| Shenzhen, China | 20091 | 5,712 | Jiushixia | 17,494,398 (2020) |
+| Gazipur, Bangladesh | 153864 | 41,137 | Mirzāpur, Bangladesh | 2,677,715 (2022) |
+| Funing, China | 157714 | 33,754 | Funing, Hēilóngjiāng | 291,211 |
+| Florencia, Colombia | 20849 | 6,028 | Florencia, Departamento del Cauca | 143,871 |
+| Bandarban, Bangladesh | 8457 | 481,106 | Bandarban District | 52,933 (2022) |
+
+The own counts are only for comparison. An empty figure is better than a wrong one, and I'll fill these rows in later where an open official count covers exactly the same place.
+
+**The seven French towns.** Capesterre-Belle-Eau 17,684 (was 10,134), Le Lorrain 6,566 (was 1,815), Le François 15,778 (was 17,394), Le Marin 8,486 (was 13,359), Le Vauclin 8,483 (was 13,359), L'Étang-Salé 14,464 (was 29,278), Saint-Louis 54,941 (was 11,434).
+
+**What I'm less sure of.** Some own counts have only one source or no year, and some use older boundaries. I also can't say how the wrong figures got in.
+
+Ullava in Finland (39088) and Sobolivka in Ukraine (110496) were on my list too. Their figures turned out to be their own, so both keep them.
+
+The city_populations_v6x ledger holds the finding for each row.
+
+## Points of 12 Palestinian governorates (ps_governorate_points_v6x)
+
+**12 Palestinian governorates had points 6 to 60 km too far west.** Each one now has Wikidata's point for that governorate. OpenStreetMap has no usable boundaries for these, so I checked them on the Palestine Monetary Authority's map of the governorates: every new point is inside its own governorate, and no old one was. Only the points change, not a name, country or border.
+
+| Governorate | Point was | Point now | Moved, km |
+|---|---|---|---|
+| Deir El Balah | 31.420, 34.286 | 31.420, 34.350 | 6.1 |
+| Gaza | 31.487, 34.150 | 31.520, 34.450 | 28.7 |
+| Jenin | 32.426, 35.086 | 32.460, 35.300 | 20.5 |
+| Jericho | 31.968, 35.135 | 32.025, 35.445 | 29.9 |
+| Jerusalem (Quds) | 31.802, 34.960 | 31.800, 35.300 | 32.1 |
+| Khan Yunis | 31.330, 34.225 | 31.350, 34.300 | 7.4 |
+| North Gaza | 31.548, 34.428 | 31.550, 34.500 | 6.8 |
+| Rafah | 31.297, 34.112 | 31.300, 34.250 | 13.1 |
+| Ramallah | 31.943, 34.865 | 31.933, 35.205 | 32.1 |
+| Salfit | 32.111, 34.958 | 32.118, 35.090 | 12.5 |
+| Tubas | 32.294, 34.851 | 32.324, 35.487 | 59.8 |
+| Tulkarm | 32.328, 34.923 | 32.312, 35.031 | 10.3 |
+
+## 17 places in southern Morocco (moroccan_places_v6x)
+
+**17 places in southern Morocco move from Assa-Zag to their own province or prefecture:** Taroudannt, Tiznit, Agadir-Ida-Ou-Tanane, Chtouka-Ait Baha or Tata. All 17 lie north of Western Sahara.
+
+| Province or prefecture | Places |
+|---|---|
+| Taroudannt | Agadir Melloul, Arazane, Argana, Bigoudine, Taliouine, Taroudannt |
+| Tiznit | Ouijjane, Reggada, Tafraout, Tarsouat, Tiznit |
+| Agadir-Ida-Ou-Tanane | Agadir-Ida-ou-Tnan, Tadrart, Tamri |
+| Chtouka-Ait Baha | Chtouka-Ait-Baha, Tanalt |
+| Tata | Tata |
+
+Morocco's 2024 census register lists each one there, and OpenStreetMap's boundaries put every point inside the new province and none inside Assa-Zag. Only the province changes, not a name, point or country.
+
+## Local names of 45 more states and 2 countries (state_natives2_v6x)
+
+**45 more states and provinces get their correct local name.** Some of them are in places where the territory or the name is disputed, such as Cyprus, Jerusalem and the districts around Karabakh. Only the local name changes: Greek in Cyprus, Hebrew in Israel and Azerbaijani in Azerbaijan. No main name, country, code or border changes.
+
+Several of the old names were ordinary words. In Mayotte, Sada read "Maintenant" ("now") and Pamandzi read "En ville" ("in town").
+
+**Three country rows.** North Korea's local name is now the one used there, 조선. Israel's loses its vowel marks, and Kosovo gets the ten translations it was missing. Nothing else on these rows changes.
+
+States and provinces by country: Mayotte 9, Azerbaijan 8, Montenegro 6, Cyprus 6, Israel 6, Guyana 4, Ethiopia 1, Belgium 1, Italy 1, Russia 1, Pakistan 1, France 1.
+
+## Wikidata links on 139 county rows (shared_items2_v6x)
+
+**82 Indian districts and 57 American counties had no Wikidata link.** The database stores each of these places twice, once as a county and once as a city, and only the city row had the link. Now both have it.
+
+- **India.** Each item is a current district of India, in the same state as our row.
+- **United States.** Most are independent cities in Virginia, where the city is also the county. The others are Baltimore, St. Louis, Carson City, San Francisco, Washington, Juneau, Yakutat, Maui, the Bronx and ten counties in South Carolina. Each item carries the county's official Census code. San Francisco is the one exception, because Wikidata has its code on a county that was abolished in 1856, so the row takes the item of today's city and county.
+
+**12 county rows still have no link.** They are Bandipora, Budgam, Damoh, Jammu, Kathua, Poonch, Rajouri, Shopian, Tirap, Udhampur and Ukhrul in India, and Wrangell in Alaska. I have not settled the right item for them, so they are left out on purpose.
+
+Only the link is added. No name, point or other value changes.
+
+## Populations of 28 South Korean cities and counties (kr_populations_v6x)
+
+**28 cities and counties in South Korea had no population.** They now have the resident register's count for 30 November 2026, from the Ministry of the Interior and Safety. The five biggest are Bucheon-si (753,300), Namyangju-si (727,388), Cheonan-si (667,381), Jeonju (616,983) and Gimhae-si (533,221).
+
+- **What it counts.** Registered residents who are Korean nationals. Foreign residents are not in it.
+- **Which row.** Many of these places also have an older row for the town at their centre. The count covers the whole city (시) or county (군), so it goes only on the row that stands for that. The older rows are not touched.
+
+## Populations of states and American counties, with their year (state_county_populations_v6x)
+
+States and counties can now say which year their population is from, and 583 states and provinces and all 3,144 counties of the United States get a checked count with its year.
+
+**Why.** 1,218 American counties showed the figure of another county with the same name, and 432 states were out by more than double, often because they had the count of their capital or of a namesake abroad. Without a year nobody could tell.
+
+| Place | Was | Now |
+|---|---|---|
+| Punjab, India | 190,000,000 | 27,743,338 (2011) |
+| Maryland, Liberia | 6,263,220 | 172,587 (2022) |
+| Salé, Morocco | 1 | 1,089,554 (2024) |
+| Harris, Georgia, US | 4,731,145 | 37,280 (2025) |
+| Dallas County, Texas, US | 99,678 | 2,661,397 (2025) |
+
+**The new field.** `population_year` is a whole number on states and counties, empty where I don't know the year. It works the way it already does on cities. It is in the MySQL schema (with a migration that can be rolled back), the validator, the JSON and SQL Server exporters and Prisma. The other formats take it from the JSON. The compact `countries+states` files don't change.
+
+**States and provinces: 583 in 16 countries.** 516 figures are replaced, 57 were empty, and 10 were right and only get their year. Each count was compared with the statistics office's own table. By country: Slovenia 211 (2019/2020/2021/2023/2024), Uganda 89 (2024), Czech Republic 68 (2023/2026), Morocco 45 (2024), Thailand 38 (2020), North Macedonia 29 (2021), Latvia 28 (2026), Moldova 28 (2024), Spain 18 (2024), Philippines 12 (2024), Liberia 6 (2022), India 4 (2011), Palestine 4 (2017/2022), Brazil 1 (2026), France 1 (2023), Georgia 1 (2024).
+
+The four Palestinian governorates count Palestinian residents: two from the 2017 census and two from the statistics bureau's projection for 2022.
+
+**Counties of the United States: all 3,144.** Each one has the Census Bureau's estimate for 1 July 2025, matched by its five-digit county code. 3,023 figures are replaced, 119 were empty and 2 only get the year.
+
+**What is still open.** Other states keep the figure they had, without a year, until I have checked it against an official table. Some of those are wrong too. In six countries I have the right counts, but the statistics office doesn't clearly allow reuse, so those rows wait. Four counties and cities in Taiwan (Changhua, Miaoli, Taichung and Tainan) wait too, because I have not read the reuse terms of the local offices whose tables I used.
+
+**28 city rows now show more people than their state or county.** Some of them are fair. Amarillo lies in two counties, and Brooklyn's figure is from the 2020 census. The others look wrong, 12 of them in North Macedonia. They were wrong before this change too, and I am checking them for a separate fix.
+
+The state_county_populations_v6x ledger holds the official table for each state and the county code for each county.
+
+## Main names of 33 states and provinces (state_renames_v6x)
+
+**33 states and provinces get their correct main name.** Three kinds of fault are corrected.
+
+- **The name was another place's.** Poland's Opole was called "Upper Silesia", a historical region that the province only partly covers. Ísafjarðarbær in Iceland carried the name of its main town.
+- **The name was out of date, cut short or only an adjective.** "Western Samar" has been Samar by law since 1969. "Jewish" is now Jewish Autonomous Oblast, "Carriacou" is Carriacou and Petite Martinique, and "Chechen", "Udmurt" and "Chuvash" are Chechnya, Udmurtia and Chuvashia.
+- **Letters or accents were missing.** For example "Caceres" is now Cáceres, "Noo" is Nõo and "Boueni" is Bouéni.
+
+The local name is corrected on 9 of these rows. 313 translations that repeated the old name are corrected too. 12 that gave the old name or only part of the place, and had no better value to take their place, are removed. No id, code, border or country changes.
+
+Rows by country: Russia 6, Algeria 3, Spain 3, Estonia 3, Mayotte 2, Iceland 2, North Macedonia 1, Hungary 1, Panama 1, Poland 1, Chile 1, Qatar 1, Peru 1, Grenada 1, New Zealand 1, Puerto Rico 1, Philippines 1, Paraguay 1, Burkina Faso 1, Sao Tome and Principe 1.
+
+**Three more rows get only their local name corrected.** In Azerbaijani, Qubadli is written Qubadlı and Agdam is written Ağdam. The commune of Bandrélé in Mayotte is Bandrele in the official list of the French statistics office (INSEE). Their main names stay.
+
+## Time zones of states, counties and cities (time_zones_v6x)
+
+**377 rows had the wrong time zone, and 847 counties had none.** They now have the zone their own point falls in, apart from the three rows named below.
+
+**29 of the 377 gave the wrong time of day.** Guam, American Samoa and the Northern Mariana Islands were on New York time. Mayotte, Réunion, French Polynesia and eight other French overseas territories were on Paris time. The Galápagos Islands had the time of the Ecuadorian mainland. These are 20 states and provinces, and 9 cities.
+
+**The other 348 show the right time today, but under another area's name.** The counties of Michigan had `America/New_York` instead of `America/Detroit`, for example. That matters for older dates, and if the rules of one area change.
+
+| | Corrected | Filled |
+|---|---|---|
+| States and provinces | 117 | 0 |
+| Counties | 232 | 847 |
+| Cities | 28 | 0 |
+
+**Six countries listed zone names that no longer exist, or another country's zone.** Eleven names are corrected. Canada loses `America/Nipigon`, `America/Pangnirtung`, `America/Rainy_River`, `America/Thunder_Bay` and `America/Yellowknife`. Australia loses `Australia/Currie`, Mongolia `Asia/Choibalsan`, and Ukraine `Europe/Uzhgorod` and `Europe/Zaporozhye`. The zone that replaced each of these was already in the list. Kiribati now has `Pacific/Kanton` instead of `Pacific/Enderbury`, and Sint Maarten has `America/Lower_Princes` instead of `America/Anguilla`. If you stored one of the old names, most software still accepts it.
+
+**Where a state has several zones,** it takes the one its capital and most of its towns use. That is why Coahuila in Mexico has `America/Monterrey`, although its middle lies in the area of `America/Matamoros`.
+
+**Two Canadian counties follow their main towns too,** because their point falls just inside a small neighbouring zone. Central Kootenay has `America/Vancouver`, like Nelson, Castlegar and Nakusp. Only Creston, next to the point, uses `America/Creston`. Minganie has `America/Toronto`, like its main town Havre-Saint-Pierre.
+
+**Left as they are.** Northern Vietnam keeps `Asia/Ho_Chi_Minh`, because that is the country's own zone name. Rows in disputed places are not in this change. 31 counties still have no time zone, because two zones overlap there or the place is disputed.
+
+Corrected rows by country: United States 220, Argentina 29, Marshall Islands 25, Ukraine 25, Mongolia 17, Mexico 11, France 11, Uzbekistan 8, Australia 5, Kazakhstan 4, Malaysia 4, Russia 3, Bonaire, Sint Eustatius and Saba 3, Canada 2, Indonesia 2, Chile 2, Norway 1, Kiribati 1, Portugal 1, Ecuador 1, United States Minor Outlying Islands 1, Greenland 1. Filled counties: Australia 540, Canada 159, Ukraine 126, China 22.
+
+## Five places in Uruguay and five Wikidata links (small_fixes2_v6x)
+
+**Eight places move to where they really are, and five rows get the right Wikidata link.** That is 10 rows in all.
+
+**Five places in Uruguay** were 4 to 13 km away from their own spot. They take the point the national statistics office (INE) gives them. GeoNames has four of them within 2 km of that point. The fifth, Cuchilla Verde, is a locality of the 2023 census, and INE's 1963 list puts it in the same spot.
+
+| Place | Moves by |
+|---|---|
+| El Aguila | 13.3 km |
+| Nuevo Paysandu | 9.9 km |
+| Colonia Española | 5.6 km |
+| Cuchilla Verde | 4.9 km |
+| Ahogados | 3.5 km |
+
+**Three towns sat at the middle of their district or province.**
+- Kangpokpi in India moves 118 km, and gets a Wikidata link. It had none.
+- Tan-Tan in Morocco moves 39 km. It held the link of Tan-Tan Province.
+- Tata in Morocco moves 16 km. It held the link of Tata Province.
+
+**Two links belonged to another place.** Bagheyn in Iran held a village in Jask, about 500 km away. Jaljūlya in Israel held Jaffa.
+
+## Official counts for 38 places (city_counts_v6x)
+
+**38 places get their official population and its year.** Their old figure belonged to another place, and #2659 removed it. Each new one is an open official count of exactly the same place.
+
+| Place | Where | Population | Year | Source |
+|---|---|---|---|---|
+| Halton | Ontario, Canada | 596,637 | 2021 | Statistics Canada |
+| Bhatpara | West Bengal, India | 383,762 | 2011 | Census of India |
+| Panihati | West Bengal, India | 377,347 | 2011 | Census of India |
+| Kamarhati | West Bengal, India | 330,211 | 2011 | Census of India |
+| Penrith Municipality | New South Wales, Australia | 231,701 | 2025 | ABS |
+| Moreland | Victoria, Australia | 189,108 | 2025 | ABS |
+| Gondia | Maharashtra, India | 132,813 | 2011 | Census of India |
+| Apayao | Cordillera Administrative, Philippines | 126,587 | 2024 | PSA |
+| Playford | South Australia, Australia | 115,790 | 2025 | ABS |
+| Talipao | Sulu, Philippines | 107,901 | 2024 | PSA |
+| Maitland Municipality | New South Wales, Australia | 100,439 | 2025 | ABS |
+| Dhulian | West Bengal, India | 95,706 | 2011 | Census of India |
+
+The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines 6, Austria 3, Morocco 2, Canada 1, Czech Republic 1, Spain 1, Hungary 1, Poland 1, Slovenia 1.
+
+**Rows for a whole council, district or province get the count of that whole area.** Halton in Ontario is the regional municipality, and Penrith is the City of Penrith council area.
+
+**Three rows stay empty.** City of Urdaneta, City of Gapan and the Klagenfurt district row repeat a city that already has this count on its own row.
+
+## 23 towns placed at the middle of their district (town_points_v6x)
+
+**23 towns sat at the middle of their district, and now sit at the town.** Montréal was 7 km off, and Ballari in India 40 km.
+
+| Town | Where | Moves by |
+|---|---|---|
+| Kavieng | New Ireland, Papua New Guinea | 83.8 km |
+| Hanumangarh | Rajasthan, India | 58.7 km |
+| Giridih | Jharkhand, India | 40.4 km |
+| Ballari | Karnataka, India | 40.1 km |
+| San Felipe | Guainía, Colombia | 39.5 km |
+| Qasr-e Shirin | Kermanshah, Iran | 35.4 km |
+| Zaječar | Zaječar, Serbia | 31.8 km |
+| Buldana | Maharashtra, India | 24.9 km |
+| Kishanganj | Bihar, India | 22.4 km |
+| Lindås | Vestland, Norway | 21.9 km |
+| Namdalseid | Trøndelag, Norway | 19.4 km |
+| Chamrajnagar | Karnataka, India | 16.9 km |
+| Thiruvallur | Tamil Nadu, India | 15.4 km |
+| Cuddapah | Andhra Pradesh, India | 10.6 km |
+| La Chorrera | Amazonas, Colombia | 8.4 km |
+| Sitamarhi | Bihar, India | 8.2 km |
+| Rupnagar | Punjab, India | 7.9 km |
+| Wokha | Nagaland, India | 7.8 km |
+| Montréal | Quebec, Canada | 7.4 km |
+| Kankintú | Ngöbe-Buglé Comarca, Panama | 7.3 km |
+| Rajkot | Gujarat, India | 6.2 km |
+| Sheikhpura | Bihar, India | 6.0 km |
+| Katihar | Bihar, India | 5.2 km |
+
+**Wikidata links.** 14 of these rows had no link and now have the town's own. 4 held the link of the area around the town: Kavieng, Lindås, Montréal, Namdalseid. They now have the town's. Kishanganj and La Chorrera stay without a link, because I found no item for the town itself.
+
+**Not changed here.** Ballari, Katihar, Sitamarhi, Rupnagar and Wokha still show the population of their whole district. That needs a separate decision.
+
+## Translations in the wrong alphabet on 4,014 rows (city_alphabets_v6x)
+
+**This corrects 4,693 translations on 4,014 rows that were wholly or partly in Latin letters, in languages that don't use them.** They are in 133 countries, on 4,008 cities and 6 counties.
+
+| Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|
+| 24273 | Brake (Unterweser), Germany | Japanese | ブレーキ（Unterweser） | a car's brake | ブラーケ |
+| 59098 | Proves/Proveis, Italy | Russian | Доказывает - Proveis | it proves | Провес |
+| 55278 | Budapest XX. kerület, Hungary | Russian | Budapest XX. kerület | nothing, it was still in Hungarian | 20-й район Будапешта |
+| 39752 | Ballan-Miré, France | Hindi | Ballan-कीचड़ | mud, for Miré | removed |
+| 82098 | Can-Avid, Philippines | Hindi | Can-शौकीन चावला | an avid fan, for Avid | removed |
+
+- **3,248 have a new value.** 3,166 use the place's own Wikidata label. I took off words such as "city" or "district" where most names in that country don't have them. 68 keep their own text and only lose a tag such as "[Fraccionamiento]". The other 14 were corrected one by one.
+- **1,445 are removed.** 1,416 are half translated, such as "Ballan-कीचड़", and I found no usable label. For the other 29 the only label belongs to another place or is wrong, such as the Hindi name of Delhi on Delingha. A missing translation is better than a wrong one.
+
+**This is a first batch, not all of them.** 16,020 more values on 10,209 rows still have Latin letters. 12,994 are exactly the place's own name, such as "Fuentes de Oñoro" in Arabic, and 1,637 are another Latin spelling of it or a similar text. 1,389 mix both alphabets, and 1,365 of those only for an initial, a number or a name in brackets. Of all 16,020, 1,671 have no Wikidata link, 234 are in the places I left out, and for the rest I found no label I could use. A name in its own spelling is a gap, but it isn't wrong about the place, so I kept it. A half translated one can say something false, so I removed those that held a whole Latin word. 24 of that kind are still there: 17 in the places I left out, and 7 that need a closer look.
+
+By language: Hindi 2,275, Russian 1,018, Chinese 347, Arabic 242, Korean 236, Persian 230, Ukrainian 218, Japanese 127.
+
+**How I checked.** Every new value was compared with the sound of the place's name, except the Chinese ones, which were all read. About a third of all values were read one by one, starting with the ones that sounded least alike. I also compared the new values, except the Chinese ones, with the names of every country and every city of a million people, to find labels that belong to another place. The rest passed only the automatic check, so a few weak labels may be left. Places in disputed territories, India, Morocco and Ukraine are not in this change.
+
+## 69 more city populations that were not the city's own (city_populations2_v6x)
+
+**69 cities showed a population that is not their own.** 20 get their own census count, and 49 are emptied, because I hold no open count of the place itself.
+
+| Place | Was | Now | Year |
+|---|---|---|---|
+| Rajkot, Gujarat | 2,043,000 | 1,286,678 | 2011 |
+| Bokaro, Jharkhand | 564,319 | 414,820 | 2011 |
+| Ballari, Karnataka | 2,452,595 | 410,445 | 2011 |
+| Katihar, Bihar | 3,071,029 | 226,261 | 2011 |
+| Neemuch, Madhya Pradesh | 826,067 | 128,095 | 2011 |
+| Mezhdurechensk, Kemerovo | 2,726 | 98,831 | 2015 |
+| Novotroitsk, Orenburg | 215 | 91,640 | 2015 |
+| Kropotkin, Krasnodar | 1,036 | 79,795 | 2015 |
+| Troitsk, Chelyabinsk | 504 | 76,453 | 2015 |
+| Sitamarhi, Bihar | 3,423,574 | 67,818 | 2011 |
+| Belogorsk, Amur | 2,287 | 67,216 | 2015 |
+| Rupnagar, Punjab | 684,627 | 56,038 | 2011 |
+| Alexeyevka, Belgorod | 1,936 | 38,626 | 2015 |
+| Wokha, Nagaland | 166,343 | 35,004 | 2011 |
+| Sheohar, Bihar | 656,246 | 28,116 | 2011 |
+| Zunheboto, Nagaland | 140,757 | 22,633 | 2011 |
+| Zhukovka, Bryansk | 340 | 17,147 | 2015 |
+| Anna, Voronezh | 392 | 16,729 | 2015 |
+| Gorakhpur, Haryana | 1,324,570 | 13,068 | 2011 |
+| Bishnupur, Manipur | 67,783 | 12,167 | 2011 |
+
+**In India** most of the old figures were the whole district's. Sitamarhi showed 3,423,574, for example, and the town has 67,818 people. **In Russia** the old figures were far too small, such as 215 for Novotroitsk.
+
+**The 49 emptied figures** were the count of a wider area, a part of the place, or another place. The biggest are Cavite in Philippines (4,573,884), Kuwait City in Kuwait (2,989,000), Jalore in India (1,828,730), Budta in Philippines (1,273,715). By country: South Korea 7, Iran 6, Brazil 5, Thailand 3, Colombia 3, Philippines 2, India 2, Japan 2, Chile 2, United States 2, Honduras 2, Kuwait 1, China 1, Senegal 1, Indonesia 1, Pakistan 1, Russia 1, North Korea 1, Sweden 1, North Macedonia 1, Kazakhstan 1, Argentina 1, Hong Kong S.A.R. 1, Bosnia and Herzegovina 1.
+
+**83 states and provinces are emptied too.** Their figure was more than a quarter away from the official count, and 78 of them showed half of it or less. The department of Florida in Uruguay showed the population of the American state. I can't put the official counts in, because these statistics offices don't clearly allow reuse. By country: Bangladesh 32, Algeria 27, Kenya 13, Egypt 9, Uruguay 2.
+
+## 69 cities larger than the area they lie in (city_populations3_v6x)
+
+**69 city populations are corrected.** These cities showed more people than the state, county or town they belong to. 11 get their own official count. 4 were right and only gain their year. 54 are emptied, because the figure doesn't fit the place and I hold no open count for exactly that place.
+
+| Place | Was | Now | Year |
+|---|---|---|---|
+| San Sebastiano, Italy | 23,228 | 21,220 | 2021 |
+| Newman, Australia | 12,316 | 6,456 | 2021 |
+| Predeal, Romania | 5,615 | 3,409 | 2021 |
+| Los Navalucillos, Spain | 2,748 | 1,738 | 2025 |
+| Atzeneta del Maestrat, Spain | 1,462 | 1,035 | 2025 |
+| Rossell, Spain | 952 | 851 | 2025 |
+| Ota, Portugal | 1,289 | 849 | 2021 |
+| Vimeiro, Portugal | 1,753 | 787 | 2021 |
+| Echo, Spain | 977 | 538 | 2025 |
+| Jarque de Moncayo, Spain | 558 | 375 | 2025 |
+| Castronuevo de los Arcos, Spain | 339 | 216 | 2025 |
+
+Jarque de Moncayo still shows two people more than its municipality, because Spain's place register and its municipal register differ by two there.
+
+**The 54 emptied figures** were the count of a wider area or a namesake, or far too high for a place that size. The biggest are Al Hoceïma in Morocco (395,644), Minato in Japan (375,339), Mubi in Nigeria (225,705), Portsmouth Heights in United States (99,049). By country: North Macedonia 11, France 10, United Kingdom 7, Germany 7, United States 5, Switzerland 3, Mexico 2, Slovenia 2, Italy 2, Morocco 1, Japan 1, Nigeria 1, Poland 1, Canada 1. The 11 in North Macedonia have a 2021 census count, but I could only read it in a copy on another site, so they stay empty for now.
+
+**The 4 that gain a year** are Brooklyn, Queens, The Bronx, Juneau: their figure is the 2020 census count. Their county shows the estimate for July 2025, which is lower.
+
+**Four places in Taiwan get the interior ministry's count for September 2026:** Taichung 2,866,367, Tainan 1,845,313, Changhua 1,200,447, Miaoli 529,012. Two of them showed a figure that was far too low, and two had none.
+
+**Left as they are:** Gulu and Mbarara in Uganda and Verdun-sur-le-Doubs in France, where the wider area is the wrong comparison. Other cities also show more people than a wider area whose own figure has no year. There the wider area's figure is often the wrong one, so I'm checking those first.
+
+## Second round of state and province populations (state_populations2_v6x)
+
+**248 states and provinces get their official population and its year.** 194 of them were out by more than double, often because they showed only their main town.
+
+| Place | Was | Now |
+|---|---:|---:|
+| Florida, Puerto Rico | 23,372,215 | 11,371 (2025) |
+| London, United Kingdom | 9,089,736 | 15,631 (2025) |
+| Moscow, Russia | 13,010,112 | 7,231,068 (2015) |
+| Lesser Poland, Poland | 9,000,000 | 3,428,677 (2026) |
+| Krasnodar, Russia | 744,995 | 5,453,329 (2015) |
+| Rostov, Russia | 1,089,261 | 4,242,080 (2015) |
+| Stavropol, Russia | 398,539 | 2,799,473 (2015) |
+| Chelyabinsk, Russia | 1,130,132 | 3,497,274 (2015) |
+| Kemerovo, Russia | 532,981 | 2,724,990 (2015) |
+| Samara, Russia | 1,164,685 | 3,212,676 (2015) |
+
+By country: Italy 61, Lithuania 41, Russia 38, North Macedonia 12, Switzerland 12, Malta 11, Luxembourg 9, Estonia 8, Thailand 8, Japan 5, Hungary 4, Kazakhstan 4, Slovakia 4, Ireland 3, Liechtenstein 3, Romania 3, United Kingdom 3, Belgium 2, Latvia 2, Poland 2, Serbia 2, Sweden 2, Austria 1, Croatia 1, Greece 1, Liberia 1, Montenegro 1, Portugal 1, Puerto Rico 1, Spain 1, Uganda 1.
+
+The row called London is only the City of London. Florida is the municipality in Puerto Rico. Russia's counts are from 1 January 2015, the newest open table I have, and Krasnodar's includes Sirius, which has been run separately since. Thailand's are preliminary results of the 2025 census. Italy's are the provisional figures for 1 January 2026, added up from the municipalities of each province on today's borders.
+
+**127 wrong figures are now empty.** An official count shows that each one is wrong, but the office's terms don't clearly allow me to store the count. The largest are Punjab, Pakistan (190,000,000), Dar es Salaam, Tanzania (7,776,000), Montana, Bulgaria (1,137,233), Santo Domingo, Dominican Republic (1,029,110), Edo, Nigeria (1,000,000), Dodoma, Tanzania (765,179). By country: Azerbaijan 16, Malawi 13, Tanzania 12, Peru 8, Bhutan 7, Bulgaria 6, Cambodia 6, Timor-Leste 6, Dominican Republic 5, Sri Lanka 5, Tunisia 5, Angola 4, Iran 4, Turkey 4, Niger 3, Botswana 2, Chile 2, Costa Rica 2, Jordan 2, Nigeria 2, Saint Lucia 2, Uzbekistan 2, Cape Verde 1, Jamaica 1, Monaco 1, Morocco 1, Mozambique 1, Pakistan 1, Paraguay 1, Senegal 1, Suriname 1.
+
+**57 figures were right and only get their year.** Each equals an official count exactly, and `SOURCES.txt` names the table I compared it with. By country: Nigeria 10, Guam 9, Palau 9, Namibia 6, The Bahamas 5, Philippines 4, Angola 2, Nauru 2, North Macedonia 2, Tanzania 2, Czech Republic 1, Dominican Republic 1, Guyana 1, Malta 1, Moldova 1, Russia 1.
+
+**What is still open.** 156 other states whose figure has no year are not settled yet and keep it.
+
+The state_populations2_v6x ledger links the official table for each row.

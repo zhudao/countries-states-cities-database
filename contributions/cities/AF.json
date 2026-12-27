@@ -1508,7 +1508,7 @@
       "ru": "Хаш",
       "uk": "Хаш",
       "pl": "Khāsh",
-      "hi": "Khash",
+      "hi": "ख़ाश",
       "ar": "خاش"
     },
     "created_at": "2019-10-06T09:28:07",
@@ -3066,7 +3066,6 @@
       "ru": "Тагав-Бай",
       "uk": "Тагав-Бей",
       "pl": "Tagāw-Bāy",
-      "hi": "Tagāw-बे",
       "ar": "تاجاو باي"
     },
     "created_at": "2019-10-06T09:28:07",
@@ -3740,8 +3739,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "34.38000000",
-    "longitude": "68.54000000",
+    "latitude": "34.39561000",
+    "longitude": "68.86618000",
     "native": "میدان شهر",
     "population": null,
     "timezone": "Asia/Kabul",
@@ -3769,7 +3768,7 @@
     "created_at": "2025-10-16T23:15:57",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q935810"
   },
   {
     "id": 157060,

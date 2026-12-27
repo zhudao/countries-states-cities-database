@@ -52,7 +52,7 @@
     "parent_id": null,
     "latitude": "-28.87185000",
     "longitude": "28.04501000",
-    "native": "LERIBE",
+    "native": "Leribe",
     "population": null,
     "timezone": "Africa/Maseru",
     "translations": {
@@ -442,7 +442,7 @@
       "ru": "Теятеяненг",
       "uk": "Теятеяненг",
       "pl": "Teyateyaneng",
-      "hi": "Teyateyaneng",
+      "hi": "तेयातेयानेंग",
       "ar": "تياتيانينغ"
     },
     "created_at": "2019-10-06T10:07:58",

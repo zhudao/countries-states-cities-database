@@ -677,7 +677,7 @@
       "ru": "Коромандель",
       "uk": "Коромандель",
       "pl": "Coromandel",
-      "hi": "COROMANDEL",
+      "hi": "कोरोमंडल",
       "ar": "كورومانديل"
     },
     "created_at": "2019-10-06T10:12:16",
@@ -2269,7 +2269,7 @@
       "ru": "Метвен",
       "uk": "Метвен",
       "pl": "Methven",
-      "hi": "Methven",
+      "hi": "मेथवेन",
       "ar": "ميتهفن"
     },
     "created_at": "2019-10-06T10:12:16",
@@ -5793,7 +5793,7 @@
     "parent_id": null,
     "latitude": "-36.83333000",
     "longitude": "175.70000000",
-    "native": "WHITIANGA",
+    "native": "Whitianga",
     "population": 6160,
     "timezone": "Pacific/Auckland",
     "translations": {
@@ -5942,7 +5942,7 @@
       "ru": "Вуденд",
       "uk": "Вуденд",
       "pl": "Woodend",
-      "hi": "Woodend",
+      "hi": "वुडेंड",
       "ar": "ووديند"
     },
     "created_at": "2019-10-06T10:12:17",
@@ -6049,8 +6049,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-37.15085000",
-    "longitude": "174.65189930",
+    "latitude": "-37.30645000",
+    "longitude": "174.74085000",
     "native": "Otaua",
     "population": null,
     "timezone": "Pacific/Auckland",

@@ -3091,7 +3091,7 @@
     "latitude": "-28.45000000",
     "longitude": "-71.21666667",
     "native": "Huasco",
-    "population": 74406,
+    "population": null,
     "timezone": "America/Santiago",
     "translations": {
       "br": "Huasco",
@@ -3175,7 +3175,7 @@
     "latitude": "-41.25603000",
     "longitude": "-73.00649000",
     "native": "Llanquihue",
-    "population": 408052,
+    "population": null,
     "timezone": "America/Santiago",
     "translations": {
       "br": "Llanquihue",
@@ -5525,7 +5525,7 @@
     "longitude": "-72.56666667",
     "native": "O'Higgins",
     "population": null,
-    "timezone": "America/Punta_Arenas",
+    "timezone": "America/Coyhaique",
     "translations": {
       "br": "O'Higgins",
       "ko": "오히긴스",
@@ -7637,7 +7637,7 @@
       "ru": "Литуэче",
       "uk": "Літуече",
       "pl": "Litueche",
-      "hi": "Lituche",
+      "hi": "लितुएचे",
       "ar": "ليتويتش"
     },
     "created_at": "2021-07-19T00:05:05",
@@ -11026,7 +11026,7 @@
     "latitude": "-32.25000000",
     "longitude": "-70.93333333",
     "native": "Petorca",
-    "population": 78299,
+    "population": null,
     "timezone": "America/Santiago",
     "translations": {
       "br": "Petorca",

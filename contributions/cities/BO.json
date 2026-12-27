@@ -3082,8 +3082,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-18.50000000",
-    "longitude": "-66.33333000",
+    "latitude": "-18.14203000",
+    "longitude": "-66.41893000",
     "native": "Provincia Alonzo de Ibáñez",
     "population": null,
     "timezone": "America/La_Paz",
@@ -3146,7 +3146,7 @@
       "ru": "Провинция Андрес Ибаньес",
       "uk": "Провінція Андрес Ібаньєс",
       "pl": "Provincia Andrés Ibáñez",
-      "hi": "Provincia Andrés Ibáñez",
+      "hi": "आंद्रेस इबानेज़ प्रांत",
       "ar": "مقاطعة أندريس إيبانييز"
     },
     "created_at": "2019-10-06T09:34:52",
@@ -3246,8 +3246,8 @@
     "type": "province",
     "level": null,
     "parent_id": null,
-    "latitude": "-17.50000000",
-    "longitude": "-68.00000000",
+    "latitude": "-17.18703000",
+    "longitude": "-67.95877000",
     "native": "Aroma de la provincia",
     "population": 98205,
     "timezone": "America/La_Paz",
@@ -3266,7 +3266,7 @@
       "it": "Provincia Aroma",
       "zh-CN": "阿罗马县",
       "tr": "Provincia Aroma",
-      "ru": "Provincia Aroma",
+      "ru": "Арома",
       "uk": "Провінція Арома",
       "pl": "Aromat Prowincji"
     },
@@ -3601,7 +3601,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q863138"
   },
   {
     "id": 9913,
@@ -4149,7 +4149,7 @@
     "latitude": "-20.25000000",
     "longitude": "-68.25000000",
     "native": "Provincia Daniel Campos",
-    "population": 432,
+    "population": null,
     "timezone": "America/La_Paz",
     "translations": {
       "br": "Provincia Daniel Campos",
@@ -4333,7 +4333,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1360850"
   },
   {
     "id": 9931,
@@ -4415,7 +4415,7 @@
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q827"
   },
   {
     "id": 9933,
@@ -4521,7 +4521,7 @@
       "pt": "Província Gualberto Villarroel",
       "nl": "Provincia Gualberto Villarroel",
       "hr": "Provincia Gualberto Villarroel",
-      "fa": "Provincia Gualberto Villarroel",
+      "fa": "استان گوالبرتو ویلاروئل",
       "de": "Provinz Gualberto Villarroel",
       "es": "Provincia Gualberto Villarroel",
       "fr": "Province Gualberto Villarroel",
@@ -4538,7 +4538,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q731115"
   },
   {
     "id": 9936,
@@ -4579,7 +4579,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1244642"
   },
   {
     "id": 9937,
@@ -4632,8 +4632,8 @@
     "type": "province",
     "level": null,
     "parent_id": null,
-    "latitude": "-16.83333000",
-    "longitude": "-68.66667000",
+    "latitude": "-16.70964000",
+    "longitude": "-68.75568000",
     "native": "Provincia de Ingavi",
     "population": 134965,
     "timezone": "America/La_Paz",
@@ -4784,7 +4784,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q823"
   },
   {
     "id": 9942,
@@ -5112,7 +5112,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q832"
   },
   {
     "id": 9950,
@@ -5177,7 +5177,7 @@
       "pt": "Província Manuel María Caballero",
       "nl": "Provincia Manuel María Caballero",
       "hr": "Provincia Manuel María Caballero",
-      "fa": "Provincia Manuel María Caballero",
+      "fa": "استان مانوئل ماریا کابالرو",
       "de": "Provinz Manuel María Caballero",
       "es": "Provincia Manuel María Caballero",
       "fr": "Province Manuel María Caballero",
@@ -5276,7 +5276,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q841"
   },
   {
     "id": 9954,
@@ -5399,7 +5399,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1325710"
   },
   {
     "id": 9957,
@@ -5440,7 +5440,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q590873"
   },
   {
     "id": 9958,
@@ -5522,7 +5522,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1473342"
   },
   {
     "id": 9960,
@@ -5534,8 +5534,8 @@
     "type": "province",
     "level": null,
     "parent_id": null,
-    "latitude": "-11.33333000",
-    "longitude": "-68.50000000",
+    "latitude": "-11.17571000",
+    "longitude": "-68.59552000",
     "native": "Provincia Nicolás Suárez",
     "population": 60297,
     "timezone": "America/La_Paz",
@@ -5657,8 +5657,8 @@
     "type": "province",
     "level": null,
     "parent_id": null,
-    "latitude": "-20.50000000",
-    "longitude": "-67.83333000",
+    "latitude": "-20.96851000",
+    "longitude": "-67.42854000",
     "native": "Provincia Nor Lípez",
     "population": 13103,
     "timezone": "America/La_Paz",
@@ -5698,8 +5698,8 @@
     "type": "province",
     "level": null,
     "parent_id": null,
-    "latitude": "-16.00000000",
-    "longitude": "-67.50000000",
+    "latitude": "-16.19490000",
+    "longitude": "-67.70708000",
     "native": "Provincia Nor Yungas",
     "population": 36983,
     "timezone": "America/La_Paz",
@@ -5903,8 +5903,8 @@
     "type": "province",
     "level": null,
     "parent_id": null,
-    "latitude": "-18.33333000",
-    "longitude": "-66.91667000",
+    "latitude": "-18.22932000",
+    "longitude": "-66.81734000",
     "native": "Provincia Pantaleón Dalence",
     "population": 25159,
     "timezone": "America/La_Paz",
@@ -5923,7 +5923,7 @@
       "it": "Provincia Pantaleón Dalence",
       "zh-CN": "潘塔莱昂达朗斯省",
       "tr": "Provincia Pantaleón Dalence",
-      "ru": "Provincia Pantaleón Dalence",
+      "ru": "Панталеон-Даленсе",
       "uk": "Провінція Панталеон Даленсе",
       "pl": "Prowincja Pantaleón Dalence",
       "hi": "Provincia Pantaleón Dalence",
@@ -5932,7 +5932,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1420290"
   },
   {
     "id": 9970,
@@ -6014,7 +6014,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1424427"
   },
   {
     "id": 9972,
@@ -6342,7 +6342,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1215579"
   },
   {
     "id": 9980,
@@ -6456,7 +6456,7 @@
       "it": "Provincia Sud Chichas",
       "zh-CN": "奇恰斯南部省",
       "tr": "Provincia Sud Chichas",
-      "ru": "Provincia Sud Chichas",
+      "ru": "Суд-Чичас",
       "uk": "Південна провінція Чічас",
       "pl": "Prowincja Południowa Chichas",
       "hi": "Provincia Sud Chichas",
@@ -6465,7 +6465,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1425463"
   },
   {
     "id": 9983,
@@ -6737,7 +6737,7 @@
       "it": "Provincia Tomás Frías",
       "zh-CN": "托马斯·弗里亚斯省",
       "tr": "Provincia Tomás Frías",
-      "ru": "Provincia Tomás Frías",
+      "ru": "провинция Томас-Фриас",
       "uk": "Провінція Томас Фріас",
       "pl": "Provincia Tomás Frías",
       "hi": "Provincia Tomás Frías",
@@ -6787,7 +6787,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1325798"
   },
   {
     "id": 9991,
@@ -6951,7 +6951,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q290515"
   },
   {
     "id": 9995,
@@ -6966,7 +6966,7 @@
     "latitude": "-19.16667000",
     "longitude": "-64.91667000",
     "native": "Provincia Yamparáez",
-    "population": 2428,
+    "population": null,
     "timezone": "America/La_Paz",
     "translations": {
       "br": "Provincia Yamparáez",
@@ -7033,7 +7033,7 @@
     "created_at": "2019-10-06T09:34:53",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q266010"
   },
   {
     "id": 9997,
@@ -7065,7 +7065,7 @@
       "it": "Provincia Ángel Sandoval",
       "zh-CN": "安赫尔·桑多瓦尔省",
       "tr": "Provincia Ángel Sandoval",
-      "ru": "Provincia Ángel Sandoval",
+      "ru": "Ангель Сандоваль",
       "uk": "Провінція Анхель Сандовал",
       "pl": "Prowincja Ángel Sandoval",
       "hi": "Provincia Ángel Sandoval",
@@ -7106,7 +7106,7 @@
       "it": "Provincia Ñuflo de Chávez",
       "zh-CN": "查韦斯省",
       "tr": "Provincia Ñuflo de Chávez",
-      "ru": "Provincia Ñuflo de Chávez",
+      "ru": "Ньюфло-де-Чавес",
       "uk": "Провінція Нуфло де Чавес",
       "pl": "Provincia Ñuflo de Chávez",
       "hi": "Provincia Ñuflo de Chávez",
@@ -8222,7 +8222,7 @@
     "created_at": "2019-10-06T09:34:54",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2223247"
   },
   {
     "id": 10026,

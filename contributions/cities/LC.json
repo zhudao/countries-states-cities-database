@@ -96,7 +96,7 @@
     "latitude": "14.01848000",
     "longitude": "-60.96162000",
     "native": "Almondale",
-    "population": 1812,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Almondale",
@@ -180,7 +180,7 @@
     "latitude": "13.90871000",
     "longitude": "-60.90440000",
     "native": "Anse Canot",
-    "population": 1212,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Anse Canot",
@@ -264,7 +264,7 @@
     "latitude": "13.92261000",
     "longitude": "-61.05250000",
     "native": "Anse Cochon",
-    "population": 2918,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Anse Cochon",
@@ -306,7 +306,7 @@
     "latitude": "13.93221000",
     "longitude": "-61.04290000",
     "native": "Anse Galet",
-    "population": 1256,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Anse Galet",
@@ -474,7 +474,7 @@
     "latitude": "13.90574000",
     "longitude": "-60.89184000",
     "native": "Athens",
-    "population": 1906,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Athens",
@@ -1202,7 +1202,6 @@
       "fr": "Barons Drive/Coin De L'Anse",
       "ja": "バロンズ・ドライブ/コイン・ド・ランス",
       "it": "Barons Drive/Coin De L'Anse",
-      "zh-CN": "巴伦斯大道/Coin De L'Anse",
       "tr": "Barons Drive/Coin De L'Anse",
       "ru": "Баронс Драйв/Койн Де Л'Анс",
       "uk": "Баронс Драйв/Куан Де Л'Анс",
@@ -1397,7 +1396,7 @@
     "latitude": "13.73976000",
     "longitude": "-60.94741000",
     "native": "Beane Field",
-    "population": 4574,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Beane Field",
@@ -1621,7 +1620,6 @@
       "fr": "Beausejour/Fostin'S Development",
       "ja": "ボーセジュール/フォスティンの開発",
       "it": "Beausejour/Fostin'S Development",
-      "zh-CN": "Beausejour/Fostin 的发展",
       "tr": "Beausejour/Fostin'S Development",
       "ru": "Развитие Босежур/Фостинс",
       "uk": "Розвиток Босежур/Фостіна",
@@ -1652,7 +1650,6 @@
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Beausejour/Ndc",
-      "ko": "보세주르/Ndc",
       "pt-BR": "Beausejour/Ndc",
       "pt": "Beausejour/Ndc",
       "nl": "Beausejour/Ndc",
@@ -1661,9 +1658,7 @@
       "de": "Beausejour/Ndc",
       "es": "Beausejour/Ndc",
       "fr": "Beausejour/Ndc",
-      "ja": "ボーセジュール/Ndc",
       "it": "Beausejour/Ndc",
-      "zh-CN": "博塞茹尔/Ndc",
       "tr": "Beausejour/Ndc",
       "ru": "Босежур/НДЦ",
       "uk": "Босежур/НДК",
@@ -1732,7 +1727,7 @@
     "latitude": "14.07711000",
     "longitude": "-60.94568000",
     "native": "Bella Rosa",
-    "population": 1685,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Bella Rosa",
@@ -1899,7 +1894,7 @@
     "latitude": "14.08470000",
     "longitude": "-60.94342000",
     "native": "Belle Vue",
-    "population": 1169,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Belle Vue",
@@ -1941,7 +1936,7 @@
     "latitude": "13.79218000",
     "longitude": "-60.95379000",
     "native": "Belle Vue",
-    "population": 4574,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Belle Vue",
@@ -1983,7 +1978,7 @@
     "latitude": "14.08840000",
     "longitude": "-60.94613000",
     "native": "Belle Vue Estate",
-    "population": 677,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Belle Vue Estate",
@@ -2358,7 +2353,7 @@
     "latitude": "13.74330000",
     "longitude": "-60.98272000",
     "native": "Black Bay",
-    "population": 6701,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Black Bay",
@@ -2397,7 +2392,7 @@
     "latitude": "14.00457000",
     "longitude": "-60.98811000",
     "native": "Black Mallet",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Black Mallet",
@@ -2763,7 +2758,7 @@
     "latitude": "14.06198000",
     "longitude": "-60.96914000",
     "native": "Bois D'Ornange/Trouya",
-    "population": 12980,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Bois D'Ornange/Trouya",
@@ -2805,7 +2800,7 @@
     "latitude": "13.80463000",
     "longitude": "-61.04952000",
     "native": "Bois Dinde",
-    "population": 6098,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Bois Dinde",
@@ -3057,7 +3052,7 @@
     "latitude": "13.89552000",
     "longitude": "-60.90092000",
     "native": "Bordelais",
-    "population": 1906,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Bordelais",
@@ -3267,7 +3262,7 @@
     "latitude": "13.77889000",
     "longitude": "-60.93862000",
     "native": "Cacoa",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Cacoa",
@@ -3393,7 +3388,7 @@
     "latitude": "13.91948000",
     "longitude": "-60.99264000",
     "native": "Caico/Millet",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Caico/Millet",
@@ -3435,7 +3430,7 @@
     "latitude": "14.01391000",
     "longitude": "-60.98664000",
     "native": "Calvary",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Calvary",
@@ -3508,15 +3503,15 @@
   {
     "id": 66040,
     "name": "Canaries",
-    "state_id": 3757,
-    "state_code": "01",
+    "state_id": 3761,
+    "state_code": "12",
     "country_id": 186,
     "country_code": "LC",
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "13.90224000",
-    "longitude": "-61.06459000",
+    "latitude": "13.90410000",
+    "longitude": "-61.06680000",
     "native": "Canaries",
     "population": 1862,
     "timezone": "America/St_Lucia",
@@ -3560,7 +3555,7 @@
     "latitude": "13.78515000",
     "longitude": "-60.91789000",
     "native": "Canelles",
-    "population": 1471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Canelles",
@@ -3829,7 +3824,6 @@
       "it": "Cap Estate/Lower Saline Point",
       "zh-CN": "卡普埃斯特/下盐点",
       "tr": "Cap Estate/Lower Saline Point",
-      "ru": "Cap Estate/Нижняя точка солености",
       "uk": "Кап Естейт/Нижній Салін-Пойнт",
       "pl": "Cap Estate/Lower Saline Point",
       "hi": "कैप एस्टेट/लोअर सलाइन पॉइंट",
@@ -3911,7 +3905,6 @@
       "fr": "Cap Estate/Ranch Site",
       "ja": "キャップエステート/牧場跡地",
       "it": "Cap Estate/Ranch Site",
-      "zh-CN": "Cap Estate/牧场",
       "tr": "Cap Estate/Ranch Site",
       "ru": "Участок поместья Кэп/ранчо",
       "uk": "Садиба/ранчо Кеп",
@@ -3955,7 +3948,6 @@
       "zh-CN": "Cap Estate/Saddlec Back",
       "tr": "Cap Estate/Saddlec Back",
       "ru": "Cap Estate/Saddlec Back",
-      "uk": "Кепка Estate/Saddlec Back",
       "pl": "Cap Estate/Saddlec Back",
       "hi": "कैप एस्टेट/सैडलेक बैक",
       "ar": "كاب إستيت/سادليك باك"
@@ -3979,7 +3971,7 @@
     "latitude": "14.10740000",
     "longitude": "-60.94487000",
     "native": "Cap Estate/Upper Saline Point",
-    "population": 25210,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Cap Estate/Upper Saline Point",
@@ -4231,7 +4223,7 @@
     "latitude": "13.77694000",
     "longitude": "-60.97973000",
     "native": "Catin",
-    "population": 1850,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Catin",
@@ -4315,7 +4307,7 @@
     "latitude": "13.80002000",
     "longitude": "-60.90481000",
     "native": "Cazuca",
-    "population": 3406,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Cazuca",
@@ -4399,7 +4391,7 @@
     "latitude": "13.76995000",
     "longitude": "-61.04716000",
     "native": "Cedars/Chu Tigre",
-    "population": 6098,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Cedars/Chu Tigre",
@@ -4693,7 +4685,7 @@
     "latitude": "13.80120000",
     "longitude": "-60.94970000",
     "native": "Chique/Blanchard",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Chique/Blanchard",
@@ -4818,7 +4810,7 @@
     "latitude": "13.77354000",
     "longitude": "-61.04694000",
     "native": "Christian Hill",
-    "population": 6098,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Christian Hill",
@@ -4985,7 +4977,7 @@
     "latitude": "13.73087000",
     "longitude": "-60.97195000",
     "native": "Cocoa Dan",
-    "population": 1105,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Cocoa Dan",
@@ -5194,7 +5186,7 @@
     "latitude": "13.95684000",
     "longitude": "-61.01437000",
     "native": "Coolie Town",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Coolie Town",
@@ -5362,7 +5354,7 @@
     "latitude": "14.04469000",
     "longitude": "-60.94484000",
     "native": "Corinth/La Bel Lair",
-    "population": 1169,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Corinth/La Bel Lair",
@@ -5377,7 +5369,6 @@
       "fr": "Corinth/La Bel Lair",
       "ja": "コリントス/ラ・ベル・レア",
       "it": "Corinth/La Bel Lair",
-      "zh-CN": "科林斯/La Bel Lair",
       "tr": "Corinth/La Bel Lair",
       "ru": "Коринф/Ла Бель Лэр",
       "uk": "Коринф/Ла-Бель-Лер",
@@ -5404,7 +5395,7 @@
     "latitude": "14.00223000",
     "longitude": "-61.00919000",
     "native": "Coubaril",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Coubaril",
@@ -5656,7 +5647,7 @@
     "latitude": "14.01355000",
     "longitude": "-60.98779000",
     "native": "Darling Road",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Darling Road",
@@ -5740,7 +5731,7 @@
     "latitude": "13.79649000",
     "longitude": "-60.94938000",
     "native": "De Mailly",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "De Mailly",
@@ -5823,7 +5814,7 @@
     "latitude": "13.97727000",
     "longitude": "-60.97329000",
     "native": "Deglos",
-    "population": 12980,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Deglos",
@@ -5865,7 +5856,7 @@
     "latitude": "13.92993000",
     "longitude": "-60.90584000",
     "native": "Delaide",
-    "population": 1393,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Delaide",
@@ -5949,7 +5940,7 @@
     "latitude": "13.80338000",
     "longitude": "-60.92927000",
     "native": "Delomel",
-    "population": 1371,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Delomel",
@@ -6243,7 +6234,7 @@
     "latitude": "13.99474000",
     "longitude": "-60.98513000",
     "native": "Derierre Fort/Old Victoria Road",
-    "population": 1084,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Derierre Fort/Old Victoria Road",
@@ -6871,7 +6862,7 @@
     "latitude": "13.85168000",
     "longitude": "-61.04352000",
     "native": "Diamond/Diamond Estate",
-    "population": 6098,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Diamond/Diamond Estate",
@@ -6913,7 +6904,7 @@
     "latitude": "13.74202000",
     "longitude": "-60.95604000",
     "native": "Docamel/La Resource",
-    "population": 1521,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Docamel/La Resource",
@@ -7164,7 +7155,7 @@
     "latitude": "13.92277000",
     "longitude": "-60.99512000",
     "native": "Durandeau",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Durandeau",
@@ -7248,7 +7239,7 @@
     "latitude": "13.78155000",
     "longitude": "-60.94763000",
     "native": "En Bamboo",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "En Bamboo",
@@ -7290,7 +7281,7 @@
     "latitude": "13.98853000",
     "longitude": "-60.94099000",
     "native": "En Pois Doux/Babonneau",
-    "population": 1685,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "En Pois Doux/Babonneau",
@@ -7415,7 +7406,7 @@
     "latitude": "13.83031000",
     "longitude": "-60.89673000",
     "native": "Escap",
-    "population": 1212,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Escap",
@@ -7457,7 +7448,7 @@
     "latitude": "13.78854000",
     "longitude": "-60.96108000",
     "native": "Esperance",
-    "population": 1521,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Esperance",
@@ -7499,7 +7490,7 @@
     "latitude": "13.80775000",
     "longitude": "-61.05331000",
     "native": "Esperance",
-    "population": 6098,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Esperance",
@@ -7625,7 +7616,7 @@
     "latitude": "14.00878000",
     "longitude": "-60.99558000",
     "native": "Faux A Chaud",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Faux A Chaud",
@@ -7667,7 +7658,7 @@
     "latitude": "13.98684000",
     "longitude": "-60.98494000",
     "native": "Ferrand",
-    "population": 1084,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Ferrand",
@@ -7919,7 +7910,7 @@
     "latitude": "13.99195000",
     "longitude": "-60.95954000",
     "native": "Fond Canie",
-    "population": 1812,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Fond Canie",
@@ -7961,7 +7952,7 @@
     "latitude": "13.77449000",
     "longitude": "-60.94835000",
     "native": "Fond Capeche",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Fond Capeche",
@@ -8086,7 +8077,7 @@
     "latitude": "13.84243000",
     "longitude": "-60.91862000",
     "native": "Fond Estate",
-    "population": 1471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Fond Estate",
@@ -8128,7 +8119,7 @@
     "latitude": "13.80791000",
     "longitude": "-61.06259000",
     "native": "Fond Gens Libre",
-    "population": 2918,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Fond Gens Libre",
@@ -8146,7 +8137,6 @@
       "zh-CN": "自由人之友",
       "tr": "Fond Gens Libre",
       "ru": "Fond Gens Libre",
-      "uk": "Фонд Gens Libre",
       "pl": "Fond Gens Libre",
       "hi": "Fond Gens Libre",
       "ar": "Fond Gens Libre"
@@ -8170,7 +8160,7 @@
     "latitude": "13.77659000",
     "longitude": "-60.95546000",
     "native": "Fond Sabot",
-    "population": 1521,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Fond Sabot",
@@ -8464,7 +8454,7 @@
     "latitude": "13.76816000",
     "longitude": "-60.98877000",
     "native": "Gentil",
-    "population": 6701,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Gentil",
@@ -8589,7 +8579,7 @@
     "latitude": "14.00004000",
     "longitude": "-60.95960000",
     "native": "Girard",
-    "population": 1812,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Girard",
@@ -8672,7 +8662,7 @@
     "latitude": "14.01311000",
     "longitude": "-60.98446000",
     "native": "Goergeville",
-    "population": 1242,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Goergeville",
@@ -8798,7 +8788,7 @@
     "latitude": "13.80650000",
     "longitude": "-60.93964000",
     "native": "Gouette",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Gouette",
@@ -9007,7 +8997,7 @@
     "latitude": "14.03975000",
     "longitude": "-60.95121000",
     "native": "Grande Riviere/Assou Canal",
-    "population": 25210,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Grande Riviere/Assou Canal",
@@ -9106,7 +9096,6 @@
       "fr": "Grande Riviere/En Leur Morne/Discompere",
       "ja": "グランド リヴィエール/アン ルール モーン/ディスコンペール",
       "it": "Grande Riviere/En Leur Morne/Discompere",
-      "zh-CN": "大里维耶尔/En Leur Morne/Discompere",
       "tr": "Grande Riviere/En Leur Morne/Discompere",
       "ru": "Гранд-Ривьер/Ан-Лёр-Морн/Дискомпер",
       "uk": "Grande Riviere/En Leur Morne/Discompere",
@@ -9301,7 +9290,7 @@
     "latitude": "14.04317000",
     "longitude": "-60.94933000",
     "native": "Grande Riviere/Norbert",
-    "population": 1121,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Grande Riviere/Norbert",
@@ -9466,7 +9455,7 @@
     "latitude": "13.99603000",
     "longitude": "-60.95284000",
     "native": "Green Gold",
-    "population": 1169,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Green Gold",
@@ -9586,7 +9575,7 @@
     "latitude": "13.99084000",
     "longitude": "-60.96486000",
     "native": "Guesneau",
-    "population": 1003,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Guesneau",
@@ -9628,7 +9617,7 @@
     "latitude": "13.75599000",
     "longitude": "-60.98698000",
     "native": "H'Erelle",
-    "population": 6701,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "H'Erelle",
@@ -9712,7 +9701,7 @@
     "latitude": "13.99941000",
     "longitude": "-60.94988000",
     "native": "Hill 20/Babonneau",
-    "population": 1169,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Hill 20/Babonneau",
@@ -9796,7 +9785,7 @@
     "latitude": "13.77746000",
     "longitude": "-60.90493000",
     "native": "Honeymoon Beach",
-    "population": 3406,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Honeymoon Beach",
@@ -9838,7 +9827,7 @@
     "latitude": "13.76477000",
     "longitude": "-60.95831000",
     "native": "Hope Estate",
-    "population": 1521,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Hope Estate",
@@ -9922,7 +9911,7 @@
     "latitude": "14.00199000",
     "longitude": "-60.97879000",
     "native": "Independence City",
-    "population": 1084,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Independence City",
@@ -10006,7 +9995,7 @@
     "latitude": "13.79127000",
     "longitude": "-61.05992000",
     "native": "Industry",
-    "population": 2918,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Industry",
@@ -10048,7 +10037,7 @@
     "latitude": "13.94796000",
     "longitude": "-61.01297000",
     "native": "Jacmel",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Jacmel",
@@ -10090,7 +10079,7 @@
     "latitude": "13.82811000",
     "longitude": "-61.05891000",
     "native": "Jalousie",
-    "population": 2918,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Jalousie",
@@ -10425,7 +10414,7 @@
     "latitude": "14.01806000",
     "longitude": "-60.98723000",
     "native": "La Carierre",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "La Carierre",
@@ -10551,7 +10540,7 @@
     "latitude": "13.81056000",
     "longitude": "-60.92766000",
     "native": "La Courville",
-    "population": 1371,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "La Courville",
@@ -10634,7 +10623,7 @@
     "latitude": "13.96569000",
     "longitude": "-61.00582000",
     "native": "La Croix Maingot",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "La Croix Maingot",
@@ -10970,7 +10959,7 @@
     "latitude": "13.94096000",
     "longitude": "-60.90569000",
     "native": "La Pelle",
-    "population": 1393,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "La Pelle",
@@ -11054,7 +11043,7 @@
     "latitude": "13.84593000",
     "longitude": "-60.89332000",
     "native": "La Pointe",
-    "population": 12589,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "La Pointe",
@@ -11138,7 +11127,7 @@
     "latitude": "13.91525000",
     "longitude": "-60.88830000",
     "native": "La Pointe",
-    "population": 12589,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "La Pointe",
@@ -11348,7 +11337,7 @@
     "latitude": "14.00824000",
     "longitude": "-61.00404000",
     "native": "La Toc",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "La Toc",
@@ -11430,7 +11419,7 @@
     "latitude": "13.94014000",
     "longitude": "-60.99729000",
     "native": "La Trielle",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "La Trielle",
@@ -11766,7 +11755,7 @@
     "latitude": "13.80372000",
     "longitude": "-60.93906000",
     "native": "Lezy",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Lezy",
@@ -11892,7 +11881,7 @@
     "latitude": "13.93928000",
     "longitude": "-60.88889000",
     "native": "Lumiere",
-    "population": 12589,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Lumiere",
@@ -11934,7 +11923,7 @@
     "latitude": "13.77497000",
     "longitude": "-60.98508000",
     "native": "Macdomel",
-    "population": 1850,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Macdomel",
@@ -11976,7 +11965,7 @@
     "latitude": "13.79450000",
     "longitude": "-60.98513000",
     "native": "Maganier",
-    "population": 1850,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Maganier",
@@ -12102,7 +12091,7 @@
     "latitude": "13.84199000",
     "longitude": "-60.90411000",
     "native": "Malgretoute",
-    "population": 1274,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Malgretoute",
@@ -12186,7 +12175,7 @@
     "latitude": "13.86744000",
     "longitude": "-60.90184000",
     "native": "Mamiku",
-    "population": 1274,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Mamiku",
@@ -12354,7 +12343,7 @@
     "latitude": "14.04621000",
     "longitude": "-60.97063000",
     "native": "Marisule",
-    "population": 12980,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Marisule",
@@ -12396,7 +12385,7 @@
     "latitude": "14.05062000",
     "longitude": "-60.97124000",
     "native": "Marisule/Bon Air",
-    "population": 12980,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Marisule/Bon Air",
@@ -12411,7 +12400,6 @@
       "fr": "Marisule/Bon Air",
       "ja": "マリスール/ボン・エア",
       "it": "Marisule/Bon Air",
-      "zh-CN": "玛丽苏尔/Bon Air",
       "tr": "Marisule/Bon Air",
       "ru": "Marisule/Bon Air",
       "uk": "Марісуле/Бон-Ейр",
@@ -12475,7 +12463,7 @@
     "latitude": "14.05710000",
     "longitude": "-60.97183000",
     "native": "Marisule/La Brellotte",
-    "population": 12980,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Marisule/La Brellotte",
@@ -12685,7 +12673,7 @@
     "latitude": "14.08292000",
     "longitude": "-60.94946000",
     "native": "Massade",
-    "population": 25210,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Massade",
@@ -12769,7 +12757,7 @@
     "latitude": "13.92295000",
     "longitude": "-60.96945000",
     "native": "Miami/Bexon",
-    "population": 1355,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Miami/Bexon",
@@ -13063,7 +13051,7 @@
     "latitude": "14.05930000",
     "longitude": "-60.95069000",
     "native": "Monchy/Careffe",
-    "population": 1121,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Monchy/Careffe",
@@ -13231,7 +13219,7 @@
     "latitude": "14.06421000",
     "longitude": "-60.94564000",
     "native": "Monchy/La Retraite",
-    "population": 1169,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Monchy/La Retraite",
@@ -13398,7 +13386,7 @@
     "latitude": "14.06283000",
     "longitude": "-60.95025000",
     "native": "Monchy/Moulin A Vent",
-    "population": 1121,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Monchy/Moulin A Vent",
@@ -13440,7 +13428,7 @@
     "latitude": "14.04789000",
     "longitude": "-60.92511000",
     "native": "Monchy/Ravine Macock",
-    "population": 1011,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Monchy/Ravine Macock",
@@ -13524,7 +13512,7 @@
     "latitude": "14.04081000",
     "longitude": "-60.93225000",
     "native": "Monchy/Ti Dauphin",
-    "population": 1011,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Monchy/Ti Dauphin",
@@ -13566,7 +13554,7 @@
     "latitude": "14.04996000",
     "longitude": "-60.94992000",
     "native": "Monchy/Vieux Sucreic",
-    "population": 1685,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Monchy/Vieux Sucreic",
@@ -13607,7 +13595,7 @@
     "latitude": "14.05613000",
     "longitude": "-60.95151000",
     "native": "Monchy/Vieux Sucreic/Bois D'Inde",
-    "population": 25210,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Monchy/Vieux Sucreic/Bois D'Inde",
@@ -13647,7 +13635,7 @@
     "latitude": "14.05652000",
     "longitude": "-60.94948000",
     "native": "Monchy/Vieux Sucreic/Careffe",
-    "population": 1685,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Monchy/Vieux Sucreic/Careffe",
@@ -13899,7 +13887,7 @@
     "latitude": "13.82676000",
     "longitude": "-60.94238000",
     "native": "Moreau",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Moreau",
@@ -14025,7 +14013,7 @@
     "latitude": "13.78349000",
     "longitude": "-60.95506000",
     "native": "Morne Cayenne",
-    "population": 4574,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Morne Cayenne",
@@ -14109,7 +14097,7 @@
     "latitude": "14.03004000",
     "longitude": "-60.92813000",
     "native": "Morne Citon",
-    "population": 1011,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Morne Citon",
@@ -14151,7 +14139,7 @@
     "latitude": "13.94931000",
     "longitude": "-61.00601000",
     "native": "Morne D'Or",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Morne D'Or",
@@ -14192,7 +14180,7 @@
     "parent_id": null,
     "latitude": "14.01194000",
     "longitude": "-60.96378000",
-    "native": "MORNE DUDON",
+    "native": "Morne Dudon",
     "population": 1576,
     "timezone": "America/St_Lucia",
     "translations": {
@@ -14486,7 +14474,7 @@
     "latitude": "14.00544000",
     "longitude": "-60.99693000",
     "native": "Morne Road",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Morne Road",
@@ -14528,7 +14516,7 @@
     "latitude": "13.95838000",
     "longitude": "-60.96972000",
     "native": "Morne Rouge/Marc",
-    "population": 1420,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Morne Rouge/Marc",
@@ -14570,7 +14558,7 @@
     "latitude": "13.79246000",
     "longitude": "-61.05467000",
     "native": "Morne Sion",
-    "population": 6098,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Morne Sion",
@@ -14612,7 +14600,7 @@
     "latitude": "13.77899000",
     "longitude": "-60.97617000",
     "native": "Morne Vert",
-    "population": 1850,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Morne Vert",
@@ -14654,7 +14642,7 @@
     "latitude": "13.80646000",
     "longitude": "-60.95241000",
     "native": "Morne Vient",
-    "population": 4574,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Morne Vient",
@@ -14738,7 +14726,7 @@
     "latitude": "13.71458000",
     "longitude": "-60.94835000",
     "native": "Moule A Chique",
-    "population": 4574,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Moule A Chique",
@@ -14822,7 +14810,7 @@
     "latitude": "13.81862000",
     "longitude": "-60.90440000",
     "native": "Myette Gardens",
-    "population": 1212,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Myette Gardens",
@@ -15011,7 +14999,7 @@
     "latitude": "13.76831000",
     "longitude": "-60.97313000",
     "native": "Obrier",
-    "population": 1850,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Obrier",
@@ -15179,7 +15167,7 @@
     "latitude": "13.81556000",
     "longitude": "-60.94073000",
     "native": "Paix Bouche",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Paix Bouche",
@@ -15221,7 +15209,7 @@
     "latitude": "13.85843000",
     "longitude": "-61.05575000",
     "native": "Palmiste",
-    "population": 2918,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Palmiste",
@@ -15557,7 +15545,7 @@
     "latitude": "13.95960000",
     "longitude": "-61.00726000",
     "native": "Perou",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Perou",
@@ -15767,7 +15755,7 @@
     "latitude": "13.84085000",
     "longitude": "-61.05571000",
     "native": "Plat Pays",
-    "population": 2918,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Plat Pays",
@@ -15935,7 +15923,7 @@
     "latitude": "13.75792000",
     "longitude": "-60.98147000",
     "native": "Pomme",
-    "population": 1850,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Pomme",
@@ -16060,7 +16048,7 @@
     "latitude": "13.99136000",
     "longitude": "-60.97630000",
     "native": "Quarte Chemins",
-    "population": 12980,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Quarte Chemins",
@@ -16144,7 +16132,7 @@
     "latitude": "13.83055000",
     "longitude": "-60.92375000",
     "native": "Rameau",
-    "population": 1371,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Rameau",
@@ -16354,7 +16342,7 @@
     "latitude": "14.00325000",
     "longitude": "-60.98806000",
     "native": "Ravine Touterelle",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Ravine Touterelle",
@@ -16396,7 +16384,7 @@
     "latitude": "14.06829000",
     "longitude": "-60.96145000",
     "native": "Reduit",
-    "population": 1576,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Reduit",
@@ -16438,7 +16426,7 @@
     "latitude": "14.06594000",
     "longitude": "-60.95340000",
     "native": "Reduit Orchard",
-    "population": 1121,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Reduit Orchard",
@@ -16480,7 +16468,7 @@
     "latitude": "14.06622000",
     "longitude": "-60.95560000",
     "native": "Reduit Park",
-    "population": 1576,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Reduit Park",
@@ -16521,7 +16509,7 @@
     "latitude": "14.00289000",
     "longitude": "-60.94200000",
     "native": "Resinard/Babonneau",
-    "population": 1685,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Resinard/Babonneau",
@@ -16662,7 +16650,6 @@
       "fr": "Riche Fond/La Belle Vie",
       "ja": "リッシュ・フォン/ラ・ベル・ヴィ",
       "it": "Riche Fond/La Belle Vie",
-      "zh-CN": "Riche Fond/美好生活",
       "tr": "Riche Fond/La Belle Vie",
       "ru": "Riche Fond/La Belle Vie",
       "uk": "Ріш Фонд/Прекрасний вік",
@@ -16896,7 +16883,7 @@
     "latitude": "14.07292000",
     "longitude": "-60.95443000",
     "native": "Rodney Bay",
-    "population": 1576,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Rodney Bay",
@@ -16938,7 +16925,7 @@
     "latitude": "14.06731000",
     "longitude": "-60.94906000",
     "native": "Rodney Heights",
-    "population": 1685,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Rodney Heights",
@@ -17064,7 +17051,7 @@
     "latitude": "13.85812000",
     "longitude": "-61.04983000",
     "native": "Ruby Estate",
-    "population": 6098,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Ruby Estate",
@@ -17106,7 +17093,7 @@
     "latitude": "13.85444000",
     "longitude": "-60.91803000",
     "native": "Saint Marie Road",
-    "population": 1471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Saint Marie Road",
@@ -17497,7 +17484,6 @@
       "fr": "Savannesgeorge/Constitution",
       "ja": "サヴァンネスジョージ/憲法",
       "it": "Savannesgeorge/Constitution",
-      "zh-CN": "Savannesgeorge/宪法",
       "tr": "Savannesgeorge/Constitution",
       "ru": "Саваннесджордж/Конституция",
       "uk": "Саваннесджордж/Конституція",
@@ -17860,7 +17846,7 @@
     "latitude": "13.84513000",
     "longitude": "-61.05990000",
     "native": "Stonefield",
-    "population": 2918,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Stonefield",
@@ -17986,7 +17972,7 @@
     "latitude": "14.00561000",
     "longitude": "-60.97922000",
     "native": "Sunbilt",
-    "population": 12980,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Sunbilt",
@@ -18069,7 +18055,7 @@
     "latitude": "13.99578000",
     "longitude": "-60.94410000",
     "native": "Talvern",
-    "population": 1169,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Talvern",
@@ -18111,7 +18097,7 @@
     "latitude": "14.01383000",
     "longitude": "-61.00489000",
     "native": "Tapion",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Tapion",
@@ -18278,7 +18264,7 @@
     "latitude": "13.93245000",
     "longitude": "-60.94786000",
     "native": "Thamazo",
-    "population": 1169,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Thamazo",
@@ -18445,7 +18431,7 @@
     "latitude": "13.97071000",
     "longitude": "-61.00229000",
     "native": "Ti Colon",
-    "population": 2471,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Ti Colon",
@@ -18529,7 +18515,7 @@
     "latitude": "13.83006000",
     "longitude": "-60.93774000",
     "native": "Ti Riviere",
-    "population": 1457,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Ti Riviere",
@@ -18781,7 +18767,7 @@
     "latitude": "13.98890000",
     "longitude": "-60.97259000",
     "native": "Trois Piton",
-    "population": 12980,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Trois Piton",
@@ -18822,7 +18808,7 @@
     "latitude": "13.94220000",
     "longitude": "-60.96199000",
     "native": "Trou Cochan/Marc",
-    "population": 1812,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Trou Cochan/Marc",
@@ -18864,7 +18850,7 @@
     "latitude": "13.94525000",
     "longitude": "-60.95382000",
     "native": "Trou Florent/Marc",
-    "population": 1169,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Trou Florent/Marc",
@@ -18990,7 +18976,7 @@
     "latitude": "14.02907000",
     "longitude": "-60.96480000",
     "native": "Union",
-    "population": 1576,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Union",
@@ -19026,7 +19012,7 @@
     "latitude": "14.02654000",
     "longitude": "-60.95710000",
     "native": "Union Terrace",
-    "population": 1121,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Union Terrace",
@@ -19402,7 +19388,7 @@
     "latitude": "13.78692000",
     "longitude": "-60.93550000",
     "native": "Vigeo '",
-    "population": 1371,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Vige'",
@@ -19444,7 +19430,7 @@
     "latitude": "14.02053000",
     "longitude": "-60.99611000",
     "native": "Vigie",
-    "population": 1028,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Vigie",
@@ -19713,7 +19699,7 @@
     "latitude": "13.82626000",
     "longitude": "-60.90789000",
     "native": "Volet",
-    "population": 1274,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Volet",
@@ -19854,7 +19840,6 @@
       "fr": "Westall Group/The Mangue",
       "ja": "ウェストール・グループ/ザ・マング",
       "it": "Westall Group/The Mangue",
-      "zh-CN": "Westall 集团/The Mangue",
       "tr": "Westall Group/The Mangue",
       "ru": "Westall Group/The Mangue",
       "uk": "Група Весталл/Манґу",
@@ -19923,7 +19908,7 @@
     "latitude": "14.01694000",
     "longitude": "-60.97919000",
     "native": "Yorke Hill",
-    "population": 1242,
+    "population": null,
     "timezone": "America/St_Lucia",
     "translations": {
       "br": "Yorke Hill",

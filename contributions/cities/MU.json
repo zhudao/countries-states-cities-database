@@ -134,7 +134,7 @@
     "parent_id": null,
     "latitude": "-19.69444000",
     "longitude": "63.40833000",
-    "native": "Oyster bay",
+    "native": "Baie aux Huîtres",
     "population": 2500,
     "timezone": "Indian/Mauritius",
     "translations": {
@@ -422,7 +422,7 @@
     "latitude": "-20.17083000",
     "longitude": "57.65639000",
     "native": "Bon Accueil",
-    "population": 2912,
+    "population": null,
     "timezone": "Indian/Mauritius",
     "translations": {
       "br": "Bon Accueil",
@@ -1692,7 +1692,7 @@
     "parent_id": null,
     "latitude": "-20.36028000",
     "longitude": "57.36611000",
-    "native": "Black river",
+    "native": "Grande Rivière Noire",
     "population": 2361,
     "timezone": "Indian/Mauritius",
     "translations": {
@@ -1939,7 +1939,7 @@
     "latitude": "-20.14306000",
     "longitude": "57.56222000",
     "native": "Long Mountain",
-    "population": 3959,
+    "population": null,
     "timezone": "Indian/Mauritius",
     "translations": {
       "br": "Long Mountain",
@@ -1996,7 +1996,7 @@
       "ru": "Махеборг",
       "uk": "Маебур",
       "pl": "Mahébourg",
-      "hi": "Mahebourg",
+      "hi": "माहेबूर्ग",
       "ar": "ماهيبورغ"
     },
     "created_at": "2019-10-06T10:08:25",
@@ -2181,7 +2181,7 @@
     "latitude": "-20.21889000",
     "longitude": "57.49583000",
     "native": "Moka",
-    "population": 1001,
+    "population": null,
     "timezone": "Indian/Mauritius",
     "translations": {
       "br": "Moka",
@@ -2303,7 +2303,7 @@
     "latitude": "-20.14056000",
     "longitude": "57.55306000",
     "native": "Notre Dame",
-    "population": 24361,
+    "population": null,
     "timezone": "Indian/Mauritius",
     "translations": {
       "br": "Notre Dame",
@@ -2558,7 +2558,6 @@
       "pt": "Petite Case Noyale",
       "nl": "Petite Case Noyale",
       "hr": "Petite Case Noyale",
-      "fa": "ریزه اندام مورد Noyale",
       "de": "Petite Case Noyale",
       "es": "Petite Case Noyale",
       "fr": "Petite Case Noyale",
@@ -4403,7 +4402,6 @@
       "fr": "Trois Boutiques",
       "ja": "トロワブティック",
       "it": "Trois Boutiques",
-      "zh-CN": "Trois 精品店",
       "tr": "Trois Boutiques",
       "ru": "Труа Бутики",
       "uk": "Труа Бутікс",
@@ -4837,7 +4835,7 @@
     "latitude": "-20.44865500",
     "longitude": "57.56340700",
     "native": "Britannia",
-    "population": 7238,
+    "population": null,
     "timezone": "Indian/Mauritius",
     "translations": {
       "br": "Britannia",
@@ -4960,7 +4958,7 @@
     "latitude": "-20.41000500",
     "longitude": "57.56048700",
     "native": "La Flora",
-    "population": 7238,
+    "population": null,
     "timezone": "Indian/Mauritius",
     "translations": {
       "br": "La Flora",
@@ -5657,7 +5655,7 @@
     "latitude": "-20.06162700",
     "longitude": "57.68297100",
     "native": "Poudre D'Or",
-    "population": 10825,
+    "population": null,
     "timezone": "Indian/Mauritius",
     "translations": {
       "br": "Poudre D'Or",

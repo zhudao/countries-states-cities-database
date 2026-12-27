@@ -5125,3 +5125,252 @@ Fields: latitude, longitude, wikiDataId, and the state of two rows. The rows are
 Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 72 points and all 66 items.
 GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): 9 points, and a check on others.
 Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.
+
+border_points_v6x — points of 94 places, Wikidata items of 15 rows and the state of 9
+Fields: latitude, longitude, wikiDataId, state_id, state_code, and on one row each county_id and the names. The rows are listed in .github/fixes-docs/ledgers/border_points_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 14 points and all 15 items.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): 80 points.
+Border maps were used only to check that a point lies in its unit; nothing is copied from them.
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.
+
+fr_overseas_v6x — class and population of the communes of Guadeloupe, Martinique, French Guiana, Réunion and Saint-Pierre-et-Miquelon
+Fields: type, type_local, population, population_year, native. The rows are listed in .github/fixes-docs/ledgers/fr_overseas_v6x.jsonl.
+Publisher: Institut national de la statistique et des études économiques (INSEE).
+Populations de référence 2023 (population municipale), in force 1 January 2026: https://www.insee.fr/fr/statistiques/8680726
+Licence Ouverte 2.0: https://github.com/etalab/licence-ouverte/blob/master/LO.md
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): used only to confirm the INSEE code of each row.
+Credit: Source : Insee, Populations de référence 2023. Processed by CSC.
+
+own_province_v6x — province or county of 419 towns, and points of 12
+Fields: state_id, state_code, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/own_province_v6x.jsonl.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the province of most rows and 6 points.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the province of the others and 6 points.
+Border maps were used only to check that a point lies in its province; nothing is copied from them.
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.
+
+fr_names_v6x — names of 51 French communes
+Fields: name, native, translations. The rows are listed in .github/fixes-docs/ledgers/fr_names_v6x.jsonl.
+Publisher: Institut national de la statistique et des études économiques (INSEE).
+Code officiel géographique, 1 January 2026: https://www.insee.fr/fr/information/8740222
+Licence Ouverte 2.0: https://github.com/etalab/licence-ouverte/blob/master/LO.md
+Wikidata, https://www.wikidata.org/ (CC0 1.0): the INSEE code of each row.
+English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): article titles only, no article text. Credit: Wikipedia contributors.
+Credit: Source : Insee, Code officiel géographique 2026. Processed by CSC.
+
+unlinked_v6x — Wikidata links of 139 rows, and points of 25
+Fields: wikiDataId, latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/unlinked_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the links.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the 25 points.
+Other maps and lists were used only as a check; nothing is copied from them.
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.
+
+countries_v6x — 120 country rows
+Fields: native, currency_symbol, capital, phonecode, nationality, wikiDataId, translations. The rows are listed in .github/fixes-docs/ledgers/countries_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/).
+Unicode CLDR 48 country names and currency symbols, https://cldr.unicode.org/ (Unicode License v3). Copyright © 1991-2025 Unicode, Inc.
+Government of Equatorial Guinea, decree-law 1/2026, cited for the capital: https://www.guineaecuatorialpress.com/noticias/decreto_ley_por_el_que_se_declara_la_ciudad_de_la_paz_djibloho_capital_de_la_republica_de_guinea_ecuatorial
+
+city_names_v6x — spelling of 413 place names
+Fields: name, native, translations. The rows are listed in .github/fixes-docs/ledgers/city_names_v6x.jsonl.
+Statistik Austria, municipalities on 1 January 2026 (CC BY 4.0): https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-zu-jahres-/-quartalsanfang
+IBGE, municipalities of Brazil: https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+Istat, list of Italian municipalities (CC BY 4.0): https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the municipality codes and labels.
+English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): article titles only, no article text. Credit: Wikipedia contributors.
+Credit: Statistik Austria; Istat; IBGE. Processed by CSC.
+
+state_natives_v6x — local names of 685 states and provinces
+Fields: native, translations, wikiDataId. The rows are listed in .github/fixes-docs/ledgers/state_natives_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): labels, aliases and official names.
+
+us_county_rows_v6x — 73 American county rows and 32 city populations
+Fields: counties native, timezone, translations, wikiDataId; cities population, population_year. The rows are listed in .github/fixes-docs/ledgers/us_county_rows_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/).
+US Census Bureau, 2020 Census PL 94-171, https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/ (US Government work, public domain, 17 USC 105).
+Office of the Registrar General and Census Commissioner, India, Census of India 2011, Primary Census Abstract, https://censusindia.gov.in/nada/index.php/catalog/42559 (Government Open Data Licence - India).
+Haut-Commissariat au Plan (HCP), Morocco, Population légale, RGPH 2024, https://www.hcp.ma/file/242341/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+Statistics Poland, Statistical Office in Warszawa, Statistical Review of Warsaw, Q3 2026, population at 30 June 2026, https://warszawa.stat.gov.pl/ (reuse with source acknowledgement, https://stat.gov.pl/en/copyright/).
+IBGE, Censo Demográfico 2022, Agregados por Distritos, https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/ (Decreto 8.777/2016, reuse with credit).
+Changes by CSC: matched by official code; counts copied unchanged.
+
+small_fixes_v6x — 13 country areas and 22 other rows
+Fields: countries area_sq_km; cities name, native, state_id, state_code, translations, wikiDataId; counties translations (one row). The rows are listed in .github/fixes-docs/ledgers/small_fixes_v6x.jsonl.
+World Bank, World Development Indicators, surface area (AG.SRF.TOTL.K2), 2023, https://data.worldbank.org/indicator/AG.SRF.TOTL.K2 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The World Bank names the FAO, Food and Agriculture Organization of the United Nations, as the source of these figures.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/).
+Changes by CSC: values copied unchanged.
+
+state_translations_v6x — translations of 604 states and provinces
+Fields: translations. The rows and languages are listed in .github/fixes-docs/ledgers/state_translations_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 1,202 labels and aliases.
+
+city_populations_v6x — 2023 population of seven towns in Guadeloupe, Martinique and Réunion
+Fields: population, population_year. City rows: 154952, 154988, 154997, 154998, 155005, 155031, 155034.
+Publisher: Institut national de la statistique et des études économiques (INSEE).
+Populations de référence 2023 (population municipale), in force 1 January 2026: https://www.insee.fr/fr/statistiques/8680726
+Licence Ouverte 2.0: https://github.com/etalab/licence-ouverte/blob/master/LO.md
+Credit: Source : Insee, Populations de référence 2023. Processed by CSC.
+
+ps_governorate_points_v6x — points of 12 Palestinian governorates
+Fields: states latitude, longitude. The rows are listed in .github/fixes-docs/ledgers/ps_governorate_points_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/).
+The Palestine Monetary Authority's map of the governorates was used only to check the points. Nothing is copied from it.
+Changes by CSC: coordinates written with eight decimals.
+
+moroccan_places_v6x — province of 17 places in southern Morocco
+Fields: cities state_id, state_code. The rows are listed in .github/fixes-docs/ledgers/moroccan_places_v6x.jsonl.
+Haut-Commissariat au Plan (HCP), Morocco, 2024 census (RGPH 2024), legal population by province and commune, https://www.hcp.ma/file/242342/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; terms: https://www.hcp.ma/Conditions-generales-d-utilisation-Version-1-0_a2194.html).
+OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL 1.0), used only to check the points.
+Changes by CSC: the province each place is listed in, written as our own state id and code.
+
+state_natives2_v6x — local names of 45 states and provinces and 2 countries, and ten translations of Kosovo
+Fields: states native; countries native, translations. The rows are listed in .github/fixes-docs/ledgers/state_natives2_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): labels, aliases, native labels and official names.
+Unicode CLDR 48, territory names, https://cldr.unicode.org/ (Unicode License v3, https://www.unicode.org/license.txt), Copyright © 1991-2025 Unicode, Inc.
+Changes by CSC: values copied unchanged.
+
+shared_items2_v6x — Wikidata links on 82 Indian and 57 American county rows
+Fields: counties wikiDataId. The rows are listed in .github/fixes-docs/ledgers/shared_items2_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/).
+US Census Bureau county codes (public domain), used to find the American items.
+
+kr_populations_v6x — populations of 28 cities and counties in South Korea
+Fields: population, population_year. The rows are listed in .github/fixes-docs/ledgers/kr_populations_v6x.jsonl.
+Source: Ministry of the Interior and Safety, Republic of Korea (행정안전부), resident registration population, 30 November 2026, https://www.data.go.kr/data/3033254/fileData.do . Licence stated by the publisher: "이용허락범위 제한 없음" (no restriction on the scope of use).
+Changes by CSC: values copied unchanged, year added.
+
+state_county_populations_v6x — populations of 583 states and 3,144 counties of the United States
+Fields: population, population_year. The rows are listed in .github/fixes-docs/ledgers/state_county_populations_v6x.jsonl.
+Counties: United States Census Bureau, Vintage 2025 county population estimates, 1 July 2025, https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv (work of the United States government, public domain).
+States: Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/), 577 rows.
+6 rows take the count from the office's own table, linked in the ledger: Centar Župa 720, Ravne na Koroškem 4155, Bled 4202, Kanal ob Soči 4227, Jenin 5122, Tulkarm 5133.
+The counts are the statistics offices' own, and each office allows reuse with credit. Offices credited here for the first time:
+Source: Uganda Bureau of Statistics, National Population and Housing Census 2024. "The contents from www.ubos.org may freely be reproduced, provided that Uganda Bureau of Statistics is cited as source." https://www.ubos.org/about-us/guidelines-on-usage-and-reproduction-of-data/
+Source: State Statistical Office of the Republic of North Macedonia, Census 2021 (Извор: Државен завод за статистика). Free for all users, on the condition that the source is named. https://www.stat.mk/en/about-us/policies-and-strategies/open-data/
+Source: Liberia Institute of Statistics and Geo-Information Services, 2022 census. Contains information licensed under LISGIS's Open Data License Agreement (CC BY 4.0). https://lisgis.gov.lr/terms-and-conditions
+Source: Palestinian Central Bureau of Statistics. "PCBS grants a universal, free-of-charge, irrevocable, parallel right of use to the material", for commercial or non-commercial purposes. https://microdata.pcbs.gov.ps/site/lang__en/1150/default.aspx?lang=en
+Source: National Statistical Office, Thailand, Population and Housing Census. "สามารถนำไปใช้ ทำซ้ำ แจกจ่ายหรือดัดแปลงงานนั้นได้โดยไม่เสียค่าใช้จ่าย ทั้งเพื่อวัตถุประสงค์เชิงพาณิชย์และไม่เชิงพาณิชย์" https://www.nso.go.th/nsoweb/main/website_policy
+The other offices are credited earlier in this file. Every state count was compared with the office's table: censusindia.gov.in, csu.gov.cz, legis.senado.gov.br, microdata.pcbs.gov.ps, psa.gov.ph, stat.gov.lv, statistica.gov.md, update.lisgis.gov.lr, www.geostat.ge, www.hcp.ma, www.ine.es, www.insee.fr, www.nso.go.th, www.pcbs.gov.ps, www.stat.gov.mk, www.stat.si, www.ubos.org.
+Changes by CSC: selected the total for each unit and added the year; no endorsement by any office.
+
+state_renames_v6x — main names of 33 states and provinces, with their local names and translations
+Fields: states name, native, translations. The rows are listed in .github/fixes-docs/ledgers/state_renames_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the labels, and the link from each place to its article.
+English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): article titles only, no article text. Credit: Wikipedia contributors. Field: name, on the 33 renamed rows.
+Insee, Code officiel géographique 2026, https://www.insee.fr/fr/metadonnees/geographie/commune/97603-bandrele (Licence Ouverte 2.0, https://www.etalab.gouv.fr/licence-ouverte-open-licence/): the local name of Bandrélé. Credit: Source : Insee.
+Changes by CSC: words such as "Province" taken off; where an item has no label in a language, the corrected name is used.
+
+time_zones_v6x — time zones of 1,230 countries, states, counties and cities
+Fields: timezone, and timezones on country rows. The rows are listed in .github/fixes-docs/ledgers/time_zones_v6x.jsonl.
+timezone-boundary-builder 2026e, https://github.com/evansiroky/timezone-boundary-builder/releases/tag/2026e (Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors, https://www.openstreetmap.org/copyright: the zone at each row's own point.
+IANA time zone database, https://www.iana.org/time-zones (public domain): zones by country.
+Changes by CSC: each row's point was matched to a zone; where a state or county has several zones, the one most of its towns use.
+
+small_fixes2_v6x — points and Wikidata links of 10 places
+Fields: cities latitude, longitude, wikiDataId. The rows are listed in .github/fixes-docs/ledgers/small_fixes2_v6x.jsonl.
+Fuente: Instituto Nacional de Estadística (INE), Uruguay. List of populated places 1963, from https://www.gub.uy/instituto-nacional-estadistica/politicas-y-gestion/toponimicos, and census localities 2023, from https://www5.ine.gub.uy/documents/CENSO%202023/Cartografia/Vectoriales/Unidades%20Geoestadisticas%20Censo%202023.zip. INE's metadata sheets say: "El uso es libre, citando como fuente al INE." The points of the five Uruguayan rows come from these lists.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the points of the three other rows, and the links.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): second check only.
+Changes by CSC: points written with eight decimals.
+
+city_counts_v6x — official counts of 38 places
+Fields: cities population, population_year. The rows are listed in .github/fixes-docs/ledgers/city_counts_v6x.jsonl.
+Source: Australian Bureau of Statistics (ABS), Regional population 2024-25 (30 June 2025) and 2021 Census, https://www.abs.gov.au/statistics/people/population/regional-population/2024-25 (CC BY 4.0).
+Source: Office of the Registrar General & Census Commissioner, India, Census of India 2011, town and village tables, https://censusindia.gov.in/nada/index.php/catalog/42559 (Government Open Data Licence - India).
+Source: Philippine Statistics Authority (PSA), 2024 Census of Population, https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president (CC BY 4.0).
+Source: Statistik Austria, population on 1 January 2026, https://www.statistik.at/fileadmin/pages/405/Bev_Zeitreihe_Jahresbeginn_Gebietseinheiten.ods (CC BY 4.0).
+Source: Haut-Commissariat au Plan (HCP), Morocco, legal population 2024, https://www.hcp.ma/ (CC BY 4.0).
+Source: Statistics Canada, table 98-10-0002, 2021 census, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201 (Statistics Canada Open Licence).
+Source: Czech Statistical Office (ČSÚ), 2021 census, https://apl2.czso.cz/irso4/ (CC BY 4.0).
+Source: Instituto Nacional de Estadística (INE), Spain, Nomenclátor 2025, https://www.ine.es/nomen2/ (CC BY 4.0).
+Source: Hungarian Central Statistical Office (KSH), Detailed Gazetteer 2026, https://www.ksh.hu/ (CC BY 4.0).
+Source: Statistics Poland (GUS), population on 30 June 2026, https://stat.gov.pl/en/copyright/ (free use with credit).
+Source: Statistical Office of the Republic of Slovenia (SURS), SiStat 05C5003S, 1 January 2026, https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05C5003S.px/ (free use with credit).
+Changes by CSC: each count was matched to our row by its official code; figures copied unchanged.
+
+town_points_v6x — points and Wikidata links of 23 towns
+Fields: cities latitude, longitude, wikiDataId. The rows are listed in .github/fixes-docs/ledgers/town_points_v6x.jsonl.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the points.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the links.
+English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): used only to check the points of 13 towns. Nothing from it is stored.
+Changes by CSC: points written with eight decimals.
+
+city_alphabets_v6x — translations of 4,014 cities and counties
+Fields: cities and counties translations. The rows and languages are listed in .github/fixes-docs/ledgers/city_alphabets_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 3,166 labels.
+Changes by CSC: words for city or district taken off where the country's other names have none; Chinese turned into simplified characters.
+
+city_populations2_v6x — census counts of 20 towns
+Fields: cities population, population_year. The rows are listed in .github/fixes-docs/ledgers/city_populations2_v6x.jsonl.
+Source: Office of the Registrar General & Census Commissioner, India, Census of India 2011, town and village tables, https://censusindia.gov.in/nada/index.php/catalog/42559 (Government Open Data Licence - India).
+Source: Federal State Statistics Service (Rosstat), resident population of settlements, 2015, https://rosstat.gov.ru/opendata/7708234640-population (Rosstat open data terms).
+Changes by CSC: each count was matched to our row by its official code; figures copied unchanged.
+
+city_populations3_v6x — official counts of 15 cities and 4 states
+Fields: cities and states population, population_year. The rows are listed in .github/fixes-docs/ledgers/city_populations3_v6x.jsonl.
+Source: Australian Bureau of Statistics, Census 2021, General Community Profile, suburbs and localities, https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SAL_for_AUS_short-header.zip (CC BY 4.0).
+Source: Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Nomenclátor, 1 January 2025, https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177010&idp=1254735572981 (CC BY 4.0).
+Source: Statistics Portugal (INE), Census 2021, places, https://mapas.ine.pt/download/index2021Lugares.phtml (CC BY 4.0).
+Source: Istituto Nazionale di Statistica (Istat), Census 2021, localities, https://www.istat.it/storage/cartografia/basi_territoriali/2021/LocalitaPuntuali_21.zip (CC BY 4.0).
+Source: Institutul Național de Statistică, România, Census 2021, Table 1.22, https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.22.xlsx (Law 226/2009, article 32(5), reuse with the source named).
+Source: United States Census Bureau, 2020 Census, https://www.census.gov/quickfacts/ (work of the United States government, public domain).
+Source: Ministry of the Interior, Taiwan, household registration, ODRP013, September 2026, https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11509 (Open Government Data License 1.0, https://data.gov.tw/en/license).
+Changes by CSC: each count was matched to our row by its official code; for Taiwan the villages of each county or city were added up.
+
+state_populations2_v6x — populations of 248 states and provinces
+Fields: population, population_year. The rows are listed in .github/fixes-docs/ledgers/state_populations2_v6x.jsonl.
+Source: Statistik Austria, population on 1 January 2025 from the Central Residence Register, Salzburg (CC BY 4.0). https://www.statistik.at/fileadmin/announcement/2026/02/20260209Bevoelkerung1.1.2026.pdf
+Source: Statbel, Key Figures 2025, population by province on 1 January 2025 (CC BY 4.0). https://statbel.fgov.be/en/cc-40
+Source: Croatian Bureau of Statistics (DZS), population estimate for mid-2025, Istria (Croatian Open Licence). https://podaci.dzs.hr/2026/hr/121477
+Source: Statistics Estonia, population by county on 1 January 2026, table RV0232U. "Statistics Estonia publishes data for use and consultation by the public." https://juhtimislauad.stat.ee/static/media/terms_en.2883856799fbc0be1422.pdf
+Source: Hellenic Statistical Authority (ELSTAT), 2021 Population and Housing Census, permanent population of the Region of Peloponnese. "The Hellenic Statistical Authority (ELSTAT) encourages the free reuse of its data, both for non-commercial and commercial purposes." https://www.statistics.gr/documents/20181/1412250/Copyright_Reuse_Policy_EN.pdf
+Source: Hungarian Central Statistical Office (KSH), STADAT tables 8.1.2.2 and 8.1.2.9, 1 January 2026 (CC BY 4.0). https://www.ksh.hu/stadat_files/fol/en/fol0007.html
+Source: Central Statistics Office (CSO), Ireland, Census 2022, population by county (CC BY 4.0). https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/
+Source: Istituto Nazionale di Statistica (ISTAT), POSAS, provisional resident population on 1 January 2026, added up by province (CC BY 4.0). https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip
+Source: Statistics Bureau of Japan, 2025 Population Census, population by prefecture (free use). https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline_01.pdf
+Source: Bureau of National Statistics of Kazakhstan, resident population on 1 November 2026. Reuse for any purpose, "including copying, publishing, distributing with a reference to the source, modifying, combining it with other information". https://stat.gov.kz/en/description/
+Source: Central Statistical Bureau of Latvia, population by municipality at the beginning of 2026 (CC BY 4.0). https://stat.gov.lv/en/dynamic-chart/galv-iedzivotaju-skaits-novados-en
+Source: Liberia Institute of Statistics and Geo-Information Services, 2022 census. Contains information licensed under LISGIS's Open Data License Agreement (CC BY 4.0). https://lisgis.gov.lr/terms-and-conditions
+Source: Amt für Statistik, Liechtenstein, Liechtenstein in Zahlen 2026, permanent residents on 31 December 2024 (CC BY 4.0). https://www.statistikportal.li/de/publikation/102-liechtenstein-in-zahlen/2026/01/v-1/p39551
+Source: State Data Agency of Lithuania (VDA), usual residents by municipality on 1 January 2026; the county of Alytus is the sum of its municipalities (CC BY 4.0). https://dataportal.gov.lt/lt/news/gyventoju-skaiciaus-prognozes-lietuvos-respublikos-savivaldybese
+Source: STATEC, Luxembourg, La démographie en chiffres 2026, population by canton on 1 January 2026 (CC0 1.0). https://statistiques.public.lu/en/support/notice.html
+Source: National Statistics Office Malta, released 09/07/2026, NR 120/2026, World Population Day: 11 July 2026, table 11, estimated population by locality on 31 December 2025. Reuse is free "both for non-commercial and commercial purposes", and changes must be stated. https://nso.gov.mt/access-and-re-use-of-data/
+Source: Statistical Office of Montenegro (MONSTAT), 2023 census, population by municipality (CC BY 4.0). https://monstat.org/eng/page.php?id=2242&pageid=1
+Source: State Statistical Office of the Republic of North Macedonia, Census 2021 (Извор: Државен завод за статистика). Free for all users, on the condition that the source is named. https://www.stat.mk/en/about-us/policies-and-strategies/open-data/
+Source: Statistics Poland (GUS), population on 30 June 2026 (free use with credit). https://stat.gov.pl/en/copyright/
+Source: Instituto Nacional de Estatística (INE), Portugal, Censos 2021, residents of the 13 municipalities of the district of Setúbal, added up (CC BY 4.0). https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011609&lang=PT
+Source: United States Census Bureau, Vintage 2025 population estimate for Florida Municipio, Puerto Rico, 1 July 2025 (public domain). https://www.census.gov/quickfacts/fact/table/floridamunicipiopuertorico/PST045224
+Source: National Institute of Statistics (INS), Romania, 2021 census, provisional resident population by county (free publication with the source named, Law 226/2009, article 32). https://www.recensamantromania.ro/wp-content/uploads/2022/12/Date-provizorii-RPL_cu-anexe_30122022.pdf
+Source: Federal State Statistics Service (Rosstat), open data set 7708234640, population on 1 January 2015 (open data terms: free use, change and distribution with credit). https://rosstat.gov.ru/opendata/7708234640-population/data-20151101-structure-20141013.csv
+Source: Statistical Office of the Republic of Serbia (RZS), 2022 census, population by district. "Data use is subject to quoting the source". https://stat.gov.rs/en-us/copyright/
+Source: Statistical Office of the Slovak Republic, 2021 census, population by region (CC BY 4.0). https://www.scitanie.sk/en/population/basic-results/number-of-population/SR/SK0/KR
+Source: Instituto Nacional de Estadística (INE), Spain, Annual Population Census, residents on 1 January 2025 (CC BY 4.0). https://www.ine.es/prodyser/espa_cifras/PRINCIPALES_INDICADORES_PROVINCIALES.pdf
+Source: Statistics Sweden (SCB), population by county on 31 December 2025 (CC BY 4.0). https://www.scb.se/om-scb/om-scb.se-och-anvandningsvillkor/
+Source: Swiss Federal Statistical Office (FSO), STATPOP, permanent resident population on 31 December 2025; Bern on 31 December 2024, recalculated by the office for its borders of 1 January 2026. "From now on, statistical results published by the Swiss federal authorities may be used and reproduced freely, including for commercial purposes, without charge." https://dam-api.bfs.admin.ch/hub/api/dam/assets/36670282/master
+Source: National Statistical Office, Thailand, preliminary report of the 2025 Population and Housing Census. "สามารถนำไปใช้ ทำซ้ำ แจกจ่ายหรือดัดแปลงงานนั้นได้โดยไม่เสียค่าใช้จ่าย ทั้งเพื่อวัตถุประสงค์เชิงพาณิชย์และไม่เชิงพาณิชย์" https://www.nso.go.th/nsoweb/main/website_policy
+Source: Uganda Bureau of Statistics, National Population and Housing Census 2024. "The contents from www.ubos.org may freely be reproduced, provided that Uganda Bureau of Statistics is cited as source." https://www.ubos.org/about-us/guidelines-on-usage-and-reproduction-of-data/
+Source: Office for National Statistics (ONS), 2021 Census table TS001 (Southend-on-Sea and Thurrock) and mid-2025 population estimate (City of London). Contains public sector information licensed under the Open Government Licence v3.0. https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Changes by CSC: selected the total for each unit, added up municipalities where the credit says so, and added the year; no endorsement by any office.
+
+state_populations2_v6x — reference years of 57 states and provinces
+Fields: population_year. The rows are listed in .github/fixes-docs/ledgers/state_populations2_v6x.jsonl.
+These rows already held the official count. Each was compared with its office's published table and only gained the year. No count was copied from these tables, and no licence is claimed for them.
+Checked against: Bahamas National Statistical Institute, 2022 census, preliminary results. https://cdn.bahamas.gov.bs/tenant/tenantbnsi/documents/All%20Documents/2022CENSUSPRELIMINARYRESULTSFINALApril122023-20240607070530.pdf#page=12
+Checked against: Bahamas National Statistical Institute, 2022 census, preliminary results. https://cdn.bahamas.gov.bs/tenant/tenantbnsi/documents/All%20Documents/2022CENSUSPRELIMINARYRESULTSFINALApril122023-20240607070530.pdf#page=18
+Checked against: Bureau of Statistics, Guyana, 2012 census, preliminary report. https://statisticsguyana.gov.gy/wp-content/uploads/2019/10/2012_Preliminary_Report.pdf#page=34
+Checked against: Czech Statistical Office (ČSÚ), Czech Republic, population of the city of Brno. https://csu.gov.cz/docs/107540/bddc7977-369c-bf7c-a201-da2de9b51ac8/CR_CZ0642.pdf?version=1.2#page=4
+Checked against: Federal State Statistics Service (Rosstat), 2020 census round, held in 2021, volume 2. https://68.rosstat.gov.ru/storage/mediabank/%D0%92%D0%9F%D0%9D2020%20%D1%82%D0%BE%D0%BC%202.pdf#page=97
+Checked against: Government of Nauru, 2021 Population and Housing Census, analytical report. https://stats.gov.nr/download/49/2021/359/nauru-2021-population-and-housing-census-analytical-report.pdf#page=28
+Checked against: Government of Palau, 2018 Statistical Yearbook and 2020 Census of Population and Housing. https://www.palaugov.pw/wp-content/uploads/2019/07/2018-Statistical-Yearbook.pdf#page=15
+Checked against: Government of Palau, 2018 Statistical Yearbook and 2020 Census of Population and Housing. https://www.palaugov.pw/wp-content/uploads/2022/09/2020-Census-of-Population-and-Housing.pdf#page=20
+Checked against: Instituto Nacional de Estatística (INE), Angola, general report of the 2024 census, with the 2014 census. https://censo2024.ine.gov.ao/Relatorio_Geral_Angola_Censo2024.pdf#page=84
+Checked against: Namibia Statistics Agency, 2023 census, regions. https://nsa.org.na/regions
+Checked against: National Bureau of Statistics of the Republic of Moldova, 2024 census, final data. https://statistica.gov.md/files/files/serii_de_timp/recensamant_2024/date_finale/Anexa_Caracteristici_Geografice_RPL2024_en.xlsx
+Checked against: National Bureau of Statistics, Nigeria, 2006 census. https://www.nigerianstat.gov.ng/download/253#page=37
+Checked against: National Bureau of Statistics, Nigeria, 2006 census. https://www.nigerianstat.gov.ng/download/396#page=6
+Checked against: National Bureau of Statistics, Tanzania, 2012 census. https://www.nbs.go.tz/uploads/statistics/documents/sw-1701704402-Administrative_units_Population_Distribution_Report_Tanzania_volume1a.pdf#page=32
+Checked against: National Statistics Office Malta, Census of Population and Housing 2021, volume 1. https://nso.gov.mt/wp-content/uploads/Census-of-Population-2021-volume1-final.pdf#page=24
+Checked against: Oficina Nacional de Estadística (ONE), Dominican Republic, 2022 census, basic report. https://www.one.gob.do/media/mm1jqoas/informe-b%C3%A1sico-xcnpv-web.pdf#page=37
+Checked against: Philippine Statistics Authority, censuses of 2020 and 2024. https://psa.gov.ph/classification/psgc/provinces
+Checked against: Philippine Statistics Authority, censuses of 2020 and 2024. https://rsso03.psa.gov.ph/sites/default/files/infographics/2025-QS-Jul2025-111.pdf#page=2
+Checked against: State Statistical Office of the Republic of North Macedonia, Census 2021. https://www.stat.gov.mk/pdf/2022/2.1.22.10-mk-en.pdf#page=46
+Checked against: United States Census Bureau, 2020 census, municipalities of Guam. https://tigerweb.geo.census.gov/tigerwebmain/Files/acs25/tigerweb_acs25_cousub_2020_tab20_gu.html

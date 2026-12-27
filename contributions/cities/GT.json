@@ -1441,7 +1441,7 @@
       "it": "Ciudad Tecún Umán",
       "zh-CN": "特昆乌曼城",
       "tr": "Ciudad Tecún Umán",
-      "ru": "Ciudad Tecún Umán",
+      "ru": "Текун-Уман",
       "uk": "Сьюдад-Текун-Уман",
       "pl": "Ciudad Tecún Umán",
       "hi": "सियुदाद टेकुन उमान",
@@ -6190,7 +6190,7 @@
     "created_at": "2019-10-06T09:53:27",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2717990"
   },
   {
     "id": 53573,
@@ -6249,7 +6249,7 @@
     "latitude": "14.74676000",
     "longitude": "-91.14935000",
     "native": "Municipio de Panajachel",
-    "population": 3292,
+    "population": null,
     "timezone": "America/Guatemala",
     "translations": {
       "br": "Municipio de Panajachel",
@@ -6631,7 +6631,7 @@
     "latitude": "14.63009000",
     "longitude": "-91.60261000",
     "native": "Municipio de San Felipe",
-    "population": 4419,
+    "population": null,
     "timezone": "America/Guatemala",
     "translations": {
       "br": "Municipio de San Felipe",
@@ -7314,7 +7314,7 @@
     "latitude": "14.90193000",
     "longitude": "-91.31999000",
     "native": "Municipio de Totonicapán",
-    "population": 27690,
+    "population": null,
     "timezone": "America/Guatemala",
     "translations": {
       "br": "Municipio de Totonicapán",
@@ -7382,7 +7382,7 @@
     "created_at": "2019-10-06T09:53:27",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2621539"
   },
   {
     "id": 53601,

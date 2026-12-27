@@ -5994,7 +5994,7 @@
     "latitude": "-3.30500000",
     "longitude": "36.80100000",
     "native": "Meru",
-    "population": 9568,
+    "population": null,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
       "br": "Meru",
@@ -6364,7 +6364,7 @@
     "latitude": "-7.27000000",
     "longitude": "39.20000000",
     "native": "Mkuranga",
-    "population": 28037,
+    "population": null,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
       "br": "Mkuranga",
@@ -6390,7 +6390,7 @@
     "created_at": "2019-10-06T10:31:30",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q6885533"
   },
   {
     "id": 109203,
@@ -7040,7 +7040,7 @@
       "ru": "Мто ва Мбу",
       "uk": "Мто ва Мбу",
       "pl": "Mto wa Mbu",
-      "hi": "Mto wa Mbu",
+      "hi": "म्तो वा म्बू",
       "ar": "نهر البعوض"
     },
     "created_at": "2019-10-06T10:31:30",
@@ -9272,7 +9272,7 @@
     "latitude": "-4.22199000",
     "longitude": "37.88278000",
     "native": "Same",
-    "population": 16819,
+    "population": null,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
       "br": "Same",
@@ -10116,7 +10116,7 @@
     "parent_id": null,
     "latitude": "-7.10000000",
     "longitude": "31.23333000",
-    "native": "USEVIA",
+    "native": "Usevia",
     "population": 17742,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -10198,7 +10198,7 @@
     "parent_id": null,
     "latitude": "-5.16667000",
     "longitude": "32.35000000",
-    "native": "USOKE",
+    "native": "Usoke",
     "population": 7295,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
@@ -11429,7 +11429,7 @@
     "latitude": "-9.40000000",
     "longitude": "33.75000000",
     "native": "Masukulu",
-    "population": 12720,
+    "population": null,
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {
       "br": "Masukulu",
@@ -12075,8 +12075,8 @@
     "type": "section",
     "level": null,
     "parent_id": null,
-    "latitude": "-6.80600500",
-    "longitude": "39.24663600",
+    "latitude": "-6.78260000",
+    "longitude": "39.20183000",
     "native": "Ubungo",
     "population": 19086,
     "timezone": "Africa/Dar_es_Salaam",
@@ -12282,8 +12282,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "-9.08330000",
-    "longitude": "33.45000000",
+    "latitude": "-8.94565000",
+    "longitude": "32.92613000",
     "native": "Mbozi",
     "population": 510599,
     "timezone": "Africa/Dar_es_Salaam",

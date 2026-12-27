@@ -847,7 +847,7 @@
       "fr": "Bam",
       "ja": "バム",
       "it": "Bam",
-      "zh-CN": "Bam",
+      "zh-CN": "巴姆",
       "tr": "Bam",
       "ru": "Бам",
       "uk": "Бам",
@@ -858,7 +858,7 @@
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q106636"
   },
   {
     "id": 134576,
@@ -1063,7 +1063,7 @@
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q4576750"
+    "wikiDataId": "Q32084"
   },
   {
     "id": 134582,
@@ -1505,11 +1505,11 @@
       "it": "Buin va Miandasht",
       "zh-CN": "布因·瓦·米安达什特",
       "tr": "Buin va Miandasht",
-      "ru": "Buin va Miandasht",
+      "ru": "Буин-и-Миандешт",
       "uk": "Буїн ва Міандашт",
       "pl": "Buin va Miandasht",
       "hi": "Buin va Miandasht",
-      "ar": "Buin va Miandasht"
+      "ar": "بوئين و مياندشت"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T17:11:50",
@@ -5532,7 +5532,7 @@
     "created_at": "2019-10-06T10:39:03",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q664115"
   },
   {
     "id": 134702,
@@ -5629,7 +5629,7 @@
     "latitude": "27.55520000",
     "longitude": "52.88360000",
     "native": "مهر",
-    "population": 35000,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Mohr",
@@ -7084,7 +7084,6 @@
       "ru": "Каср-э-канд",
       "uk": "Каср-е-канд",
       "pl": "Qasr-e-qand",
-      "hi": "Qasr-ए-qand",
       "ar": "قصر قند"
     },
     "created_at": "2019-10-06T10:39:03",
@@ -8622,7 +8621,7 @@
     "latitude": "32.31667000",
     "longitude": "50.80000000",
     "native": "شهرکرد",
-    "population": 315980,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Shahrekord",
@@ -8812,7 +8811,7 @@
     "created_at": "2019-10-06T10:39:03",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2610702"
   },
   {
     "id": 134790,
@@ -8894,7 +8893,7 @@
     "created_at": "2019-10-06T10:39:03",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2778889"
   },
   {
     "id": 134795,
@@ -9032,7 +9031,7 @@
     "latitude": "35.53333000",
     "longitude": "51.15000000",
     "native": "بهارستان",
-    "population": 79023,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Baharestan",
@@ -9181,7 +9180,7 @@
     "created_at": "2019-10-06T10:39:03",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q213133"
   },
   {
     "id": 134807,
@@ -9237,7 +9236,7 @@
     "latitude": "30.56667000",
     "longitude": "50.20000000",
     "native": "بهبهان",
-    "population": 180593,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Behbahan",
@@ -9714,7 +9713,7 @@
     "created_at": "2019-10-06T10:39:03",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1180764"
   },
   {
     "id": 134838,
@@ -9934,7 +9933,7 @@
     "latitude": "28.48685000",
     "longitude": "51.56182000",
     "native": "دشتی",
-    "population": 2725,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Dashti",
@@ -10136,8 +10135,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "30.70000000",
-    "longitude": "52.40000000",
+    "latitude": "30.89885000",
+    "longitude": "52.69701000",
     "native": "اقلید",
     "population": 44341,
     "timezone": "Asia/Tehran",
@@ -10165,7 +10164,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q720415"
   },
   {
     "id": 134858,
@@ -10944,7 +10943,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2570951"
   },
   {
     "id": 134885,
@@ -11067,7 +11066,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q889013"
   },
   {
     "id": 134893,
@@ -11242,8 +11241,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "38.83343000",
-    "longitude": "45.91680000",
+    "latitude": "38.93788000",
+    "longitude": "45.63329000",
     "native": "جلفا",
     "population": 8810,
     "timezone": "Asia/Tehran",
@@ -11271,7 +11270,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q720079"
   },
   {
     "id": 134899,
@@ -11845,7 +11844,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1270545"
   },
   {
     "id": 134921,
@@ -12050,7 +12049,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1278071"
   },
   {
     "id": 134930,
@@ -12185,8 +12184,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "33.88333000",
-    "longitude": "51.28333000",
+    "latitude": "33.98237000",
+    "longitude": "51.42769000",
     "native": "کاشان",
     "population": 304487,
     "timezone": "Asia/Tehran",
@@ -12214,7 +12213,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q240475"
   },
   {
     "id": 134937,
@@ -12296,7 +12295,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2416601"
   },
   {
     "id": 134940,
@@ -12472,8 +12471,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "32.41667000",
-    "longitude": "49.16667000",
+    "latitude": "32.32981000",
+    "longitude": "49.09324000",
     "native": "لالی",
     "population": 18473,
     "timezone": "Asia/Tehran",
@@ -12501,7 +12500,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q585002"
   },
   {
     "id": 134946,
@@ -13075,7 +13074,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q720048"
   },
   {
     "id": 134966,
@@ -13128,8 +13127,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "39.41669000",
-    "longitude": "44.58336000",
+    "latitude": "39.28992000",
+    "longitude": "44.46035000",
     "native": "ماکو",
     "population": 46581,
     "timezone": "Asia/Tehran",
@@ -13157,7 +13156,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q720318"
   },
   {
     "id": 134968,
@@ -13239,7 +13238,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2715420"
   },
   {
     "id": 134971,
@@ -13500,7 +13499,7 @@
     "latitude": "38.00000000",
     "longitude": "48.08333000",
     "native": "نیر",
-    "population": 1740,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Nir",
@@ -13620,8 +13619,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "37.95005000",
-    "longitude": "45.88340000",
+    "latitude": "37.91504000",
+    "longitude": "46.12258000",
     "native": "اسکو",
     "population": 18459,
     "timezone": "Asia/Tehran",
@@ -13649,7 +13648,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q719770"
   },
   {
     "id": 134993,
@@ -13784,8 +13783,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "34.20000000",
-    "longitude": "45.63333000",
+    "latitude": "34.51560000",
+    "longitude": "45.57910000",
     "native": "قصر شیرین",
     "population": 18473,
     "timezone": "Asia/Tehran",
@@ -13813,7 +13812,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q8139321"
   },
   {
     "id": 135003,
@@ -14100,7 +14099,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2630596"
   },
   {
     "id": 135017,
@@ -14428,7 +14427,7 @@
     "created_at": "2019-10-06T10:39:04",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q889017"
   },
   {
     "id": 135029,
@@ -14768,8 +14767,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "33.90000000",
-    "longitude": "49.30000000",
+    "latitude": "33.93132000",
+    "longitude": "49.40629000",
     "native": "شازند",
     "population": 21181,
     "timezone": "Asia/Tehran",
@@ -14797,7 +14796,7 @@
     "created_at": "2019-10-06T10:39:05",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q888678"
   },
   {
     "id": 135051,
@@ -14920,7 +14919,7 @@
     "created_at": "2019-10-06T10:39:05",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2620766"
   },
   {
     "id": 135055,
@@ -14932,8 +14931,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "36.93333000",
-    "longitude": "49.90000000",
+    "latitude": "37.15328000",
+    "longitude": "49.87136000",
     "native": "سیاهکل",
     "population": 19924,
     "timezone": "Asia/Tehran",
@@ -14961,7 +14960,7 @@
     "created_at": "2019-10-06T10:39:05",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2280675"
   },
   {
     "id": 135056,
@@ -15576,7 +15575,7 @@
     "created_at": "2019-10-06T10:39:05",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q793611"
   },
   {
     "id": 135090,
@@ -15629,8 +15628,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "31.91667000",
-    "longitude": "49.98333000",
+    "latitude": "31.83027000",
+    "longitude": "49.86756000",
     "native": "ایذه",
     "population": 119399,
     "timezone": "Asia/Tehran",
@@ -15658,7 +15657,7 @@
     "created_at": "2019-10-06T10:39:05",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q430308"
   },
   {
     "id": 135094,
@@ -15957,8 +15956,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "27.45000000",
-    "longitude": "52.73333000",
+    "latitude": "27.47383000",
+    "longitude": "52.60782000",
     "native": "عسلویه",
     "population": 13557,
     "timezone": "Asia/Tehran",
@@ -15986,7 +15985,7 @@
     "created_at": "2019-10-06T10:39:05",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q643944"
   },
   {
     "id": 135104,
@@ -17585,7 +17584,7 @@
     "created_at": "2019-10-06T10:39:05",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2423427"
   },
   {
     "id": 135146,
@@ -22151,7 +22150,7 @@
     "latitude": "34.26027778",
     "longitude": "48.82083333",
     "native": "دارچم",
-    "population": 176573,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Darcham",
@@ -22643,7 +22642,7 @@
     "latitude": "34.88194444",
     "longitude": "48.51472222",
     "native": "ده پیاز",
-    "population": 528256,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Deh Piaz",
@@ -24180,7 +24179,7 @@
       "ru": "Gol Darreh-ye Anuch",
       "uk": "Гол Дарре-є Анух",
       "pl": "Gol Darreh-ye Anuch",
-      "hi": "Gol Darreh-ye Anuch",
+      "hi": "गोल दर्रेह-ए अनूच",
       "ar": "جول دره-يي أنوش"
     },
     "created_at": "2021-05-31T06:23:07",
@@ -34533,7 +34532,7 @@
     "latitude": "34.80750000",
     "longitude": "48.57027778",
     "native": "شورین",
-    "population": 514102,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Sheverin",
@@ -37751,7 +37750,7 @@
       "ru": "Запон",
       "uk": "Запон",
       "pl": "Zapon",
-      "hi": "Zapón",
+      "hi": "ज़ापोन",
       "ar": "زابون"
     },
     "created_at": "2021-05-31T06:23:07",
@@ -39472,7 +39471,7 @@
     "created_at": "2022-08-28T05:37:24",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4359042"
   },
   {
     "id": 150144,
@@ -40086,7 +40085,7 @@
     "created_at": "2022-08-28T05:37:24",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q1531107"
   },
   {
     "id": 150159,
@@ -40675,7 +40674,7 @@
     "latitude": "36.40591310",
     "longitude": "45.36209820",
     "native": "میرآباد",
-    "population": 668,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Mirabad",
@@ -41985,7 +41984,7 @@
     "latitude": "33.52890960",
     "longitude": "52.21336130",
     "native": "مهاباد",
-    "population": 236849,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Mahabad",
@@ -42880,7 +42879,7 @@
     "latitude": "32.66581050",
     "longitude": "51.02359710",
     "native": "رضوانشهر",
-    "population": 19519,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Rezvanshahr",
@@ -44168,11 +44167,11 @@
       "it": "Jowsheqan va Kamu",
       "zh-CN": "乔谢坎·瓦·卡穆",
       "tr": "Jowsheqan va Kamu",
-      "ru": "Jowsheqan va Kamu",
+      "ru": "Джоушекан-и-Каму",
       "uk": "Джоушекан ва Каму",
       "pl": "Jowsheqan va Kamu",
       "hi": "Jowsheqan va Kamu",
-      "ar": "Jowsheqan va Kamu"
+      "ar": "جوشقان و كامو"
     },
     "created_at": "2022-08-28T05:37:24",
     "updated_at": "2025-12-02T16:59:27",
@@ -45791,7 +45790,7 @@
     "latitude": "35.89154410",
     "longitude": "50.60591340",
     "native": "تنکمان",
-    "population": 213388,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Tankaman",
@@ -46349,7 +46348,7 @@
     "created_at": "2022-08-28T05:37:24",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4365440"
   },
   {
     "id": 150312,
@@ -46716,7 +46715,7 @@
     "created_at": "2022-08-28T05:37:24",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q862686"
   },
   {
     "id": 150321,
@@ -47044,7 +47043,7 @@
     "created_at": "2022-08-28T05:37:24",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5001519"
   },
   {
     "id": 150329,
@@ -47975,7 +47974,6 @@
       "fr": "Ahmadabad-E Mostowfi",
       "ja": "アフマダーバード-エ・モストウフィ",
       "it": "Ahmadabad-E Mostowfi",
-      "zh-CN": "艾哈迈达巴德-E Mostowfi",
       "tr": "Ahmedabad-E Mostowfi",
       "ru": "Ахмадабад-И-Мостоуфи",
       "uk": "Ахмадабад-Е Мостоуфі",
@@ -52260,7 +52258,7 @@
     "latitude": "34.56989720",
     "longitude": "60.09881910",
     "native": "خواف",
-    "population": 138972,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Khaf",
@@ -53650,7 +53648,7 @@
     "latitude": "36.04380680",
     "longitude": "58.67441650",
     "native": "عشق آباد",
-    "population": 3965,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Eshqabad",
@@ -54578,7 +54576,7 @@
     "created_at": "2022-08-28T05:37:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4667264"
   },
   {
     "id": 150514,
@@ -58020,7 +58018,7 @@
     "created_at": "2022-08-28T05:37:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q888688"
   },
   {
     "id": 150599,
@@ -58593,7 +58591,7 @@
     "created_at": "2022-08-28T05:37:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q2112814"
   },
   {
     "id": 150613,
@@ -61266,7 +61264,7 @@
     "latitude": "29.28302900",
     "longitude": "51.92782400",
     "native": "بالده",
-    "population": 970,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Baladeh",
@@ -62701,7 +62699,7 @@
     "latitude": "36.22255030",
     "longitude": "50.17574060",
     "native": "محمدیه",
-    "population": 1309,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Mohammadiyeh",
@@ -63219,7 +63217,7 @@
     "created_at": "2022-08-28T05:37:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q4364301"
   },
   {
     "id": 150726,
@@ -65105,7 +65103,7 @@
     "created_at": "2022-08-28T05:37:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q5786459"
   },
   {
     "id": 150772,
@@ -65925,7 +65923,7 @@
     "created_at": "2022-08-28T05:37:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q4841765"
+    "wikiDataId": "Q4363045"
   },
   {
     "id": 150792,
@@ -71425,7 +71423,7 @@
     "latitude": "36.78277800",
     "longitude": "50.87222200",
     "native": "خرم‌آباد",
-    "population": 373416,
+    "population": null,
     "timezone": "Asia/Tehran",
     "translations": {
       "br": "Khorramabad",
@@ -73185,8 +73183,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "33.93541290",
-    "longitude": "49.33569190",
+    "latitude": "33.87938000",
+    "longitude": "49.53193000",
     "native": "شهباز",
     "population": null,
     "timezone": "Asia/Tehran",
@@ -73214,7 +73212,7 @@
     "created_at": "2022-08-28T05:37:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q565396"
   },
   {
     "id": 150971,
@@ -75057,7 +75055,7 @@
     "created_at": "2022-08-28T05:37:25",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q919547"
   },
   {
     "id": 151016,

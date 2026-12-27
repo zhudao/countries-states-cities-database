@@ -54,7 +54,8 @@
     "latitude": "36.56667000",
     "longitude": "128.71667000",
     "native": "안동시",
-    "population": null,
+    "population": 151125,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Andong",
@@ -200,7 +201,7 @@
       "ru": "Аньян-си",
       "uk": "Аньян-сі",
       "pl": "Anyang-si",
-      "hi": "आन्यांग-si",
+      "hi": "आन्यांग",
       "ar": "أنيانغ سي"
     },
     "created_at": "2019-10-06T10:07:45",
@@ -594,7 +595,8 @@
     "latitude": "37.50440000",
     "longitude": "126.76625000",
     "native": "부천시",
-    "population": null,
+    "population": 753300,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Bucheon-si",
@@ -656,7 +658,6 @@
       "ru": "Бук-гу",
       "uk": "Бук-гу",
       "pl": "Buk-gu",
-      "hi": "Buk-गू",
       "ar": "بوك-غو"
     },
     "created_at": "2019-10-06T10:07:45",
@@ -698,7 +699,6 @@
       "ru": "Бук-гу",
       "uk": "Бук-гу",
       "pl": "Buk-gu",
-      "hi": "Buk-गू",
       "ar": "بوك-غو"
     },
     "created_at": "2019-10-06T10:07:45",
@@ -887,7 +887,7 @@
     "latitude": "35.54145000",
     "longitude": "128.49506000",
     "native": "창녕",
-    "population": 74668,
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Changnyeong",
@@ -929,7 +929,8 @@
     "latitude": "35.50822000",
     "longitude": "128.49020000",
     "native": "창녕군",
-    "population": null,
+    "population": 53955,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Changnyeong-gun",
@@ -1134,7 +1135,8 @@
     "latitude": "36.80488000",
     "longitude": "127.19431000",
     "native": "천안시",
-    "population": null,
+    "population": 667381,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Cheonan-si",
@@ -1947,7 +1949,7 @@
     "latitude": "35.50470000",
     "longitude": "129.41860000",
     "native": "동구",
-    "population": 343398,
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Dong-gu",
@@ -2008,7 +2010,7 @@
       "ru": "Тондэмунгу",
       "uk": "Тондемун-гу",
       "pl": "Dongdaemun-gu",
-      "hi": "Dongdaemun-gu",
+      "hi": "दोंगडेमुन ज़िला",
       "ar": "دونغ ديمون غو"
     },
     "created_at": "2019-10-06T10:07:45",
@@ -2696,7 +2698,7 @@
     "latitude": "37.83101000",
     "longitude": "127.51059000",
     "native": "가평",
-    "population": 61976,
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Gapyeong",
@@ -2737,7 +2739,8 @@
     "latitude": "37.83080000",
     "longitude": "127.51522000",
     "native": "가평군",
-    "population": null,
+    "population": 61861,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Gapyeong-gun",
@@ -3110,7 +3113,8 @@
     "latitude": "36.14481000",
     "longitude": "128.11157000",
     "native": "김천시",
-    "population": null,
+    "population": 131986,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Gimcheon",
@@ -3152,7 +3156,8 @@
     "latitude": "35.25000000",
     "longitude": "128.86667000",
     "native": "김해시",
-    "population": null,
+    "population": 533221,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Gimhae-si",
@@ -3236,7 +3241,8 @@
     "latitude": "37.63637000",
     "longitude": "126.69270000",
     "native": "김포시",
-    "population": null,
+    "population": 483716,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Gimpo-si",
@@ -3310,7 +3316,8 @@
     "latitude": "36.77179000",
     "longitude": "127.81426000",
     "native": "괴산군",
-    "population": null,
+    "population": 36884,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Goesan-gun",
@@ -3745,7 +3752,7 @@
       "ru": "Гуми-си",
       "uk": "Кумі-сі",
       "pl": "Gumi-si",
-      "hi": "गूमी-si",
+      "hi": "गुमी",
       "ar": "غومي-سي"
     },
     "created_at": "2019-10-06T10:07:46",
@@ -3767,7 +3774,8 @@
     "latitude": "37.34261000",
     "longitude": "126.92149000",
     "native": "군포시",
-    "population": null,
+    "population": 248585,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Gunpo-si",
@@ -3995,7 +4003,6 @@
       "ru": "Куро",
       "uk": "Гуро-гу",
       "pl": "Guro-gu",
-      "hi": "Guro, गुजरात",
       "ar": "جورو غو"
     },
     "created_at": "2019-10-06T10:07:46",
@@ -4266,7 +4273,8 @@
     "latitude": "37.40329000",
     "longitude": "127.29855000",
     "native": "광주시",
-    "population": null,
+    "population": 402165,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Gwangju-si",
@@ -4308,7 +4316,8 @@
     "latitude": "37.44435000",
     "longitude": "126.86499000",
     "native": "광명시",
-    "population": null,
+    "population": 303494,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Gwangmyeong-si",
@@ -4886,7 +4895,8 @@
     "latitude": "37.53895000",
     "longitude": "127.21250000",
     "native": "하남시",
-    "population": null,
+    "population": 327126,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Hanam",
@@ -5669,7 +5679,7 @@
     "latitude": "35.61306000",
     "longitude": "127.27944000",
     "native": "임실",
-    "population": 25693,
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Imsil",
@@ -5711,7 +5721,8 @@
     "latitude": "35.62160000",
     "longitude": "127.23187000",
     "native": "임실군",
-    "population": null,
+    "population": 25378,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Imsil-gun",
@@ -6284,7 +6295,8 @@
     "latitude": "35.83333000",
     "longitude": "127.15000000",
     "native": "전주시",
-    "population": null,
+    "population": 616983,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Jeonju",
@@ -6367,7 +6379,8 @@
     "latitude": "35.80472000",
     "longitude": "127.47579000",
     "native": "진안군",
-    "population": null,
+    "population": 25116,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "ko": "진안군",
@@ -6408,7 +6421,8 @@
     "latitude": "36.88281000",
     "longitude": "127.42768000",
     "native": "진천군",
-    "population": null,
+    "population": 85599,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Jincheon-gun",
@@ -6896,7 +6910,7 @@
     "latitude": "35.43333000",
     "longitude": "126.70000000",
     "native": "고창",
-    "population": 72996,
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Koch'ang",
@@ -6937,12 +6951,12 @@
     "parent_id": 65341,
     "latitude": "36.81083000",
     "longitude": "127.79472000",
-    "native": "고산",
-    "population": 44461,
+    "native": "괴산",
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Koesan",
-      "ko": "고산",
+      "ko": "괴산",
       "pt-BR": "Koesan",
       "pt": "Koesan",
       "nl": "Koesan",
@@ -6951,9 +6965,9 @@
       "de": "Koesan",
       "es": "Koesan",
       "fr": "Koesan",
-      "ja": "越山",
+      "ja": "槐山",
       "it": "Koesan",
-      "zh-CN": "科埃桑",
+      "zh-CN": "槐山",
       "tr": "Koesan",
       "ru": "Коесан",
       "uk": "Коесан",
@@ -7247,7 +7261,6 @@
       "ru": "Мапхогу",
       "uk": "Округ Мапо",
       "pl": "Mapo-gu",
-      "hi": "Mapo, गुजरात",
       "ar": "منطقة مابو"
     },
     "created_at": "2019-10-06T10:07:46",
@@ -7682,7 +7695,8 @@
     "latitude": "36.58755000",
     "longitude": "128.18624000",
     "native": "문경시",
-    "population": null,
+    "population": 64574,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Mungyeong",
@@ -8015,7 +8029,8 @@
     "latitude": "35.44821000",
     "longitude": "127.38007000",
     "native": "남원",
-    "population": null,
+    "population": 73169,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Namwon",
@@ -8098,7 +8113,8 @@
     "latitude": "37.65217000",
     "longitude": "127.24010000",
     "native": "남양주시",
-    "population": null,
+    "population": 727388,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Namyangju-si",
@@ -8264,7 +8280,8 @@
     "latitude": "36.19774000",
     "longitude": "127.12143000",
     "native": "논산시",
-    "population": null,
+    "population": 105438,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Nonsan-si",
@@ -8472,7 +8489,8 @@
     "latitude": "37.16230000",
     "longitude": "127.05246000",
     "native": "오산시",
-    "population": null,
+    "population": 257161,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Osan",
@@ -8534,7 +8552,7 @@
       "ru": "Паджу-си",
       "uk": "Паджу-сі",
       "pl": "Paju-si",
-      "hi": "पाजू-si",
+      "hi": "पजू",
       "ar": "باجو-سي"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -9160,7 +9178,6 @@
       "ru": "Сасанг-гу",
       "uk": "Сасанг-гу",
       "pl": "Sasang-gu",
-      "hi": "Sasang-गू",
       "ar": "ساسانغ-غو"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -9244,7 +9261,6 @@
       "ru": "Со-гу",
       "uk": "Со-гу",
       "pl": "Seo-gu",
-      "hi": "Seo-गू",
       "ar": "سيو جو"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -9286,7 +9302,6 @@
       "ru": "Со-гу",
       "uk": "Со-гу",
       "pl": "Seo-gu",
-      "hi": "Seo-गू",
       "ar": "سيو جو"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -9327,7 +9342,6 @@
       "ru": "Со-гу",
       "uk": "Со-гу",
       "pl": "Seo-gu",
-      "hi": "Seo-गू",
       "ar": "سيو جو"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -9410,7 +9424,6 @@
       "ru": "Сочо-гу",
       "uk": "Сочхо-гу",
       "pl": "Seocho-gu",
-      "hi": "Seocho-गू",
       "ar": "سيوتشو-غو"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -9578,7 +9591,6 @@
       "ru": "Сондон (район)",
       "uk": "Сондон-гу",
       "pl": "Seongdong-gu",
-      "hi": "Seongdong-गू",
       "ar": "منطقة سيونغ-دونغ"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -9703,7 +9715,7 @@
       "ru": "Соннам-си",
       "uk": "Соннам-сі",
       "pl": "Seongnam-si",
-      "hi": "सियॉन्गनाम-si",
+      "hi": "सिओंगनाम",
       "ar": "سيونغنام-سي"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -9766,7 +9778,8 @@
     "latitude": "36.78518000",
     "longitude": "126.46568000",
     "native": "서산시",
-    "population": null,
+    "population": 170488,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Seosan",
@@ -9932,7 +9945,8 @@
     "latitude": "34.83107000",
     "longitude": "126.09872000",
     "native": "신안군",
-    "population": null,
+    "population": 42281,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Sinan-gun",
@@ -10613,7 +10627,7 @@
       "zh-CN": "唐津",
       "tr": "Tangjin",
       "ru": "Танджин",
-      "uk": "Tangjin",
+      "uk": "Танджін",
       "pl": "Tangjin",
       "hi": "तांगजिन",
       "ar": "تانغجين"
@@ -10739,7 +10753,7 @@
       "ru": "Ыйджонбу-си",
       "uk": "Ійджонбу",
       "pl": "Uijeongbu-si",
-      "hi": "यूजियान्गबु-si",
+      "hi": "उइजेओंगबु",
       "ar": "أويجيونغبو-سي"
     },
     "created_at": "2019-10-06T10:07:47",
@@ -10853,7 +10867,7 @@
       "pt": "Uiwang-si",
       "nl": "Uiwang-si",
       "hr": "Uiwang-si",
-      "fa": "Uiwang-si",
+      "fa": "اووانگ",
       "de": "Uiwang-si",
       "es": "Uiwang-si",
       "fr": "Uiwang-si",
@@ -11256,7 +11270,8 @@
     "latitude": "37.32104000",
     "longitude": "127.92132000",
     "native": "원주시",
-    "population": null,
+    "population": 366183,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Wonju-si",
@@ -11381,7 +11396,7 @@
     "latitude": "38.10583000",
     "longitude": "127.98944000",
     "native": "양구",
-    "population": 24027,
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Yanggu",
@@ -11423,7 +11438,8 @@
     "latitude": "38.10160000",
     "longitude": "127.98555000",
     "native": "양구군",
-    "population": null,
+    "population": 20377,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Yanggu-gun",
@@ -11502,7 +11518,7 @@
     "latitude": "37.81732000",
     "longitude": "127.04600000",
     "native": "양주시",
-    "population": 479141,
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Yangju",
@@ -11544,7 +11560,7 @@
     "latitude": "37.48972000",
     "longitude": "127.49056000",
     "native": "양평",
-    "population": 83367,
+    "population": null,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Yangp'yŏng",
@@ -11749,7 +11765,8 @@
     "latitude": "37.29562000",
     "longitude": "127.63668000",
     "native": "여주시",
-    "population": null,
+    "population": 112994,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Yeoju",
@@ -12017,7 +12034,6 @@
       "ru": "Ёндынпо",
       "uk": "Йондинпхо-гу",
       "pl": "Yeongdeungpo-gu",
-      "hi": "Yeongdeungpo गुजरात",
       "ar": "يونغديونغبو-غو"
     },
     "created_at": "2019-10-06T10:07:48",
@@ -12493,7 +12509,8 @@
     "latitude": "36.68218000",
     "longitude": "126.79592000",
     "native": "예산군",
-    "population": null,
+    "population": 77712,
+    "population_year": 2026,
     "timezone": "Asia/Seoul",
     "translations": {
       "br": "Yesan-gun",
@@ -12555,7 +12572,7 @@
       "ru": "Йонгинь-си",
       "uk": "Йонгін-сі",
       "pl": "Yongin-si",
-      "hi": "यॉन्गिन-si",
+      "hi": "यॉन्गिन",
       "ar": "يونغين-سي"
     },
     "created_at": "2019-10-06T10:07:48",
@@ -12596,7 +12613,6 @@
       "ru": "Ёнсан-дон",
       "uk": "Йонсан-дон",
       "pl": "Yongsan-dong",
-      "hi": "Yongsan-डोंग",
       "ar": "يونغسان دونغ"
     },
     "created_at": "2019-10-06T10:07:48",
@@ -12680,7 +12696,6 @@
       "ru": "Юсон-гу",
       "uk": "Юсон-гу",
       "pl": "Yuseong-gu",
-      "hi": "Yuseong, गुजरात",
       "ar": "يوسونغ-غو"
     },
     "created_at": "2019-10-06T10:07:48",

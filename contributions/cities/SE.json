@@ -670,7 +670,7 @@
     "latitude": "60.24167000",
     "longitude": "18.41667000",
     "native": "Anneberg",
-    "population": 1469,
+    "population": null,
     "timezone": "Europe/Stockholm",
     "translations": {
       "br": "Anneberg",
@@ -8344,7 +8344,7 @@
       "ru": "Гульспонг",
       "uk": "Гульспонґ",
       "pl": "Gullspång",
-      "hi": "Gullspang",
+      "hi": "गुलस्पोंग",
       "ar": "غولسبونغ"
     },
     "created_at": "2019-10-06T10:17:56",
@@ -10793,7 +10793,7 @@
       "ru": "Хускварна",
       "uk": "Гускварна",
       "pl": "Huskvarna",
-      "hi": "Husqvarna",
+      "hi": "हुस्कवार्णा",
       "ar": "هوسكفارنا"
     },
     "created_at": "2019-10-06T10:17:57",
@@ -18657,7 +18657,7 @@
       "ru": "Мёльндаль",
       "uk": "Мельндаль",
       "pl": "Mölndal",
-      "hi": "Molndal",
+      "hi": "मोल्नडाल",
       "ar": "مولندال"
     },
     "created_at": "2019-10-06T10:17:58",
@@ -21875,7 +21875,6 @@
       "ru": "Ронеа",
       "uk": "Ранео",
       "pl": "Råneå",
-      "hi": "Råneå में",
       "ar": "راني"
     },
     "created_at": "2019-10-06T10:17:59",
@@ -22678,7 +22677,7 @@
       "ru": "Шёбу",
       "uk": "Шьобу",
       "pl": "Sjöbo",
-      "hi": "Sjobo",
+      "hi": "शोबो",
       "ar": "سيوبو"
     },
     "created_at": "2019-10-06T10:17:59",
@@ -23500,7 +23499,7 @@
     "latitude": "59.93333000",
     "longitude": "18.48333000",
     "native": "Skänninge",
-    "population": 3374,
+    "population": null,
     "timezone": "Europe/Stockholm",
     "translations": {
       "br": "Skänninge",
@@ -24221,7 +24220,7 @@
     "latitude": "59.42804000",
     "longitude": "17.95093000",
     "native": "Sollentuna",
-    "population": 139606,
+    "population": null,
     "timezone": "Europe/Stockholm",
     "translations": {
       "br": "Sollentuna",
@@ -24642,7 +24641,7 @@
     "latitude": "58.48333000",
     "longitude": "15.06667000",
     "native": "Stenstorp",
-    "population": 1823,
+    "population": null,
     "timezone": "Europe/Stockholm",
     "translations": {
       "br": "Stenstorp",
@@ -32148,7 +32147,7 @@
     "latitude": "58.23333000",
     "longitude": "13.65000000",
     "native": "Åkarp",
-    "population": 6394,
+    "population": null,
     "timezone": "Europe/Stockholm",
     "translations": {
       "br": "Åkarp",
