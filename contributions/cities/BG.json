@@ -729,7 +729,7 @@
     "timezone": "Europe/Sofia",
     "translations": {
       "br": "Batak",
-      "ko": "바탁어",
+      "ko": "바탁",
       "pt-BR": "Batak",
       "pt": "Batak",
       "nl": "Batak",
@@ -997,7 +997,6 @@
       "ru": "Белово",
       "uk": "Белово",
       "pl": "Bełowo",
-      "hi": "केमरोवो",
       "ar": "بيلوفو"
     },
     "created_at": "2019-10-06T09:29:28",
@@ -2787,7 +2786,6 @@
     "timezone": "Europe/Sofia",
     "translations": {
       "br": "Dragoman",
-      "ko": "통역",
       "pt-BR": "Dragoman",
       "pt": "Dragoman",
       "nl": "Dragoman",
@@ -2803,8 +2801,8 @@
       "ru": "Драгоман",
       "uk": "Драгоман",
       "pl": "Dragoman",
-      "hi": "दुभाषिया",
-      "ar": "دراغومان"
+      "ar": "دراغومان",
+      "hi": "ड्रागोमान"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T14:39:31",
@@ -3375,7 +3373,6 @@
     "timezone": "Europe/Sofia",
     "translations": {
       "br": "General Toshevo",
-      "ko": "토셰보 장군",
       "pt-BR": "General Toševo",
       "pt": "General Toševo",
       "nl": "General Toshevo",
@@ -3895,7 +3892,6 @@
       "ru": "Харманли",
       "uk": "Харманли",
       "pl": "Charmanli",
-      "hi": "वार्ना",
       "ar": "الخرمانية"
     },
     "created_at": "2019-10-06T09:29:29",
@@ -4147,7 +4143,6 @@
       "ru": "Исперих",
       "uk": "Ісперих",
       "pl": "Isperich",
-      "hi": "सोफिया",
       "ar": "إسبيريه"
     },
     "created_at": "2019-10-06T09:29:29",
@@ -4777,8 +4772,7 @@
       "ru": "Китен",
       "uk": "Китен",
       "pl": "Kiten",
-      "hi": "किटेन",
-      "ar": "قطة صغيرة"
+      "hi": "किटेन"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T14:39:31",
@@ -4819,8 +4813,7 @@
       "ru": "Китен",
       "uk": "Кітен",
       "pl": "Kiten",
-      "hi": "किटेन",
-      "ar": "قطة صغيرة"
+      "hi": "किटेन"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T14:39:31",
@@ -5071,7 +5064,7 @@
       "ru": "Костинброд",
       "uk": "Костинброд",
       "pl": "Kostinbrod",
-      "hi": "सोफिया",
+      "hi": "कोस्टिनब्रॉड",
       "ar": "كوستينبرود"
     },
     "created_at": "2019-10-06T09:29:29",
@@ -6571,7 +6564,7 @@
       "pt-BR": "Nessebar",
       "pt": "Nessebar",
       "nl": "Nesebar",
-      "hr": "Nеsebăr",
+      "hr": "Nesebăr",
       "fa": "نسبار",
       "de": "Nessebar",
       "es": "Nesebar",
@@ -6845,7 +6838,7 @@
   },
   {
     "id": 9413,
-    "name": "Obshtina Alfatar",
+    "name": "Alfatar Municipality",
     "state_id": 4708,
     "state_code": "19",
     "country_id": 34,
@@ -6886,7 +6879,7 @@
   },
   {
     "id": 9414,
-    "name": "Obshtina Anton",
+    "name": "Anton Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -6927,7 +6920,7 @@
   },
   {
     "id": 9415,
-    "name": "Obshtina Antonovo",
+    "name": "Antonovo Municipality",
     "state_id": 4714,
     "state_code": "25",
     "country_id": 34,
@@ -6968,7 +6961,7 @@
   },
   {
     "id": 9416,
-    "name": "Obshtina Ardino",
+    "name": "Ardino Municipality",
     "state_id": 4702,
     "state_code": "09",
     "country_id": 34,
@@ -7041,8 +7034,7 @@
       "ru": "Община Асеновград",
       "uk": "Община Асеновград",
       "pl": "Obshtina Asenovgrad",
-      "hi": "ओब्श्टिना असेनोवग्राद",
-      "ar": "مستشفى أسينوفغراد"
+      "hi": "ओब्श्टिना असेनोवग्राद"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T16:59:27",
@@ -7051,7 +7043,7 @@
   },
   {
     "id": 9418,
-    "name": "Obshtina Avren",
+    "name": "Avren Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -7092,7 +7084,7 @@
   },
   {
     "id": 9419,
-    "name": "Obshtina Aytos",
+    "name": "Aytos Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -7133,7 +7125,7 @@
   },
   {
     "id": 9420,
-    "name": "Obshtina Balchik",
+    "name": "Balchik Municipality",
     "state_id": 4718,
     "state_code": "08",
     "country_id": 34,
@@ -7174,7 +7166,7 @@
   },
   {
     "id": 9421,
-    "name": "Obshtina Banite",
+    "name": "Banite Municipality",
     "state_id": 4694,
     "state_code": "21",
     "country_id": 34,
@@ -7215,7 +7207,7 @@
   },
   {
     "id": 9422,
-    "name": "Obshtina Bansko",
+    "name": "Bansko Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -7256,7 +7248,7 @@
   },
   {
     "id": 9423,
-    "name": "Obshtina Batak",
+    "name": "Batak Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -7297,7 +7289,7 @@
   },
   {
     "id": 9424,
-    "name": "Obshtina Belene",
+    "name": "Belene Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -7338,7 +7330,7 @@
   },
   {
     "id": 9425,
-    "name": "Obshtina Belitsa",
+    "name": "Belitsa Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -7379,7 +7371,7 @@
   },
   {
     "id": 9426,
-    "name": "Obshtina Belogradchik",
+    "name": "Belogradchik Municipality",
     "state_id": 4697,
     "state_code": "05",
     "country_id": 34,
@@ -7420,7 +7412,7 @@
   },
   {
     "id": 9427,
-    "name": "Obshtina Beloslav",
+    "name": "Beloslav Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -7462,7 +7454,7 @@
   },
   {
     "id": 9428,
-    "name": "Obshtina Belovo",
+    "name": "Belovo Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -7504,7 +7496,7 @@
   },
   {
     "id": 9429,
-    "name": "Obshtina Blagoevgrad",
+    "name": "Blagoevgrad Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -7535,8 +7527,7 @@
       "ru": "Община Благоевград",
       "uk": "Община Благоєвград",
       "pl": "Obshtina Blagoevgrad",
-      "hi": "ओब्श्टिना ब्लागोएवग्राद",
-      "ar": "مستشفى بلاغويفغراد"
+      "hi": "ओब्श्टिना ब्लागोएवग्राद"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T17:11:50",
@@ -7545,7 +7536,7 @@
   },
   {
     "id": 9430,
-    "name": "Obshtina Boboshevo",
+    "name": "Boboshevo Municipality",
     "state_id": 4703,
     "state_code": "10",
     "country_id": 34,
@@ -7586,7 +7577,7 @@
   },
   {
     "id": 9431,
-    "name": "Obshtina Bobov Dol",
+    "name": "Bobov Dol Municipality",
     "state_id": 4703,
     "state_code": "10",
     "country_id": 34,
@@ -7658,8 +7649,7 @@
       "ru": "Община Болярово",
       "uk": "Община Болярово",
       "pl": "Obshtina Bolyarovo",
-      "hi": "ओब्श्टिना बोल्यारोवो",
-      "ar": "مستشفى بولياروفو"
+      "hi": "ओब्श्टिना बोल्यारोवो"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T16:59:27",
@@ -7668,7 +7658,7 @@
   },
   {
     "id": 9433,
-    "name": "Obshtina Borino",
+    "name": "Borino Municipality",
     "state_id": 4694,
     "state_code": "21",
     "country_id": 34,
@@ -7751,7 +7741,7 @@
   },
   {
     "id": 9435,
-    "name": "Obshtina Borovo",
+    "name": "Borovo Municipality",
     "state_id": 4713,
     "state_code": "18",
     "country_id": 34,
@@ -7792,7 +7782,7 @@
   },
   {
     "id": 9436,
-    "name": "Obshtina Botevgrad",
+    "name": "Botevgrad Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -7823,8 +7813,7 @@
       "ru": "Община Ботевград",
       "uk": "Община Ботевград",
       "pl": "Obshtina Botevgrad",
-      "hi": "ओब्श्टिना बोटेवग्राद",
-      "ar": "مستشفى بوتيفغراد"
+      "hi": "ओब्श्टिना बोटेवग्राद"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T16:59:27",
@@ -7833,7 +7822,7 @@
   },
   {
     "id": 9437,
-    "name": "Obshtina Boychinovtsi",
+    "name": "Boychinovtsi Municipality",
     "state_id": 4696,
     "state_code": "12",
     "country_id": 34,
@@ -7874,7 +7863,7 @@
   },
   {
     "id": 9438,
-    "name": "Obshtina Boynitsa",
+    "name": "Boynitsa Municipality",
     "state_id": 4697,
     "state_code": "05",
     "country_id": 34,
@@ -7915,7 +7904,7 @@
   },
   {
     "id": 9439,
-    "name": "Obshtina Bozhurishte",
+    "name": "Bozhurishte Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -7956,7 +7945,7 @@
   },
   {
     "id": 9440,
-    "name": "Obshtina Bratsigovo",
+    "name": "Bratsigovo Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -7987,8 +7976,7 @@
       "ru": "Община Брацигово",
       "uk": "Община Брацигово",
       "pl": "Obshtina Bratsigovo",
-      "hi": "ओब्श्टिना ब्रात्सिगोवो",
-      "ar": "مستشفى براتسيغوفو"
+      "hi": "ओब्श्टिना ब्रात्सिगोवो"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T16:59:27",
@@ -8024,7 +8012,7 @@
       "fr": "Obshtina Bratya Daskalovi",
       "ja": "オブシュティナ・ブラティア・ダスカロヴィ",
       "it": "Obshtina Bratya Daskalovi",
-      "zh-CN": "达斯卡洛维兄弟会",
+      "zh-CN": "达斯卡洛夫兄弟市镇",
       "tr": "Obshtina Bratya Daskalovi",
       "ru": "Братя-Даскалови",
       "uk": "Община Брати Даскалови",
@@ -8039,7 +8027,7 @@
   },
   {
     "id": 9442,
-    "name": "Obshtina Burgas",
+    "name": "Burgas Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -8072,7 +8060,7 @@
       "uk": "Община Бургас",
       "pl": "Obshtina Burgas",
       "hi": "ओब्श्टिना बर्गास",
-      "ar": "مستشفى بورغاس"
+      "ar": "بلدية برغاس"
     },
     "created_at": "2019-10-06T09:29:29",
     "updated_at": "2025-12-02T16:59:27",
@@ -8123,7 +8111,7 @@
   },
   {
     "id": 9444,
-    "name": "Obshtina Byala",
+    "name": "Byala Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -8164,7 +8152,7 @@
   },
   {
     "id": 9445,
-    "name": "Obshtina Chavdar",
+    "name": "Chavdar Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -8205,7 +8193,7 @@
   },
   {
     "id": 9446,
-    "name": "Obshtina Chelopech",
+    "name": "Chelopech Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -8288,7 +8276,7 @@
   },
   {
     "id": 9448,
-    "name": "Obshtina Chernoochene",
+    "name": "Chernoochene Municipality",
     "state_id": 4702,
     "state_code": "09",
     "country_id": 34,
@@ -8329,7 +8317,7 @@
   },
   {
     "id": 9449,
-    "name": "Obshtina Cherven Bryag",
+    "name": "Cherven Bryag Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -8370,7 +8358,7 @@
   },
   {
     "id": 9450,
-    "name": "Obshtina Chiprovtsi",
+    "name": "Chiprovtsi Municipality",
     "state_id": 4696,
     "state_code": "12",
     "country_id": 34,
@@ -8452,7 +8440,7 @@
   },
   {
     "id": 9452,
-    "name": "Obshtina Dalgopol",
+    "name": "Dalgopol Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -8524,8 +8512,7 @@
       "ru": "Община Девин",
       "uk": "Община Девін",
       "pl": "Obshtina Devin",
-      "hi": "ओब्श्टिना डेविन",
-      "ar": "طبيبة الأطفال ديفين"
+      "hi": "ओब्श्टिना डेविन"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -8534,7 +8521,7 @@
   },
   {
     "id": 9454,
-    "name": "Obshtina Devnya",
+    "name": "Devnya Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -8575,7 +8562,7 @@
   },
   {
     "id": 9455,
-    "name": "Obshtina Dimitrovgrad",
+    "name": "Dimitrovgrad Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -8606,8 +8593,7 @@
       "ru": "Община Димитровград",
       "uk": "Община Димитровград",
       "pl": "Obshtina Dimitrovgrad",
-      "hi": "ओब्श्टिना दिमित्रोवग्राद",
-      "ar": "مستشفى ديميتروفغراد"
+      "hi": "ओब्श्टिना दिमित्रोवग्राद"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -8616,7 +8602,7 @@
   },
   {
     "id": 9456,
-    "name": "Obshtina Dimovo",
+    "name": "Dimovo Municipality",
     "state_id": 4697,
     "state_code": "05",
     "country_id": 34,
@@ -8698,7 +8684,7 @@
   },
   {
     "id": 9458,
-    "name": "Obshtina Dobrich-Selska",
+    "name": "Dobrichka Municipality",
     "state_id": 4718,
     "state_code": "08",
     "country_id": 34,
@@ -8739,7 +8725,7 @@
   },
   {
     "id": 9459,
-    "name": "Obshtina Dolna Banya",
+    "name": "Dolna Banya Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -8780,7 +8766,7 @@
   },
   {
     "id": 9460,
-    "name": "Obshtina Dolna Mitropolia",
+    "name": "Dolna Mitropoliya Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -8821,7 +8807,7 @@
   },
   {
     "id": 9461,
-    "name": "Obshtina Dolni Chiflik",
+    "name": "Dolni Chiflik Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -8862,7 +8848,7 @@
   },
   {
     "id": 9462,
-    "name": "Obshtina Dolni Dabnik",
+    "name": "Dolni Dabnik Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -8903,7 +8889,7 @@
   },
   {
     "id": 9463,
-    "name": "Obshtina Dospat",
+    "name": "Dospat Municipality",
     "state_id": 4694,
     "state_code": "21",
     "country_id": 34,
@@ -8944,7 +8930,7 @@
   },
   {
     "id": 9464,
-    "name": "Obshtina Dragoman",
+    "name": "Dragoman Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -8985,7 +8971,7 @@
   },
   {
     "id": 9465,
-    "name": "Obshtina Dryanovo",
+    "name": "Dryanovo Municipality",
     "state_id": 4693,
     "state_code": "07",
     "country_id": 34,
@@ -9018,7 +9004,7 @@
       "uk": "Община Дряново",
       "pl": "Obshtina Dryanovo",
       "hi": "ओब्श्टिना ड्रियानोवो",
-      "ar": "مستشفى دريانوفو"
+      "ar": "بلدية دريانوفو"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -9027,7 +9013,7 @@
   },
   {
     "id": 9466,
-    "name": "Obshtina Dulovo",
+    "name": "Dulovo Municipality",
     "state_id": 4708,
     "state_code": "19",
     "country_id": 34,
@@ -9068,7 +9054,7 @@
   },
   {
     "id": 9467,
-    "name": "Obshtina Dupnitsa",
+    "name": "Dupnitsa Municipality",
     "state_id": 4703,
     "state_code": "10",
     "country_id": 34,
@@ -9109,7 +9095,7 @@
   },
   {
     "id": 9468,
-    "name": "Obshtina Dve Mogili",
+    "name": "Dve Mogili Municipality",
     "state_id": 4713,
     "state_code": "18",
     "country_id": 34,
@@ -9150,7 +9136,7 @@
   },
   {
     "id": 9469,
-    "name": "Obshtina Dzhebel",
+    "name": "Dzhebel Municipality",
     "state_id": 4702,
     "state_code": "09",
     "country_id": 34,
@@ -9191,7 +9177,7 @@
   },
   {
     "id": 9470,
-    "name": "Obshtina Elena",
+    "name": "Elena Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -9222,8 +9208,7 @@
       "ru": "Община Елена",
       "uk": "Община Олена",
       "pl": "Obshtina Elena",
-      "hi": "ओब्श्टिना एलेना",
-      "ar": "طبيبة إيلينا"
+      "hi": "ओब्श्टिना एलेना"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -9273,7 +9258,7 @@
   },
   {
     "id": 9472,
-    "name": "Obshtina Elin Pelin",
+    "name": "Elin Pelin Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -9314,7 +9299,7 @@
   },
   {
     "id": 9473,
-    "name": "Obshtina Etropole",
+    "name": "Etropole Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -9355,7 +9340,7 @@
   },
   {
     "id": 9474,
-    "name": "Obshtina Gabrovo",
+    "name": "Gabrovo Municipality",
     "state_id": 4693,
     "state_code": "07",
     "country_id": 34,
@@ -9437,7 +9422,7 @@
   },
   {
     "id": 9476,
-    "name": "Obshtina Garmen",
+    "name": "Garmen Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -9478,7 +9463,7 @@
   },
   {
     "id": 9477,
-    "name": "Obshtina General Toshevo",
+    "name": "General Toshevo Municipality",
     "state_id": 4718,
     "state_code": "08",
     "country_id": 34,
@@ -9504,7 +9489,7 @@
       "fr": "Obshtina General Toshevo",
       "ja": "オブシュティナ・ジェネラル・トシェヴォ",
       "it": "Obshtina General Toshevo",
-      "zh-CN": "托舍沃将军",
+      "zh-CN": "托舍夫将军市镇",
       "tr": "Obshtina General Toshevo",
       "ru": "Община Генерал Тошево",
       "uk": "Община Генерал Тошево",
@@ -9519,7 +9504,7 @@
   },
   {
     "id": 9478,
-    "name": "Obshtina Georgi Damyanovo",
+    "name": "Georgi Damyanovo Municipality",
     "state_id": 4696,
     "state_code": "12",
     "country_id": 34,
@@ -9560,7 +9545,7 @@
   },
   {
     "id": 9479,
-    "name": "Obshtina Glavinitsa",
+    "name": "Glavinitsa Municipality",
     "state_id": 4708,
     "state_code": "19",
     "country_id": 34,
@@ -9601,7 +9586,7 @@
   },
   {
     "id": 9480,
-    "name": "Obshtina Gorna Malina",
+    "name": "Gorna Malina Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -9642,7 +9627,7 @@
   },
   {
     "id": 9481,
-    "name": "Obshtina Gorna Oryahovitsa",
+    "name": "Gorna Oryahovitsa Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -9683,7 +9668,7 @@
   },
   {
     "id": 9482,
-    "name": "Obshtina Gotse Delchev",
+    "name": "Gotse Delchev Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -9724,7 +9709,7 @@
   },
   {
     "id": 9483,
-    "name": "Obshtina Gramada",
+    "name": "Gramada Municipality",
     "state_id": 4697,
     "state_code": "05",
     "country_id": 34,
@@ -9755,8 +9740,7 @@
       "ru": "Община Грамада",
       "uk": "Община Грамада",
       "pl": "Obshtina Gramada",
-      "hi": "ओब्श्टिना ग्रामाडा",
-      "ar": "مدرسة جرامادا"
+      "hi": "ओब्श्टिना ग्रामाडा"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T17:11:50",
@@ -9765,7 +9749,7 @@
   },
   {
     "id": 9484,
-    "name": "Obshtina Gulyantsi",
+    "name": "Gulyantsi Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -9848,7 +9832,7 @@
   },
   {
     "id": 9486,
-    "name": "Obshtina Harmanli",
+    "name": "Harmanli Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -9889,7 +9873,7 @@
   },
   {
     "id": 9487,
-    "name": "Obshtina Haskovo",
+    "name": "Haskovo Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -9971,7 +9955,7 @@
   },
   {
     "id": 9489,
-    "name": "Obshtina Hisarya",
+    "name": "Hisarya Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -10002,8 +9986,7 @@
       "ru": "Община Хисаря",
       "uk": "Община Хісаря",
       "pl": "Obshtina Hisarya",
-      "hi": "ओब्श्टिना हिसार्या",
-      "ar": "مدرسة هيساريا"
+      "hi": "ओब्श्टिना हिसार्या"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -10012,7 +9995,7 @@
   },
   {
     "id": 9490,
-    "name": "Obshtina Iskar",
+    "name": "Iskar Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -10053,7 +10036,7 @@
   },
   {
     "id": 9491,
-    "name": "Obshtina Isperih",
+    "name": "Isperih Municipality",
     "state_id": 4698,
     "state_code": "17",
     "country_id": 34,
@@ -10094,7 +10077,7 @@
   },
   {
     "id": 9492,
-    "name": "Obshtina Ivanovo",
+    "name": "Ivanovo Municipality",
     "state_id": 4713,
     "state_code": "18",
     "country_id": 34,
@@ -10125,8 +10108,7 @@
       "ru": "Община Иваново",
       "uk": "Община Іваново",
       "pl": "Obshtina Ivanovo",
-      "hi": "ओब्श्टिना इवानोवो",
-      "ar": "مستشفى إيفانوفو"
+      "hi": "ओब्श्टिना इवानोवो"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -10135,7 +10117,7 @@
   },
   {
     "id": 9493,
-    "name": "Obshtina Ivaylovgrad",
+    "name": "Ivaylovgrad Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -10166,8 +10148,7 @@
       "ru": "Община Ивайловград",
       "uk": "Община Івайловград",
       "pl": "Obshtina Ivaylovgrad",
-      "hi": "ओब्श्टिना इवायलोवग्राद",
-      "ar": "مستشفى إيفايلوفغراد"
+      "hi": "ओब्श्टिना इवायलोवग्राद"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -10176,7 +10157,7 @@
   },
   {
     "id": 9494,
-    "name": "Obshtina Kaloyanovo",
+    "name": "Kaloyanovo Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -10217,7 +10198,7 @@
   },
   {
     "id": 9495,
-    "name": "Obshtina Kameno",
+    "name": "Kameno Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -10258,7 +10239,7 @@
   },
   {
     "id": 9496,
-    "name": "Obshtina Kardzhali",
+    "name": "Kardzhali Municipality",
     "state_id": 4702,
     "state_code": "09",
     "country_id": 34,
@@ -10299,7 +10280,7 @@
   },
   {
     "id": 9497,
-    "name": "Obshtina Karlovo",
+    "name": "Karlovo Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -10330,8 +10311,7 @@
       "ru": "Община Карлово",
       "uk": "Община Карлово",
       "pl": "Obshtina Karlovo",
-      "hi": "ओब्श्टिना कार्लोवो",
-      "ar": "مستشفى كارلوفو"
+      "hi": "ओब्श्टिना कार्लोवो"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -10340,7 +10320,7 @@
   },
   {
     "id": 9498,
-    "name": "Obshtina Karnobat",
+    "name": "Karnobat Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -10381,7 +10361,7 @@
   },
   {
     "id": 9499,
-    "name": "Obshtina Kavarna",
+    "name": "Kavarna Municipality",
     "state_id": 4718,
     "state_code": "08",
     "country_id": 34,
@@ -10422,7 +10402,7 @@
   },
   {
     "id": 9500,
-    "name": "Obshtina Kaynardzha",
+    "name": "Kaynardzha Municipality",
     "state_id": 4708,
     "state_code": "19",
     "country_id": 34,
@@ -10463,7 +10443,7 @@
   },
   {
     "id": 9501,
-    "name": "Obshtina Kazanlŭk",
+    "name": "Kazanlak Municipality",
     "state_id": 4707,
     "state_code": "24",
     "country_id": 34,
@@ -10504,7 +10484,7 @@
   },
   {
     "id": 9502,
-    "name": "Obshtina Kirkovo",
+    "name": "Kirkovo Municipality",
     "state_id": 4702,
     "state_code": "09",
     "country_id": 34,
@@ -10545,7 +10525,7 @@
   },
   {
     "id": 9503,
-    "name": "Obshtina Knezha",
+    "name": "Knezha Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -10586,7 +10566,7 @@
   },
   {
     "id": 9504,
-    "name": "Obshtina Kocherinovo",
+    "name": "Kocherinovo Municipality",
     "state_id": 4703,
     "state_code": "10",
     "country_id": 34,
@@ -10617,8 +10597,7 @@
       "ru": "Община Кочериново",
       "uk": "Община Кочериново",
       "pl": "Obshtina Kocherinovo",
-      "hi": "ओब्श्टिना कोचेरिनोवो",
-      "ar": "مستشفى كوشيرينوفو"
+      "hi": "ओब्श्टिना कोचेरिनोवो"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T17:11:50",
@@ -10627,7 +10606,7 @@
   },
   {
     "id": 9505,
-    "name": "Obshtina Koprivshtitsa",
+    "name": "Koprivshtitsa Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -10668,7 +10647,7 @@
   },
   {
     "id": 9506,
-    "name": "Obshtina Kostenets",
+    "name": "Kostenets Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -10709,7 +10688,7 @@
   },
   {
     "id": 9507,
-    "name": "Obshtina Kostinbrod",
+    "name": "Kostinbrod Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -10750,7 +10729,7 @@
   },
   {
     "id": 9508,
-    "name": "Obshtina Kotel",
+    "name": "Kotel Municipality",
     "state_id": 4700,
     "state_code": "20",
     "country_id": 34,
@@ -10782,8 +10761,7 @@
       "ru": "Община Котел",
       "uk": "Община Котел",
       "pl": "Obshtina Kotel",
-      "hi": "ओब्श्टिना कोटेल",
-      "ar": "كنيسة الحائط الغربي"
+      "hi": "ओब्श्टिना कोटेल"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -10833,7 +10811,7 @@
   },
   {
     "id": 9510,
-    "name": "Obshtina Kozloduy",
+    "name": "Kozloduy Municipality",
     "state_id": 4711,
     "state_code": "06",
     "country_id": 34,
@@ -10874,7 +10852,7 @@
   },
   {
     "id": 9511,
-    "name": "Obshtina Kresna",
+    "name": "Kresna Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -10915,7 +10893,7 @@
   },
   {
     "id": 9512,
-    "name": "Obshtina Krichim",
+    "name": "Krichim Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -10988,8 +10966,7 @@
       "ru": "Община Криводол",
       "uk": "Община Криводол",
       "pl": "Obshtina Krivodol",
-      "hi": "ओब्श्टिना क्रिवोडोल",
-      "ar": "مستشفى كريفودول"
+      "hi": "ओब्श्टिना क्रिवोडोल"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -10998,7 +10975,7 @@
   },
   {
     "id": 9514,
-    "name": "Obshtina Krushari",
+    "name": "Krushari Municipality",
     "state_id": 4718,
     "state_code": "08",
     "country_id": 34,
@@ -11039,7 +11016,7 @@
   },
   {
     "id": 9515,
-    "name": "Obshtina Kubrat",
+    "name": "Kubrat Municipality",
     "state_id": 4698,
     "state_code": "17",
     "country_id": 34,
@@ -11081,7 +11058,7 @@
   },
   {
     "id": 9516,
-    "name": "Obshtina Kuklen",
+    "name": "Kuklen Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -11122,7 +11099,7 @@
   },
   {
     "id": 9517,
-    "name": "Obshtina Kula",
+    "name": "Kula Municipality",
     "state_id": 4697,
     "state_code": "05",
     "country_id": 34,
@@ -11163,7 +11140,7 @@
   },
   {
     "id": 9518,
-    "name": "Obshtina Kyustendil",
+    "name": "Kyustendil Municipality",
     "state_id": 4703,
     "state_code": "10",
     "country_id": 34,
@@ -11205,7 +11182,7 @@
   },
   {
     "id": 9519,
-    "name": "Obshtina Laki",
+    "name": "Laki Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -11246,7 +11223,7 @@
   },
   {
     "id": 9520,
-    "name": "Obshtina Lesichovo",
+    "name": "Lesichovo Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -11287,7 +11264,7 @@
   },
   {
     "id": 9521,
-    "name": "Obshtina Levski",
+    "name": "Levski Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -11328,7 +11305,7 @@
   },
   {
     "id": 9522,
-    "name": "Obshtina Lom",
+    "name": "Lom Municipality",
     "state_id": 4696,
     "state_code": "12",
     "country_id": 34,
@@ -11369,7 +11346,7 @@
   },
   {
     "id": 9523,
-    "name": "Obshtina Lovech",
+    "name": "Lovech Municipality",
     "state_id": 4710,
     "state_code": "11",
     "country_id": 34,
@@ -11410,7 +11387,7 @@
   },
   {
     "id": 9524,
-    "name": "Obshtina Loznitsa",
+    "name": "Loznitsa Municipality",
     "state_id": 4698,
     "state_code": "17",
     "country_id": 34,
@@ -11451,7 +11428,7 @@
   },
   {
     "id": 9525,
-    "name": "Obshtina Lyaskovets",
+    "name": "Lyaskovets Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -11533,7 +11510,7 @@
   },
   {
     "id": 9527,
-    "name": "Obshtina Madzharovo",
+    "name": "Madzharovo Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -11615,7 +11592,7 @@
   },
   {
     "id": 9529,
-    "name": "Obshtina Malko Tarnovo",
+    "name": "Malko Tarnovo Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -11656,7 +11633,7 @@
   },
   {
     "id": 9530,
-    "name": "Obshtina Maritsa",
+    "name": "Maritsa Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -11738,7 +11715,7 @@
   },
   {
     "id": 9532,
-    "name": "Obshtina Mineralni Bani",
+    "name": "Mineralni Bani Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -11764,7 +11741,7 @@
       "fr": "Obshtina Mineralni Bani",
       "ja": "オブシュティナ・ミネラルニ・バニ",
       "it": "Obshtina Mineralni Bani",
-      "zh-CN": "奥布什蒂纳矿产",
+      "zh-CN": "米内拉尔尼巴尼市镇",
       "tr": "Obshtina Mineralni Bani",
       "ru": "Obshtina Mineralni Bani",
       "uk": "Община Мінеральні Бані",
@@ -11779,7 +11756,7 @@
   },
   {
     "id": 9533,
-    "name": "Obshtina Mirkovo",
+    "name": "Mirkovo Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -11861,7 +11838,7 @@
   },
   {
     "id": 9535,
-    "name": "Obshtina Momchilgrad",
+    "name": "Momchilgrad Municipality",
     "state_id": 4702,
     "state_code": "09",
     "country_id": 34,
@@ -11902,7 +11879,7 @@
   },
   {
     "id": 9536,
-    "name": "Obshtina Montana",
+    "name": "Montana Municipality",
     "state_id": 4696,
     "state_code": "12",
     "country_id": 34,
@@ -11984,7 +11961,7 @@
   },
   {
     "id": 9538,
-    "name": "Obshtina Nesebar",
+    "name": "Nesebar Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -12015,8 +11992,7 @@
       "ru": "Община Несебр",
       "uk": "Община Несебр",
       "pl": "Obshtina Nesebar",
-      "hi": "ओब्श्टिना नेसेबार",
-      "ar": "مستشفى نيسيبار"
+      "hi": "ओब्श्टिना नेसेबार"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -12025,7 +12001,7 @@
   },
   {
     "id": 9539,
-    "name": "Obshtina Nevestino",
+    "name": "Nevestino Municipality",
     "state_id": 4703,
     "state_code": "10",
     "country_id": 34,
@@ -12097,8 +12073,7 @@
       "ru": "Община Николаево",
       "uk": "Община Миколаєво",
       "pl": "Obshtina Nikolaevo",
-      "hi": "ओब्श्टिना निकोलाएवो",
-      "ar": "مستشفى نيكولاييفو"
+      "hi": "ओब्श्टिना निकोलाएवो"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -12107,7 +12082,7 @@
   },
   {
     "id": 9541,
-    "name": "Obshtina Nikopol",
+    "name": "Nikopol Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -12148,7 +12123,7 @@
   },
   {
     "id": 9542,
-    "name": "Obshtina Nova Zagora",
+    "name": "Nova Zagora Municipality",
     "state_id": 4700,
     "state_code": "20",
     "country_id": 34,
@@ -12189,7 +12164,7 @@
   },
   {
     "id": 9543,
-    "name": "Obshtina Omurtag",
+    "name": "Omurtag Municipality",
     "state_id": 4714,
     "state_code": "25",
     "country_id": 34,
@@ -12230,7 +12205,7 @@
   },
   {
     "id": 9544,
-    "name": "Obshtina Opaka",
+    "name": "Opaka Municipality",
     "state_id": 4714,
     "state_code": "25",
     "country_id": 34,
@@ -12271,7 +12246,7 @@
   },
   {
     "id": 9545,
-    "name": "Obshtina Opan",
+    "name": "Opan Municipality",
     "state_id": 4707,
     "state_code": "24",
     "country_id": 34,
@@ -12343,8 +12318,7 @@
       "ru": "Община Оряхово",
       "uk": "Община Оряхово",
       "pl": "Obshtina Oryahovo",
-      "hi": "ओब्श्टिना ओर्याहोवो",
-      "ar": "مستشفى أورياهوفو"
+      "hi": "ओब्श्टिना ओर्याहोवो"
     },
     "created_at": "2019-10-06T09:29:30",
     "updated_at": "2025-12-02T16:59:27",
@@ -12353,7 +12327,7 @@
   },
   {
     "id": 9547,
-    "name": "Obshtina Panagyurishte",
+    "name": "Panagyurishte Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -12395,7 +12369,7 @@
   },
   {
     "id": 9548,
-    "name": "Obshtina Parvomay",
+    "name": "Parvomay Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -12477,7 +12451,7 @@
   },
   {
     "id": 9550,
-    "name": "Obshtina Pavlikeni",
+    "name": "Pavlikeni Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -12518,7 +12492,7 @@
   },
   {
     "id": 9551,
-    "name": "Obshtina Pazardzhik",
+    "name": "Pazardzhik Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -12559,7 +12533,7 @@
   },
   {
     "id": 9552,
-    "name": "Obshtina Pernik",
+    "name": "Pernik Municipality",
     "state_id": 4695,
     "state_code": "14",
     "country_id": 34,
@@ -12600,7 +12574,7 @@
   },
   {
     "id": 9553,
-    "name": "Obshtina Perushtitsa",
+    "name": "Perushtitsa Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -12641,7 +12615,7 @@
   },
   {
     "id": 9554,
-    "name": "Obshtina Peshtera",
+    "name": "Peshtera Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -12682,7 +12656,7 @@
   },
   {
     "id": 9555,
-    "name": "Obshtina Petrich",
+    "name": "Petrich Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -12723,7 +12697,7 @@
   },
   {
     "id": 9556,
-    "name": "Obshtina Pirdop",
+    "name": "Pirdop Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -12764,7 +12738,7 @@
   },
   {
     "id": 9557,
-    "name": "Obshtina Pleven",
+    "name": "Pleven Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -12796,8 +12770,7 @@
       "ru": "Община Плевен",
       "uk": "Община Плевен",
       "pl": "Obshtina Pleven",
-      "hi": "ओब्श्टिना प्लेवेन",
-      "ar": "مستشفى بليفين"
+      "hi": "ओब्श्टिना प्लेवेन"
     },
     "created_at": "2019-10-06T09:34:48",
     "updated_at": "2025-12-02T17:11:50",
@@ -12838,8 +12811,7 @@
       "ru": "Община Пловдив",
       "uk": "Община Пловдів",
       "pl": "Obshtina Plovdiv",
-      "hi": "ओब्श्टिना प्लोवदिव",
-      "ar": "مستشفى بلوفديف"
+      "hi": "ओब्श्टिना प्लोवदिव"
     },
     "created_at": "2019-10-06T09:34:48",
     "updated_at": "2025-12-02T16:59:27",
@@ -12848,7 +12820,7 @@
   },
   {
     "id": 9559,
-    "name": "Obshtina Polski Trambesh",
+    "name": "Polski Trambesh Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -12889,7 +12861,7 @@
   },
   {
     "id": 9560,
-    "name": "Obshtina Pomorie",
+    "name": "Pomorie Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -12930,7 +12902,7 @@
   },
   {
     "id": 9561,
-    "name": "Obshtina Popovo",
+    "name": "Popovo Municipality",
     "state_id": 4714,
     "state_code": "25",
     "country_id": 34,
@@ -12971,7 +12943,7 @@
   },
   {
     "id": 9562,
-    "name": "Obshtina Pordim",
+    "name": "Pordim Municipality",
     "state_id": 4706,
     "state_code": "15",
     "country_id": 34,
@@ -13012,7 +12984,7 @@
   },
   {
     "id": 9563,
-    "name": "Obshtina Pravets",
+    "name": "Pravets Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -13053,7 +13025,7 @@
   },
   {
     "id": 9564,
-    "name": "Obshtina Primorsko",
+    "name": "Primorsko Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -13094,7 +13066,7 @@
   },
   {
     "id": 9565,
-    "name": "Obshtina Provadia",
+    "name": "Provadia Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -13166,8 +13138,7 @@
       "ru": "Община Раднево",
       "uk": "Община Раднево",
       "pl": "Obshtina Radnevo",
-      "hi": "ओब्श्टिना राडनेवो",
-      "ar": "مستشفى رادنيفو"
+      "hi": "ओब्श्टिना राडनेवो"
     },
     "created_at": "2019-10-06T09:34:49",
     "updated_at": "2025-12-02T16:59:27",
@@ -13176,7 +13147,7 @@
   },
   {
     "id": 9567,
-    "name": "Obshtina Radomir",
+    "name": "Radomir Municipality",
     "state_id": 4695,
     "state_code": "14",
     "country_id": 34,
@@ -13217,7 +13188,7 @@
   },
   {
     "id": 9568,
-    "name": "Obshtina Rakitovo",
+    "name": "Rakitovo Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -13299,7 +13270,7 @@
   },
   {
     "id": 9570,
-    "name": "Obshtina Razgrad",
+    "name": "Razgrad Municipality",
     "state_id": 4698,
     "state_code": "17",
     "country_id": 34,
@@ -13340,7 +13311,7 @@
   },
   {
     "id": 9571,
-    "name": "Obshtina Razlog",
+    "name": "Razlog Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -13381,7 +13352,7 @@
   },
   {
     "id": 9572,
-    "name": "Obshtina Rila",
+    "name": "Rila Municipality",
     "state_id": 4703,
     "state_code": "10",
     "country_id": 34,
@@ -13422,7 +13393,7 @@
   },
   {
     "id": 9573,
-    "name": "Obshtina Rodopi",
+    "name": "Rodopi Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -13463,7 +13434,7 @@
   },
   {
     "id": 9574,
-    "name": "Obshtina Roman",
+    "name": "Roman Municipality",
     "state_id": 4711,
     "state_code": "06",
     "country_id": 34,
@@ -13545,7 +13516,7 @@
   },
   {
     "id": 9576,
-    "name": "Obshtina Ruse",
+    "name": "Ruse Municipality",
     "state_id": 4713,
     "state_code": "18",
     "country_id": 34,
@@ -13586,7 +13557,7 @@
   },
   {
     "id": 9577,
-    "name": "Obshtina Ruzhintsi",
+    "name": "Ruzhintsi Municipality",
     "state_id": 4697,
     "state_code": "05",
     "country_id": 34,
@@ -13627,7 +13598,7 @@
   },
   {
     "id": 9578,
-    "name": "Obshtina Sadovo",
+    "name": "Sadovo Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -13668,7 +13639,7 @@
   },
   {
     "id": 9579,
-    "name": "Obshtina Saedinenie",
+    "name": "Saedinenie Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -13709,7 +13680,7 @@
   },
   {
     "id": 9580,
-    "name": "Obshtina Samokov",
+    "name": "Samokov Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -13750,7 +13721,7 @@
   },
   {
     "id": 9581,
-    "name": "Obshtina Samuil",
+    "name": "Samuil Municipality",
     "state_id": 4698,
     "state_code": "17",
     "country_id": 34,
@@ -13792,7 +13763,7 @@
   },
   {
     "id": 9582,
-    "name": "Obshtina Sandanski",
+    "name": "Sandanski Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -13874,7 +13845,7 @@
   },
   {
     "id": 9584,
-    "name": "Obshtina Satovcha",
+    "name": "Satovcha Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -13915,7 +13886,7 @@
   },
   {
     "id": 9585,
-    "name": "Obshtina Septemvri",
+    "name": "Septemvri Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -13956,7 +13927,7 @@
   },
   {
     "id": 9586,
-    "name": "Obshtina Sevlievo",
+    "name": "Sevlievo Municipality",
     "state_id": 4693,
     "state_code": "07",
     "country_id": 34,
@@ -13988,8 +13959,7 @@
       "ru": "Община Севлиево",
       "uk": "Община Севлієво",
       "pl": "Obshtina Sevlievo",
-      "hi": "ओब्श्टिना सेवलीवो",
-      "ar": "مستشفى سيفليفو"
+      "hi": "ओब्श्टिना सेवलीवो"
     },
     "created_at": "2019-10-06T09:34:49",
     "updated_at": "2025-12-02T16:59:27",
@@ -13998,7 +13968,7 @@
   },
   {
     "id": 9587,
-    "name": "Obshtina Shabla",
+    "name": "Shabla Municipality",
     "state_id": 4718,
     "state_code": "08",
     "country_id": 34,
@@ -14039,7 +14009,7 @@
   },
   {
     "id": 9588,
-    "name": "Obshtina Silistra",
+    "name": "Silistra Municipality",
     "state_id": 4708,
     "state_code": "19",
     "country_id": 34,
@@ -14080,7 +14050,7 @@
   },
   {
     "id": 9589,
-    "name": "Obshtina Simitli",
+    "name": "Simitli Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -14121,7 +14091,7 @@
   },
   {
     "id": 9590,
-    "name": "Obshtina Sitovo",
+    "name": "Sitovo Municipality",
     "state_id": 4708,
     "state_code": "19",
     "country_id": 34,
@@ -14162,7 +14132,7 @@
   },
   {
     "id": 9591,
-    "name": "Obshtina Sliven",
+    "name": "Sliven Municipality",
     "state_id": 4700,
     "state_code": "20",
     "country_id": 34,
@@ -14203,7 +14173,7 @@
   },
   {
     "id": 9592,
-    "name": "Obshtina Slivnitsa",
+    "name": "Slivnitsa Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -14244,7 +14214,7 @@
   },
   {
     "id": 9593,
-    "name": "Obshtina Slivo Pole",
+    "name": "Slivo Pole Municipality",
     "state_id": 4713,
     "state_code": "18",
     "country_id": 34,
@@ -14264,7 +14234,7 @@
       "pt": "Obshtina Slivo Pole",
       "nl": "Obshtina Slivo Pole",
       "hr": "Obshtina Slivo Pole",
-      "fa": "قطب اسلیوو اوبشتینا",
+      "fa": "شهرستان اسلیوو پوله",
       "de": "Obshtina Slivo Pole",
       "es": "Obshtina Slivo Pole",
       "fr": "Obshtina Slivo Pole",
@@ -14285,7 +14255,7 @@
   },
   {
     "id": 9594,
-    "name": "Obshtina Smolyan",
+    "name": "Smolyan Municipality",
     "state_id": 4694,
     "state_code": "21",
     "country_id": 34,
@@ -14326,7 +14296,7 @@
   },
   {
     "id": 9595,
-    "name": "Obshtina Sopot",
+    "name": "Sopot Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -14367,7 +14337,7 @@
   },
   {
     "id": 9596,
-    "name": "Obshtina Sozopol",
+    "name": "Sozopol Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -14408,7 +14378,7 @@
   },
   {
     "id": 9597,
-    "name": "Obshtina Stamboliyski",
+    "name": "Stamboliyski Municipality",
     "state_id": 4701,
     "state_code": "16",
     "country_id": 34,
@@ -14449,7 +14419,7 @@
   },
   {
     "id": 9598,
-    "name": "Obshtina Stambolovo",
+    "name": "Stambolovo Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -14480,8 +14450,7 @@
       "ru": "Община Стамболово",
       "uk": "Община Стамболово",
       "pl": "Obshtina Stambolovo",
-      "hi": "ओब्श्टिना स्टंबोलोवो",
-      "ar": "مستشفى ستامبولوفو"
+      "hi": "ओब्श्टिना स्टंबोलोवो"
     },
     "created_at": "2019-10-06T09:34:49",
     "updated_at": "2025-12-02T16:59:27",
@@ -14572,7 +14541,7 @@
   },
   {
     "id": 9601,
-    "name": "Obshtina Strazhitsa",
+    "name": "Strazhitsa Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -14613,7 +14582,7 @@
   },
   {
     "id": 9602,
-    "name": "Obshtina Strelcha",
+    "name": "Strelcha Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -14654,7 +14623,7 @@
   },
   {
     "id": 9603,
-    "name": "Obshtina Strumyani",
+    "name": "Strumyani Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -14695,7 +14664,7 @@
   },
   {
     "id": 9604,
-    "name": "Obshtina Suhindol",
+    "name": "Suhindol Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -14736,7 +14705,7 @@
   },
   {
     "id": 9605,
-    "name": "Obshtina Sungurlare",
+    "name": "Sungurlare Municipality",
     "state_id": 4715,
     "state_code": "02",
     "country_id": 34,
@@ -14777,7 +14746,7 @@
   },
   {
     "id": 9606,
-    "name": "Obshtina Suvorovo",
+    "name": "Suvorovo Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -14808,8 +14777,7 @@
       "ru": "Община Суворово",
       "uk": "Община Суворово",
       "pl": "Obshtina Suvorovo",
-      "hi": "ओब्श्टिना सुवोरोवो",
-      "ar": "مستشفى سوفوروفو"
+      "hi": "ओब्श्टिना सुवोरोवो"
     },
     "created_at": "2019-10-06T09:34:49",
     "updated_at": "2025-12-02T16:59:27",
@@ -14818,7 +14786,7 @@
   },
   {
     "id": 9607,
-    "name": "Obshtina Svilengrad",
+    "name": "Svilengrad Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -14849,8 +14817,7 @@
       "ru": "Община Свиленград",
       "uk": "Община Свіленград",
       "pl": "Obshtina Svilengrad",
-      "hi": "ओब्श्टिना स्विलेनग्राद",
-      "ar": "مستشفى سفيلنغراد"
+      "hi": "ओब्श्टिना स्विलेनग्राद"
     },
     "created_at": "2019-10-06T09:34:49",
     "updated_at": "2025-12-02T16:59:27",
@@ -14859,7 +14826,7 @@
   },
   {
     "id": 9608,
-    "name": "Obshtina Svishtov",
+    "name": "Svishtov Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -14900,7 +14867,7 @@
   },
   {
     "id": 9609,
-    "name": "Obshtina Svoge",
+    "name": "Svoge Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -14941,7 +14908,7 @@
   },
   {
     "id": 9610,
-    "name": "Obshtina Targovishte",
+    "name": "Targovishte Municipality",
     "state_id": 4714,
     "state_code": "25",
     "country_id": 34,
@@ -14982,7 +14949,7 @@
   },
   {
     "id": 9611,
-    "name": "Obshtina Tervel",
+    "name": "Tervel Municipality",
     "state_id": 4718,
     "state_code": "08",
     "country_id": 34,
@@ -15023,7 +14990,7 @@
   },
   {
     "id": 9612,
-    "name": "Obshtina Teteven",
+    "name": "Teteven Municipality",
     "state_id": 4710,
     "state_code": "11",
     "country_id": 34,
@@ -15064,7 +15031,7 @@
   },
   {
     "id": 9613,
-    "name": "Obshtina Topolovgrad",
+    "name": "Topolovgrad Municipality",
     "state_id": 4704,
     "state_code": "26",
     "country_id": 34,
@@ -15095,8 +15062,7 @@
       "ru": "Община Тополовград",
       "uk": "Община Тополовград",
       "pl": "Obshtina Topolovgrad",
-      "hi": "ओब्श्टिना टोपोलोवग्राद",
-      "ar": "مستشفى توبولوفغراد"
+      "hi": "ओब्श्टिना टोपोलोवग्राद"
     },
     "created_at": "2019-10-06T09:34:50",
     "updated_at": "2025-12-02T16:59:27",
@@ -15147,7 +15113,7 @@
   },
   {
     "id": 9615,
-    "name": "Obshtina Tryavna",
+    "name": "Tryavna Municipality",
     "state_id": 4693,
     "state_code": "07",
     "country_id": 34,
@@ -15188,7 +15154,7 @@
   },
   {
     "id": 9616,
-    "name": "Obshtina Tsar Kaloyan",
+    "name": "Tsar Kaloyan Municipality",
     "state_id": 4698,
     "state_code": "17",
     "country_id": 34,
@@ -15229,7 +15195,7 @@
   },
   {
     "id": 9617,
-    "name": "Obshtina Tsenovo",
+    "name": "Tsenovo Municipality",
     "state_id": 4713,
     "state_code": "18",
     "country_id": 34,
@@ -15270,7 +15236,7 @@
   },
   {
     "id": 9618,
-    "name": "Obshtina Tundzha",
+    "name": "Tundzha Municipality",
     "state_id": 4716,
     "state_code": "28",
     "country_id": 34,
@@ -15311,7 +15277,7 @@
   },
   {
     "id": 9619,
-    "name": "Obshtina Tutrakan",
+    "name": "Tutrakan Municipality",
     "state_id": 4708,
     "state_code": "19",
     "country_id": 34,
@@ -15352,7 +15318,7 @@
   },
   {
     "id": 9620,
-    "name": "Obshtina Tvarditsa",
+    "name": "Tvarditsa Municipality",
     "state_id": 4700,
     "state_code": "20",
     "country_id": 34,
@@ -15393,7 +15359,7 @@
   },
   {
     "id": 9621,
-    "name": "Obshtina Ugarchin",
+    "name": "Ugarchin Municipality",
     "state_id": 4710,
     "state_code": "11",
     "country_id": 34,
@@ -15434,7 +15400,7 @@
   },
   {
     "id": 9622,
-    "name": "Obshtina Valchedram",
+    "name": "Valchedram Municipality",
     "state_id": 4696,
     "state_code": "12",
     "country_id": 34,
@@ -15475,7 +15441,7 @@
   },
   {
     "id": 9623,
-    "name": "Obshtina Valchidol",
+    "name": "Valchi Dol Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -15516,7 +15482,7 @@
   },
   {
     "id": 9624,
-    "name": "Obshtina Varna",
+    "name": "Varna Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -15557,7 +15523,7 @@
   },
   {
     "id": 9625,
-    "name": "Obshtina Varshets",
+    "name": "Varshets Municipality",
     "state_id": 4696,
     "state_code": "12",
     "country_id": 34,
@@ -15598,7 +15564,7 @@
   },
   {
     "id": 9626,
-    "name": "Obshtina Veliko Tŭrnovo",
+    "name": "Veliko Tarnovo Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -15639,7 +15605,7 @@
   },
   {
     "id": 9627,
-    "name": "Obshtina Velingrad",
+    "name": "Velingrad Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -15680,7 +15646,7 @@
   },
   {
     "id": 9628,
-    "name": "Obshtina Vetovo",
+    "name": "Vetovo Municipality",
     "state_id": 4713,
     "state_code": "18",
     "country_id": 34,
@@ -15721,7 +15687,7 @@
   },
   {
     "id": 9629,
-    "name": "Obshtina Vetrino",
+    "name": "Vetrino Municipality",
     "state_id": 4717,
     "state_code": "03",
     "country_id": 34,
@@ -15762,7 +15728,7 @@
   },
   {
     "id": 9630,
-    "name": "Obshtina Vidin",
+    "name": "Vidin Municipality",
     "state_id": 4697,
     "state_code": "05",
     "country_id": 34,
@@ -15845,7 +15811,7 @@
   },
   {
     "id": 9632,
-    "name": "Obshtina Yakimovo",
+    "name": "Yakimovo Municipality",
     "state_id": 4696,
     "state_code": "12",
     "country_id": 34,
@@ -15886,7 +15852,7 @@
   },
   {
     "id": 9633,
-    "name": "Obshtina Yakoruda",
+    "name": "Yakoruda Municipality",
     "state_id": 4699,
     "state_code": "01",
     "country_id": 34,
@@ -15969,7 +15935,7 @@
   },
   {
     "id": 9635,
-    "name": "Obshtina Zavet",
+    "name": "Zavet Municipality",
     "state_id": 4698,
     "state_code": "17",
     "country_id": 34,
@@ -16051,7 +16017,7 @@
   },
   {
     "id": 9637,
-    "name": "Obshtina Zlataritsa",
+    "name": "Zlataritsa Municipality",
     "state_id": 4709,
     "state_code": "04",
     "country_id": 34,
@@ -16092,7 +16058,7 @@
   },
   {
     "id": 9638,
-    "name": "Obshtina Zlatitsa",
+    "name": "Zlatitsa Municipality",
     "state_id": 4719,
     "state_code": "23",
     "country_id": 34,
@@ -16164,8 +16130,7 @@
       "ru": "Община Златоград",
       "uk": "Община Златоград",
       "pl": "Obshtina Zlatograd",
-      "hi": "ओब्श्टिना ज़्लाटोग्राद",
-      "ar": "مستشفى زلاتوغراد"
+      "hi": "ओब्श्टिना ज़्लाटोग्राद"
     },
     "created_at": "2019-10-06T09:34:50",
     "updated_at": "2025-12-02T16:59:27",
@@ -17534,7 +17499,6 @@
     "timezone": "Europe/Sofia",
     "translations": {
       "br": "Roman",
-      "ko": "로마 인",
       "pt-BR": "Roman",
       "pt": "Roman",
       "nl": "Roman",
@@ -17550,8 +17514,7 @@
       "ru": "Роман",
       "uk": "Роман",
       "pl": "Roman",
-      "hi": "रोमन",
-      "ar": "روماني"
+      "hi": "रोमन"
     },
     "created_at": "2019-10-06T09:34:50",
     "updated_at": "2025-12-02T17:11:50",
@@ -17676,7 +17639,7 @@
       "ru": "Русе",
       "uk": "Русе",
       "pl": "Ruse",
-      "hi": "रूस",
+      "hi": "रूसे",
       "ar": "روسه"
     },
     "created_at": "2019-10-06T09:34:50",
@@ -18064,7 +18027,7 @@
   },
   {
     "id": 9685,
-    "name": "Sarnitsa Obshtina",
+    "name": "Sarnitsa Municipality",
     "state_id": 4712,
     "state_code": "13",
     "country_id": 34,
@@ -18206,7 +18169,6 @@
     "timezone": "Europe/Sofia",
     "translations": {
       "br": "Septemvri",
-      "ko": "9월",
       "pt-BR": "Septemvri",
       "pt": "Septemvri",
       "nl": "Septemvri",
@@ -18684,8 +18646,7 @@
       "ru": "Сливо-Поле",
       "uk": "Сливо-Поле",
       "pl": "Sliwo pole",
-      "hi": "स्लिवो पोल",
-      "ar": "قطب سليفو"
+      "hi": "स्लिवो पोल"
     },
     "created_at": "2019-10-06T09:34:50",
     "updated_at": "2025-12-02T14:39:31",
@@ -18988,7 +18949,7 @@
   },
   {
     "id": 9707,
-    "name": "Stolichna Obshtina",
+    "name": "Stolichna Municipality",
     "state_id": 4705,
     "state_code": "22",
     "country_id": 34,
@@ -19440,7 +19401,6 @@
       "ru": "Свиштов",
       "uk": "Свіштов",
       "pl": "Swisztow",
-      "hi": "सोफिया",
       "ar": "سفيشتوف"
     },
     "created_at": "2019-10-06T09:34:50",
@@ -19734,7 +19694,6 @@
       "ru": "Трын",
       "uk": "Трин",
       "pl": "Tryn",
-      "hi": "लेन-देन",
       "ar": "تران"
     },
     "created_at": "2019-10-06T09:34:50",

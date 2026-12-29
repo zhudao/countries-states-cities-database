@@ -44,7 +44,7 @@
   },
   {
     "id": 105186,
-    "name": "Amphoe Ban Bueng",
+    "name": "Ban Bueng District",
     "state_id": 3513,
     "state_code": "20",
     "country_id": 219,
@@ -85,7 +85,7 @@
   },
   {
     "id": 105187,
-    "name": "Amphoe Ban Chang",
+    "name": "Ban Chang District",
     "state_id": 3518,
     "state_code": "21",
     "country_id": 219,
@@ -96,7 +96,6 @@
     "latitude": "12.73230000",
     "longitude": "101.04878000",
     "native": "อำเภอบ้านฉาง",
-    "population": 28204,
     "timezone": "Asia/Bangkok",
     "translations": {
       "br": "Amphoe Ban Chang",
@@ -126,7 +125,7 @@
   },
   {
     "id": 105189,
-    "name": "Amphoe Ban Dan Lan Hoi",
+    "name": "Ban Dan Lan Hoi District",
     "state_id": 3545,
     "state_code": "64",
     "country_id": 219,
@@ -331,7 +330,7 @@
   },
   {
     "id": 105223,
-    "name": "Amphoe Bang Bua Thong",
+    "name": "Bang Bua Thong District",
     "state_id": 3495,
     "state_code": "12",
     "country_id": 219,
@@ -494,7 +493,7 @@
   },
   {
     "id": 105233,
-    "name": "Amphoe Bang Nam Priao",
+    "name": "Bang Nam Priao District",
     "state_id": 3552,
     "state_code": "24",
     "country_id": 219,
@@ -535,7 +534,7 @@
   },
   {
     "id": 105234,
-    "name": "Amphoe Bang Pa-in",
+    "name": "Bang Pa-in District",
     "state_id": 3494,
     "state_code": "14",
     "country_id": 219,
@@ -617,7 +616,7 @@
   },
   {
     "id": 105236,
-    "name": "Amphoe Bang Pakong",
+    "name": "Bang Pakong District",
     "state_id": 3552,
     "state_code": "24",
     "country_id": 219,
@@ -740,7 +739,7 @@
   },
   {
     "id": 105244,
-    "name": "Amphoe Bang Saphan",
+    "name": "Bang Saphan District",
     "state_id": 3508,
     "state_code": "77",
     "country_id": 219,
@@ -781,7 +780,7 @@
   },
   {
     "id": 105246,
-    "name": "Amphoe Bang Yai",
+    "name": "Bang Yai District",
     "state_id": 3495,
     "state_code": "12",
     "country_id": 219,
@@ -904,7 +903,7 @@
   },
   {
     "id": 105253,
-    "name": "Amphoe Bo Rai",
+    "name": "Bo Rai District",
     "state_id": 3496,
     "state_code": "23",
     "country_id": 219,
@@ -986,7 +985,7 @@
   },
   {
     "id": 105261,
-    "name": "Amphoe Bueng Na Rang",
+    "name": "Bueng Na Rang District",
     "state_id": 3514,
     "state_code": "66",
     "country_id": 219,
@@ -1109,7 +1108,7 @@
   },
   {
     "id": 105269,
-    "name": "Amphoe Chai Badan",
+    "name": "Chai Badan District",
     "state_id": 3543,
     "state_code": "16",
     "country_id": 219,
@@ -1150,7 +1149,7 @@
   },
   {
     "id": 105270,
-    "name": "Amphoe Chai Buri",
+    "name": "Chai Buri District",
     "state_id": 3482,
     "state_code": "84",
     "country_id": 219,
@@ -1161,7 +1160,6 @@
     "latitude": "8.43883000",
     "longitude": "99.07721000",
     "native": "อำเภอชัยบุรี",
-    "population": 6126,
     "timezone": "Asia/Bangkok",
     "translations": {
       "br": "Amphoe Chai Buri",
@@ -1463,7 +1461,7 @@
       "fr": "Chang Klang",
       "ja": "チャンクラン地区",
       "it": "Chang Klang",
-      "zh-CN": "昌巴生区",
+      "zh-CN": "昌格朗县",
       "tr": "Chang Klang",
       "ru": "Ампхое Чанг Кланг",
       "uk": "Ампхо Чанг Кланг",
@@ -1478,7 +1476,7 @@
   },
   {
     "id": 105288,
-    "name": "Amphoe Chat Trakan",
+    "name": "Chat Trakan District",
     "state_id": 3506,
     "state_code": "65",
     "country_id": 219,
@@ -1560,7 +1558,7 @@
   },
   {
     "id": 105295,
-    "name": "Amphoe Chiang Khong",
+    "name": "Chiang Khong District",
     "state_id": 3498,
     "state_code": "57",
     "country_id": 219,
@@ -1601,7 +1599,7 @@
   },
   {
     "id": 105299,
-    "name": "Amphoe Chiang Saen",
+    "name": "Chiang Saen District",
     "state_id": 3498,
     "state_code": "57",
     "country_id": 219,
@@ -1683,7 +1681,7 @@
   },
   {
     "id": 105305,
-    "name": "Amphoe Chom Thong",
+    "name": "Chom Thong District",
     "state_id": 3491,
     "state_code": "50",
     "country_id": 219,
@@ -1709,7 +1707,7 @@
       "fr": "Amphoe Chom Thong",
       "ja": "チョムトン地区",
       "it": "Amphoe Chom Thong",
-      "zh-CN": "Chom Thong区",
+      "zh-CN": "宗通县",
       "tr": "Amphoe Chom Thong",
       "ru": "Ампхое Чом Тхонг",
       "pl": "Amphoe Chom Thong",
@@ -1846,7 +1844,7 @@
   },
   {
     "id": 105323,
-    "name": "Amphoe Doembang Nangbuat",
+    "name": "Doem Bang Nang Buat District",
     "state_id": 3524,
     "state_code": "72",
     "country_id": 219,
@@ -1911,7 +1909,7 @@
       "de": "Doi Lo",
       "es": "Doi Lo",
       "fr": "Doi Lo",
-      "ja": "ドイロ湾",
+      "ja": "ドーイロー郡",
       "it": "Doi Lo",
       "zh-CN": "堆洛",
       "tr": "Doi Lo",
@@ -2190,8 +2188,8 @@
     "translations": {
       "br": "Amphoe Galyani Vadhana",
       "ko": "암포에 갈리아니 바다나",
-      "pt-BR": "Anfiteatro Galyani Vadhana",
-      "pt": "Anfiteatro Galyani Vadhana",
+      "pt-BR": "Galyani Vadhana",
+      "pt": "Galyani Vadhana",
       "nl": "Amphoe Galyani Vadhana",
       "hr": "Amphoe Galyani Vadhana",
       "fa": "آمفوئه گالیانی وادانا",
@@ -2235,13 +2233,12 @@
       "pt": "Hot",
       "nl": "Hot",
       "hr": "Hot",
-      "fa": "آمفو داغ",
       "de": "Hot",
       "es": "Hot",
       "fr": "Hot",
       "ja": "アンフォホット",
       "it": "Hot",
-      "zh-CN": "热门区",
+      "zh-CN": "荷县",
       "tr": "Hot",
       "ru": "Ампхое Хот",
       "uk": "Амфо Гарячий",
@@ -2256,7 +2253,7 @@
   },
   {
     "id": 105352,
-    "name": "Amphoe Huai Khot",
+    "name": "Huai Khot District",
     "state_id": 3551,
     "state_code": "61",
     "country_id": 219,
@@ -2502,7 +2499,7 @@
   },
   {
     "id": 105374,
-    "name": "Amphoe Kao Liao",
+    "name": "Kao Liao District",
     "state_id": 3492,
     "state_code": "60",
     "country_id": 219,
@@ -2625,7 +2622,7 @@
   },
   {
     "id": 105380,
-    "name": "Amphoe Kathu",
+    "name": "Kathu District",
     "state_id": 3536,
     "state_code": "83",
     "country_id": 219,
@@ -2636,7 +2633,6 @@
     "latitude": "7.91456000",
     "longitude": "98.33330000",
     "native": "อำเภอกะทู้",
-    "population": 34835,
     "timezone": "Asia/Bangkok",
     "translations": {
       "br": "Amphoe Kathu",
@@ -2912,7 +2908,7 @@
   },
   {
     "id": 105399,
-    "name": "Amphoe Khao Wong",
+    "name": "Khao Wong District",
     "state_id": 3550,
     "state_code": "46",
     "country_id": 219,
@@ -2953,7 +2949,7 @@
   },
   {
     "id": 105403,
-    "name": "Amphoe Khiri Mat",
+    "name": "Khiri Mat District",
     "state_id": 3545,
     "state_code": "64",
     "country_id": 219,
@@ -3035,7 +3031,7 @@
   },
   {
     "id": 105408,
-    "name": "Amphoe Khlong Khuean",
+    "name": "Khlong Khuean District",
     "state_id": 3552,
     "state_code": "24",
     "country_id": 219,
@@ -3281,7 +3277,7 @@
   },
   {
     "id": 105421,
-    "name": "Amphoe Khon Buri",
+    "name": "Khon Buri District",
     "state_id": 3497,
     "state_code": "30",
     "country_id": 219,
@@ -3527,7 +3523,7 @@
   },
   {
     "id": 105442,
-    "name": "Amphoe Ko Lanta",
+    "name": "Ko Lanta District",
     "state_id": 3478,
     "state_code": "81",
     "country_id": 219,
@@ -3855,7 +3851,7 @@
   },
   {
     "id": 105471,
-    "name": "Amphoe Laem Sing",
+    "name": "Laem Sing District",
     "state_id": 3486,
     "state_code": "22",
     "country_id": 219,
@@ -4183,7 +4179,7 @@
   },
   {
     "id": 105494,
-    "name": "Amphoe Long",
+    "name": "Long District",
     "state_id": 3528,
     "state_code": "54",
     "country_id": 219,
@@ -4511,7 +4507,7 @@
   },
   {
     "id": 105516,
-    "name": "Amphoe Mae Tha",
+    "name": "Mae Tha District",
     "state_id": 3483,
     "state_code": "51",
     "country_id": 219,
@@ -4654,7 +4650,6 @@
       "pt": "Maha Rat",
       "nl": "Maha Rat",
       "hr": "Maha Rat",
-      "fa": "موش آمفوئه ماها",
       "de": "Amphoe Maha Rat",
       "es": "Maha Rat",
       "fr": "Maha Rat",
@@ -4921,7 +4916,7 @@
   },
   {
     "id": 105617,
-    "name": "Amphoe Na Mom",
+    "name": "Na Mom District",
     "state_id": 3539,
     "state_code": "90",
     "country_id": 219,
@@ -5167,7 +5162,7 @@
   },
   {
     "id": 105632,
-    "name": "Amphoe Nakhon Luang",
+    "name": "Nakhon Luang District",
     "state_id": 3494,
     "state_code": "14",
     "country_id": 219,
@@ -5618,7 +5613,7 @@
   },
   {
     "id": 105670,
-    "name": "Amphoe Nong Kung Si",
+    "name": "Nong Kung Si District",
     "state_id": 3550,
     "state_code": "46",
     "country_id": 219,
@@ -5782,7 +5777,7 @@
   },
   {
     "id": 105684,
-    "name": "Amphoe Nong Wua So",
+    "name": "Nong Wua So District",
     "state_id": 3527,
     "state_code": "41",
     "country_id": 219,
@@ -6069,7 +6064,7 @@
   },
   {
     "id": 105708,
-    "name": "Amphoe Pak Thong Chai",
+    "name": "Pak Thong Chai District",
     "state_id": 3497,
     "state_code": "30",
     "country_id": 219,
@@ -6355,7 +6350,7 @@
   },
   {
     "id": 105719,
-    "name": "Amphoe Phak Hai",
+    "name": "Phak Hai District",
     "state_id": 3494,
     "state_code": "14",
     "country_id": 219,
@@ -6478,7 +6473,7 @@
   },
   {
     "id": 105736,
-    "name": "Amphoe Phayuha Khiri",
+    "name": "Phayuha Khiri District",
     "state_id": 3492,
     "state_code": "60",
     "country_id": 219,
@@ -6724,7 +6719,7 @@
   },
   {
     "id": 105751,
-    "name": "Amphoe Phon",
+    "name": "Phon District",
     "state_id": 3485,
     "state_code": "40",
     "country_id": 219,
@@ -6929,7 +6924,7 @@
   },
   {
     "id": 105760,
-    "name": "Amphoe Phra Nakhon Si Ayutthaya",
+    "name": "Phra Nakhon Si Ayutthaya District",
     "state_id": 3494,
     "state_code": "14",
     "country_id": 219,
@@ -7872,7 +7867,7 @@
   },
   {
     "id": 106177,
-    "name": "Amphoe Sam Roi Yot",
+    "name": "Sam Roi Yot District",
     "state_id": 3508,
     "state_code": "77",
     "country_id": 219,
@@ -7913,7 +7908,7 @@
   },
   {
     "id": 106188,
-    "name": "Amphoe Sangkhla Buri",
+    "name": "Sangkhla Buri District",
     "state_id": 3511,
     "state_code": "71",
     "country_id": 219,
@@ -7995,7 +7990,7 @@
   },
   {
     "id": 106201,
-    "name": "Amphoe Sawang Daen Din",
+    "name": "Sawang Daen Din District",
     "state_id": 3501,
     "state_code": "47",
     "country_id": 219,
@@ -8036,7 +8031,7 @@
   },
   {
     "id": 106202,
-    "name": "Amphoe Sawang Wirawong",
+    "name": "Sawang Wirawong District",
     "state_id": 3512,
     "state_code": "34",
     "country_id": 219,
@@ -8118,7 +8113,7 @@
   },
   {
     "id": 106205,
-    "name": "Amphoe Seka",
+    "name": "Seka District",
     "state_id": 3533,
     "state_code": "38",
     "country_id": 219,
@@ -8323,7 +8318,7 @@
   },
   {
     "id": 106224,
-    "name": "Amphoe Si Satchanalai",
+    "name": "Si Satchanalai District",
     "state_id": 3545,
     "state_code": "64",
     "country_id": 219,
@@ -9128,7 +9123,7 @@
   },
   {
     "id": 106279,
-    "name": "Amphoe Tha Muang",
+    "name": "Tha Muang District",
     "state_id": 3511,
     "state_code": "71",
     "country_id": 219,
@@ -9292,7 +9287,7 @@
   },
   {
     "id": 106292,
-    "name": "Amphoe Tha Yang",
+    "name": "Tha Yang District",
     "state_id": 3532,
     "state_code": "76",
     "country_id": 219,
@@ -9538,7 +9533,7 @@
   },
   {
     "id": 106307,
-    "name": "Amphoe Thoen",
+    "name": "Thoen District",
     "state_id": 3544,
     "state_code": "52",
     "country_id": 219,
@@ -9743,7 +9738,7 @@
   },
   {
     "id": 106317,
-    "name": "Amphoe Thung Song",
+    "name": "Thung Song District",
     "state_id": 3520,
     "state_code": "80",
     "country_id": 219,
@@ -10027,7 +10022,7 @@
   },
   {
     "id": 106341,
-    "name": "Amphoe Wang Noi",
+    "name": "Wang Noi District",
     "state_id": 3494,
     "state_code": "14",
     "country_id": 219,
@@ -10467,7 +10462,6 @@
       "fr": "Ao Luek",
       "ja": "アオ・ルーク",
       "it": "Ao Luek",
-      "zh-CN": "奥律",
       "tr": "Ao Luek",
       "ru": "Ао Люк",
       "uk": "Ао Луек",
@@ -13593,7 +13587,6 @@
       "ru": "Ча-Ам",
       "uk": "Ча-ам",
       "pl": "Cha-am",
-      "hi": "चा बजे",
       "ar": "تشا آم"
     },
     "created_at": "2019-10-06T10:31:05",
@@ -15909,7 +15902,6 @@
       "ru": "Катху",
       "uk": "Кату",
       "pl": "Kathu",
-      "hi": "बैंकॉक में",
       "ar": "كاثو"
     },
     "created_at": "2019-10-06T10:31:06",
@@ -17007,7 +16999,6 @@
       "fr": "Kuchinarai",
       "ja": "クチナライ",
       "it": "Kuchinarai",
-      "zh-CN": "口内",
       "tr": "Kuchinarai",
       "ru": "Кучинарай",
       "uk": "Кучинарай",
@@ -17188,7 +17179,7 @@
   },
   {
     "id": 106548,
-    "name": "Lak Si",
+    "name": "Lak Si District",
     "state_id": 3554,
     "state_code": "10",
     "country_id": 219,
@@ -18706,7 +18697,7 @@
       "de": "Nakhon Thai",
       "es": "Nakhon Thai",
       "fr": "Nakhon Thai",
-      "ja": "ナコンタイ語",
+      "ja": "ナコンタイ",
       "it": "Nakhon Thai",
       "zh-CN": "那空泰",
       "tr": "Nakhon Thai",
@@ -20657,7 +20648,6 @@
       "pt": "Phimai",
       "nl": "Phimai",
       "hr": "Phimai",
-      "fa": "پراسات فیمای",
       "de": "Phimai",
       "es": "Phimai",
       "fr": "Phimai",
@@ -20774,7 +20764,6 @@
       "fr": "Pho Thong",
       "ja": "フォートン",
       "it": "Pho Thong",
-      "zh-CN": "越南粉",
       "tr": "Pho Thong",
       "ru": "Фо Тонг",
       "uk": "Фо Тонг",
@@ -20963,7 +20952,6 @@
     "latitude": "13.75831000",
     "longitude": "100.49613000",
     "native": "พระนคร",
-    "population": 5104476,
     "timezone": "Asia/Bangkok",
     "translations": {
       "br": "Phra Nakhon",
@@ -21105,7 +21093,6 @@
       "fr": "Phra Pradaeng",
       "ja": "プラ・プラデーン",
       "it": "Phra Pradaeng",
-      "zh-CN": "帕巴登寺",
       "tr": "Phra Pradaeng",
       "ru": "Пра Прадаенг",
       "uk": "Пхра Праденг",
@@ -21357,7 +21344,6 @@
       "fr": "Pong",
       "ja": "ポン",
       "it": "Pong",
-      "zh-CN": "乒乓",
       "tr": "Pong",
       "ru": "Понг",
       "uk": "Понг",
@@ -22238,8 +22224,7 @@
       "ru": "Сай Май",
       "uk": "Сай Май",
       "pl": "Sai Mai",
-      "hi": "साई माई",
-      "ar": "ماي ساي"
+      "hi": "साई माई"
     },
     "created_at": "2019-10-06T10:31:07",
     "updated_at": "2025-12-02T14:38:56",
@@ -23171,24 +23156,17 @@
     "timezone": "Asia/Bangkok",
     "translations": {
       "br": "Si Bun Rueang",
-      "ko": "시 분 루앙",
       "pt-BR": "Si Bun Rueang",
       "pt": "Si Bun Rueang",
       "nl": "Si Bun Rueang",
       "hr": "Si Bun Rueang",
-      "fa": "سی بون روئانگ",
       "de": "Si Bun Rueang",
       "es": "Si Bun Rueang",
       "fr": "Si Bun Rueang",
-      "ja": "シ・ブン・ルアン",
       "it": "Si Bun Rueang",
       "zh-CN": "西本·鲁昂",
       "tr": "Si Bun Rueang",
-      "ru": "Си Бун Руеанг",
-      "uk": "Сі Бун Руанг",
-      "pl": "Si Bun Rueang",
-      "hi": "सी बन रुआंग",
-      "ar": "سي بون روينج"
+      "pl": "Si Bun Rueang"
     },
     "created_at": "2019-10-06T10:31:07",
     "updated_at": "2025-12-02T14:39:31",
@@ -23225,7 +23203,6 @@
       "fr": "Si Chiang Mai",
       "ja": "シーチェンマイ",
       "it": "Si Chiang Mai",
-      "zh-CN": "清迈府",
       "tr": "Si Chiang Mai",
       "ru": "Си Чиангмай",
       "uk": "Сі Чіангмай",

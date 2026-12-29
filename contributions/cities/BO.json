@@ -93,7 +93,7 @@
     "parent_id": null,
     "latitude": "-18.20408000",
     "longitude": "-65.18068000",
-    "native": "Aiquil",
+    "native": "Aiquile",
     "population": 7381,
     "timezone": "America/La_Paz",
     "translations": {
@@ -267,7 +267,6 @@
       "pt": "Ascensión",
       "nl": "Ascensión",
       "hr": "Ascensión",
-      "fa": "عروج",
       "de": "Ascensión",
       "es": "Ascensión",
       "fr": "Ascensión",
@@ -275,11 +274,8 @@
       "it": "Ascensión",
       "zh-CN": "升天",
       "tr": "Ascensión",
-      "ru": "Вознесение",
-      "uk": "Вознесіння",
       "pl": "Ascensión",
-      "hi": "असेंशन",
-      "ar": "الصعود"
+      "hi": "असेंशन"
     },
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T14:39:31",
@@ -748,7 +744,7 @@
     "parent_id": null,
     "latitude": "-18.90208000",
     "longitude": "-66.77048000",
-    "native": "Challapatata",
+    "native": "Challapata",
     "population": 8016,
     "timezone": "America/La_Paz",
     "translations": {
@@ -1587,10 +1583,8 @@
       "zh-CN": "欧卡利普图斯",
       "tr": "Eucaliptus",
       "ru": "Эукалиптус",
-      "uk": "Евкаліпт",
       "pl": "Eucaliptus",
-      "hi": "युकेलिप्टस",
-      "ar": "شجرة الكينا"
+      "hi": "युकेलिप्टस"
     },
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T14:38:56",
@@ -1614,7 +1608,6 @@
     "timezone": "America/La_Paz",
     "translations": {
       "br": "German Busch",
-      "ko": "독일 부시",
       "pt-BR": "German Busch",
       "pt": "German Busch",
       "nl": "German Busch",
@@ -1625,7 +1618,6 @@
       "fr": "German Busch",
       "ja": "ドイツのブッシュ",
       "it": "German Busch",
-      "zh-CN": "德国布希",
       "tr": "German Busch",
       "ru": "Герман Буш",
       "uk": "Герман Буш",
@@ -1828,7 +1820,6 @@
       "de": "Huarina",
       "es": "Huarina",
       "fr": "Huarina",
-      "ja": "アルト・ペルー",
       "it": "Huarina",
       "zh-CN": "瓦里纳",
       "tr": "Huarina",
@@ -1836,7 +1827,8 @@
       "uk": "Уаріна",
       "pl": "Huarina",
       "hi": "हुआरीना",
-      "ar": "هوارينا"
+      "ar": "هوارينا",
+      "ja": "ウアリナ"
     },
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T17:11:50",
@@ -1916,8 +1908,7 @@
       "tr": "Independencia",
       "ru": "Индепенденсия",
       "uk": "Індепенденсія",
-      "pl": "Ayopaya",
-      "ar": "الاستقلال"
+      "pl": "Ayopaya"
     },
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T14:39:31",
@@ -2690,7 +2681,6 @@
       "fr": "Okinawa Número Uno",
       "ja": "沖縄ナンバー1",
       "it": "Okinawa Número Uno",
-      "zh-CN": "冲绳第一名",
       "tr": "Okinawa Número Uno",
       "ru": "Okinawa Número Uno",
       "uk": "Окінава Номер Один",
@@ -3033,7 +3023,7 @@
   },
   {
     "id": 9899,
-    "name": "Provincia Abuná",
+    "name": "Abuná Province",
     "state_id": 3379,
     "state_code": "N",
     "country_id": 27,
@@ -3074,7 +3064,7 @@
   },
   {
     "id": 9900,
-    "name": "Provincia Alonzo de Ibáñez",
+    "name": "Alonso de Ibáñez Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -3115,7 +3105,7 @@
   },
   {
     "id": 9901,
-    "name": "Provincia Andrés Ibáñez",
+    "name": "Andrés Ibáñez Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -3156,7 +3146,7 @@
   },
   {
     "id": 9902,
-    "name": "Provincia Arani",
+    "name": "Arani Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -3197,7 +3187,7 @@
   },
   {
     "id": 9903,
-    "name": "Provincia Arce",
+    "name": "Aniceto Arce Province",
     "state_id": 3378,
     "state_code": "T",
     "country_id": 27,
@@ -3238,7 +3228,7 @@
   },
   {
     "id": 9904,
-    "name": "Provincia Aroma",
+    "name": "Aroma Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -3248,7 +3238,7 @@
     "parent_id": null,
     "latitude": "-17.18703000",
     "longitude": "-67.95877000",
-    "native": "Aroma de la provincia",
+    "native": "Provincia de Aroma",
     "population": 98205,
     "timezone": "America/La_Paz",
     "translations": {
@@ -3257,7 +3247,7 @@
       "pt-BR": "Província Aroma",
       "pt": "Província Aroma",
       "nl": "Provincia Aroma",
-      "hr": "Aroma pokrajine",
+      "hr": "Provincia Aroma",
       "fa": "استان آروما",
       "de": "Provincia Aroma",
       "es": "Provincia Aroma",
@@ -3277,7 +3267,7 @@
   },
   {
     "id": 9905,
-    "name": "Provincia Arque",
+    "name": "Arque Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -3287,7 +3277,7 @@
     "parent_id": null,
     "latitude": "-17.75000000",
     "longitude": "-66.66667000",
-    "native": "La provincia de arque",
+    "native": "Provincia de Arque",
     "population": 20850,
     "timezone": "America/La_Paz",
     "translations": {
@@ -3400,7 +3390,7 @@
   },
   {
     "id": 9908,
-    "name": "Provincia Ayopaya",
+    "name": "Ayopaya Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -3410,7 +3400,7 @@
     "parent_id": null,
     "latitude": "-16.50000000",
     "longitude": "-66.58333000",
-    "native": "Provincia Ayopaya Provincia",
+    "native": "Provincia de Ayopaya",
     "population": 54531,
     "timezone": "America/La_Paz",
     "translations": {
@@ -3441,7 +3431,7 @@
   },
   {
     "id": 9909,
-    "name": "Provincia Azurduy",
+    "name": "Azurduy Province",
     "state_id": 3382,
     "state_code": "H",
     "country_id": 27,
@@ -3482,7 +3472,7 @@
   },
   {
     "id": 9910,
-    "name": "Provincia Bautista Saavedra",
+    "name": "Bautista Saavedra Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -3523,7 +3513,7 @@
   },
   {
     "id": 9911,
-    "name": "Provincia Belisario Boeto",
+    "name": "Belisario Boeto Province",
     "state_id": 3382,
     "state_code": "H",
     "country_id": 27,
@@ -3564,7 +3554,7 @@
   },
   {
     "id": 9912,
-    "name": "Provincia Camacho",
+    "name": "Eliodoro Camacho Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -3646,7 +3636,7 @@
   },
   {
     "id": 9914,
-    "name": "Provincia Capinota",
+    "name": "Capinota Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -3687,7 +3677,7 @@
   },
   {
     "id": 9915,
-    "name": "Provincia Carangas",
+    "name": "Carangas Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -3728,7 +3718,7 @@
   },
   {
     "id": 9916,
-    "name": "Provincia Carrasco",
+    "name": "Carrasco Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -3769,7 +3759,7 @@
   },
   {
     "id": 9917,
-    "name": "Provincia Cercado",
+    "name": "Cercado Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -3792,7 +3782,7 @@
       "fa": "استان سرکادو",
       "de": "Provincia Cercado",
       "es": "Provincia Cercado",
-      "fr": "Province fermée",
+      "fr": "Cercado",
       "ja": "プロビンシア・セルカド",
       "it": "Provincia Cercado",
       "zh-CN": "塞卡多省",
@@ -3810,7 +3800,7 @@
   },
   {
     "id": 9918,
-    "name": "Provincia Cercado",
+    "name": "Cercado Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -3833,7 +3823,7 @@
       "fa": "استان سرکادو",
       "de": "Provincia Cercado",
       "es": "Provincia Cercado",
-      "fr": "Province fermée",
+      "fr": "Cercado",
       "ja": "プロビンシア・セルカド",
       "it": "Provincia Cercado",
       "zh-CN": "塞卡多省",
@@ -3851,7 +3841,7 @@
   },
   {
     "id": 9919,
-    "name": "Provincia Cercado",
+    "name": "Cercado Province",
     "state_id": 3378,
     "state_code": "T",
     "country_id": 27,
@@ -3874,7 +3864,7 @@
       "fa": "استان سرکادو",
       "de": "Provincia Cercado",
       "es": "Provincia Cercado",
-      "fr": "Province fermée",
+      "fr": "Cercado",
       "ja": "プロビンシア・セルカド",
       "it": "Provincia Cercado",
       "zh-CN": "塞卡多省",
@@ -3915,7 +3905,7 @@
       "fa": "استان سرکادو",
       "de": "Provincia Cercado",
       "es": "Provincia Cercado",
-      "fr": "Province fermée",
+      "fr": "Provincia Cercado",
       "ja": "プロビンシア・セルカド",
       "it": "Provincia Cercado",
       "zh-CN": "塞卡多省",
@@ -3933,7 +3923,7 @@
   },
   {
     "id": 9921,
-    "name": "Provincia Chaparé",
+    "name": "Chapare Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -3974,7 +3964,7 @@
   },
   {
     "id": 9922,
-    "name": "Provincia Charcas",
+    "name": "Charcas Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -4015,7 +4005,7 @@
   },
   {
     "id": 9923,
-    "name": "Provincia Chayanta",
+    "name": "Chayanta Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -4056,7 +4046,7 @@
   },
   {
     "id": 9924,
-    "name": "Provincia Chiquitos",
+    "name": "Chiquitos Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -4097,7 +4087,7 @@
   },
   {
     "id": 9925,
-    "name": "Provincia Cordillera",
+    "name": "Cordillera Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -4138,7 +4128,7 @@
   },
   {
     "id": 9926,
-    "name": "Provincia Daniel Campos",
+    "name": "Daniel Campos Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -4179,7 +4169,7 @@
   },
   {
     "id": 9927,
-    "name": "Provincia Esteban Arce",
+    "name": "Esteban Arze Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -4220,7 +4210,7 @@
   },
   {
     "id": 9928,
-    "name": "Provincia Florida",
+    "name": "Florida Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -4261,7 +4251,7 @@
   },
   {
     "id": 9929,
-    "name": "Provincia Franz Tamayo",
+    "name": "Franz Tamayo Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -4302,7 +4292,7 @@
   },
   {
     "id": 9930,
-    "name": "Provincia General Bilbao",
+    "name": "Bernardino Bilbao Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -4316,16 +4306,16 @@
     "population": null,
     "timezone": "America/La_Paz",
     "translations": {
-      "br": "Proviñs Meur Bilbao",
+      "br": "Provincia General Bilbao",
       "pt-BR": "Província Geral de Bilbau",
       "pt": "Província Geral de Bilbau",
       "nl": "Provincie Generaal Bilbao",
-      "hr": "Generalna pokrajina Bilbao",
+      "hr": "Provincia General Bilbao",
       "fa": "پروینسیا جنرال بیلبائو",
-      "de": "Generalprovinz Bilbao",
+      "de": "Provinz Bernardino Bilbao",
       "es": "Provincia General Bilbao",
       "fr": "Province générale de Bilbao",
-      "it": "Provincia Generale Bilbao",
+      "it": "provincia di General Bernardino Bilbao",
       "tr": "Provincia General Bilbao",
       "pl": "Prowincja Generalna Bilbao",
       "hi": "प्रोविंसिया जनरल बिलबाओ"
@@ -4337,7 +4327,7 @@
   },
   {
     "id": 9931,
-    "name": "Provincia General Federico Román",
+    "name": "Federico Román Province",
     "state_id": 3379,
     "state_code": "N",
     "country_id": 27,
@@ -4355,21 +4345,17 @@
       "ko": "관구장 페데리코 로만",
       "pt-BR": "Província Geral Federico Román",
       "pt": "Província Geral Federico Román",
-      "nl": "Provincia-generaal Federico Román",
-      "hr": "General Provincia Federico Román",
-      "fa": "ژنرال استان فدریکو رومان",
+      "nl": "Federico Román",
+      "hr": "Provincia General Federico Román",
       "de": "Provinzgeneral Federico Román",
       "es": "Provincia General Federico Román",
-      "fr": "Province générale Federico Román",
-      "ja": "フェデリコ・ロマン州知事",
-      "it": "Provincia Generale Federico Román",
+      "fr": "Federico Román",
+      "it": "provincia di Federico Román",
       "zh-CN": "费德里科·罗曼省将军",
-      "tr": "Eyalet Generali Federico Roman",
+      "tr": "Provincia General Federico Román",
       "ru": "Генерал провинции Федерико Роман",
-      "uk": "Генерал провінції Федеріко Роман",
-      "pl": "Generał prowincji Federico Román",
-      "hi": "प्रोविंसिया जनरल फेडेरिको रोमन",
-      "ar": "المقاطعة العامة فيديريكو رومان"
+      "pl": "Provincia General Federico Román",
+      "hi": "प्रोविंसिया जनरल फेडेरिको रोमन"
     },
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T16:59:27",
@@ -4378,7 +4364,7 @@
   },
   {
     "id": 9932,
-    "name": "Provincia General José Ballivián",
+    "name": "José Ballivián Province",
     "state_id": 3375,
     "state_code": "B",
     "country_id": 27,
@@ -4393,24 +4379,21 @@
     "timezone": "America/La_Paz",
     "translations": {
       "br": "Jeneral ar rannvro José Ballivián",
-      "ko": "호세 발리비안 관구장",
       "pt-BR": "Província Geral José Ballivián",
       "pt": "Província Geral José Ballivián",
-      "nl": "Provincia-generaal José Ballivián",
-      "hr": "General provincije José Ballivián",
-      "fa": "ژنرال استانی خوزه بالیویان",
+      "nl": "José Ballivián",
+      "hr": "Provincia General José Ballivián",
+      "fa": "استان خوزه بالیویان",
       "de": "Provinzgeneral José Ballivián",
       "es": "Provincia General José Ballivián",
       "fr": "Province générale José Ballivián",
-      "ja": "ホセ・バリビアン州知事",
-      "it": "Provincia Generale José Ballivián",
+      "ja": "ヘネラル・ホセ・バリビアン",
+      "it": "provincia di General José Ballivián Segurola",
       "zh-CN": "何塞·巴利维安省将军",
-      "tr": "Eyalet Generali José Ballivián",
-      "ru": "Генерал провинции Хосе Балливиан",
-      "uk": "Генерал провінції Хосе Баллівіан",
-      "pl": "Generał Prowincji José Ballivián",
-      "hi": "प्रोविंसिया जनरल जोस बैलिवियन",
-      "ar": "المقاطعة العامة خوسيه باليفيان"
+      "tr": "Provincia General José Ballivián",
+      "ru": "Хозе Баливиан",
+      "pl": "Provincia General José Ballivián",
+      "hi": "प्रोविंसिया जनरल जोस बैलिवियन"
     },
     "created_at": "2019-10-06T09:34:52",
     "updated_at": "2025-12-02T16:59:27",
@@ -4439,7 +4422,6 @@
       "pt": "Provincia Germán Jordán",
       "nl": "Provincia Germán Jordán",
       "hr": "Provincia Germán Jordán",
-      "fa": "استان‌های ژرمنی",
       "de": "Provincia Germán Jordán",
       "es": "Provincia Germán Jordán",
       "fr": "Provincia Germán Jordán",
@@ -4460,7 +4442,7 @@
   },
   {
     "id": 9934,
-    "name": "Provincia Gran Chaco",
+    "name": "Gran Chaco Province",
     "state_id": 3378,
     "state_code": "T",
     "country_id": 27,
@@ -4501,7 +4483,7 @@
   },
   {
     "id": 9935,
-    "name": "Provincia Gualberto Villarroel",
+    "name": "Gualberto Villarroel Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -4542,7 +4524,7 @@
   },
   {
     "id": 9936,
-    "name": "Provincia Hernando Siles",
+    "name": "Hernando Siles Province",
     "state_id": 3382,
     "state_code": "H",
     "country_id": 27,
@@ -4583,7 +4565,7 @@
   },
   {
     "id": 9937,
-    "name": "Provincia Ichilo",
+    "name": "Ichilo Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -4624,7 +4606,7 @@
   },
   {
     "id": 9938,
-    "name": "Provincia Ingavi",
+    "name": "Ingavi Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -4665,7 +4647,7 @@
   },
   {
     "id": 9939,
-    "name": "Provincia Inquisivi",
+    "name": "Inquisivi Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -4679,7 +4661,7 @@
     "population": 48804,
     "timezone": "America/La_Paz",
     "translations": {
-      "br": "Proviñs Enklask",
+      "br": "Provincia Inquisivi",
       "ko": "Provincia Inquisivi",
       "pt-BR": "Província Inquisivi",
       "pt": "Província Inquisivi",
@@ -4689,9 +4671,8 @@
       "de": "Provincia Inquisivi",
       "es": "Provincia Inquisivi",
       "fr": "Province inquisitrice",
-      "ja": "審問所",
       "it": "Provincia Inquisivi",
-      "zh-CN": "调查省",
+      "zh-CN": "因基西维县",
       "tr": "Provincia Inquisivi",
       "ru": "Provincia Inquisivi",
       "uk": "Провінція Інквізиві",
@@ -4747,7 +4728,7 @@
   },
   {
     "id": 9941,
-    "name": "Provincia Iténez",
+    "name": "Iténez Province",
     "state_id": 3375,
     "state_code": "B",
     "country_id": 27,
@@ -4788,7 +4769,7 @@
   },
   {
     "id": 9942,
-    "name": "Provincia Ladislao Cabrera",
+    "name": "Ladislao Cabrera Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -4829,7 +4810,7 @@
   },
   {
     "id": 9943,
-    "name": "Provincia Larecaja",
+    "name": "Larecaja Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -4911,7 +4892,7 @@
   },
   {
     "id": 9945,
-    "name": "Provincia Loayza",
+    "name": "Loayza Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -4952,7 +4933,7 @@
   },
   {
     "id": 9946,
-    "name": "Provincia Los Andes",
+    "name": "Los Andes Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -5034,7 +5015,7 @@
   },
   {
     "id": 9948,
-    "name": "Provincia Madre de Dios",
+    "name": "Madre de Dios Province",
     "state_id": 3379,
     "state_code": "N",
     "country_id": 27,
@@ -5075,7 +5056,7 @@
   },
   {
     "id": 9949,
-    "name": "Provincia Mamoré",
+    "name": "Mamoré Province",
     "state_id": 3375,
     "state_code": "B",
     "country_id": 27,
@@ -5116,7 +5097,7 @@
   },
   {
     "id": 9950,
-    "name": "Provincia Manco Kapac",
+    "name": "Manco Kapac Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -5157,7 +5138,7 @@
   },
   {
     "id": 9951,
-    "name": "Provincia Manuel María Caballero",
+    "name": "Manuel María Caballero Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -5198,7 +5179,7 @@
   },
   {
     "id": 9952,
-    "name": "Provincia Manuripi",
+    "name": "Manuripi Province",
     "state_id": 3379,
     "state_code": "N",
     "country_id": 27,
@@ -5239,7 +5220,7 @@
   },
   {
     "id": 9953,
-    "name": "Provincia Marbán",
+    "name": "Marbán Province",
     "state_id": 3375,
     "state_code": "B",
     "country_id": 27,
@@ -5280,7 +5261,7 @@
   },
   {
     "id": 9954,
-    "name": "Provincia Mizque",
+    "name": "Mizque Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -5321,7 +5302,7 @@
   },
   {
     "id": 9955,
-    "name": "Provincia Modesto Omiste",
+    "name": "Modesto Omiste Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -5362,7 +5343,7 @@
   },
   {
     "id": 9956,
-    "name": "Provincia Moxos",
+    "name": "Moxos Province",
     "state_id": 3375,
     "state_code": "B",
     "country_id": 27,
@@ -5403,7 +5384,7 @@
   },
   {
     "id": 9957,
-    "name": "Provincia Murillo",
+    "name": "Pedro Domingo Murillo Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -5444,7 +5425,7 @@
   },
   {
     "id": 9958,
-    "name": "Provincia Muñecas",
+    "name": "Muñecas Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -5485,7 +5466,7 @@
   },
   {
     "id": 9959,
-    "name": "Provincia Méndez",
+    "name": "Eustaquio Méndez Province",
     "state_id": 3378,
     "state_code": "T",
     "country_id": 27,
@@ -5526,7 +5507,7 @@
   },
   {
     "id": 9960,
-    "name": "Provincia Nicolás Suárez",
+    "name": "Nicolás Suárez Province",
     "state_id": 3379,
     "state_code": "N",
     "country_id": 27,
@@ -5567,7 +5548,7 @@
   },
   {
     "id": 9961,
-    "name": "Provincia Nor Chichas",
+    "name": "Nor Chichas Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -5608,7 +5589,7 @@
   },
   {
     "id": 9962,
-    "name": "Provincia Nor Cinti",
+    "name": "Nor Cinti Province",
     "state_id": 3382,
     "state_code": "H",
     "country_id": 27,
@@ -5649,7 +5630,7 @@
   },
   {
     "id": 9963,
-    "name": "Provincia Nor Lípez",
+    "name": "Nor Lípez Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -5690,7 +5671,7 @@
   },
   {
     "id": 9964,
-    "name": "Provincia Nor Yungas",
+    "name": "Nor Yungas Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -5731,7 +5712,7 @@
   },
   {
     "id": 9965,
-    "name": "Provincia Omasuyos",
+    "name": "Omasuyos Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -5772,7 +5753,7 @@
   },
   {
     "id": 9966,
-    "name": "Provincia Oropeza",
+    "name": "Oropeza Province",
     "state_id": 3382,
     "state_code": "H",
     "country_id": 27,
@@ -5854,7 +5835,7 @@
   },
   {
     "id": 9968,
-    "name": "Provincia Pacajes",
+    "name": "Pacajes Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -5895,7 +5876,7 @@
   },
   {
     "id": 9969,
-    "name": "Provincia Pantaleón Dalence",
+    "name": "Pantaleón Dalence Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -5936,7 +5917,7 @@
   },
   {
     "id": 9970,
-    "name": "Provincia Poopó",
+    "name": "Poopó Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -5977,7 +5958,7 @@
   },
   {
     "id": 9971,
-    "name": "Provincia Punata",
+    "name": "Punata Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -6018,7 +5999,7 @@
   },
   {
     "id": 9972,
-    "name": "Provincia Quijarro",
+    "name": "Antonio Quijarro Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -6100,7 +6081,7 @@
   },
   {
     "id": 9974,
-    "name": "Provincia Rafael Bustillo",
+    "name": "Rafael Bustillo Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -6141,7 +6122,7 @@
   },
   {
     "id": 9975,
-    "name": "Provincia Saavedra",
+    "name": "Cornelio Saavedra Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -6182,7 +6163,7 @@
   },
   {
     "id": 9976,
-    "name": "Provincia Sabaya",
+    "name": "Sabaya Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -6223,7 +6204,7 @@
   },
   {
     "id": 9977,
-    "name": "Provincia Sajama",
+    "name": "Sajama Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -6264,7 +6245,7 @@
   },
   {
     "id": 9978,
-    "name": "Provincia San Pedro de Totora",
+    "name": "San Pedro de Totora Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -6305,7 +6286,7 @@
   },
   {
     "id": 9979,
-    "name": "Provincia Santiesteban",
+    "name": "Obispo Santistevan Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -6346,7 +6327,7 @@
   },
   {
     "id": 9980,
-    "name": "Provincia Sara",
+    "name": "Sara Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -6387,7 +6368,7 @@
   },
   {
     "id": 9981,
-    "name": "Provincia Saucari",
+    "name": "Saucarí Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -6428,7 +6409,7 @@
   },
   {
     "id": 9982,
-    "name": "Provincia Sud Chichas",
+    "name": "Sud Chichas Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -6504,7 +6485,7 @@
   },
   {
     "id": 9984,
-    "name": "Provincia Sud Lípez",
+    "name": "Sur Lípez Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -6534,7 +6515,7 @@
       "tr": "Provincia Sud Lípez",
       "ru": "Provincia Sud Lípez",
       "uk": "Провінція Південь Ліпес",
-      "pl": "Prowincja Południowa Lipawa",
+      "pl": "Sud Lípez",
       "hi": "Provincia Sud Lípez",
       "ar": "مقاطعة جنوب ليبيز"
     },
@@ -6545,7 +6526,7 @@
   },
   {
     "id": 9985,
-    "name": "Provincia Sud Yungas",
+    "name": "Sud Yungas Province",
     "state_id": 3380,
     "state_code": "L",
     "country_id": 27,
@@ -6569,7 +6550,6 @@
       "de": "Provincia Sud Yungas",
       "es": "Provincia Sud Yungas",
       "fr": "Province du Sud des Yungas",
-      "ja": "ユンガス州南部",
       "it": "Provincia Sud Yungas",
       "zh-CN": "南永加斯省",
       "tr": "Güney Yungas İli",
@@ -6586,7 +6566,7 @@
   },
   {
     "id": 9986,
-    "name": "Provincia Tapacarí",
+    "name": "Tapacarí Province",
     "state_id": 3381,
     "state_code": "C",
     "country_id": 27,
@@ -6668,7 +6648,7 @@
   },
   {
     "id": 9988,
-    "name": "Provincia Tomás Barron",
+    "name": "Tomas Barrón Province",
     "state_id": 3376,
     "state_code": "O",
     "country_id": 27,
@@ -6709,7 +6689,7 @@
   },
   {
     "id": 9989,
-    "name": "Provincia Tomás Frías",
+    "name": "Tomás Frías Province",
     "state_id": 3383,
     "state_code": "P",
     "country_id": 27,
@@ -6750,7 +6730,7 @@
   },
   {
     "id": 9990,
-    "name": "Provincia Vaca Diez",
+    "name": "Vaca Díez Province",
     "state_id": 3375,
     "state_code": "B",
     "country_id": 27,
@@ -6765,7 +6745,6 @@
     "timezone": "America/La_Paz",
     "translations": {
       "br": "Provincia Vaca Diez",
-      "ko": "디에즈 주 바카",
       "pt-BR": "Província Vaca Diez",
       "pt": "Província Vaca Diez",
       "nl": "Provincie Vaca Diez",
@@ -6773,7 +6752,7 @@
       "fa": "استان واکا دیز",
       "de": "Provincia Vaca Diez",
       "es": "Provincia Vaca Diez",
-      "fr": "Province de Vaca Dix",
+      "fr": "Vaca Diez",
       "ja": "プロビンシア・バカ・ディエス",
       "it": "Provincia Vaca Diez",
       "zh-CN": "巴卡迪兹省",
@@ -6791,7 +6770,7 @@
   },
   {
     "id": 9991,
-    "name": "Provincia Vallegrande",
+    "name": "Vallegrande Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -6832,7 +6811,7 @@
   },
   {
     "id": 9992,
-    "name": "Provincia Velasco",
+    "name": "José Miguel de Velasco Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -6873,7 +6852,7 @@
   },
   {
     "id": 9993,
-    "name": "Provincia Warnes",
+    "name": "Ignacio Warnes Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -6914,7 +6893,7 @@
   },
   {
     "id": 9994,
-    "name": "Provincia Yacuma",
+    "name": "Yacuma Province",
     "state_id": 3375,
     "state_code": "B",
     "country_id": 27,
@@ -6955,7 +6934,7 @@
   },
   {
     "id": 9995,
-    "name": "Provincia Yamparáez",
+    "name": "Yamparáez Province",
     "state_id": 3382,
     "state_code": "H",
     "country_id": 27,
@@ -6996,7 +6975,7 @@
   },
   {
     "id": 9996,
-    "name": "Provincia Zudáñez",
+    "name": "Jaime Zudáñez Province",
     "state_id": 3382,
     "state_code": "H",
     "country_id": 27,
@@ -7037,7 +7016,7 @@
   },
   {
     "id": 9997,
-    "name": "Provincia Ángel Sandoval",
+    "name": "Ángel Sandoval Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -7078,7 +7057,7 @@
   },
   {
     "id": 9998,
-    "name": "Provincia Ñuflo de Chávez",
+    "name": "Ñuflo de Chávez Province",
     "state_id": 3377,
     "state_code": "S",
     "country_id": 27,
@@ -7785,7 +7764,7 @@
     "parent_id": null,
     "latitude": "-17.78333000",
     "longitude": "-62.86667000",
-    "native": "San Juliano",
+    "native": "San Julián",
     "population": 7706,
     "timezone": "America/La_Paz",
     "translations": {
@@ -7844,7 +7823,6 @@
       "it": "San Matías",
       "zh-CN": "圣马蒂亚斯",
       "tr": "San Matías",
-      "ru": "Святой Матиас",
       "uk": "Сан-Матіас",
       "pl": "San Matías",
       "hi": "सैन मटियास",
@@ -8811,7 +8789,6 @@
     "timezone": "America/La_Paz",
     "translations": {
       "br": "Totoral",
-      "ko": "총",
       "pt-BR": "Totoral",
       "pt": "Totoral",
       "nl": "Totoral",
@@ -9068,7 +9045,7 @@
       "fr": "Villa Yapacaní",
       "ja": "ヴィラ・ヤパカニ",
       "it": "Villa Yapacaní",
-      "zh-CN": "亚帕卡尼别墅",
+      "zh-CN": "亚帕卡尼",
       "tr": "Villa Yapacaní",
       "ru": "Вилла Япакани",
       "uk": "Вілла Япакані",

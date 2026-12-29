@@ -30,7 +30,7 @@
       "ja": "ブラス・パノン",
       "it": "Bras-Panon",
       "zh-CN": "布拉斯-帕农",
-      "tr": "Sütyen-Panon",
+      "tr": "Bras-Panon",
       "ru": "Бра-Панон",
       "uk": "Брас-Панон",
       "pl": "Bras-Panon",
@@ -65,7 +65,6 @@
       "pt": "La Plaine-des-Palmistes",
       "nl": "La Plaine-des-Palmistes",
       "hr": "La Plaine-des-Palmistes",
-      "fa": "دشت نخل‌ها",
       "de": "La Plaine-des-Palmistes",
       "es": "La Plaine-des-Palmistes",
       "fr": "La Plaine-des-Palmistes",
@@ -462,8 +461,7 @@
       "ru": "Ла-Посесьон",
       "uk": "Ла-Поссесьйон",
       "pl": "La Possession",
-      "hi": "ला पोज़ेशन",
-      "ar": "الاستحواذ"
+      "hi": "ला पोज़ेशन"
     },
     "created_at": "2025-03-30T06:17:30",
     "updated_at": "2025-12-02T17:11:50",
@@ -580,7 +578,6 @@
       "pt": "Les Trois-Bassins",
       "nl": "Trois-Bassins",
       "hr": "Les Trois-Bassins",
-      "fa": "سه‌گانه-باسی‌ها",
       "de": "Les Trois-Bassins",
       "es": "Les Trois-Bassins",
       "fr": "Les Trois-Bassins",
@@ -715,13 +712,12 @@
       "fr": "Entre-Deux",
       "ja": "アントル・ドゥ",
       "it": "Entre-Deux",
-      "zh-CN": "两点间",
+      "zh-CN": "昂特尔德",
       "tr": "Entre-Deux",
       "ru": "Антр-Де",
-      "uk": "Між двома",
+      "uk": "Антр-Де",
       "pl": "Entre-Deux",
-      "hi": "एंट्रे-ड्यूक्स",
-      "ar": "بين الاثنين"
+      "hi": "एंट्रे-ड्यूक्स"
     },
     "created_at": "2025-03-30T06:22:43",
     "updated_at": "2025-12-02T16:59:27",
@@ -795,7 +791,6 @@
       "pt": "Petite-Île",
       "nl": "Petite-Île",
       "hr": "Petite-Île",
-      "fa": "جزیره کوچک",
       "de": "Petite-Île",
       "es": "Petite-Île",
       "fr": "Petite-Île",
@@ -807,7 +802,8 @@
       "uk": "Петіт-Іль",
       "pl": "Petite-Île",
       "hi": "छोटा-इल",
-      "ar": "جزيرة بيتيت"
+      "ar": "جزيرة بيتيت",
+      "fa": "پتیت-ایل"
     },
     "created_at": "2025-03-30T06:22:43",
     "updated_at": "2025-12-02T17:11:50",
@@ -849,8 +845,7 @@
       "ru": "Сен-Жозеф",
       "uk": "Сен-Жозеф",
       "pl": "Saint-Joseph",
-      "hi": "सेंट जोसेफ",
-      "ar": "القديس يوسف"
+      "hi": "सेंट जोसेफ"
     },
     "created_at": "2025-03-30T06:22:43",
     "updated_at": "2025-12-02T16:59:27",

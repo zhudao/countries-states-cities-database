@@ -339,7 +339,7 @@
     "parent_id": null,
     "latitude": "-10.54142000",
     "longitude": "32.08162000",
-    "native": "Chin",
+    "native": "Chinsali",
     "population": 38805,
     "timezone": "Africa/Lusaka",
     "translations": {
@@ -1344,8 +1344,7 @@
       "ru": "Луангва",
       "uk": "Луангва",
       "pl": "Luangwa",
-      "hi": "लुआंगवा",
-      "ar": "نهر لوانغوا"
+      "hi": "लुआंगवा"
     },
     "created_at": "2019-10-06T10:37:24",
     "updated_at": "2025-12-02T14:38:56",
@@ -2902,8 +2901,7 @@
       "ru": "Замбези",
       "uk": "Замбезі",
       "pl": "Zambezi",
-      "hi": "ज़ांबेज़ी",
-      "ar": "نهر زامبيزي"
+      "hi": "ज़ांबेज़ी"
     },
     "created_at": "2019-10-06T10:37:25",
     "updated_at": "2025-12-02T14:39:31",

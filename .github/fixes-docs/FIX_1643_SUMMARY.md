@@ -161552,3 +161552,671 @@ The row called London is only the City of London. Florida is the municipality in
 **What is still open.** 156 other states whose figure has no year are not settled yet and keep it.
 
 The state_populations2_v6x ledger links the official table for each row.
+
+## Translations that didn't name the place on 5,817 rows (word_names_v6x)
+
+**This corrects 9,404 translations on 5,817 rows that said something other than the place's name.** An old machine translation had translated the word instead of the name, or had given the name of another place. The rows are in 160 countries: 5,803 cities and 14 counties.
+
+| Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|
+| 57339 | Muff, Ireland | Hindi | चूक | a miss or mistake | मफ़ |
+| 30406 | Worms, Germany | Hindi | कीड़े | worms, the animals | वॉर्म्स |
+| 1963 | Favoriten, Austria | Korean | 즐겨찾기 | browser favourites | 파보리텐 |
+| 26017 | Heist, Germany | Ukrainian | Пограбування | robbery | Гайст |
+| 30007 | Wanna, Germany | Russian | Хочу | I want | Ванна |
+| 97966 | Bogolyubovo, Russia | Hindi | व्लादिमीर | Vladimir, the regional capital | बोगोल्युबोवो |
+| 52193 | Navrongo, Ghana | Hindi | अक्करा | Accra, the capital of Ghana | नवरोंगो |
+| 121605 | Medina, United States | Arabic | المدينة المنورة | Medina in Saudi Arabia | مدينا |
+
+- **1,272 named another place**, often the capital of the region. 555 of them are the Hindi names of places in Russia.
+- **8,132 were an ordinary word or something unrelated.**
+- **831 have a new value**, the place's own Wikidata label.
+- **8,573 are removed**, because I found no label I could use. A missing translation is better than a wrong one.
+
+By language: Hindi 2,316, Arabic 1,856, Korean 1,715, Persian 1,058, Russian 933, Japanese 863, Ukrainian 663.
+
+**How I checked.** I compared 964,599 translations in these seven languages with the sound of the place's name. The 16,283 that fitted worst, or that fitted another place in the same country better, were then read one by one. 6,539 of those turned out to be fine and stay as they are, and 325 could not be settled, so they stay too. 15 more stay because the place's own name in the data isn't settled. Another 7,188 fitted only a little better. They are not part of this change, so some of them are still wrong until the next one. A wrong value that happens to sound like the name can also still be there. Chinese, and the languages with Latin letters, are not part of this change. Places in disputed territories, India, Morocco and Ukraine are left out too.
+
+## Translations that didn't name the place on 5,672 rows (word_names2_v6x)
+
+**This corrects 7,191 translations on 5,672 rows. Nearly all of them said something other than the place's name.** It is the second part of the work in #2681. This part covers the Chinese names, the names of states and provinces in eight languages, and a second look at the seven languages of the first part. The rows are 5,315 cities, 81 counties and 276 states in 179 countries.
+
+| Table | Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|---|
+| cities | 7494 | The Rock, Australia | Chinese | 巨石强森 | the actor Dwayne Johnson | removed |
+| cities | 6891 | Port Hacking, Australia | Chinese | 端口黑客攻击 | a hacker attack on a port | removed |
+| cities | 54227 | San Francisco, Honduras | Chinese | 旧金山 | San Francisco in California | 圣弗兰西斯科 |
+| cities | 2994 | Politischer Bezirk Deutschlandsberg, Austria | Chinese | 德意志兰茨贝格政治家 | a politician | 德意志兰茨贝格县 |
+| cities | 9442 | Obshtina Burgas, Bulgaria | Arabic | مستشفى بورغاس | Burgas hospital | بلدية برغاس |
+| cities | 129690 | York, United States | Hindi | न्यूयार्क | New York | removed |
+| states | 49 | Western, Ghana | Korean | 서부 사람 | western people | 서부주 |
+| states | 5101 | Málaga, Spain | Hindi | लाल रंग | the colour red | removed |
+| states | 5454 | Shymkent, Kazakhstan | Hindi | अल्माटी | Almaty, another city | शिमकेंट |
+| states | 1982 | Northern, Zambia | Korean | 북부 사투리 | northern dialect | 북부주 |
+| states | 2901 | Santander, Colombia | Chinese | 桑坦德银行 | Santander Bank | 桑坦德 |
+| states | 5737 | Anija, Estonia | Russian | Ания (волость, 2017) | Anija (rural municipality, 2017) | Ания |
+
+- **502 named another place.**
+- **6,584 were an ordinary word or something unrelated.**
+- 105 were right but carried a note such as "(rural municipality, 2017)". Only the note is taken off.
+- **1,318 have a new value**, nearly always the place's own Wikidata label.
+- **5,873 are removed**, because I found no label I could use. A missing translation is better than a wrong one.
+
+By language: Chinese 2,509, Persian 992, Arabic 983, Korean 667, Russian 657, Ukrainian 550, Hindi 501, Japanese 332.
+
+**How I checked.** I compared 128,642 Chinese names of cities and counties and 40,001 names of states with the sound of the place's name. For the seven languages of the first part, I let a script learn from the values already judged and rank the 948,319 that nobody had read. 18,267 values were read one by one: the Chinese names and the states that fitted worst, and the top of that ranking. Of these, 314 could not be settled, and nearly all of them stay as they are. 35 more are corrected because the same text was called wrong on another place with the same name.
+
+**What is still wrong.** I drew 400 at random from the 939,364 values in the seven languages that ranked as probably fine. 2 of 400 were wrong. So somewhere between 1,000 and 17,000 wrong values may still be in there. Places in disputed territories, India, Morocco and Ukraine are left out. So are the Chinese names in countries that write their own names in Chinese signs, or have an official Chinese name, such as Japan and Singapore.
+
+## Translations that didn't name the place on 1,834 rows (word_names3_v6x)
+
+**This corrects 3,739 translations on 1,834 rows. 3,199 of them said something other than the place's name.** It is the third part of the work in #2681. This part covers eleven languages in Latin letters, and all 19 languages for India, Morocco and Ukraine. The rows are 1,104 cities, 217 counties and 513 states in 168 countries.
+
+| Table | Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|---|
+| cities | 67688 | Syriam, Myanmar | Turkish | Suriye | Syria | Syriam |
+| cities | 70575 | Guadalupe, Mexico | Polish | Gwadelupa | Guadeloupe | Guadalupe |
+| cities | 64601 | Usa, Japan | Brazilian Portuguese | EUA Shi | USA | Usa |
+| cities | 142177 | Ameca, Mexico | French | Amérique | America | Ameca |
+| states | 2560 | Medenine, Tunisia | Turkish | Medine | Medina | Medenin |
+| counties | 881 | Florence County, United States | Italian | Contea di Firenze | Florence in Italy | contea di Florence |
+| states | 2290 | St Helens, United Kingdom | Brazilian Portuguese | Santa Helena | Saint Helena, the island | St Helens |
+| cities | 28512 | Regen, Germany | Polish | Regeneracja | regeneration | Regen |
+| cities | 66482 | Ja Ela, Sri Lanka | French | Oui Ela | yes | Ja Ela |
+| cities | 146991 | Bad Khvoreh, Iran | Dutch | Slechte Khvoreh | bad | Bad Khvoreh |
+| states | 3158 | Est, Burkina Faso | Croatian | Procjena | estimate | Istočna regija |
+| states | 2239 | Faro, Portugal | Spanish | Faraón | pharaoh | Faro |
+| cities | 153667 | Ojo, Nigeria | Portuguese | Olho | eye | Ojo |
+| states | 4300 | Videm, Slovenia | Spanish | Vídeo | video | Videm |
+| cities | 2917 | Pack, Austria | Brazilian Portuguese | Pacote | parcel | Pack |
+| cities | 134458 | Ambasa, India | Arabic | السفيرة | the ambassador | removed |
+
+- **272 named another place.**
+- **2,927 were an ordinary word or something unrelated.**
+- 540 were right but carried a note such as "(distrito)". Only the note is taken off.
+- **1,291 now have the place's own Wikidata label**, some of them with a word such as district or county added or taken off.
+- **1,730 now have the name we store for the place**, because the language uses Latin letters and I found no label I could use.
+- **178 are removed.** They are in other alphabets and I found no label I could use. A missing translation is better than a wrong one.
+
+By language: Turkish 522, Dutch 442, French 409, Portuguese 360, Brazilian Portuguese 329, Polish 273, Spanish 264, Italian 257, Breton 228, Croatian 221, German 218, Arabic 47, Chinese 40, Persian 36, Ukrainian 23, Hindi 21, Japanese 17, Korean 17, Russian 15.
+
+**How I checked.** Most translations in Latin letters are simply the place's name. I compared the 110,153 that differ from it with the name, leaving out words such as county. For states I also listed the values that differ from the place's own Wikidata label. For cities I listed those where one word of the name had been swapped for another, such as Nuevo for Novo. For India, Morocco and Ukraine I went through 113,543 values in the same way as in the first two parts. 12,729 values were read one by one: the ones that fitted worst, and a random draw. Of these, 712 could not be settled and stay as they are. 79 more are corrected because the same text or the same word was wrong on other places.
+
+**What is still wrong.** I drew 368 at random from the 97,288 unread values in Latin letters that differ from the name but fit it well enough. 13 of 368 were wrong. So somewhere between 2,000 and 5,800 wrong values may still be in there. Places in disputed territories are left out.
+
+## Names on 684 rows (names4_v6x)
+
+**This corrects 576 local names, 92 main names, 1,445 translations and 9 Wikidata links on 684 rows.** Many of the old names were a machine translation of an ordinary word that looks like the place's name. The rows are 680 cities, 1 county row, 3 states in 103 countries.
+
+| Row | Place | Field | Old | What the old text said | New |
+|---|---|---|---|---|---|
+| 79726 | Kathmandu, Nepal | local name | दहारी | a fragment without meaning | काठमाडौं |
+| 79737 | Rasuwa, Nepal | local name | मृत्यु | death | रसुवा |
+| 79711 | Kaski, Nepal | local name | हेलमेट | helmet | कास्की |
+| 146155 | Yatinuwara, Sri Lanka | local name | චීනය | China | යටිනුවර |
+| 134471 | Un, India | local name | संयुक्त राष्ट्र | United Nations | ऊन |
+| 148248 | Usa, Japan | local name | アメリカ合衆国 | the United States of America | 宇佐 |
+| 133765 | Salon, India | local name | सैलून | a hairdresser's salon | सलोन |
+| 80854 | Provincia de Lampa, Peru | local name | Provincia de lámpara | a lamp | Provincia de Lampa |
+
+- 1,378 translations repeated or misread a bad main name
+- 222 local names were cut off or garbled
+- 171 local names were an ordinary word
+- 144 local names were misspelt
+- 92 main names were badly written
+- 74 values carried a stray sign or letter
+- 18 local names were a former name
+- 10 local names were another place's name
+- 9 Wikidata links led to another place
+- 4 local names were wrong in another way
+
+By country: Ethiopia 55, Sri Lanka 52, Cambodia 51, Philippines 48, India 44, Mexico 41, Nepal 38, Iran 27, and 328 in 95 others.
+
+**Where the new local names come from.** 405 are names that Wikidata has for the place, 75 are from GeoNames and 43 are our own text or main name, corrected. 53 are empty now, because I found no local spelling I could trust. An empty name is better than a wrong one. The ledger names the source of each value.
+
+**Where the new main names come from.** 82 of the 92 follow the title of the place's own English Wikipedia article, such as "Mamallapuram" for "Seven Pagodas" and "County Cavan" for "An Cabhán". Egypt's "New Administrative Capital of Egypt" becomes "The New Capital", its title since November 2025. The other 10 are the old name itself, corrected.
+
+**How I checked.** I listed the names that fitted the place's main name badly, looked cut off or carried stray signs, and each one was read. The local names were read from the names and labels alone. For the main names the place's Wikipedia and Wikidata pages were read too, where they could be opened. I did not check official registers or local usage.
+
+**Left alone.** Places in disputed territories, and names where the reading was unsure.
+
+## Time zone labels, country areas and postcode formats (country_labels_v6x)
+
+**13 time zone labels did not fit the zone.** Only `tzName` and `abbreviation` change. The offsets were already right.
+
+| Country | Zone | Label was | Label now | Why |
+|---|---|---|---|---|
+| Guam | `Pacific/Guam` | Chamorro Standard Time (CHST) | Chamorro Standard Time (ChST) | the time zone database's spelling, as in the Northern Mariana Islands |
+| Iran | `Asia/Tehran` | Iran Daylight Time (IRDT) | Iran Standard Time (IRST) | UTC+3:30 is the standard time, and Iran dropped summer time in 2022 |
+| Kazakhstan | `Asia/Aqtau` | Aqtobe Time (AQTT) | Kazakhstan Time (KZT) | all of Kazakhstan has shared one time zone since March 2024 |
+| Kazakhstan | `Asia/Aqtobe` | Aqtobe Time (AQTT) | Kazakhstan Time (KZT) | all of Kazakhstan has shared one time zone since March 2024 |
+| Kazakhstan | `Asia/Oral` | Oral Time (ORAT) | Kazakhstan Time (KZT) | all of Kazakhstan has shared one time zone since March 2024 |
+| Namibia | `Africa/Windhoek` | West Africa Summer Time (WAST) | Central Africa Time (CAT) | Namibia has kept UTC+2, Central Africa Time, all year since 2017 |
+| Paraguay | `America/Asuncion` | Paraguay Summer Time (PYST) | Paraguay Time (PYT) | Paraguay has kept UTC-3 all year since 2024 |
+| Pitcairn Island | `Pacific/Pitcairn` | Pacific Standard Time (North America) (PST) | Pitcairn Time (PST) | Pitcairn has its own time zone |
+| Russia | `Asia/Tomsk` | Moscow Daylight Time+3 (MSD+3) | Krasnoyarsk Time (KRAT) | as Barnaul and Novokuznetsk, also UTC+7 |
+| Russia | `Europe/Saratov` | Moscow Daylight Time+4 (MSD) | Samara Time (SAMT) | as Astrakhan and Ulyanovsk, also UTC+4 |
+| Russia | `Europe/Volgograd` | Moscow Standard Time (MSK) | Moscow Time (MSK) | the spelling of the other Moscow Time zones |
+| Saint Pierre and Miquelon | `America/Miquelon` | Pierre & Miquelon Daylight Time (PMDT) | Saint Pierre & Miquelon Standard Time (PMST) | UTC-3 is the standard time; the daylight time is UTC-2 |
+| Turkey | `Europe/Istanbul` | Eastern European Time (EET) | Turkey Time (TRT) | Turkey has kept UTC+3 all year since 2016; Eastern European Time is UTC+2 |
+
+**4 country areas were old figures.** They now have the World Bank's surface area for 2023, and Wikidata agrees to within half a percent.
+
+| Country | Area was, km² | Area now, km² |
+|---|---|---|
+| Nepal | 140,800 | 147,181 |
+| New Caledonia | 19,060 | 18,576 |
+| Uganda | 236,040 | 241,551 |
+| United States | 9,629,091 | 9,831,510 |
+
+**16 countries get the postcode format that the Universal Postal Union's guides show.** `postal_code_regex` changes for each, and `postal_code_format` where the code has a new shape. The old patterns refused codes printed in those guides, or there was no pattern at all. Codes in the old format are still accepted.
+
+| Country | Format was | Format now | A code it now accepts |
+|---|---|---|---|
+| Aland Islands | `#####` | `#####` | `AX-22100` |
+| Azerbaijan | `AZ ####` | `AZ####` | `AZ1010` |
+| Croatia | `#####` | `#####` | `HR-10000` |
+| Cyprus | `####` | `####` | `CY-2008` |
+| Democratic Republic of the Congo | none | `#######` | `1003071` |
+| Djibouti | none | `77###` | `77101` |
+| Egypt | `#####` | `#######` or `#####` | `3759914` |
+| Faroe Islands | `###` | `###` | `FO-100` |
+| Ghana | none | `@@-###` or `@#-###` or `@@-####` or `@#-####` or `@@-###-####` or `@#-###-####` or `@@-####-####` or `@#-####-####` | `GA-183` |
+| Kiribati | none | `KI####` | `KI0107` |
+| Mauritius | `#####` | `#####` or `R####` | `R9999` |
+| Montserrat | none | `MSR####` | `MSR1110` |
+| Palau | `96940` | `96939` or `96940` or `96939-####` or `96940-####` | `96939` |
+| Saint Kitts and Nevis | none | `KN####` | `KN0602` |
+| Saint Lucia | none | `LC## ###` | `LC04 101` |
+
+Palestine: postcode format P### or P#######, from the Universal Postal Union's guide.
+
+## Names of regions and subregions, and the Vatican's phone code (region_names_v6x)
+
+**20 names of regions, subregions and countries were wrong, and 101 were missing.** The Vatican's phone code was one that is reserved and not in use.
+
+| Row | Name | Language | Was | Now | Why |
+|---|---|---|---|---|---|
+| region 3 | Asia | Croatian | Ázsia | Azija | the old text is Hungarian, not Croatian |
+| region 4 | Europe | Croatian | Európa | Europa | the old text is Hungarian, not Croatian |
+| region 5 | Oceania | Croatian | Óceánia és Ausztrália | Oceanija | the old text is Hungarian, not Croatian |
+| region 5 | Oceania | Portuguese | Oceania | Oceânia | Portuguese in Portugal writes the accent |
+| region 6 | Polar | Breton | Antartika | Antarktika | misspelt |
+| region 6 | Polar | Chinese | 南極洲 | 南极洲 | traditional characters |
+| subregion 1 | Northern Africa | Breton | Afrika an North | Afrika an Norzh | North is Norzh in our other Breton names |
+| subregion 18 | Northern Europe | Breton | Europa an North | Europa an Norzh | North is Norzh in our other Breton names |
+| subregion 22 | Polynesia | Breton | Polisezia | Polinezia | misspelt |
+| subregion 5 | Southern Africa | Breton | Suafrika | Afrika ar Su | the old text is the name of the country South Africa |
+| subregion 5 | Southern Africa | German | Südafrika | Südliches Afrika | the old text is the name of the country South Africa |
+| subregion 12 | Eastern Asia | Chinese | 東亞 | 东亚 | traditional characters |
+| subregion 18 | Northern Europe | Chinese | 北歐 | 北欧 | traditional characters |
+| subregion 19 | Australia and New Zealand | Chinese | 澳大拉西亞 | 澳大拉西亚 | traditional characters |
+| subregion 6 | Northern America | Chinese | 北美地區 | 美洲北部 | traditional characters |
+| subregion 22 | Polynesia | Chinese | 玻里尼西亞 | 波利尼西亚 | traditional characters and the Taiwanese spelling; French Polynesia has 法属波利尼西亚 in our data and in CLDR |
+| country 76 | French Guiana | French | Guayane | Guyane française | misspelt: Guayane |
+| country 86 | Greenland | Brazilian Portuguese | Groelândia | Groenlândia | misspelt: Groelândia |
+| country 206 | South Sudan | Italian | Sudan del sud | Sudan del Sud | sud needs a capital, as in the title of the Italian Wikipedia article |
+| country 238 | Vatican City State (Holy See) | Arabic | ولاية مدينة الفاتيكان (الكرسي الرسولي) | الفاتيكان | the old text uses the word for a state inside a country |
+
+**Missing names.** Countries have names in 19 languages, but regions had 17 and subregions 14 or 15. All 28 of them now have the same 19 languages as the countries. Added: Hindi 28, Arabic 28, Brazilian Portuguese 22, Turkish 22, Croatian 1.
+
+**The Vatican's `phonecode` is now `39`, not `379`.** The ITU's list of country codes gives 39 for the Vatican and marks 379 as reserved for future use. The Vatican's own website prints +39 06 6982. If you dial with this field, numbers in the Vatican keep the 0, as in Italy.
+
+## English names of 1,604 districts and municipalities, and 1,868 translations (class_names_v6x)
+
+**This gives 1,604 districts and municipalities their English name and corrects 1,868 translations.** Both had the same cause: the local word for the kind of unit, such as Rayon or Obshtina, was kept in the main name or misread in a translation.
+
+| Row | Country | Old name | New name |
+|---|---|---|---|
+| 97487 | Russia | Abinskiy Rayon | Abinsky District |
+| 9413 | Bulgaria | Obshtina Alfatar | Alfatar Municipality |
+| 65389 | South Korea | Hwacheon-gun | Hwacheon County |
+| 30574 | Denmark | Aabenraa Kommune | Aabenraa Municipality |
+| 80768 | Peru | Provincia de Acobamba | Acobamba Province |
+| 9899 | Bolivia | Provincia Abuná | Abuná Province |
+| 15960 | Belarus | Lidski Rayon | Lida District |
+| 2987 | Austria | Politischer Bezirk Amstetten | Amstetten District |
+| 80083 | Panama | Distrito Arraiján | Arraiján District |
+| 109321 | Ukraine | Andrushivs’kyy Rayon | Andrushivka Raion |
+| 105186 | Thailand | Amphoe Ban Bueng | Ban Bueng District |
+
+New names by country: Russia 516, Bulgaria 194, South Korea 127, Denmark 96, Peru 93, Bolivia 88, Belarus 73, Austria 66, Panama 57, Ukraine 51, and 243 in 25 others.
+
+**Where the names come from.** Each new name is the title of the English Wikipedia article that the row's own Wikidata item links to. A qualifier such as ", Bulgaria" is left off when no other row in the state has the bare name. For some countries Wikipedia writes the last word in lower case, as in "Ashmyany district". I gave those 237 names a capital, as the other names here have.
+
+**The translations.** These said something else entirely:
+- 1,481 said the fabric rayon, where a district was meant
+- 145 said another ordinary word, such as a pier for Marina in Italy or a physician for Doctor in Mexico
+- 106 said a holiday house, in the name of a town called Villa
+- 55 said a distributor, for Panama's word Distrito
+- 37 said a politician, for Austria's Politischer Bezirk
+- 25 said the American city, for another place called San Francisco
+- 14 said a department of an office or a shop, for a department of a country
+- 5 said a branch of an organisation, for a Mexican housing estate
+
+| Row | Place | Language | Old text | What it said | New text |
+|---|---|---|---|---|---|
+| cities 98205 | Chitinskiy Rayon | Chinese | 几丁质人造丝 | chitin rayon, the fabric | 奇廷斯基区 |
+| cities 15960 | Lidski Rayon | Spanish | Rayón de Lidski | rayon, the fabric, or a ray | Raión de Lida |
+| cities 3014 | Politischer Bezirk Kirchdorf an der Krems | Japanese | 政治家ベジルク・キルヒドルフ・アン・デア・クレムス | politician | キルヒドルフ・アン・デア・クレムス郡 |
+| cities 80107 | Distrito de David | Persian | توزیع‌کننده‌ی دیوید | distributor | شهرستان داوید |
+| cities 104710 | Fatick Department | Korean | 패틱 부서 | an office department | 파티크군 |
+| cities 73564 | San Francisco Grande | Chinese | 旧金山格兰德 | San Francisco in California | 圣弗朗西斯科格兰德 |
+| cities 1538 | Villa Ascasubi | Chinese | 阿斯卡苏比别墅 | a holiday villa | 阿斯卡苏比镇 |
+| cities 70412 | Fraccionamiento Carlos Salinas de Gortari | Chinese | 卡洛斯·萨利纳斯·德戈塔里分会 | a branch office | 卡洛斯·萨利纳斯·德戈塔里住宅区 |
+| cities 58247 | Palizzi Marina | Chinese | 帕利齐码头 | a pier | 帕利齐马里纳 |
+| cities 111692 | Avon | Chinese | 雅芳 | the cosmetics brand | 埃文 |
+
+175 now have the place's own Wikidata label. 1,188 keep our own spelling of the name and get the right word for the unit. 504 have another corrected text, and 1 is removed because no good text was found. By language: Korean 696, Hindi 426, Japanese 377, Chinese 250, Persian 71, Spanish 29, Arabic 9, Ukrainian 5, Russian 5.
+
+**How I checked.** Each name and each text was read one by one, from the names, labels and article titles. I did not check today's boundaries, or whether a unit has been merged or renamed since.
+
+**If you match on names.** The ids and the local names stay, so please match on the id. The ledger lists the old and the new text of every row.
+
+**Left alone.** Rows without an English article, rows whose item may stand for the town instead of the district, rows whose new name another row in the state already has, and places in disputed territories.
+
+## Local names in India: 870 rows (in_native_south_v6x)
+
+**Local names of Indian towns now use the language of their own state. The Hindi names stay under translations.** This part covers 863 towns and districts and 7 states and union territories. The other states follow in the next package.
+
+Their local name was in Hindi script, although another language is used there. Chennai's local name, for example, was चेन्नई and is now சென்னை.
+
+| State | Language | Towns and districts |
+|---|---|---|
+| Tamil Nadu | Tamil | 317 |
+| Karnataka | Kannada | 207 |
+| Andhra Pradesh | Telugu | 156 |
+| Kerala | Malayalam | 95 |
+| Telangana | Telugu | 82 |
+| Puducherry | Tamil 2, Malayalam 1, Telugu 1 | 4 |
+| Lakshadweep | Malayalam | 2 |
+
+| Row | Place | Old local name | New local name |
+|---|---|---|---|
+| 57848 | Bengaluru Urban, Karnataka | बेंगलुरु शहरी | ಬೆಂಗಳೂರು ನಗರ |
+| 57933 | Bengaluru, Karnataka | बेंगलुरु | ಬೆಂಗಳೂರು |
+| 132132 | Hyderabad, Telangana | हैदराबाद | హైదరాబాద్ |
+| 131517 | Chennai, Tamil Nadu | चेन्नई | சென்னை |
+| 131670 | Davanagere, Karnataka | दावनगेरे | ದಾವಣಗೆರೆ |
+| 134185 | Tirunelveli, Tamil Nadu | तिरुनेलवेली | திருநெல்வேலி |
+| 134369 | Visakhapatnam, Andhra Pradesh | विशाखापत्तनम | విశాఖపట్నం |
+| 134356 | Vijayawada, Andhra Pradesh | विजयवाड़ा | విజయవాడ |
+| 134189 | Tiruppur, Tamil Nadu | तिरुपूर | திருப்பூர் |
+| 131617 | Kochi, Kerala | कोचीन | കൊച്ചി |
+| 167555 | Kozhikode, Kerala | कोझिकोड | കോഴിക്കോട് |
+| 132558 | Kollam, Kerala | कोल्लम | കൊല്ലം |
+
+**Which language, and why.** I used the official language of the state, also in towns where many people speak another one. Every name is one that a source gives for the place. None was made by turning the Hindi letters into another script.
+
+**The Hindi names.** They stay in `translations.hi`. On 18 rows that field only had the name in English letters, so I put the Hindi name there. On one row (134457 Alappakkam) the old Hindi form was badly spelt, so the Hindi translation keeps the English letters.
+
+**Where the names come from.** Wikidata has 844 of them, GeoNames 274 and the government's Local Government Directory 174. For 367 places two or more of these agree. The directory has a name for 211 of these places and agrees on 174. On the other 37 I kept the spelling from Wikidata or GeoNames, because the directory often has broken letters or another spelling there. The ledger names the source of each name.
+
+**How I checked.** Each name was read next to the main name, the old name and the description of the place, and the doubtful ones a second time. I did not check road signs or local usage.
+
+**Not in this part.** 83 places have no name yet that I trust, so they keep the Hindi form for now.
+
+**Four other values.**
+- North Macedonia's Arabic name was شمال مقدونيا, which means the north of Macedonia. It is now مقدونيا الشمالية, the name in Unicode's list.
+- Peshawar, Bannu and Tando Allahyar in Pakistan no longer have a population. The figures were the counts of the whole district or taluka, not of the town: 4,758,762, 1,357,890 and 421,923. No figure is better than one for a different area.
+
+## Local names in India: 799 rows (in_native_north_v6x)
+
+**Local names of Indian towns now use the language of their own state. The Hindi names stay under translations.** This part covers 789 towns and districts and 10 states. The first part covered the south.
+
+Their local name was in Hindi script, although another language is used there. Ahmedabad's local name, for example, was अहमदाबाद and is now અમદાવાદ.
+
+| State | Language | Towns and districts |
+|---|---|---|
+| Gujarat | Gujarati | 256 |
+| West Bengal | Bengali 219, Nepali 3 | 222 |
+| Punjab | Punjabi | 101 |
+| Odisha | Odia | 93 |
+| Assam | Assamese 59, Bengali 4 | 63 |
+| Tripura | Bengali | 17 |
+| Mizoram | Latin letters | 12 |
+| Meghalaya | Latin letters | 10 |
+| Nagaland | Latin letters | 9 |
+| Manipur | Manipuri | 6 |
+
+| Row | Place | Old local name | New local name |
+|---|---|---|---|
+| 142045 | North 24 Parganas, West Bengal | उत्तर 24 परगना जिला | উত্তর চব্বিশ পরগনা |
+| 142095 | South 24 Parganas, West Bengal | दक्षिण 24 परगना जिला | দক্ষিণ চব্বিশ পরগনা |
+| 57606 | Ahmedabad, Gujarat | अहमदाबाद | અમદાવાદ |
+| 134096 | Surat, Gujarat | सूरत | સુરત |
+| 134044 | Sundargarh, Odisha | सुंदरगढ़ | ସୁନ୍ଦରଗଡ଼ |
+| 133996 | Sonitpur, Assam | सोनितपुर | শোণিতপুৰ |
+| 57884 | Barpeta, Assam | बारपेटा | বৰপেটা |
+| 132785 | Ludhiana, Punjab | लुधियाना | ਲੁਧਿਆਣਾ |
+| 133245 | Nowrangapur, Odisha | नौरंगपुर | ନବରଙ୍ଗପୁର |
+| 166853 | Amritsar, Punjab | अमृतसर | ਅੰਮ੍ਰਿਤਸਰ |
+| 134406 | West Garo Hills, Meghalaya | पश्चिम गारो हिल्स | West Garo Hills |
+| 132953 | Imphal West, Manipur | इम्फाल पश्चिम | ꯅꯣꯡꯆꯨꯞ ꯏꯝꯐꯥꯜ |
+| 132162 | Imphal East, Manipur | इम्फाल पूर्व | ꯅꯣꯡꯄꯣꯛ ꯏꯝꯐꯥꯜ |
+| 57610 | Aizawl, Mizoram | आइजोल | Aizawl |
+| 131771 | Dimapur, Nagaland | दीमापुर | Dimapur |
+
+**Which language, and why.** I used the official language of the state. That is not always the language most people in a town speak. This update uses Nepali for three places in the Darjeeling hills and Bengali for four in Assam's Barak Valley. In Mizoram, Meghalaya and Nagaland names are written in Latin letters, so the local name there is the same as the main name. Every name is one that a source gives for the place. None was made by turning the Hindi letters into another script.
+
+**The Hindi names.** They stay in `translations.hi`. On 6 rows that field only had the name in English letters, so I put the Hindi name there. On 2 rows (141908 Champadanga, 143764 Ishanpur) the old Hindi form was badly spelt, so the Hindi translation keeps the English letters.
+
+**Where the names come from.** Wikidata has 788 of them, GeoNames 118 and the government's Local Government Directory 28. For 126 places two or more of these agree. The directory has a name for 38 of these places and agrees on 28. On the other 10 I kept the spelling from Wikidata or GeoNames, because the directory often has broken letters or another spelling there. The ledger names the source of each name.
+
+**How I checked.** Each name was read next to the main name, the old name and the description of the place, and the doubtful ones a second time. I did not check road signs or local usage.
+
+**Not in this part.** 122 places have no name yet that I trust, so they keep the Hindi form for now. One more keeps it until its renaming is clear.
+
+## 640 missing translations filled, and Balochistan's population emptied (refill_names2_v6x)
+
+**This gives 640 missing translations a name again, and empties the population of Balochistan in Pakistan.**
+
+**The translations.** Earlier I removed translations that said something else, mostly because a machine had translated the meaning of a name. 616 of those rows now have a real name in 640 of the gaps.
+
+| Row | Place | Country | Language | What it said before | Name now |
+|---|---|---|---|---|---|
+| cities 57982 | Bhind | India | Russian | Сзади | Бхинд |
+| cities 127759 | Town and Country | United States | Russian | Город и деревня | Таун-анд-Кантри |
+| cities 117578 | Great Neck Plaza | United States | Russian | Площадь Грейт-Нек | Грейт-Нек-Плаза |
+| cities 54904 | Split | Croatia | Chinese | 分裂 | 斯普利特 |
+| cities 20943 | Honda | Colombia | Chinese | 本田 | 翁达 |
+| cities 8893 | Lier | Belgium | Japanese | 嘘つき | リール |
+| cities 64786 | Hola | Kenya | Korean | 안녕하세요 | 홀라 |
+| cities 115291 | Detroit | United States | Persian | میشیگان | دیترویت |
+| cities 17017 | Salmon Arm | Canada | Arabic | ذراع السلمون | سالمون آرم |
+| cities 9316 | Dragoman | Bulgaria | Hindi | दुभाषिया | ड्रागोमान |
+| cities 8893 | Lier | Belgium | Ukrainian | Брехун | Лір |
+
+By language: Russian 407, Chinese 71, Persian 50, Arabic 38, Japanese 30, Hindi 21, Korean 14, Ukrainian 9. 381 of them are in the United States, and the rest are in 79 other countries.
+
+**Where the names come from.** GeoNames has 555 of them and Wikidata 92; 7 are in both. A GeoNames place counts only when it has the row's own name and lies within 10 km. The ledger names the source of each name.
+
+Russian names of several words get hyphens, as most Russian names here already have.
+
+**What I left out.** I had a name for 1,053 gaps and turned down 413. Many Russian names in GeoNames were converted from English letter by letter, such as "Се Бриз" for Sea Breeze. Others belong to another place. Those gaps stay empty, because a missing translation is better than a wrong one. Please fall back to `name` where a language is missing.
+
+**How I checked.** Each name was read one by one against the place, its country and the text I removed. This was done from the two sources alone, so I did not check how local maps or newspapers write the names.
+
+**Balochistan.** State 3174 had a population of 19,000,000 with no year and no source. The 2023 census counted about 4.1 million fewer. The field is empty until I have a count that may be used here.
+
+No row is added or removed, and no main name or existing translation changes. All rows are listed in `.github/fixes-docs/ledgers/refill_names2_v6x.jsonl`.
+
+## Official 2021 populations for 514 Dutch towns and villages (nl_pops_v6x)
+
+**This gives 514 Dutch towns and villages their official population for 1 January 2021.**
+
+Their old figures had no year, and I don't know where they came from. Some were close to the total for the whole municipality, and others were far too low. 361 go down, 146 go up and 7 keep their figure and gain the year. For 254 of them the change is under 10%.
+
+The ten biggest changes:
+
+| Row | Place | Population before | Population now |
+|---|---|---|---|
+| 78189 | Houten | 1,335 | 46,350 |
+| 77460 | Borssele | 22,285 | 1,060 |
+| 78319 | Loon op Zand | 23,504 | 5,800 |
+| 78996 | Zaltbommel | 29,447 | 12,800 |
+| 78792 | Tubbergen | 21,315 | 4,900 |
+| 78452 | Nijkerk | 43,600 | 27,575 |
+| 78973 | Woerden | 52,694 | 37,470 |
+| 77526 | Cuijk | 3,610 | 18,275 |
+| 77493 | Brummen | 20,884 | 7,260 |
+| 78492 | Oisterwijk | 32,373 | 19,015 |
+
+**The source.** Statistics Netherlands (CBS) counts the people in each built-up area, which it calls a population centre (bevolkingskern). The counts are rounded to 5. They are free to reuse with a credit (CC BY 4.0).
+
+**What the number means.** It covers the built-up area of the town. Farms and houses outside it are not counted, so it is usually lower than the total for the municipality. I found no official count for whole places.
+
+**How I matched them.** A place needs an official centre of the same name in the same province, and its point has to lie in that centre. 18 points lie just outside it, by less than 1 km. A second check compared each centre with the official map of places.
+
+**What stays as it is.** 87 more places have a count, but CBS counts other built-up areas in the same place separately, and those add up to 3% or more of it. In Waalre, for example, 10,395 people live in Aalst, which has its own count. Another 91 have a centre of the same name, but it reaches into another place, leaves a part out, or the row stands for something else, such as a municipality or a neighbourhood. 957 Dutch rows still have a population without a year. Please treat those with care.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/nl_pops_v6x.jsonl`.
+
+## Official 2026 populations for 564 places in Hungary (hu_pops_v6x)
+
+**This gives 564 places in Hungary their official population for 1 January 2026.**
+
+563 of them had a figure with no year, and I don't know where those figures came from. 376 go down, 180 go up and 7 keep their figure and gain the year. For 439 of them the change is under 10%. Budapest X. kerület had no population and gets one, 72,858.
+
+The ten biggest changes:
+
+| Row | Place | Population before | Population now |
+|---|---|---|---|
+| 55705 | Miskolc | 227,095 | 139,246 |
+| 55850 | Pécs | 172,908 | 137,976 |
+| 55297 | Békéscsaba | 74,594 | 53,433 |
+| 149659 | Tatabánya | 84,985 | 64,546 |
+| 55952 | Szigetszentmiklós | 24,874 | 40,126 |
+| 55413 | Erzsébetváros | 62,000 | 48,516 |
+| 55279 | Budapest XXI. kerület | 82,222 | 68,840 |
+| 55269 | Budapest VIII. kerület | 82,222 | 69,879 |
+| 55375 | Dunakeszi | 30,246 | 42,328 |
+| 55353 | Debrecen | 213,858 | 202,331 |
+
+**State rows.** 8 cities with county rights are also listed as states, and those rows held an undated figure too. They now have the same count as the city: Hódmezővásárhely 41,249, Nagykanizsa 41,497, Eger 47,921, Szolnok 64,681, Dunaújváros 40,818, Zalaegerszeg 53,494, Szekszárd 28,975, Salgótarján 29,824.
+
+**The source.** The counts are the resident population in the 2026 gazetteer of the Hungarian Central Statistical Office (KSH). They are free to reuse with a credit (CC BY 4.0). We already use this source for other Hungarian places.
+
+**How I matched them.** A place needs the same full name and the same county in the gazetteer. Its point also has to lie inside the official boundary or, where I have no boundary, within 5 km of the town in GeoNames. Budapest's districts are matched by their number. State rows take the count of the city they stand for.
+
+**What stays as it is.** 6 city rows still have a population without a year: Forrópuszta, Józsefváros, Sajólád, Szentgálpuszta, Sásd, Tiszanagyfalu. So do 17 of Hungary's counties. Please treat those figures with care.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/hu_pops_v6x.jsonl`.
+
+## Official populations for 1,792 places and districts in 6 countries (dec_pops_v6x)
+
+**1,792 places and districts now have an official population with its year.** 46 other places lose a figure that can't be theirs.
+
+920 are places in the city files:
+
+| Country | Rows | Date of the count | What it counts |
+|---|---|---|---|
+| Serbia | 226 | census of 30 September 2022 | a settlement row holds the settlement, a municipality row the whole municipality |
+| Slovenia | 112 | 1 January 2026 | the settlement alone |
+| Austria | 248 | 1 January 2026 | a settlement row holds the settlement, a district row the whole district |
+| Germany | 107 | 31 December 2025 | the whole municipality |
+| Russia | 227 | 1 January 2015 | the town alone |
+
+838 of all the rows had a figure with no year, and I don't know where most of those came from. 454 go down, 376 go up and 8 keep their figure and gain the year. The biggest changes:
+
+| Row | Place | Country | Before | Now |
+|---|---|---|---|---|
+| 146937 | Volzhsky | Russia | 20,633 | 326,602 |
+| 100898 | Pushkino | Russia | 3,695 | 108,253 |
+| 97686 | Artëm | Russia | 4,605 | 103,925 |
+| 99646 | Lobnya | Russia | 3,086 | 84,225 |
+| 98019 | Bor | Russia | 86 | 78,145 |
+| 98135 | Chekhov | Russia | 2,305 | 69,028 |
+| 2992 | Bruck an der Leitha District | Austria | 44,969 | 110,638 |
+| 97319 | Obrenovac | Serbia | 16,821 | 68,882 |
+| 97395 | Stara Pazova | Serbia | 16,217 | 62,318 |
+| 97331 | Paraćin | Serbia | 6,000 | 45,543 |
+| 99795 | Mariinsk | Russia | 182 | 39,619 |
+| 97418 | Tutin | Serbia | 4 | 33,053 |
+
+**District files.** The rows of three county files get their first population: Austria 93, Germany 399, Poland 380. The people in a district are the same people as in its towns, so don't add the two files together. Vienna, Berlin and Hamburg are only in the state and city files. Germany's 19 regions (Regierungsbezirke) stay empty, because they would count the people of their districts twice.
+
+**Figures taken out.** 46 places had a number that belongs to another place or can't be right, and I have no official count that I can safely put in its place. Examples: Phra Nakhon (Thailand) 5,104,476; Zhongshan (China) 342,306; Armenia (Colombia) 301,226; Namileh (Iran) 176,573; Alvand (Iran) 74,889; Daerah Batu Pahat (Malaysia) 13,000. Their population is now empty. By country: Turkey 11, Bosnia and Herzegovina 4, Russia 4, Saint Lucia 3, Iran 2, Portugal 2, Romania 2, Ukraine 2, United States 2, Yemen 2, Austria 1, Azerbaijan 1, China 1, Colombia 1, Germany 1, Croatia 1, Indonesia 1, India 1, Malaysia 1, Netherlands 1, Serbia 1, Thailand 1.
+
+**Russia.** The count for these 227 towns is from 2015, so it is eleven years old. 65 of them had no population before. Where a town's present figure is closer to the 2021 census, I kept it, so Krasnodar still shows 1,154,885 without a year. Don't rank Russian towns without looking at the year.
+
+**Names.** Seven places in Serbia get their local name in the office's own spelling. Lebane, for example, was stored as Либан, which means Lebanon. Knjazevac is now spelled Knjaževac. Five rows in Serbia and Vietnam used the Icelandic letter Ð instead of Đ, for example Đà Lạt.
+
+**Two measures in one country.** The Netherlands now has two kinds of dated figures, and the year tells them apart. The 514 rows dated 2021 hold the built-up area of the town. 90 rows dated 2026 hold the total of the whole municipality, and 81 of those are typed `city`, such as Leiden, Alkmaar and Veenendaal. Don't rank one kind against the other. Zeist shows 52,970 for its built-up area, while its municipality has 66,648 people. Rows without a year can be either. Only one Dutch row changes here: Boekel (149855) loses its figure.
+
+**How I matched them.** The office's own code or the full name had to fit, together with the district or municipality around it. A second review read every row again, except the 17 places in Serbia and Slovenia that had no population before. A last script compared each stored count with the office's own file.
+
+**What this check could not see.** Wrong populations remain. I compared the figures without a year with GeoNames, a free place database, and flagged only those at least ten times too big or too small, plus some under 100. On 28 December 2026 there were 35,298 city populations without a year. 657 that I had not flagged are at least twice as big or as small as GeoNames says. This update gives 3 of them an official count. The other 654 are still there and need checking. Astana (345,604) and Yerevan (132,800) are two that are far too low. Another 25,411 are exactly the GeoNames figure, which proves nothing, because ours may come from there. 1,384 had nothing to compare with. Please treat every population without a year as unchecked.
+
+**What to know.** A count belongs to the unit the row stands for, so read `type` and `type_local` before you compare two places. Figures without a year are still there for other rows of these countries. Please treat those with care.
+
+**A fix in the sync script.** `sync_mysql_to_json.py` matched county rows by name and state. The region Köln and the city district Köln share both, so the region came back from the database with an empty population field it never had. This hit nine German regions, and the round-trip check stopped it. Rows are now matched by id, and by name and state only when they have no id yet. A new test covers it, and all 15,203 county rows come back unchanged.
+
+Only `population`, `population_year` and the spellings above change in the data. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/dec_pops_v6x.jsonl`.
+
+## Translations that named another place (other_place_names_v6x)
+
+**787 translations gave a place the name of another place, a country, a people or a language, or turned it into an ordinary word. 361 get the right name and 426 are removed.**
+
+They sit on 413 rows. Most look like a machine read a name as a better known one with a similar sound.
+
+| Row | Place | Country | Language | Before | Now |
+|---|---|---|---|---|---|
+| 1838 | Khanty-Mansi | Russia | Japanese | ハンティ・マンシ語 (a language) | ハンティ・マンシ |
+| 85457 | Gujrat | Pakistan | Chinese | 古吉拉特邦 (Gujarat, the Indian state) | 古杰拉特 |
+| 21102 | Montería | Colombia | Turkish | Guayaquil (a city in Ecuador) | Montería |
+| 81925 | Butuan | Philippines | Persian | بوتان (Bhutan) | بوتوان |
+| 157552 | Yunan | China | Korean | 운안 (another county nearby) | 위난 |
+| 64805 | Kikuyu | Kenya | Chinese | 基库尤语 (a language) | 基库尤 |
+| 65296 | Chinju | South Korea | Chinese | 钦州 (Qinzhou in China) | 晋州 |
+| 9675 | Ruse | Bulgaria | Hindi | रूस (Russia) | रूसे |
+| 65233 | P’yŏngsŏng | North Korea | Chinese | 平壤 (Pyongyang) | removed |
+| 49753 | Grimsby | United Kingdom | Chinese | 谢菲尔德 (Sheffield) | 格里姆斯比 |
+| 53448 | Chicacao | Guatemala | Japanese | シカゴ (Chicago) | removed |
+| 148248 | Usa | Japan | Japanese | アメリカ合衆国 (the United States of America) | 宇佐 |
+| 96105 | Roman | Romania | Chinese | 罗马 (Rome) | 罗曼 |
+| 13082 | Mauriti | Brazil | Japanese | モーリシャス (Mauritius) | removed |
+| 142177 | Ameca | Mexico | Italian | America (America) | Ameca |
+| 98398 | Engel’s | Russia | Chinese | 恩格尔的 ("of Engel") | 恩格斯 |
+
+By language: Japanese 155, Chinese 145, Korean 98, Persian 64, Arabic 53, Russian 43, Hindi 39, Ukrainian 32, Brazilian Portuguese 18, Dutch 17, French 17, Portuguese 17, Turkish 15, Italian 15, Croatian 15, Polish 14, Spanish 12, Breton 10, German 8.
+
+**Where the new names come from.** 156 are the row's own name, in languages that use Latin letters. 45 come from GeoNames and 50 from Wikidata, for the same place. One is the title of the place's article in the Japanese Wikipedia. In 109 I only cut off what didn't belong: the word for "language" or "people", a class word, or the ending for "of". The ledger gives the source of each.
+
+**What I removed.** 426 values have no name I can show to be right in that language. A missing translation is better than a wrong one, so please fall back to `name`.
+
+**Two local names.** Narutō (64112) in Japan was stored as ナルト, the name of the cartoon character Naruto, and is now 成東. Chŏngju (65191) in North Korea was stored as 청주, the name of Cheongju in South Korea, and is now 정주.
+
+**How I found them.** I looked for three things: a country's name on a place that isn't that country, the name of a different and much better known place, and a Chinese, Japanese or Korean name that ends in the word for "language", "people" or "of". Every find was then read against the whole row, which turned up more.
+
+**What this check could not see.** It only knows countries, states, cities of 300,000 people or more, and the names of peoples, languages and continents. A place that carries the name of a small town elsewhere is not found, and neither is a plain misspelling. In languages with Latin letters I did not search for adjectives, such as "Parsiano" for Parsian, and fixed only the ones I met. Values I was unsure about stay as they were. Places in disputed areas were left out. Wrong translations remain, so please don't treat the translations as fully checked.
+
+Only `translations` and the two local names change. No row is added or removed, and no main name changes. All rows are listed in `.github/fixes-docs/ledgers/other_place_names_v6x.jsonl`.
+
+## Official 2024 populations for 31 Philippine cities and towns (#2695)
+
+A contributor found these in #2695. All 31 rows now have their count from the 2024 census of the Philippine Statistics Authority (PSA).
+
+- Nine had a wrong number: Legazpi (83061) 179,481 to 210,616, Kabuntalan (144533) 41,146 to 31,863, Matanog (144593) 49,326 to 41,146, Paglat (144622) 29,244 to 21,317, Datu Odin Sinsuat (144685) 31,863 to 152,907, Datu Paglas (144686) 3,851 to 38,446, Siasi (144720) 12,566 to 100,076, South Upi (144726) 27,929 to 50,018, Sultan sa Barongis (144730) 39,182 to 27,929. Six of these held the count of another town in the two Maguindanao provinces.
+- 15 had no number: Talitay (84988), Pagalungan (144607), Shariff Aguak (144719), Kapalawan (154523), Ligawasan (154524), Nabalawag (154527), Sultan Mastura (154685), Datu Abdullah Sangki (154692), Datu Salibo (154695), Datu Saudi-Ampatuan (154696), Datu Unsay (154697), General Salipada K. Pendatun (154698), Mamasapano (154700), Rajah Buayan (154702), Hadji Panglima Tahil (154816).
+- Seven keep their number and gain the year: Cotabato City (143933), Datu Montawal (143938), Buenavista (144396), Banguingui (144635), Santa Cruz (145709), Santo Tomas (154765), Leon B. Postigo (154850).
+
+I compared all 31 counts with the PSA's own workbooks, and they match. The contributor reports that Wikidata mixes up the counts of several Maguindanao towns, so don't check these rows against Wikidata.
+
+Seven points move: Paglat (144622), Banguingui (144635), Siasi (144720), Datu Unsay (154697), Mamasapano (154700), Rajah Buayan (154702), Santo Tomas (154765). The old points lay outside the town's border. The new ones are inside it on my copy of the official border file (OCHA COD-AB). Siasi's is only 100 m from the line, and the contributor's copy puts it 250 m outside. OpenStreetMap has it inside.
+
+Legazpi (83061) was spelled "Legaspi". Its name now has the official spelling, and its translations follow it. The Korean, Japanese, Chinese, Russian and Ukrainian ones stay as they were.
+
+`type` and `level` stay as they were on all 31 rows.
+
+## Official populations for 792 places in nine countries, and 123 figures taken out (five_pops_v6x)
+
+**792 places now have an official population with its year.** 123 other places lose a figure that isn't theirs.
+
+| Country | Rows | Date of the count | What it counts |
+|---|---|---|---|
+| Jamaica | 602 | 2022 census, preliminary | the census community |
+| Morocco | 84 | September 2024 | the whole commune or province |
+| Kazakhstan | 63 | 1 July 2026 | the city, settlement or village alone, and one district |
+| Georgia | 26 | 1 January 2026 | the city, borough or whole municipality |
+| Moldova | 9 | April 2024 | the town or village |
+| Russia | 4 | 1 January 2015 | the town alone |
+| Portugal | 2 | 2021 census | the whole municipality |
+| Austria | 1 | 1 January 2026 | the whole municipality |
+| Croatia | 1 | 2021 census | the settlement alone |
+
+625 of these rows had no population before. 167 had one with no year: 72 go up, 72 go down and 23 keep their figure and gain the year. The biggest changes:
+
+| Row | Place | Country | Before | Now |
+|---|---|---|---|---|
+| 65737 | Astana | Kazakhstan | 345,604 | 1,682,721 |
+| 62816 | New Kingston | Jamaica | 583,958 | 6,550 |
+| 67046 | Agadir | Morocco | 698,310 | 504,768 |
+| 67093 | Bouskoura | Morocco | 112,501 | 200,359 |
+| 89241 | Leiria | Portugal | 45,112 | 128,603 |
+| 52053 | Batumi | Georgia | 169,095 | 246,267 |
+| 65763 | Sarkand | Kazakhstan | 76,919 | 17,182 |
+| 67218 | Skhirate | Morocco | 65,272 | 122,705 |
+| 1809 | Bruck an der Leitha | Austria | 44,969 | 8,895 |
+| 165184 | Oujda | Morocco | 539,711 | 506,224 |
+| 67066 | Arbaoua | Morocco | 3,330 | 35,077 |
+| 65680 | Georgiyevka | Kazakhstan | 9,821 | 39,108 |
+
+**Jamaica.** The office counted census communities, and it calls these figures preliminary. Bigger towns such as Kingston, Montego Bay and Spanish Town cover several communities, so they have no figure with a year yet. New Kingston is one community, not the whole of Kingston.
+
+**Morocco.** A row dated 2024 holds the whole commune with its countryside, even where its type is plain `city`. Arbaoua, for example, goes from 3,330 to 35,077.
+
+**Figures taken out.** 123 places had a number that belongs to another place, counts another area or matches no official count, and I have no official figure that I may use instead. Their population is now empty. The biggest are Qingjiangpu (158411, China) 2,494,013; Baoshan (19317, China) 2,431,211; Tacheng (20152, China) 1,108,747; Huaiyin (158878, China) 748,791; Jizhou (157144, China) 402,669; Altay (19276, China) 221,454. Yerevan in Armenia loses 132,800, which is the count of one of its districts. By country: Saint Lucia 19, Russia 13, China 11, Portugal 9, Greece 8, United States 8, Philippines 6, Colombia 5, Costa Rica 5, Iran 5, Turkey 5, India 4, Thailand 3, Argentina 2, Brazil 2, Poland 2, Sweden 2, Ukraine 2, Armenia 1, Switzerland 1, Honduras 1, Croatia 1, Jamaica 1, Japan 1, Kiribati 1, Netherlands 1, Paraguay 1, Romania 1, Sierra Leone 1, Yemen 1. The ledger gives the old figure and the reason for each.
+
+**How I matched them.** The name, the region and the kind of place had to fit the office's line. The same rule was tested on 145 rows that already had a year: it found the right figure for 136 and gave no answer for nine. A last script read every new count again from the office's own file.
+
+**What this check could not see.** Wrong populations remain. 34,108 of 178,546 city rows still have a population with no year and no known source, so please treat those as unchecked. I could not check the boundaries of the places, or whether an office corrected a figure later.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/five_pops_v6x.jsonl`.
+
+## Turkey: 29 cities named Merkez get their own name (tr_centres_v6x)
+
+**29 Turkish cities were listed only as "Merkez".** That is the Turkish word for "centre" and the official name of the district around a province's capital. Someone looking for Kars or Edirne found no city of that name. Each row now has the name of the city itself.
+
+| Row | Old name | New name |
+|---|---|---|
+| 107179 | Merkez | Ardahan |
+| 107196 | Merkez | Artvin |
+| 107244 | Merkez | Ağrı |
+| 107286 | Merkez | Bartın |
+| 107297 | Merkez | Bayburt |
+| 107356 | Merkez | Bilecik |
+| 107366 | Merkez | Bolu |
+| 107542 | Merkez | Düzce |
+| 107549 | Merkez | Edirne |
+| 107602 | Merkez | Erzincan |
+| 107774 | Merkez | Hakkâri |
+| 107850 | Merkez | Isparta |
+| 107852 | Merkez | Iğdır |
+| 107889 | Merkez | Karabük |
+| 107905 | Merkez | Karaman |
+| 107931 | Merkez | Kars |
+| 107939 | Merkez | Kastamonu |
+| 107997 | Merkez | Kilis |
+| 108092 | Merkez | Kütahya |
+| 108106 | Merkez | Kırklareli |
+| 108109 | Merkez | Kırıkkale |
+| 108110 | Merkez | Kırşehir |
+| 108252 | Merkez | Niğde |
+| 108294 | Merkez | Osmaniye |
+| 108371 | Merkez | Rize |
+| 108457 | Merkez | Siirt |
+| 108580 | Merkez | Tokat |
+| 108735 | Merkez | Yozgat |
+| 108966 | Merkez | Şırnak |
+
+**Local names and translations.** These also said "centre", so all of them change. 532 translations now give the city's name and 19 are gone, because I found no form for the city itself that I could trust. Where a language is missing, please use `name`. Hakkâri has its circumflex in the main name, the local name and the Turkish translation, while German, Spanish, French and Portuguese write Hakkari.
+
+**How I checked.** The point and the Wikidata item of every row belong to the city, and no second row has the same city. The translations come from GeoNames and from the row of the province with the same name. I could not check how common each spelling is today.
+
+**Left alone.** Four more rows are still called Merkez. Çanakkale (108193) and Çorum (108185) already have a row of their own, so those two stand for the district. Bingöl (108182) has the district's point and item. Çankırı (153353) got the district's item in an earlier fix. The 51 districts in the county file keep the name Merkez, because that is their official name.
+
+If you store city names from this file, the 29 names above change. The ids stay the same.
+
+## Official populations for 1,035 districts in Australia, France, Kazakhstan and Belgium (district_pops2_v6x)
+
+**1,035 districts in four countries now have an official population with its year.** None of them had one before.
+
+| Country | Rows | Kind of district | Date of the count |
+|---|---|---|---|
+| Australia | 540 | council areas | 30 June 2025, preliminary |
+| France | 333 | arrondissements | 2023, municipal population |
+| Kazakhstan | 119 | districts | 1 July 2026 |
+| Belgium | 43 | arrondissements | 1 January 2026 |
+
+**Don't add the county file and the city file together.** A district holds the same people as the towns inside it.
+
+**Australia: a council is not the city.** A council can cover only the centre of the city it is named after. The council of Sydney has 241,797 people, while our city row Sydney holds 4,830,047 for the whole urban area. Areas without a council have no row, so the 540 rows don't add up to the whole country. The office calls its 2025 figures preliminary.
+
+**France and Belgium.** Paris is one arrondissement here, with 2,103,778 people. The overseas arrondissements of Guadeloupe, Martinique, French Guiana and Réunion are included, and Mayotte has no row. The Belgian figures cover the whole country.
+
+**Kazakhstan.** Cities that don't belong to a district are not counted here, and 50 other districts in the office's table have no row in our file, such as Makanchi. So these rows don't add up to the whole country either.
+
+**How I checked.** Every count was read again from the office's own file by a second script, with the unit's code or cell found separately. The totals of the French and Belgian tables fit the national totals, and no French, Belgian or Kazakh district has fewer people than a town in it that has a dated count. I could not check whether an office corrected a figure later.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/district_pops2_v6x.jsonl`.

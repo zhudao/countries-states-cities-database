@@ -308,7 +308,6 @@
       "pt": "Banana Village",
       "nl": "Banana Village",
       "hr": "Banana Village",
-      "fa": "روستای موز",
       "de": "Banana Village",
       "es": "Banana Village",
       "fr": "Banana Village",
@@ -316,11 +315,7 @@
       "it": "Banana Village",
       "zh-CN": "香蕉村",
       "tr": "Banana Village",
-      "ru": "Банановая деревня",
-      "uk": "Бананове село",
-      "pl": "Banana Village",
-      "hi": "केले का गाँव",
-      "ar": "قرية الموز"
+      "pl": "Banana Village"
     },
     "created_at": "2019-10-06T10:07:44",
     "updated_at": "2025-12-02T14:38:56",
@@ -641,7 +636,6 @@
       "fr": "Eita Village",
       "ja": "永田村",
       "it": "Eita Village",
-      "zh-CN": "瑛太村",
       "tr": "Eita Village",
       "ru": "Деревня Эйта",
       "uk": "Село Ейта",
@@ -708,7 +702,6 @@
     "latitude": "1.94000000",
     "longitude": "-157.47500000",
     "native": "Kiritimati",
-    "population": 1829,
     "timezone": "Pacific/Kiritimati",
     "translations": {
       "br": "Kiritimati",

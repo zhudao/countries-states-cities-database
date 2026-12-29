@@ -142,7 +142,7 @@
     "parent_id": null,
     "latitude": "-10.13083000",
     "longitude": "-76.20472000",
-    "native": "Ambos",
+    "native": "Ambo",
     "population": 6865,
     "timezone": "America/Lima",
     "translations": {
@@ -3043,7 +3043,7 @@
       "ru": "Кондорканки",
       "tr": "Condorcanqui",
       "uk": "Кондорканкі",
-      "zh-CN": "秃鹰"
+      "zh-CN": "孔多尔坎基省"
     },
     "created_at": "2019-10-05T23:12:21",
     "updated_at": "2025-12-02T16:59:27",
@@ -3402,7 +3402,7 @@
     "parent_id": null,
     "latitude": "-6.63889000",
     "longitude": "-79.78889000",
-    "native": "Ferreña",
+    "native": "Ferreñafe",
     "population": 31777,
     "timezone": "America/Lima",
     "translations": {
@@ -3914,7 +3914,7 @@
     "parent_id": null,
     "latitude": "-9.52779000",
     "longitude": "-77.52778000",
-    "native": "En Huaraz",
+    "native": "Huaraz",
     "population": 118836,
     "timezone": "America/Lima",
     "translations": {
@@ -4138,7 +4138,6 @@
       "hi": "हुआयना अल्काल्डे",
       "hr": "Huayna Alcalde",
       "it": "Huayna Alcalde",
-      "ja": "ワイナ市長",
       "ko": "와이나 알칼데",
       "nl": "Huayna Alcalde",
       "pl": "Huayna Alcalde",
@@ -4509,7 +4508,7 @@
     "parent_id": null,
     "latitude": "-17.63185000",
     "longitude": "-71.34108000",
-    "native": "Oilo",
+    "native": "Ilo",
     "population": 66118,
     "timezone": "America/Lima",
     "translations": {
@@ -4562,19 +4561,16 @@
       "es": "Imperial",
       "fa": "امپریال",
       "fr": "Imperial",
-      "hi": "शाही",
       "hr": "Imperial",
       "it": "Imperial",
       "ja": "インペリアル",
-      "ko": "장엄한",
       "nl": "Imperial",
       "pl": "Imperial",
       "pt": "Imperial",
       "pt-BR": "Imperial",
       "ru": "Империал",
       "tr": "Imperial",
-      "uk": "Імперський",
-      "zh-CN": "帝国"
+      "zh-CN": "因佩里亚尔区"
     },
     "created_at": "2019-10-05T23:12:21",
     "updated_at": "2025-12-02T14:38:56",
@@ -4597,7 +4593,6 @@
     "population": 3987,
     "timezone": "America/Lima",
     "translations": {
-      "ar": "الاستقلال",
       "br": "Independencia",
       "de": "Independencia",
       "es": "Independencia",
@@ -4613,8 +4608,7 @@
       "pt-BR": "Independencia",
       "ru": "Индепенденсия",
       "tr": "Independencia",
-      "uk": "Індепенденсія",
-      "zh-CN": "独立"
+      "uk": "Індепенденсія"
     },
     "created_at": "2019-10-05T23:12:21",
     "updated_at": "2025-12-02T14:39:31",
@@ -5012,7 +5006,7 @@
     "parent_id": null,
     "latitude": "-16.21667000",
     "longitude": "-69.45000000",
-    "native": "Julio",
+    "native": "Juli",
     "population": 7309,
     "timezone": "America/Lima",
     "translations": {
@@ -5403,7 +5397,6 @@
       "es": "Lamas",
       "fa": "لاماس",
       "fr": "Lamas",
-      "hi": "लामाओं",
       "hr": "Lamas",
       "it": "Lamas",
       "ja": "ラマス",
@@ -6495,22 +6488,22 @@
     "parent_id": null,
     "latitude": "-11.59972000",
     "longitude": "-76.14111000",
-    "native": "Moróco",
+    "native": "Morococha",
     "population": 7890,
     "timezone": "America/Lima",
     "translations": {
       "ar": "موروكوشا",
-      "br": "Marokoka",
+      "br": "Morococha",
       "de": "Morococha",
       "es": "Morococha",
-      "fr": "Maroc",
+      "fr": "Morococha",
       "hi": "मोरोकोचा",
-      "hr": "Maroko",
-      "it": "Marocco",
+      "hr": "Morococha",
+      "it": "Morococha",
       "ja": "モロッコチャ",
       "ko": "모로코차",
-      "nl": "Marokko",
-      "pl": "Maroko",
+      "nl": "Morococha",
+      "pl": "Morococha",
       "pt": "Morococha",
       "pt-BR": "Morococha",
       "ru": "Морокоча",
@@ -6535,7 +6528,7 @@
     "parent_id": null,
     "latitude": "-5.25000000",
     "longitude": "-80.00000000",
-    "native": "Morrópono",
+    "native": "Morropón",
     "population": null,
     "timezone": "America/Lima",
     "translations": {
@@ -6562,7 +6555,7 @@
     "created_at": "2019-10-05T23:12:22",
     "updated_at": "2025-12-02T14:39:31",
     "flag": 1,
-    "wikiDataId": "Q384980"
+    "wikiDataId": null
   },
   {
     "id": 80723,
@@ -6960,7 +6953,7 @@
     "parent_id": null,
     "latitude": "-5.98472000",
     "longitude": "-79.74528000",
-    "native": "Olmo",
+    "native": "Olmos",
     "population": 9800,
     "timezone": "America/Lima",
     "translations": {
@@ -7515,7 +7508,7 @@
     "parent_id": null,
     "latitude": "-12.39490000",
     "longitude": "-74.86687000",
-    "native": "Pampa",
+    "native": "Pampas",
     "population": 5521,
     "timezone": "America/Lima",
     "translations": {
@@ -7607,7 +7600,6 @@
       "es": "Papayal",
       "fa": "پاپایال",
       "fr": "Papayal",
-      "hi": "पपीता",
       "hr": "Papayal",
       "it": "Papayal",
       "ja": "パパヤル",
@@ -8224,7 +8216,7 @@
   },
   {
     "id": 80768,
-    "name": "Provincia de Acobamba",
+    "name": "Acobamba Province",
     "state_id": 3679,
     "state_code": "HUV",
     "country_id": 173,
@@ -8265,7 +8257,7 @@
   },
   {
     "id": 80769,
-    "name": "Provincia de Acomayo",
+    "name": "Acomayo Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -8306,7 +8298,7 @@
   },
   {
     "id": 80770,
-    "name": "Provincia de Aija",
+    "name": "Aija Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -8324,7 +8316,7 @@
       "br": "Proviñs Aija",
       "de": "Provincia de Aija",
       "es": "Provincia de Aija",
-      "fa": "استان آیا",
+      "fa": "استان ایجا",
       "fr": "Province d'Aija",
       "hi": "Provincia de Aija",
       "hr": "Pokrajina Aija",
@@ -8347,7 +8339,7 @@
   },
   {
     "id": 80773,
-    "name": "Provincia de Angaraes",
+    "name": "Angaraes Province",
     "state_id": 3679,
     "state_code": "HUV",
     "country_id": 173,
@@ -8388,7 +8380,7 @@
   },
   {
     "id": 80774,
-    "name": "Provincia de Anta",
+    "name": "Anta Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -8429,7 +8421,7 @@
   },
   {
     "id": 80775,
-    "name": "Provincia de Antabamba",
+    "name": "Antabamba Province",
     "state_id": 3699,
     "state_code": "APU",
     "country_id": 173,
@@ -8470,7 +8462,7 @@
   },
   {
     "id": 80776,
-    "name": "Provincia de Antonio Raymondi",
+    "name": "Antonio Raymondi Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -8511,7 +8503,7 @@
   },
   {
     "id": 80778,
-    "name": "Provincia de Ayabaca",
+    "name": "Ayabaca Province",
     "state_id": 3697,
     "state_code": "PIU",
     "country_id": 173,
@@ -8552,7 +8544,7 @@
   },
   {
     "id": 80779,
-    "name": "Provincia de Aymaraes",
+    "name": "Aymaraes Province",
     "state_id": 3699,
     "state_code": "APU",
     "country_id": 173,
@@ -8593,7 +8585,7 @@
   },
   {
     "id": 80780,
-    "name": "Provincia de Azángaro",
+    "name": "Azángaro Province",
     "state_id": 3682,
     "state_code": "PUN",
     "country_id": 173,
@@ -8634,7 +8626,7 @@
   },
   {
     "id": 80781,
-    "name": "Provincia de Bagua",
+    "name": "Bagua Province",
     "state_id": 3685,
     "state_code": "AMA",
     "country_id": 173,
@@ -8675,7 +8667,7 @@
   },
   {
     "id": 80782,
-    "name": "Provincia de Bolognesi",
+    "name": "Bolognesi Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -8716,7 +8708,7 @@
   },
   {
     "id": 80783,
-    "name": "Provincia de Bolívar",
+    "name": "Bolívar Province",
     "state_id": 3683,
     "state_code": "LAL",
     "country_id": 173,
@@ -8757,7 +8749,7 @@
   },
   {
     "id": 80784,
-    "name": "Provincia de Bongará",
+    "name": "Bongará Province",
     "state_id": 3685,
     "state_code": "AMA",
     "country_id": 173,
@@ -8798,7 +8790,7 @@
   },
   {
     "id": 80786,
-    "name": "Provincia de Cajamarca",
+    "name": "Cajamarca Province",
     "state_id": 3688,
     "state_code": "CAJ",
     "country_id": 173,
@@ -8839,7 +8831,7 @@
   },
   {
     "id": 80787,
-    "name": "Provincia de Cajatambo",
+    "name": "Cajatambo Province",
     "state_id": 3695,
     "state_code": "LIM",
     "country_id": 173,
@@ -8880,7 +8872,7 @@
   },
   {
     "id": 80788,
-    "name": "Provincia de Calca",
+    "name": "Calca Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -8921,7 +8913,7 @@
   },
   {
     "id": 80790,
-    "name": "Provincia de Canas",
+    "name": "Canas Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -8962,7 +8954,7 @@
   },
   {
     "id": 80791,
-    "name": "Provincia de Canchis",
+    "name": "Canchis Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -9003,7 +8995,7 @@
   },
   {
     "id": 80792,
-    "name": "Provincia de Cangallo",
+    "name": "Cangallo Province",
     "state_id": 3692,
     "state_code": "AYA",
     "country_id": 173,
@@ -9044,7 +9036,7 @@
   },
   {
     "id": 80793,
-    "name": "Provincia de Canta",
+    "name": "Canta Province",
     "state_id": 3695,
     "state_code": "LIM",
     "country_id": 173,
@@ -9085,7 +9077,7 @@
   },
   {
     "id": 80794,
-    "name": "Provincia de Carabaya",
+    "name": "Carabaya Province",
     "state_id": 3682,
     "state_code": "PUN",
     "country_id": 173,
@@ -9126,7 +9118,7 @@
   },
   {
     "id": 80795,
-    "name": "Provincia de Caravelí",
+    "name": "Caravelí Province",
     "state_id": 3681,
     "state_code": "ARE",
     "country_id": 173,
@@ -9167,7 +9159,7 @@
   },
   {
     "id": 80797,
-    "name": "Provincia de Casma",
+    "name": "Casma Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -9208,7 +9200,7 @@
   },
   {
     "id": 80798,
-    "name": "Provincia de Castilla",
+    "name": "Castilla Province",
     "state_id": 3681,
     "state_code": "ARE",
     "country_id": 173,
@@ -9230,7 +9222,7 @@
       "fr": "Province de Castille",
       "hi": "कास्टिला प्रांत",
       "hr": "Provincija Kastilja",
-      "it": "Provincia di Castiglia",
+      "it": "provincia di Castilla",
       "ja": "カスティーリャ州",
       "ko": "카스티야 주",
       "nl": "Provincie van Castilië",
@@ -9249,7 +9241,7 @@
   },
   {
     "id": 80799,
-    "name": "Provincia de Castrovirreyna",
+    "name": "Castrovirreyna Province",
     "state_id": 3679,
     "state_code": "HUV",
     "country_id": 173,
@@ -9290,7 +9282,7 @@
   },
   {
     "id": 80800,
-    "name": "Provincia de Caylloma",
+    "name": "Caylloma Province",
     "state_id": 3681,
     "state_code": "ARE",
     "country_id": 173,
@@ -9331,7 +9323,7 @@
   },
   {
     "id": 80804,
-    "name": "Provincia de Chiclayo",
+    "name": "Chiclayo Province",
     "state_id": 3702,
     "state_code": "LAM",
     "country_id": 173,
@@ -9372,7 +9364,7 @@
   },
   {
     "id": 80808,
-    "name": "Provincia de Chumbivilcas",
+    "name": "Chumbivilcas Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -9413,7 +9405,7 @@
   },
   {
     "id": 80809,
-    "name": "Provincia de Chupaca",
+    "name": "Chupaca Province",
     "state_id": 3693,
     "state_code": "JUN",
     "country_id": 173,
@@ -9454,7 +9446,7 @@
   },
   {
     "id": 80810,
-    "name": "Provincia de Churcampa",
+    "name": "Churcampa Province",
     "state_id": 3679,
     "state_code": "HUV",
     "country_id": 173,
@@ -9495,7 +9487,7 @@
   },
   {
     "id": 80811,
-    "name": "Provincia de Concepción",
+    "name": "Concepción Province",
     "state_id": 3693,
     "state_code": "JUN",
     "country_id": 173,
@@ -9536,7 +9528,7 @@
   },
   {
     "id": 80812,
-    "name": "Provincia de Condesuyos",
+    "name": "Condesuyos Province",
     "state_id": 3681,
     "state_code": "ARE",
     "country_id": 173,
@@ -9577,7 +9569,7 @@
   },
   {
     "id": 80813,
-    "name": "Provincia de Contralmirante Villar",
+    "name": "Contralmirante Villar Province",
     "state_id": 3689,
     "state_code": "TUM",
     "country_id": 173,
@@ -9618,7 +9610,7 @@
   },
   {
     "id": 80816,
-    "name": "Provincia de Corongo",
+    "name": "Corongo Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -9659,7 +9651,7 @@
   },
   {
     "id": 80817,
-    "name": "Provincia de Cotabambas",
+    "name": "Cotabambas Province",
     "state_id": 3699,
     "state_code": "APU",
     "country_id": 173,
@@ -9700,7 +9692,7 @@
   },
   {
     "id": 80819,
-    "name": "Provincia de Cutervo",
+    "name": "Cutervo Province",
     "state_id": 3688,
     "state_code": "CAJ",
     "country_id": 173,
@@ -9741,7 +9733,7 @@
   },
   {
     "id": 80820,
-    "name": "Provincia de Daniel Carrión",
+    "name": "Daniel Alcides Carrión Province",
     "state_id": 3686,
     "state_code": "PAS",
     "country_id": 173,
@@ -9782,7 +9774,7 @@
   },
   {
     "id": 80821,
-    "name": "Provincia de Dos de Mayo",
+    "name": "Dos de Mayo Province",
     "state_id": 3687,
     "state_code": "HUC",
     "country_id": 173,
@@ -9805,7 +9797,6 @@
       "hi": "Provincia de Dos de Mayo",
       "hr": "Provincia de Dos de Mayo",
       "it": "Provincia del Due Maggio",
-      "ja": "ドス・デ・マヨ州",
       "ko": "도스 데 마요 주",
       "nl": "Provincia de Dos de Mayo",
       "pl": "Provincia de Dos de Mayo",
@@ -9823,7 +9814,7 @@
   },
   {
     "id": 80823,
-    "name": "Provincia de Ferreñafe",
+    "name": "Ferreñafe Province",
     "state_id": 3702,
     "state_code": "LAM",
     "country_id": 173,
@@ -9864,7 +9855,7 @@
   },
   {
     "id": 80824,
-    "name": "Provincia de General Sánchez Cerro",
+    "name": "General Sánchez Cerro Province",
     "state_id": 3698,
     "state_code": "MOQ",
     "country_id": 173,
@@ -9886,10 +9877,10 @@
       "fr": "Province de General Sánchez Cerro",
       "hi": "प्रोविंसिया डी जनरल सांचेज़ सेरो",
       "hr": "Provincia de General Sánchez Cerro",
-      "it": "Provincia del Generale Sánchez Cerro",
+      "it": "provincia di General Sánchez Cerro",
       "ja": "ヘネラル・サンチェス・セロ州",
       "ko": "산체스 세로 주(Provincia de General Sánchez Cerro)",
-      "nl": "Provincia de Generaal Sánchez Cerro",
+      "nl": "General Sánchez Cerro",
       "pl": "Provincia de General Sánchez Cerro",
       "pt": "Província de General Sánchez Cerro",
       "pt-BR": "Província de General Sánchez Cerro",
@@ -9905,7 +9896,7 @@
   },
   {
     "id": 80825,
-    "name": "Provincia de Grau",
+    "name": "Grau Province",
     "state_id": 3699,
     "state_code": "APU",
     "country_id": 173,
@@ -9946,7 +9937,7 @@
   },
   {
     "id": 80827,
-    "name": "Provincia de Huallaga",
+    "name": "Huallaga Province",
     "state_id": 3694,
     "state_code": "SAM",
     "country_id": 173,
@@ -9987,7 +9978,7 @@
   },
   {
     "id": 80828,
-    "name": "Provincia de Huamalíes",
+    "name": "Huamalíes Province",
     "state_id": 3687,
     "state_code": "HUC",
     "country_id": 173,
@@ -10028,7 +10019,7 @@
   },
   {
     "id": 80830,
-    "name": "Provincia de Huanca Sancos",
+    "name": "Huanca Sancos Province",
     "state_id": 3692,
     "state_code": "AYA",
     "country_id": 173,
@@ -10069,7 +10060,7 @@
   },
   {
     "id": 80831,
-    "name": "Provincia de Huancabamba",
+    "name": "Huancabamba Province",
     "state_id": 3697,
     "state_code": "PIU",
     "country_id": 173,
@@ -10110,7 +10101,7 @@
   },
   {
     "id": 80832,
-    "name": "Provincia de Huancané",
+    "name": "Huancané Province",
     "state_id": 3682,
     "state_code": "PUN",
     "country_id": 173,
@@ -10151,7 +10142,7 @@
   },
   {
     "id": 80836,
-    "name": "Provincia de Huaral",
+    "name": "Huaral Province",
     "state_id": 3695,
     "state_code": "LIM",
     "country_id": 173,
@@ -10192,7 +10183,7 @@
   },
   {
     "id": 80837,
-    "name": "Provincia de Huaraz",
+    "name": "Huaraz Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -10233,7 +10224,7 @@
   },
   {
     "id": 80838,
-    "name": "Provincia de Huari",
+    "name": "Huari Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -10274,7 +10265,7 @@
   },
   {
     "id": 80840,
-    "name": "Provincia de Huarochirí",
+    "name": "Huarochirí Province",
     "state_id": 3695,
     "state_code": "LIM",
     "country_id": 173,
@@ -10315,7 +10306,7 @@
   },
   {
     "id": 80842,
-    "name": "Provincia de Huánuco",
+    "name": "Huánuco Province",
     "state_id": 3687,
     "state_code": "HUC",
     "country_id": 173,
@@ -10356,7 +10347,7 @@
   },
   {
     "id": 80844,
-    "name": "Provincia de Ilo",
+    "name": "Ilo Province",
     "state_id": 3698,
     "state_code": "MOQ",
     "country_id": 173,
@@ -10397,7 +10388,7 @@
   },
   {
     "id": 80845,
-    "name": "Provincia de Islay",
+    "name": "Islay Province",
     "state_id": 3681,
     "state_code": "ARE",
     "country_id": 173,
@@ -10412,7 +10403,7 @@
     "timezone": "America/Lima",
     "translations": {
       "ar": "مقاطعة إيسلاي",
-      "br": "Proviñs Enez",
+      "br": "Provincia de Islay",
       "de": "Provincia de Islay",
       "es": "Provincia de Islay",
       "fa": "استان ایسلی",
@@ -10438,7 +10429,7 @@
   },
   {
     "id": 80846,
-    "name": "Provincia de Jauja",
+    "name": "Jauja Province",
     "state_id": 3693,
     "state_code": "JUN",
     "country_id": 173,
@@ -10479,7 +10470,7 @@
   },
   {
     "id": 80847,
-    "name": "Provincia de Jaén",
+    "name": "Jaén Province",
     "state_id": 3688,
     "state_code": "CAJ",
     "country_id": 173,
@@ -10520,7 +10511,7 @@
   },
   {
     "id": 80848,
-    "name": "Provincia de Junín",
+    "name": "Junín Province",
     "state_id": 3693,
     "state_code": "JUN",
     "country_id": 173,
@@ -10561,7 +10552,7 @@
   },
   {
     "id": 80850,
-    "name": "Provincia de La Mar",
+    "name": "La Mar Province",
     "state_id": 3692,
     "state_code": "AYA",
     "country_id": 173,
@@ -10602,7 +10593,7 @@
   },
   {
     "id": 80851,
-    "name": "Provincia de La Unión",
+    "name": "La Unión Province",
     "state_id": 3681,
     "state_code": "ARE",
     "country_id": 173,
@@ -10616,8 +10607,7 @@
     "population": 12827,
     "timezone": "America/Lima",
     "translations": {
-      "ar": "مقاطعة الاتحاد",
-      "br": "Proviñs an Unaniezh",
+      "br": "Provincia de La Unión",
       "de": "Provincia de La Unión",
       "es": "Provincia de La Unión",
       "fa": "استان لا یونیون",
@@ -10634,7 +10624,7 @@
       "ru": "Ла-Уньон",
       "tr": "Provincia de La Union",
       "uk": "Провінція Ла-Уніон",
-      "zh-CN": "联合省"
+      "zh-CN": "拉乌尼翁省"
     },
     "created_at": "2019-10-05T23:12:23",
     "updated_at": "2025-12-02T17:11:50",
@@ -10643,7 +10633,7 @@
   },
   {
     "id": 80853,
-    "name": "Provincia de Lambayeque",
+    "name": "Lambayeque Province",
     "state_id": 3702,
     "state_code": "LAM",
     "country_id": 173,
@@ -10684,7 +10674,7 @@
   },
   {
     "id": 80854,
-    "name": "Provincia de Lampa",
+    "name": "Lampa Province",
     "state_id": 3682,
     "state_code": "PUN",
     "country_id": 173,
@@ -10694,7 +10684,7 @@
     "parent_id": null,
     "latitude": "-15.41667000",
     "longitude": "-70.58333000",
-    "native": "Provincia de lámpara",
+    "native": "Provincia de Lampa",
     "population": 40856,
     "timezone": "America/Lima",
     "translations": {
@@ -10725,7 +10715,7 @@
   },
   {
     "id": 80856,
-    "name": "Provincia de Lucanas",
+    "name": "Lucanas Province",
     "state_id": 3692,
     "state_code": "AYA",
     "country_id": 173,
@@ -10766,7 +10756,7 @@
   },
   {
     "id": 80857,
-    "name": "Provincia de Luya",
+    "name": "Luya Province",
     "state_id": 3685,
     "state_code": "AMA",
     "country_id": 173,
@@ -10807,7 +10797,7 @@
   },
   {
     "id": 80858,
-    "name": "Provincia de Manú",
+    "name": "Manu Province",
     "state_id": 3678,
     "state_code": "MDD",
     "country_id": 173,
@@ -10848,7 +10838,7 @@
   },
   {
     "id": 80859,
-    "name": "Provincia de Marañón",
+    "name": "Marañón Province",
     "state_id": 3687,
     "state_code": "HUC",
     "country_id": 173,
@@ -10888,7 +10878,7 @@
   },
   {
     "id": 80860,
-    "name": "Provincia de Mariscal Cáceres",
+    "name": "Mariscal Cáceres Province",
     "state_id": 3694,
     "state_code": "SAM",
     "country_id": 173,
@@ -10929,7 +10919,7 @@
   },
   {
     "id": 80861,
-    "name": "Provincia de Mariscal Luzuriaga",
+    "name": "Mariscal Luzuriaga Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -10970,7 +10960,7 @@
   },
   {
     "id": 80863,
-    "name": "Provincia de Melgar",
+    "name": "Melgar Province",
     "state_id": 3682,
     "state_code": "PUN",
     "country_id": 173,
@@ -11011,7 +11001,7 @@
   },
   {
     "id": 80867,
-    "name": "Provincia de Oxapampa",
+    "name": "Oxapampa Province",
     "state_id": 3686,
     "state_code": "PAS",
     "country_id": 173,
@@ -11052,7 +11042,7 @@
   },
   {
     "id": 80868,
-    "name": "Provincia de Pacasmayo",
+    "name": "Pacasmayo Province",
     "state_id": 3683,
     "state_code": "LAL",
     "country_id": 173,
@@ -11093,7 +11083,7 @@
   },
   {
     "id": 80869,
-    "name": "Provincia de Pachitea",
+    "name": "Pachitea Province",
     "state_id": 3687,
     "state_code": "HUC",
     "country_id": 173,
@@ -11134,7 +11124,7 @@
   },
   {
     "id": 80871,
-    "name": "Provincia de Pallasca",
+    "name": "Pallasca Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -11175,7 +11165,7 @@
   },
   {
     "id": 80874,
-    "name": "Provincia de Paruro",
+    "name": "Paruro Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -11216,7 +11206,7 @@
   },
   {
     "id": 80875,
-    "name": "Provincia de Pasco",
+    "name": "Pasco Province",
     "state_id": 3686,
     "state_code": "PAS",
     "country_id": 173,
@@ -11257,7 +11247,7 @@
   },
   {
     "id": 80876,
-    "name": "Provincia de Pataz",
+    "name": "Pataz Province",
     "state_id": 3683,
     "state_code": "LAL",
     "country_id": 173,
@@ -11298,7 +11288,7 @@
   },
   {
     "id": 80877,
-    "name": "Provincia de Paucartambo",
+    "name": "Paucartambo Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -11339,7 +11329,7 @@
   },
   {
     "id": 80882,
-    "name": "Provincia de Quispicanchis",
+    "name": "Quispicanchi Province",
     "state_id": 3691,
     "state_code": "CUS",
     "country_id": 173,
@@ -11380,7 +11370,7 @@
   },
   {
     "id": 80883,
-    "name": "Provincia de Recuay",
+    "name": "Recuay Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -11421,7 +11411,7 @@
   },
   {
     "id": 80884,
-    "name": "Provincia de Rioja",
+    "name": "Rioja Province",
     "state_id": 3694,
     "state_code": "SAM",
     "country_id": 173,
@@ -11462,7 +11452,7 @@
   },
   {
     "id": 80885,
-    "name": "Provincia de Rodríguez de Mendoza",
+    "name": "Rodríguez de Mendoza Province",
     "state_id": 3685,
     "state_code": "AMA",
     "country_id": 173,
@@ -11503,7 +11493,7 @@
   },
   {
     "id": 80886,
-    "name": "Provincia de San Ignacio",
+    "name": "San Ignacio Province",
     "state_id": 3688,
     "state_code": "CAJ",
     "country_id": 173,
@@ -11544,7 +11534,7 @@
   },
   {
     "id": 80889,
-    "name": "Provincia de Sandia",
+    "name": "Sandia Province",
     "state_id": 3682,
     "state_code": "PUN",
     "country_id": 173,
@@ -11585,7 +11575,7 @@
   },
   {
     "id": 80891,
-    "name": "Provincia de Santa Cruz",
+    "name": "Santa Cruz Province",
     "state_id": 3688,
     "state_code": "CAJ",
     "country_id": 173,
@@ -11608,7 +11598,6 @@
       "hi": "सांता क्रूज़ प्रांत",
       "hr": "Provincija Santa Cruz",
       "it": "Provincia di Santa Cruz",
-      "ja": "サンタクルス州",
       "ko": "산타 크루즈 주",
       "nl": "Provincie Santa Cruz",
       "pl": "Prowincja Santa Cruz",
@@ -11626,7 +11615,7 @@
   },
   {
     "id": 80894,
-    "name": "Provincia de Sihuas",
+    "name": "Sihuas Province",
     "state_id": 3680,
     "state_code": "ANC",
     "country_id": 173,
@@ -11667,7 +11656,7 @@
   },
   {
     "id": 80895,
-    "name": "Provincia de Sucre",
+    "name": "Sucre Province",
     "state_id": 3692,
     "state_code": "AYA",
     "country_id": 173,
@@ -11708,7 +11697,7 @@
   },
   {
     "id": 80898,
-    "name": "Provincia de Tahuamanú",
+    "name": "Tahuamanu Province",
     "state_id": 3678,
     "state_code": "MDD",
     "country_id": 173,
@@ -11748,7 +11737,7 @@
   },
   {
     "id": 80901,
-    "name": "Provincia de Tarata",
+    "name": "Tarata Province",
     "state_id": 3696,
     "state_code": "TAC",
     "country_id": 173,
@@ -11789,7 +11778,7 @@
   },
   {
     "id": 80903,
-    "name": "Provincia de Tayacaja",
+    "name": "Tayacaja Province",
     "state_id": 3679,
     "state_code": "HUV",
     "country_id": 173,
@@ -11830,7 +11819,7 @@
   },
   {
     "id": 80904,
-    "name": "Provincia de Trujillo",
+    "name": "Trujillo Province",
     "state_id": 3683,
     "state_code": "LAL",
     "country_id": 173,
@@ -11871,7 +11860,7 @@
   },
   {
     "id": 80907,
-    "name": "Provincia de Vilcas Huamán",
+    "name": "Vilcas Huamán Province",
     "state_id": 3692,
     "state_code": "AYA",
     "country_id": 173,
@@ -11912,7 +11901,7 @@
   },
   {
     "id": 80908,
-    "name": "Provincia de Víctor Fajardo",
+    "name": "Víctor Fajardo Province",
     "state_id": 3692,
     "state_code": "AYA",
     "country_id": 173,
@@ -11935,7 +11924,6 @@
       "hi": "Provincia de Víctor Fajardo",
       "hr": "Pokrajina Víctor Fajardo",
       "it": "Provincia di Víctor Fajardo",
-      "ja": "ビクトル・ファハルド州",
       "ko": "빅토르 파하르도 지방",
       "nl": "Provincia de Víctor Fajardo",
       "pl": "Provincia de Víctor Fajardo",
@@ -11953,7 +11941,7 @@
   },
   {
     "id": 80910,
-    "name": "Provincia de Yauyos",
+    "name": "Yauyos Province",
     "state_id": 3695,
     "state_code": "LIM",
     "country_id": 173,
@@ -11994,7 +11982,7 @@
   },
   {
     "id": 80912,
-    "name": "Provincia de Zarumilla",
+    "name": "Zarumilla Province",
     "state_id": 3689,
     "state_code": "TUM",
     "country_id": 173,
@@ -12808,25 +12796,18 @@
     "population": 9808,
     "timezone": "America/Lima",
     "translations": {
-      "ar": "طلب",
       "br": "Reque",
       "de": "Reque",
       "es": "Reque",
-      "fa": "درخواست",
       "fr": "Reque",
-      "hi": "अनुरोध",
       "hr": "Reque",
       "it": "Reque",
-      "ja": "リクエスト",
-      "ko": "요청",
       "nl": "Reque",
       "pl": "Reque",
       "pt": "Reque",
       "pt-BR": "Reque",
-      "ru": "Запрос",
       "tr": "Reque",
-      "uk": "Запит",
-      "zh-CN": "请求"
+      "zh-CN": "雷克区"
     },
     "created_at": "2019-10-05T23:12:23",
     "updated_at": "2025-12-02T14:39:31",
@@ -12888,7 +12869,7 @@
     "parent_id": null,
     "latitude": "-6.05675000",
     "longitude": "-77.16651000",
-    "native": "la Rioja",
+    "native": "Rioja",
     "population": 25057,
     "timezone": "America/Lima",
     "translations": {
@@ -13101,7 +13082,6 @@
     "population": 330,
     "timezone": "America/Lima",
     "translations": {
-      "ar": "الخلاص",
       "br": "Salvación",
       "de": "Salvación",
       "es": "Salvación",
@@ -13111,7 +13091,6 @@
       "hr": "Salvación",
       "it": "Salvación",
       "ja": "サルバシオン",
-      "ko": "구원",
       "nl": "Salvación",
       "pl": "Salvación",
       "pt": "Salvación",
@@ -13787,7 +13766,6 @@
       "hi": "सान बिंसेन्ते दे कान्येते",
       "hr": "San Vicente de Cañete",
       "it": "San Vicente de Cañete",
-      "ja": "クエンカ",
       "ko": "산 비센테 데 카네테",
       "nl": "San Vicente de Cañete",
       "pl": "San Vicente de Cañete",
@@ -14286,7 +14264,7 @@
     "parent_id": null,
     "latitude": "-11.13333000",
     "longitude": "-77.19460000",
-    "native": "Sayánán",
+    "native": "Sayán",
     "population": 6196,
     "timezone": "America/Lima",
     "translations": {
@@ -14675,11 +14653,9 @@
     "population": 13719,
     "timezone": "America/Lima",
     "translations": {
-      "ar": "سوبر",
       "br": "Supe",
       "de": "Supe",
       "es": "Supe",
-      "fa": "سوپر",
       "fr": "Supe",
       "hi": "सुपे",
       "hr": "Supe",
@@ -14692,7 +14668,6 @@
       "pt-BR": "Supe",
       "ru": "Супе",
       "tr": "Supe",
-      "uk": "Супер",
       "zh-CN": "苏佩"
     },
     "created_at": "2019-10-05T23:12:24",
@@ -15406,7 +15381,6 @@
       "hr": "Totoral",
       "it": "Totoral",
       "ja": "トトラル",
-      "ko": "총",
       "nl": "Totoral",
       "pl": "Totoral",
       "pt": "Totoral",
@@ -15519,7 +15493,7 @@
     "parent_id": null,
     "latitude": "-14.16389000",
     "longitude": "-71.47667000",
-    "native": "Tunga",
+    "native": "Tungasuca",
     "population": 3791,
     "timezone": "America/Lima",
     "translations": {
@@ -15777,25 +15751,20 @@
     "population": 15630,
     "timezone": "America/Lima",
     "translations": {
-      "ar": "نائب",
       "br": "Vice",
       "de": "Vice",
       "es": "Vice",
-      "fa": "معاون",
       "fr": "Vice",
-      "hi": "उपाध्यक्ष",
       "hr": "Vice",
       "it": "Vice",
-      "ja": "副",
       "ko": "바이스",
       "nl": "Vice",
       "pl": "Vice",
       "pt": "Vice",
       "pt-BR": "Vice",
-      "ru": "Порок",
       "tr": "Vice",
       "uk": "Віце",
-      "zh-CN": "副"
+      "zh-CN": "维塞区"
     },
     "created_at": "2019-10-05T23:12:24",
     "updated_at": "2025-12-02T14:38:56",
@@ -15879,7 +15848,7 @@
       "ru": "Вилла Тупак Амару",
       "tr": "Villa Tupac Amaru",
       "uk": "Вілла Тупак Амару",
-      "zh-CN": "图帕克·阿马鲁别墅"
+      "zh-CN": "维利亚图帕克·阿马鲁"
     },
     "created_at": "2019-10-05T23:12:24",
     "updated_at": "2025-12-02T14:39:31",
@@ -15902,7 +15871,6 @@
     "population": 36029,
     "timezone": "America/Lima",
     "translations": {
-      "ar": "فيروس",
       "br": "Viru",
       "de": "Viru",
       "es": "Viru",
@@ -15920,7 +15888,7 @@
       "ru": "Виру",
       "tr": "Viru",
       "uk": "Віру",
-      "zh-CN": "病毒"
+      "zh-CN": "比鲁省"
     },
     "created_at": "2019-10-05T23:12:24",
     "updated_at": "2025-12-02T17:11:50",
@@ -16128,7 +16096,6 @@
       "pt-BR": "Yarowilca",
       "ru": "Яровилка",
       "tr": "Yarowilca",
-      "uk": "Яровиця",
       "zh-CN": "亚罗维尔卡"
     },
     "created_at": "2019-10-05T23:12:24",
@@ -16710,22 +16677,22 @@
     "timezone": "America/Lima",
     "translations": {
       "ar": "كيب بانتوجا",
-      "br": "Kab Pantoja",
-      "de": "Kap Pantoja",
+      "br": "Cape Pantoja",
+      "de": "Cape Pantoja",
       "es": "Cabo Pantoja",
       "fa": "کیپ پانتوجا",
       "fr": "Cap Pantoja",
       "hi": "केप पंतोजा",
-      "hr": "Rt Pantoja",
-      "it": "Capo Pantoja",
+      "hr": "Cape Pantoja",
+      "it": "Cape Pantoja",
       "ja": "パントージャ岬",
       "ko": "케이프 판토하",
-      "nl": "Kaap Pantoja",
-      "pl": "Przylądek Pantoja",
-      "pt": "Cabo Pantoja",
-      "pt-BR": "Cabo Pantoja",
+      "nl": "Cape Pantoja",
+      "pl": "Cape Pantoja",
+      "pt": "Cape Pantoja",
+      "pt-BR": "Cape Pantoja",
       "ru": "Мыс Пантоха",
-      "tr": "Pantoja Burnu",
+      "tr": "Cape Pantoja",
       "uk": "Мис Пантоха",
       "zh-CN": "潘托哈角"
     },
@@ -16756,7 +16723,6 @@
       "br": "Lagunas",
       "de": "Lagunas",
       "es": "Lagunas",
-      "fa": "لاگوناها",
       "fr": "Lagunas",
       "hi": "लागुआन्स",
       "hr": "Lagunas",
@@ -17432,7 +17398,6 @@
       "pl": "Lince",
       "pt": "Lince",
       "ru": "Рысь",
-      "uk": "Рись (значення)",
       "br": "Lince",
       "ko": "린스",
       "pt-BR": "Lince",
@@ -19652,7 +19617,7 @@
       "ru": "Марас",
       "tr": "Maras",
       "uk": "Марас",
-      "zh-CN": "马拉斯盐田"
+      "zh-CN": "马拉斯区"
     },
     "created_at": "2019-10-05T23:12:22",
     "updated_at": "2025-12-02T14:39:31",

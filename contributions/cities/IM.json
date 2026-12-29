@@ -85,7 +85,7 @@
     "parent_id": null,
     "latitude": "54.31734000",
     "longitude": "-4.41985000",
-    "native": "Lezay",
+    "native": "Lezayre",
     "population": null,
     "timezone": "Europe/Isle_of_Man",
     "translations": {
@@ -254,15 +254,15 @@
     "timezone": "Europe/Isle_of_Man",
     "translations": {
       "br": "German",
-      "pt-BR": "Alemão",
-      "pt": "Alemão",
+      "pt-BR": "German",
+      "pt": "German",
       "nl": "German",
       "hr": "German",
       "de": "German",
-      "es": "Alemán",
-      "fr": "Allemand",
+      "es": "German",
+      "fr": "German",
       "it": "German",
-      "tr": "Almanca",
+      "tr": "German",
       "pl": "German"
     },
     "created_at": "2024-10-15T03:52:39",
@@ -303,8 +303,7 @@
       "ru": "Баллах",
       "uk": "Балло",
       "pl": "Ballaugh",
-      "hi": "बैलाघ",
-      "ar": "بالاو"
+      "hi": "बैलाघ"
     },
     "created_at": "2024-10-15T03:54:37",
     "updated_at": "2025-12-02T15:23:28",
@@ -369,7 +368,6 @@
     "timezone": "Europe/Isle_of_Man",
     "translations": {
       "br": "Michael",
-      "ko": "남자 이름",
       "pt-BR": "Michael",
       "pt": "Michael",
       "nl": "Michael",
@@ -567,7 +565,7 @@
     "parent_id": null,
     "latitude": "54.09084920",
     "longitude": "-4.84149820",
-    "native": "Rush",
+    "native": "Rushen",
     "population": null,
     "timezone": "Europe/Isle_of_Man",
     "translations": {

@@ -156,8 +156,6 @@
       "it": "Acacías",
       "zh-CN": "阿卡西亚斯",
       "tr": "Acacías",
-      "ru": "Акации",
-      "uk": "Акації",
       "pl": "Acacías",
       "hi": "Acacias",
       "ar": "أكاسيا"
@@ -285,8 +283,7 @@
       "ru": "Агуа-де-Дьос",
       "uk": "Агуа-де-Діос",
       "pl": "Agua de Dios",
-      "hi": "अगुआ डे डिओस",
-      "ar": "مياه ديوس"
+      "hi": "अगुआ डे डिओस"
     },
     "created_at": "2019-10-06T09:39:44",
     "updated_at": "2025-12-02T14:38:56",
@@ -1360,7 +1357,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Andes",
-      "ko": "안데스 산맥",
       "pt-BR": "Andes",
       "pt": "Andes",
       "nl": "Andes",
@@ -1374,10 +1370,8 @@
       "zh-CN": "安第斯",
       "tr": "Andes",
       "ru": "Андес",
-      "uk": "Анди",
       "pl": "Andes",
-      "hi": "एंडीज",
-      "ar": "جبال الأنديز"
+      "hi": "एंडीज"
     },
     "created_at": "2019-10-06T09:39:44",
     "updated_at": "2025-12-02T17:11:50",
@@ -1702,7 +1696,6 @@
       "de": "Apartadó",
       "es": "Apartadó",
       "fr": "Apartadó",
-      "ja": "アンティオキア県",
       "it": "Apartadó",
       "zh-CN": "阿帕尔塔多",
       "tr": "Apartadó",
@@ -1710,7 +1703,8 @@
       "uk": "Апартадо",
       "pl": "Apartadó",
       "hi": "अपार्टाडो",
-      "ar": "أبارتادو"
+      "ar": "أبارتادو",
+      "ja": "アパルタド"
     },
     "created_at": "2019-10-06T09:39:44",
     "updated_at": "2025-12-02T14:39:31",
@@ -2569,7 +2563,6 @@
     "latitude": "6.17554000",
     "longitude": "-75.81230000",
     "native": "Armenia",
-    "population": 301226,
     "timezone": "America/Bogota",
     "translations": {
       "br": "Armenia",
@@ -2578,7 +2571,6 @@
       "pt": "Armenia",
       "nl": "Armenia",
       "hr": "Armenia",
-      "fa": "ارمنستان",
       "de": "Armenia",
       "es": "Armenia",
       "fr": "Armenia",
@@ -2626,13 +2618,13 @@
       "fr": "Armero-Guayabal",
       "ja": "アルメロ",
       "it": "Armero",
-      "zh-CN": "瓜亚瓦尔",
       "tr": "Armero",
       "ru": "Армеро",
       "uk": "Армеро",
       "pl": "Armero",
       "hi": "आर्मेरो",
-      "ar": "أرميرو"
+      "ar": "أرميرو",
+      "zh-CN": "阿尔梅罗"
     },
     "created_at": "2019-10-06T04:09:44",
     "updated_at": "2025-12-02T14:39:31",
@@ -2883,7 +2875,6 @@
       "ru": "Багадо",
       "uk": "Багадо",
       "pl": "Bagadó",
-      "hi": "मेडेलिन",
       "ar": "باغادو"
     },
     "created_at": "2019-10-06T09:39:44",
@@ -3129,7 +3120,6 @@
       "fr": "Barbacoas",
       "ja": "バルバコアス",
       "it": "Barbacoas",
-      "zh-CN": "烤肉",
       "tr": "Barbacoas",
       "ru": "Барбакоас",
       "uk": "Барбакоас",
@@ -3286,7 +3276,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Barranca de Upía",
-      "ko": "우피아 강",
       "pt-BR": "Barranca de Upía",
       "pt": "Barranca de Upía",
       "nl": "Barranca de Upía",
@@ -4788,7 +4777,6 @@
     "latitude": "9.04963000",
     "longitude": "-76.00280000",
     "native": "Buenavista",
-    "population": 5889,
     "timezone": "America/Bogota",
     "translations": {
       "br": "Buenavista",
@@ -6054,7 +6042,6 @@
       "fr": "Campo de la Cruz",
       "ja": "カンポ・デ・ラ・クルス",
       "it": "Campo de la Cruz",
-      "zh-CN": "十字军营地",
       "tr": "Campo de la Cruz",
       "ru": "Кампо-де-ла-Крус",
       "uk": "Кампо-де-ла-Крус",
@@ -7593,7 +7580,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Charta",
-      "ko": "헌장",
       "pt-BR": "Charta",
       "pt": "Charta",
       "nl": "Charta",
@@ -7609,8 +7595,7 @@
       "ru": "Чарта",
       "uk": "Хартія",
       "pl": "Charta",
-      "hi": "चार्टा",
-      "ar": "مخطط"
+      "hi": "चार्टा"
     },
     "created_at": "2019-10-06T09:39:45",
     "updated_at": "2025-12-02T14:39:31",
@@ -8822,7 +8807,7 @@
       "fr": "Ciénaga",
       "ja": "シエナガ",
       "it": "Ciénaga",
-      "zh-CN": "沼泽",
+      "zh-CN": "谢纳加",
       "tr": "Ciénaga",
       "ru": "Сьенага",
       "uk": "Сієнага",
@@ -9479,7 +9464,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Confines",
-      "ko": "경계",
       "pt-BR": "Confines",
       "pt": "Confines",
       "nl": "Confines",
@@ -9488,15 +9472,11 @@
       "de": "Confines",
       "es": "Confines",
       "fr": "Confines",
-      "ja": "境界",
       "it": "Confines",
       "zh-CN": "孔菲内斯",
       "tr": "Confines",
       "ru": "Конфинес",
-      "uk": "Межі",
-      "pl": "Confines",
-      "hi": "किनारा",
-      "ar": "حدود"
+      "pl": "Confines"
     },
     "created_at": "2019-10-06T09:39:46",
     "updated_at": "2025-12-02T17:11:50",
@@ -9515,7 +9495,7 @@
     "parent_id": null,
     "latitude": "1.20841000",
     "longitude": "-77.46323000",
-    "native": "Consac",
+    "native": "Consacá",
     "population": 2239,
     "timezone": "America/Bogota",
     "translations": {
@@ -9604,7 +9584,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Contratación",
-      "ko": "계약",
       "pt-BR": "Contratación",
       "pt": "Contratación",
       "nl": "Contratación",
@@ -9613,14 +9592,12 @@
       "de": "Contratación",
       "es": "Contratación",
       "fr": "Contratación",
-      "ja": "契約",
       "it": "Contratación",
       "zh-CN": "孔特拉塔西翁",
       "tr": "Contratación",
       "ru": "Контратасьон",
       "uk": "Контрактація",
       "pl": "Contratación",
-      "hi": "अनुबंध",
       "ar": "كونتراتاسيون"
     },
     "created_at": "2019-10-06T09:39:46",
@@ -9651,19 +9628,17 @@
       "pt": "Convención",
       "nl": "Convención",
       "hr": "Convención",
-      "fa": "راحتی",
+      "fa": "کونونسیون",
       "de": "Convención",
       "es": "Convención",
       "fr": "Convención",
       "ja": "コンベンション",
       "it": "Convención",
-      "zh-CN": "会议",
+      "zh-CN": "孔本西翁",
       "tr": "Convención",
       "ru": "Конвенция",
       "uk": "Конвенсьйон",
-      "pl": "Convención",
-      "hi": "सम्मेलन",
-      "ar": "مؤتمر"
+      "pl": "Convención"
     },
     "created_at": "2019-10-06T09:39:46",
     "updated_at": "2025-12-02T17:11:50",
@@ -9745,7 +9720,6 @@
       "ru": "Копер",
       "uk": "Копер",
       "pl": "Coper",
-      "hi": "ताजिर",
       "ar": "كوبر"
     },
     "created_at": "2019-10-06T09:39:46",
@@ -10728,7 +10702,7 @@
     "parent_id": null,
     "latitude": "6.60519000",
     "longitude": "-73.06809000",
-    "native": "Curitia",
+    "native": "Curití",
     "population": 11653,
     "timezone": "America/Bogota",
     "translations": {
@@ -11277,7 +11251,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Distracción",
-      "ko": "주의 산만",
       "pt-BR": "Distracción",
       "pt": "Distracción",
       "nl": "Distracción",
@@ -11291,9 +11264,7 @@
       "zh-CN": "迪斯特拉克西翁",
       "tr": "Distracción",
       "ru": "Дистраксьон",
-      "uk": "Розваги",
       "pl": "Distracción",
-      "hi": "व्याकुलता",
       "ar": "تشتيت الانتباه"
     },
     "created_at": "2019-10-06T09:39:47",
@@ -13369,7 +13340,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Entrerrios",
-      "ko": "기업가",
       "pt-BR": "Entrerrios",
       "pt": "Entrerrios",
       "nl": "Entrerrios",
@@ -13452,7 +13422,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Espinal",
-      "ko": "척추",
       "pt-BR": "Espinal",
       "pt": "Espinal",
       "nl": "Espinal",
@@ -13465,7 +13434,6 @@
       "it": "Espinal",
       "zh-CN": "埃斯皮纳尔",
       "tr": "Espinal",
-      "ru": "Эспинальный",
       "uk": "Еспінал",
       "pl": "Espinal",
       "hi": "एस्पिनल",
@@ -14340,7 +14308,6 @@
       "de": "Fuente de Oro",
       "es": "Fuente de Oro",
       "fr": "Fuente de Oro",
-      "ja": "黄金の噴水",
       "it": "Fuente de Oro",
       "zh-CN": "富恩特德奥罗",
       "tr": "Fuente de Oro",
@@ -14373,7 +14340,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Fundación",
-      "ko": "재단",
       "pt-BR": "Fundación",
       "pt": "Fundación",
       "nl": "Fundación",
@@ -14389,8 +14355,7 @@
       "ru": "Фундасьон",
       "uk": "Фундасіон",
       "pl": "Fundación",
-      "hi": "फ़ाउंडेशन",
-      "ar": "مؤسسة"
+      "hi": "फ़ाउंडेशन"
     },
     "created_at": "2019-10-06T09:39:51",
     "updated_at": "2025-12-02T14:39:31",
@@ -16191,8 +16156,7 @@
       "ru": "Гуаранда",
       "uk": "Гаранда",
       "pl": "Guaranda",
-      "hi": "गुआरांडा",
-      "ar": "ضمان"
+      "hi": "गुआरांडा"
     },
     "created_at": "2019-10-06T09:39:51",
     "updated_at": "2025-12-02T14:39:31",
@@ -16981,7 +16945,6 @@
       "de": "Hato",
       "es": "Hato",
       "fr": "Hato",
-      "ja": "鳩",
       "it": "Hato",
       "zh-CN": "哈托",
       "tr": "Hato",
@@ -17274,13 +17237,13 @@
       "fr": "Honda",
       "ja": "ホンダ",
       "it": "Honda",
-      "zh-CN": "本田",
       "tr": "Honda",
       "ru": "Хонда",
       "uk": "Хонда",
       "pl": "Honda",
       "hi": "होंडा",
-      "ar": "هوندا"
+      "ar": "هوندا",
+      "zh-CN": "翁达"
     },
     "created_at": "2019-10-06T09:39:51",
     "updated_at": "2025-12-02T14:38:56",
@@ -17405,8 +17368,7 @@
       "ru": "Илес",
       "uk": "Ільс",
       "pl": "Iles",
-      "hi": "आइल्स",
-      "ar": "الجزر"
+      "hi": "आइल्स"
     },
     "created_at": "2019-10-06T09:39:51",
     "updated_at": "2025-12-02T14:39:31",
@@ -17850,7 +17812,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Jardín",
-      "ko": "정원",
       "pt-BR": "Jardín",
       "pt": "Jardín",
       "nl": "Jardín",
@@ -18033,8 +17994,7 @@
       "ru": "Иерусалим",
       "uk": "Єрусалим",
       "pl": "Jerusalén",
-      "hi": "Jerusalen",
-      "ar": "القدس"
+      "hi": "Jerusalen"
     },
     "created_at": "2019-10-06T09:39:51",
     "updated_at": "2025-12-02T14:39:31",
@@ -18325,7 +18285,6 @@
       "zh-CN": "拉贝列萨",
       "tr": "La Belleza",
       "ru": "Ла-Бельеса",
-      "uk": "Красуня",
       "pl": "La Belleza",
       "hi": "ला बेलेज़ा",
       "ar": "لا بيليزا"
@@ -18909,7 +18868,6 @@
       "zh-CN": "拉哈瓜德伊维里科",
       "tr": "La Jagua de Ibirico",
       "ru": "Ла-Хагуа-де-Ибирико",
-      "uk": "Ібірська ягуара",
       "pl": "La Jagua de Ibirico",
       "hi": "ला जगुआ डे इबिरिको",
       "ar": "لا جاغوا دي إيبيريكو"
@@ -19322,7 +19280,6 @@
       "fr": "La Pedrera",
       "ja": "ラ・ペドレラ",
       "it": "La Pedrera",
-      "zh-CN": "米拉之家",
       "tr": "La Pedrera",
       "ru": "Ла Педрера",
       "uk": "Ла Педрера",
@@ -19493,8 +19450,7 @@
       "ru": "Ла-Примавера",
       "uk": "Ла Прімавера",
       "pl": "La Primavera",
-      "hi": "ला प्रिमावेरा",
-      "ar": "الربيع"
+      "hi": "ला प्रिमावेरा"
     },
     "created_at": "2019-10-06T09:39:52",
     "updated_at": "2025-12-02T14:38:56",
@@ -20935,24 +20891,21 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Líbano",
-      "ko": "레바논",
       "pt-BR": "Líbano",
       "pt": "Líbano",
       "nl": "Líbano",
       "hr": "Líbano",
-      "fa": "لبنان",
+      "fa": "لیبانو",
       "de": "Líbano",
       "es": "Líbano",
       "fr": "Líbano",
       "ja": "リバノ",
       "it": "Líbano",
-      "zh-CN": "黎巴嫩",
+      "zh-CN": "利巴诺",
       "tr": "Líbano",
       "ru": "Либано",
-      "uk": "Ліван",
       "pl": "Líbano",
-      "hi": "लिबानो",
-      "ar": "لبناني"
+      "hi": "लिबानो"
     },
     "created_at": "2019-10-06T09:39:53",
     "updated_at": "2025-12-02T17:11:50",
@@ -21155,7 +21108,6 @@
       "fr": "Macheta",
       "ja": "マチェタ",
       "it": "Macheta",
-      "zh-CN": "弯刀",
       "tr": "Macheta",
       "ru": "Мачета",
       "uk": "Мачета",
@@ -21322,12 +21274,11 @@
       "fr": "Maicao",
       "ja": "マイカオ",
       "it": "Maicao",
-      "zh-CN": "麦草",
+      "zh-CN": "迈考",
       "tr": "Maicao",
       "ru": "Майкао",
       "uk": "Майкао",
       "pl": "Maicao",
-      "hi": "मकाऊ",
       "ar": "مايكاو"
     },
     "created_at": "2019-10-06T09:39:53",
@@ -21573,7 +21524,7 @@
       "fr": "Manaure Balcón del Cesar",
       "ja": "マナウレ・バルコン・デル・セザール",
       "it": "Manaure Balcón del Cesar",
-      "zh-CN": "凯撒阳台庄园",
+      "zh-CN": "马瑙雷",
       "tr": "Manaure Balcón del Cesar",
       "ru": "Манауре-Балькон-дель-Сесар",
       "uk": "Манауре Балкон дель Сезар",
@@ -21656,7 +21607,7 @@
       "fr": "Manta",
       "ja": "マンタ",
       "it": "Manta",
-      "zh-CN": "蝠鲼",
+      "zh-CN": "曼塔",
       "tr": "Manta",
       "ru": "Манта",
       "uk": "Манта",
@@ -22290,8 +22241,7 @@
       "ru": "Медина",
       "uk": "Медіна",
       "pl": "Medina",
-      "hi": "मेडिना",
-      "ar": "المدينة المنورة"
+      "hi": "मेडिना"
     },
     "created_at": "2019-10-06T09:39:53",
     "updated_at": "2025-12-02T14:39:31",
@@ -22499,8 +22449,7 @@
       "ru": "Меркадерес",
       "uk": "Меркадерес",
       "pl": "Mercaderes",
-      "hi": "मर्केडेरेस",
-      "ar": "سيارات"
+      "hi": "मर्केडेरेस"
     },
     "created_at": "2019-10-06T09:39:53",
     "updated_at": "2025-12-02T14:38:56",
@@ -23334,11 +23283,9 @@
       "it": "Montenegro",
       "zh-CN": "黑山",
       "tr": "Montenegro",
-      "ru": "Черногория",
-      "uk": "Чорногорія",
+      "ru": "Монтенегро",
       "pl": "Montenegro",
-      "hi": "मोंटेनेग्रो",
-      "ar": "الجبل الأسود"
+      "hi": "मोंटेनेग्रो"
     },
     "created_at": "2019-10-06T09:39:53",
     "updated_at": "2025-12-02T17:11:50",
@@ -23417,7 +23364,7 @@
       "ja": "モンテリア",
       "it": "Montería",
       "zh-CN": "蒙特里亚",
-      "tr": "Guayaquil",
+      "tr": "Montería",
       "ru": "Монтерия",
       "uk": "Монтерія",
       "pl": "Montería",
@@ -24089,7 +24036,6 @@
       "ru": "Малага",
       "uk": "Малага",
       "pl": "Málaga",
-      "hi": "लाल रंग",
       "ar": "مالقة"
     },
     "created_at": "2019-10-06T09:39:53",
@@ -25548,7 +25494,6 @@
       "de": "Pacho",
       "es": "Pacho",
       "fr": "Pacho",
-      "ja": "ホスピタル",
       "it": "Pacho",
       "zh-CN": "帕乔",
       "tr": "Pacho",
@@ -25930,9 +25875,7 @@
       "zh-CN": "帕尔马尔",
       "tr": "Palmar",
       "ru": "Пальмар",
-      "uk": "Долонний",
       "pl": "Palmar",
-      "hi": "हथेली का",
       "ar": "بالمار"
     },
     "created_at": "2019-10-06T09:39:54",
@@ -26978,8 +26921,7 @@
       "ru": "Песка",
       "uk": "Песка",
       "pl": "Pesca",
-      "hi": "पेस्का",
-      "ar": "صيد السمك"
+      "hi": "पेस्का"
     },
     "created_at": "2019-10-06T09:39:54",
     "updated_at": "2025-12-02T17:11:50",
@@ -27759,7 +27701,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Pore",
-      "ko": "기공",
       "pt-BR": "Pore",
       "pt": "Pore",
       "nl": "Pore",
@@ -27768,15 +27709,12 @@
       "de": "Pore",
       "es": "Pore",
       "fr": "Pore",
-      "ja": "細孔",
       "it": "Pore",
       "zh-CN": "波雷",
       "tr": "Pore",
       "ru": "Поре",
       "uk": "Пора",
-      "pl": "Pore",
-      "hi": "ध्यान में लीन होना",
-      "ar": "المسام"
+      "pl": "Pore"
     },
     "created_at": "2019-10-06T09:39:54",
     "updated_at": "2025-12-02T14:39:31",
@@ -28149,8 +28087,7 @@
       "ru": "Пуэнте-Насьональ",
       "uk": "Пуенте Насьональ",
       "pl": "Puente Nacional",
-      "hi": "पुएंते नैशनल",
-      "ar": "الجسر الوطني"
+      "hi": "पुएंते नैशनल"
     },
     "created_at": "2019-10-06T09:39:54",
     "updated_at": "2025-12-02T14:38:56",
@@ -28190,8 +28127,7 @@
       "ru": "Пуэррес",
       "uk": "Пуеррес",
       "pl": "Puerres",
-      "hi": "पुएरेस",
-      "ar": "أبنائي"
+      "hi": "पुएरेस"
     },
     "created_at": "2019-10-06T09:39:54",
     "updated_at": "2025-12-02T14:39:31",
@@ -29428,7 +29364,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Pupiales",
-      "ko": "동공",
       "pt-BR": "Pupiales",
       "pt": "Pupiales",
       "nl": "Pupiales",
@@ -29437,7 +29372,6 @@
       "de": "Pupiales",
       "es": "Pupiales",
       "fr": "Pupiales",
-      "ja": "蛹目",
       "it": "Pupiales",
       "zh-CN": "普皮亚莱斯",
       "tr": "Pupiales",
@@ -29512,7 +29446,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Purificación",
-      "ko": "정화",
       "pt-BR": "Purificación",
       "pt": "Purificación",
       "nl": "Purificación",
@@ -29525,11 +29458,7 @@
       "it": "Purificación",
       "zh-CN": "普里菲卡西翁",
       "tr": "Purificación",
-      "ru": "Очищение",
-      "uk": "Очищення",
-      "pl": "Purificación",
-      "hi": "शुद्धिकरण",
-      "ar": "تنقية"
+      "pl": "Purificación"
     },
     "created_at": "2019-10-06T09:39:55",
     "updated_at": "2025-12-02T14:38:56",
@@ -30099,7 +30028,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Recetor",
-      "ko": "수신기",
       "pt-BR": "Recetor",
       "pt": "Recetor",
       "nl": "Recetor",
@@ -30108,15 +30036,13 @@
       "de": "Recetor",
       "es": "Recetor",
       "fr": "Recetor",
-      "ja": "校長",
       "it": "Recetor",
       "zh-CN": "雷塞托尔",
       "tr": "Recetor",
       "ru": "Ресетор",
       "uk": "Рецептор",
       "pl": "Recetor",
-      "hi": "रिसीवर",
-      "ar": "المستقبل"
+      "hi": "रिसीवर"
     },
     "created_at": "2019-10-06T09:39:55",
     "updated_at": "2025-12-02T14:39:31",
@@ -30637,7 +30563,6 @@
     "latitude": "7.50000000",
     "longitude": "-73.33333000",
     "native": "Rionegro",
-    "population": 135465,
     "timezone": "America/Bogota",
     "translations": {
       "br": "Rionegro",
@@ -33201,7 +33126,6 @@
       "fr": "San Francisco",
       "ja": "サンフランシスコ",
       "it": "San Francisco",
-      "zh-CN": "旧金山",
       "tr": "San Francisco",
       "ru": "Сан-Франциско",
       "uk": "Сан-Франциско",
@@ -34316,7 +34240,6 @@
     "latitude": "8.00151000",
     "longitude": "-73.51126000",
     "native": "San Martín",
-    "population": 21350,
     "timezone": "America/Bogota",
     "translations": {
       "br": "San Martín",
@@ -35402,7 +35325,6 @@
     "latitude": "2.30185000",
     "longitude": "-77.91487000",
     "native": "Santa Bárbara",
-    "population": 22030,
     "timezone": "America/Bogota",
     "translations": {
       "br": "Santa Bárbara",
@@ -36885,8 +36807,7 @@
       "ru": "Севилья",
       "uk": "Севілья",
       "pl": "Sevilla",
-      "hi": "सेविला",
-      "ar": "إشبيلية"
+      "hi": "सेविला"
     },
     "created_at": "2019-10-06T09:39:56",
     "updated_at": "2025-12-02T17:11:50",
@@ -37042,19 +36963,18 @@
       "pt": "Silos",
       "nl": "Silos",
       "hr": "Silos",
-      "fa": "سیلوها",
+      "fa": "سیلوس",
       "de": "Silos",
       "es": "Silos",
       "fr": "Silos",
       "ja": "サイロ",
       "it": "Silos",
-      "zh-CN": "筒仓",
+      "zh-CN": "锡洛斯",
       "tr": "Silos",
       "ru": "Силосы",
       "uk": "Силоси",
       "pl": "Silos",
-      "hi": "साइलो",
-      "ar": "الصوامع"
+      "hi": "साइलो"
     },
     "created_at": "2019-10-06T09:39:56",
     "updated_at": "2025-12-02T14:38:56",
@@ -37807,7 +37727,6 @@
       "ru": "Сонсон",
       "uk": "Сонсон",
       "pl": "Sonson",
-      "hi": "बेटा",
       "ar": "سونسون"
     },
     "created_at": "2019-10-06T09:39:56",
@@ -38121,7 +38040,6 @@
     "latitude": "6.08221000",
     "longitude": "-73.37008000",
     "native": "Suaita",
-    "population": 2691,
     "timezone": "America/Bogota",
     "translations": {
       "br": "Suaita",
@@ -39088,7 +39006,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Tame",
-      "ko": "길들인",
       "pt-BR": "Tame",
       "pt": "Tame",
       "nl": "Tame",
@@ -39102,10 +39019,8 @@
       "zh-CN": "塔梅",
       "tr": "Tame",
       "ru": "Таме",
-      "uk": "Приручити",
       "pl": "Tame",
-      "hi": "टेम",
-      "ar": "ترويض"
+      "hi": "टेम"
     },
     "created_at": "2019-10-06T09:39:57",
     "updated_at": "2025-12-02T14:39:31",
@@ -41032,8 +40947,7 @@
       "ru": "Турбана",
       "uk": "Тюрбана",
       "pl": "Turbaná",
-      "hi": "टर्बाना",
-      "ar": "عمامة"
+      "hi": "टर्बाना"
     },
     "created_at": "2019-10-06T09:39:57",
     "updated_at": "2025-12-02T14:39:31",
@@ -41074,8 +40988,7 @@
       "ru": "Турбо",
       "uk": "Турбо",
       "pl": "Turbo",
-      "hi": "टर्बो",
-      "ar": "توربيني"
+      "hi": "टर्बो"
     },
     "created_at": "2019-10-06T09:39:57",
     "updated_at": "2025-12-02T14:39:31",
@@ -41660,8 +41573,7 @@
       "ru": "Уньон-Панамерикана",
       "uk": "Панамериканська уніон",
       "pl": "Unión Panamericana",
-      "hi": "यूनियन पैनामेरिकाना",
-      "ar": "الاتحاد البانامريكي"
+      "hi": "यूनियन पैनामेरिकाना"
     },
     "created_at": "2019-10-06T09:39:58",
     "updated_at": "2025-12-02T17:11:50",
@@ -42828,7 +42740,6 @@
       "fr": "Villa de San Diego de Ubaté",
       "ja": "ヴィラ・デ・サン・ディエゴ・デ・ウバテ",
       "it": "Villa de San Diego de Ubaté",
-      "zh-CN": "圣地亚哥德乌巴特别墅",
       "tr": "Villa de San Diego de Ubaté",
       "ru": "Вилья-де-Сан-Диего-де-Убате",
       "uk": "Вілла-де-Сан-Дієго-де-Убате",
@@ -42870,7 +42781,7 @@
       "fr": "Villa del Rosario",
       "ja": "ヴィラ・デル・ロサリオ",
       "it": "Villa del Rosario",
-      "zh-CN": "罗萨里奥别墅",
+      "zh-CN": "罗萨里奥市镇",
       "tr": "Villa del Rosario",
       "ru": "Вилла дель Росарио",
       "uk": "Вілла дель Росаріо",
@@ -44381,8 +44292,7 @@
       "ru": "Сона-Бананера",
       "uk": "Зона Бананера",
       "pl": "Zona Bananera",
-      "hi": "ज़ोना बानानेरा",
-      "ar": "منطقة الموز"
+      "hi": "ज़ोना बानानेरा"
     },
     "created_at": "2019-10-06T09:39:59",
     "updated_at": "2025-12-02T17:11:50",
@@ -44547,8 +44457,7 @@
       "ru": "Альхесирас",
       "uk": "Альхесірас",
       "pl": "Algeciras",
-      "hi": "अल्जेसिरस",
-      "ar": "الجزيرة الخضراء"
+      "hi": "अल्जेसिरस"
     },
     "created_at": "2020-08-16T06:23:13",
     "updated_at": "2025-12-02T14:39:31",
@@ -44951,7 +44860,6 @@
     "timezone": "America/Bogota",
     "translations": {
       "br": "Hobo",
-      "ko": "뜨내기 노동자",
       "pt-BR": "Hobo",
       "pt": "Hobo",
       "nl": "Hobo",
@@ -44964,11 +44872,7 @@
       "it": "Hobo",
       "zh-CN": "霍沃",
       "tr": "Hobo",
-      "ru": "Бродяга",
-      "uk": "Бродяга",
-      "pl": "Hobo",
-      "hi": "आवारा",
-      "ar": "المتشرد"
+      "pl": "Hobo"
     },
     "created_at": "2020-08-16T06:23:13",
     "updated_at": "2025-12-02T14:39:31",
@@ -45381,13 +45285,13 @@
       "fr": "Pital",
       "ja": "ピタル",
       "it": "Pital",
-      "zh-CN": "医院",
       "tr": "Pital",
       "ru": "Питал",
       "uk": "Пітал",
       "pl": "Pital",
       "hi": "पिटाल",
-      "ar": "بيتال"
+      "ar": "بيتال",
+      "zh-CN": "皮塔尔"
     },
     "created_at": "2020-08-16T06:23:13",
     "updated_at": "2025-12-02T14:38:56",

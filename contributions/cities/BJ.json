@@ -32,8 +32,8 @@
       "ru": "Абомей",
       "uk": "Абомей",
       "pl": "Abomey",
-      "hi": "अबोमी का राज महल",
-      "ar": "أبوميه"
+      "ar": "أبوميه",
+      "hi": "अबोमय"
     },
     "created_at": "2019-10-06T09:34:51",
     "updated_at": "2025-12-02T14:38:56",
@@ -344,7 +344,6 @@
     "timezone": "Africa/Porto-Novo",
     "translations": {
       "br": "Commune of Agbangnizoun",
-      "ko": "아그방니존 공동체",
       "pt-BR": "Commune of Agbangnizoun",
       "pt": "Commune of Agbangnizoun",
       "nl": "Commune of Agbangnizoun",
@@ -385,7 +384,6 @@
     "timezone": "Africa/Porto-Novo",
     "translations": {
       "br": "Commune of Athieme",
-      "ko": "아티에메 공동체",
       "pt-BR": "Commune of Athieme",
       "pt": "Commune of Athieme",
       "nl": "Commune of Athieme",
@@ -426,7 +424,6 @@
     "timezone": "Africa/Porto-Novo",
     "translations": {
       "br": "Commune of Djougou",
-      "ko": "주구 공동체",
       "pt-BR": "Commune of Djougou",
       "pt": "Commune of Djougou",
       "nl": "Commune of Djougou",
@@ -786,7 +783,7 @@
     "timezone": "Africa/Porto-Novo",
     "translations": {
       "br": "Hinvi",
-      "ko": "힌비어",
+      "ko": "힌비",
       "pt-BR": "Hinvi",
       "pt": "Hinvi",
       "nl": "Hinvi",

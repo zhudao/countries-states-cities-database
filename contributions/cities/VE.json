@@ -139,7 +139,6 @@
     "timezone": "America/Caracas",
     "translations": {
       "br": "Anaco",
-      "ko": "시우다드볼리바르",
       "pt-BR": "Anaco",
       "pt": "Anaco",
       "nl": "Anaco",
@@ -339,7 +338,7 @@
     "parent_id": null,
     "latitude": "8.76171000",
     "longitude": "-70.41199000",
-    "native": "Barinita",
+    "native": "Barinitas",
     "population": 51556,
     "timezone": "America/Caracas",
     "translations": {
@@ -995,7 +994,7 @@
     "parent_id": null,
     "latitude": "10.48666000",
     "longitude": "-66.73799000",
-    "native": "Caucagüit",
+    "native": "Caucagüito",
     "population": 52556,
     "timezone": "America/Caracas",
     "translations": {
@@ -1377,7 +1376,6 @@
       "de": "Coro",
       "es": "Coro",
       "fr": "Coro",
-      "ja": "コロとその港",
       "it": "Coro",
       "zh-CN": "圣安娜德科罗",
       "tr": "Coro",
@@ -1385,7 +1383,8 @@
       "uk": "Санта-Ана-де-Коро",
       "pl": "Coro",
       "hi": "कोरो",
-      "ar": "سانتا آنا دي كورو"
+      "ar": "سانتا آنا دي كورو",
+      "ja": "サンタ・アナ・デ・コロ"
     },
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:38:56",
@@ -1548,8 +1547,7 @@
       "ru": "Эль Кафеталь",
       "uk": "Ель-Кафеталь",
       "pl": "El Cafetal",
-      "hi": "एल कैफ़ेटल",
-      "ar": "المقهى"
+      "hi": "एल कैफ़ेटल"
     },
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:31",
@@ -2117,7 +2115,6 @@
       "fr": "La Dolorita",
       "ja": "ラ・ドロリータ",
       "it": "La Dolorita",
-      "zh-CN": "痛苦",
       "tr": "La Dolorita",
       "ru": "Ла Долорита",
       "uk": "Ла Долоріта",
@@ -2322,7 +2319,7 @@
       "fr": "La Villa del Rosario",
       "ja": "ラ・ヴィラ・デル・ロサリオ",
       "it": "La Villa del Rosario",
-      "zh-CN": "罗萨里奥别墅",
+      "zh-CN": "罗萨里奥镇",
       "tr": "La Villa del Rosario",
       "ru": "Ла Вилья дель Росарио",
       "uk": "Ла Вілла дель Росаріо",
@@ -2357,7 +2354,6 @@
       "pt": "Lagunillas",
       "nl": "Lagunillas",
       "hr": "Lagunillas",
-      "fa": "لاگونیلاها",
       "de": "Lagunillas",
       "es": "Lagunillas",
       "fr": "Lagunillas",
@@ -2899,8 +2895,7 @@
       "zh-CN": "莫龙",
       "tr": "Morón",
       "uk": "Морон",
-      "pl": "Morón",
-      "ar": "المغفل"
+      "pl": "Morón"
     },
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:38:56",
@@ -2974,7 +2969,6 @@
       "de": "Municipio Autónomo Alto Orinoco",
       "es": "Municipio Autónomo Alto Orinoco",
       "fr": "Municipio Autónomo Alto Orinoco",
-      "ja": "アルト オリノコ自治州",
       "it": "Municipio Autónomo Alto Orinoco",
       "zh-CN": "上奥里诺科自治市",
       "tr": "Municipio Autónomo Alto Orinoco",
@@ -2991,7 +2985,7 @@
   },
   {
     "id": 130111,
-    "name": "Municipio Barinas",
+    "name": "Barinas Municipality",
     "state_id": 2049,
     "state_code": "E",
     "country_id": 239,
@@ -3063,8 +3057,7 @@
       "ru": "Муниципалитет Независимости",
       "uk": "Муніципалітет Індепенденсія",
       "pl": "Municipio Independencia",
-      "hi": "मुनिसिपियो इंडिपेंडेंसिया",
-      "ar": "بلدية الاستقلال"
+      "hi": "मुनिसिपियो इंडिपेंडेंसिया"
     },
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:31",
@@ -3073,7 +3066,7 @@
   },
   {
     "id": 130113,
-    "name": "Municipio José Gregorio Monagas",
+    "name": "José Gregorio Monagas Municipality",
     "state_id": 2050,
     "state_code": "B",
     "country_id": 239,
@@ -3155,7 +3148,7 @@
   },
   {
     "id": 130115,
-    "name": "Municipio Libertador",
+    "name": "Libertador Municipality",
     "state_id": 2053,
     "state_code": "L",
     "country_id": 239,
@@ -3181,7 +3174,7 @@
       "fr": "Municipalité Libertador",
       "ja": "ムニシピオ・リベルタドール",
       "it": "Municipio Libertador",
-      "zh-CN": "解放者市政府",
+      "zh-CN": "解放者市",
       "tr": "Libertador Belediyesi",
       "ru": "Муниципалитет Либертадор",
       "uk": "Муніципалітет Лібертадор",
@@ -3237,7 +3230,7 @@
   },
   {
     "id": 130117,
-    "name": "Municipio Maturín",
+    "name": "Maturín Municipality",
     "state_id": 2054,
     "state_code": "N",
     "country_id": 239,
@@ -3263,7 +3256,7 @@
       "fr": "Municipio Maturín",
       "ja": "マトゥリン市",
       "it": "Municipio Maturín",
-      "zh-CN": "马图林市政府",
+      "zh-CN": "马图林市",
       "tr": "Municipio Maturín",
       "ru": "Муниципалитет Матурин",
       "uk": "Муніципалітет Матурін",
@@ -3278,7 +3271,7 @@
   },
   {
     "id": 130118,
-    "name": "Municipio Miranda",
+    "name": "Miranda Municipality",
     "state_id": 2035,
     "state_code": "I",
     "country_id": 239,
@@ -3304,7 +3297,7 @@
       "fr": "Municipio Miranda",
       "ja": "ミランダ自治体",
       "it": "Municipio Miranda",
-      "zh-CN": "米兰达市政厅",
+      "zh-CN": "米兰达市",
       "tr": "Municipio Miranda",
       "ru": "Муниципалитет Миранда",
       "uk": "Муніципалітет Міранда",
@@ -3319,7 +3312,7 @@
   },
   {
     "id": 130119,
-    "name": "Municipio Padre Pedro Chien",
+    "name": "Padre Pedro Chien Municipality",
     "state_id": 2039,
     "state_code": "F",
     "country_id": 239,
@@ -3360,7 +3353,7 @@
   },
   {
     "id": 130120,
-    "name": "Municipio Pampanito",
+    "name": "Pampanito Municipality",
     "state_id": 2043,
     "state_code": "T",
     "country_id": 239,
@@ -3401,7 +3394,7 @@
   },
   {
     "id": 130121,
-    "name": "Municipio San Rafael de Carvajal",
+    "name": "San Rafael de Carvajal Municipality",
     "state_id": 2043,
     "state_code": "T",
     "country_id": 239,
@@ -3442,7 +3435,7 @@
   },
   {
     "id": 130122,
-    "name": "Municipio Uracoa",
+    "name": "Uracoa Municipality",
     "state_id": 2054,
     "state_code": "N",
     "country_id": 239,
@@ -3483,7 +3476,7 @@
   },
   {
     "id": 130123,
-    "name": "Municipio Valdez",
+    "name": "Valdez Municipality",
     "state_id": 2056,
     "state_code": "R",
     "country_id": 239,
@@ -3794,7 +3787,6 @@
       "de": "Porlamar",
       "es": "Porlamar",
       "fr": "Porlamar",
-      "ja": "マルガリータ島",
       "it": "Porlamar",
       "zh-CN": "波拉马尔",
       "tr": "Porlamar",
@@ -3802,7 +3794,8 @@
       "uk": "Порламар",
       "pl": "Porlamar",
       "hi": "पोर्लामार",
-      "ar": "بورلامار"
+      "ar": "بورلامار",
+      "ja": "ポルラマル"
     },
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:39:31",
@@ -4122,7 +4115,6 @@
       "de": "Rubio",
       "es": "Rubio",
       "fr": "Rubio",
-      "ja": "ベネズエラ",
       "it": "Rubio",
       "zh-CN": "鲁比奥",
       "tr": "Rubio",
@@ -4130,7 +4122,8 @@
       "uk": "Рубіо",
       "pl": "Rubio",
       "hi": "रुबियो",
-      "ar": "روبيو"
+      "ar": "روبيو",
+      "ja": "ルビオ"
     },
     "created_at": "2019-10-06T10:37:14",
     "updated_at": "2025-12-02T14:38:56",

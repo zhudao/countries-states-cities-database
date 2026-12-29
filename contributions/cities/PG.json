@@ -479,7 +479,7 @@
       "uk": "Дару",
       "pl": "Daru",
       "hi": "दारु",
-      "ar": "ريف دارو"
+      "ar": "دارو"
     },
     "created_at": "2019-10-06T10:12:24",
     "updated_at": "2025-12-02T14:39:55",
@@ -667,7 +667,6 @@
     "timezone": "Pacific/Port_Moresby",
     "translations": {
       "br": "Gazelle",
-      "ko": "가젤 영양",
       "pt-BR": "Gazelle",
       "pt": "Gazelle",
       "nl": "Gazelle",
@@ -678,12 +677,10 @@
       "fr": "Gazelle",
       "ja": "ガゼル",
       "it": "Gazelle",
-      "zh-CN": "羚羊",
       "tr": "Gazelle",
       "ru": "Газель",
       "uk": "Газель",
       "pl": "Gazelle",
-      "hi": "छोटा सुन्दर बारहसिंघ",
       "ar": "غزال"
     },
     "created_at": "2019-10-06T10:12:24",
@@ -918,16 +915,14 @@
       "pt": "Huon Gulf",
       "nl": "Huon Gulf",
       "hr": "Huon Gulf",
-      "fa": "خلیج هوون",
+      "fa": "منطقه هوئون",
       "de": "Huon Gulf",
       "es": "Huon Gulf",
       "fr": "Huon Gulf",
-      "ja": "フオン湾",
       "it": "Huon Gulf",
       "zh-CN": "休恩湾",
       "tr": "Huon Gulf",
       "ru": "Хуонский залив",
-      "uk": "Затока Хуон",
       "pl": "Huon Gulf",
       "hi": "हुओन खाड़ी",
       "ar": "خليج هون"
@@ -2386,19 +2381,15 @@
       "pt": "Middle Fly",
       "nl": "Middle Fly",
       "hr": "Middle Fly",
-      "fa": "مگس میانی",
+      "fa": "فلای میانه",
       "de": "Middle Fly",
       "es": "Middle Fly",
       "fr": "Middle Fly",
       "ja": "ミドルフライ",
       "it": "Middle Fly",
-      "zh-CN": "中飞",
+      "zh-CN": "中弗莱县",
       "tr": "Middle Fly",
-      "ru": "Средний полет",
-      "uk": "Середня мушка",
-      "pl": "Middle Fly",
-      "hi": "मध्य मक्खी",
-      "ar": "الذبابة الوسطى"
+      "pl": "Middle Fly"
     },
     "created_at": "2019-10-06T10:12:25",
     "updated_at": "2025-12-02T16:59:27",
@@ -2637,7 +2628,7 @@
       "fr": "Nawae",
       "ja": "ナワエ",
       "it": "Nawae",
-      "zh-CN": "绳江",
+      "zh-CN": "纳瓦伊",
       "tr": "Nawae",
       "ru": "Наваэ",
       "uk": "Навае",
@@ -2754,8 +2745,7 @@
       "ja": "ノースフライ",
       "it": "North Fly",
       "tr": "North Fly",
-      "pl": "North Fly",
-      "ar": "ذبابة الشمال"
+      "pl": "North Fly"
     },
     "created_at": "2019-10-06T10:12:25",
     "updated_at": "2025-12-02T17:11:50",
@@ -3195,8 +3185,6 @@
       "it": "Rai Coast",
       "zh-CN": "拉伊海岸",
       "tr": "Rai Coast",
-      "ru": "Райское побережье",
-      "uk": "Райське узбережжя",
       "pl": "Rai Coast",
       "hi": "राय तट",
       "ar": "ساحل الراي"
@@ -3403,7 +3391,6 @@
       "ru": "Сохе",
       "uk": "Сохе",
       "pl": "Sohe",
-      "hi": "इसलिए वह",
       "ar": "سوهي"
     },
     "created_at": "2019-10-06T10:12:25",
@@ -3476,8 +3463,7 @@
       "tr": "South Fly",
       "ru": "Саут Флай",
       "pl": "South Fly",
-      "hi": "साउथ फ्लाई",
-      "ar": "ذبابة الجنوب"
+      "hi": "साउथ फ्लाई"
     },
     "created_at": "2019-10-06T10:12:25",
     "updated_at": "2025-12-02T16:59:27",

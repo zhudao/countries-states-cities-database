@@ -1136,7 +1136,7 @@
   },
   {
     "id": 66751,
-    "name": "Commune de Préizerdaul",
+    "name": "Préizerdaul",
     "state_id": 1516,
     "state_code": "RD",
     "country_id": 127,
@@ -1151,7 +1151,6 @@
     "timezone": "Europe/Luxembourg",
     "translations": {
       "br": "Commune de Préizerdaul",
-      "ko": "프레이저다울 공동체",
       "pt-BR": "Commune de Préizerdaul",
       "pt": "Commune de Préizerdaul",
       "nl": "Commune de Préizerdaul",
@@ -1177,7 +1176,7 @@
   },
   {
     "id": 66752,
-    "name": "Commune de la Vallée de l’Ernz",
+    "name": "Vallée de l'Ernz",
     "state_id": 1513,
     "state_code": "DI",
     "country_id": 127,
@@ -3977,7 +3976,6 @@
       "fr": "Olm",
       "ja": "オルム",
       "it": "Olm",
-      "zh-CN": "洞螈",
       "tr": "Olm",
       "ru": "Олм",
       "uk": "Олм",
@@ -4024,8 +4022,7 @@
       "ru": "Парк Хозинген",
       "uk": "Парк Хозінген",
       "pl": "Parc Hosingen",
-      "hi": "पार्क होसिंगेन",
-      "ar": "حديقة هوسينجن"
+      "hi": "पार्क होसिंगेन"
     },
     "created_at": "2019-10-06T10:07:59",
     "updated_at": "2025-12-02T14:39:31",
@@ -5747,8 +5744,7 @@
       "ru": "Вассербиллиг",
       "uk": "Вассербілліг",
       "pl": "Wasserbillig",
-      "hi": "वासेरबिलिग",
-      "ar": "مياه الشرب"
+      "hi": "वासेरबिलिग"
     },
     "created_at": "2019-10-06T10:07:59",
     "updated_at": "2025-12-02T14:38:56",

@@ -32,7 +32,7 @@
       "ru": "Ахеро",
       "uk": "Агеро",
       "pl": "Ahero",
-      "hi": "नायक",
+      "hi": "अहेरो",
       "ar": "أهيرو"
     },
     "created_at": "2019-10-06T10:07:43",
@@ -587,7 +587,6 @@
     "timezone": "Africa/Nairobi",
     "translations": {
       "br": "Hola",
-      "ko": "안녕하세요",
       "pt-BR": "Hola",
       "pt": "Hola",
       "nl": "Hola",
@@ -604,7 +603,8 @@
       "uk": "Гола",
       "pl": "Hola",
       "hi": "हैलो",
-      "ar": "هولا"
+      "ar": "هولا",
+      "ko": "홀라"
     },
     "created_at": "2019-10-06T10:07:43",
     "updated_at": "2025-12-02T14:38:56",
@@ -1365,7 +1365,7 @@
     "timezone": "Africa/Nairobi",
     "translations": {
       "br": "Kikuyu",
-      "ko": "키쿠유어",
+      "ko": "키쿠유",
       "pt-BR": "Kikuyu",
       "pt": "Kikuyu",
       "nl": "Kikuyu",
@@ -1376,7 +1376,7 @@
       "fr": "Kikuyu",
       "ja": "キクユ",
       "it": "Kikuyu",
-      "zh-CN": "基库尤语",
+      "zh-CN": "基库尤",
       "tr": "Kikuyu",
       "ru": "Кикую",
       "uk": "Кікую",
@@ -2513,7 +2513,6 @@
     "timezone": "Africa/Nairobi",
     "translations": {
       "br": "Marsabit",
-      "ko": "라무",
       "pt-BR": "Marsabit",
       "pt": "Marsabit",
       "nl": "Marsabit",
@@ -2836,7 +2835,7 @@
     "parent_id": null,
     "latitude": "-0.15816000",
     "longitude": "35.19645000",
-    "native": "Muhoron",
+    "native": "Muhoroni",
     "population": 15217,
     "timezone": "Africa/Nairobi",
     "translations": {
@@ -3622,7 +3621,6 @@
       "pt": "Oyugis",
       "nl": "Oyugis",
       "hr": "Oyugis",
-      "fa": "اویوگی‌ها",
       "de": "Oyugis",
       "es": "Oyugis",
       "fr": "Oyugis",
@@ -5676,7 +5674,7 @@
       "de": "Kapyego",
       "es": "Kapyego",
       "fr": "Kapyego",
-      "ja": "カピエゴ語",
+      "ja": "カピエゴ",
       "it": "Kapyego",
       "zh-CN": "卡皮耶戈",
       "tr": "Kapyego",
@@ -5793,7 +5791,7 @@
       "pt-BR": "Flax",
       "pt": "Flax",
       "nl": "Vlas",
-      "hr": "Lan",
+      "hr": "Flax",
       "de": "Flachs",
       "es": "Flax",
       "fr": "Flax",

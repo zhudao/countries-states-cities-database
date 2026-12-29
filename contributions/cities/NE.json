@@ -394,7 +394,7 @@
       "hr": "Boboye Department",
       "it": "Dipartimento di Boboye",
       "ja": "ボボイ県",
-      "ko": "보보예 부서",
+      "ko": "보보예군",
       "nl": "Boboye Department",
       "pl": "Boboye",
       "pt": "Boboye (departamento)",
@@ -616,7 +616,7 @@
   },
   {
     "id": 76689,
-    "name": "Département d' Illéla",
+    "name": "Illela Department",
     "state_id": 73,
     "state_code": "5",
     "country_id": 160,
@@ -657,7 +657,7 @@
   },
   {
     "id": 76690,
-    "name": "Département de Bilma",
+    "name": "Bilma Department",
     "state_id": 71,
     "state_code": "1",
     "country_id": 160,
@@ -698,7 +698,7 @@
   },
   {
     "id": 76691,
-    "name": "Département de Birni Nkonni",
+    "name": "Birni-N'Konni Department",
     "state_id": 73,
     "state_code": "5",
     "country_id": 160,
@@ -739,7 +739,7 @@
   },
   {
     "id": 76692,
-    "name": "Département de Bouza",
+    "name": "Bouza Department",
     "state_id": 73,
     "state_code": "5",
     "country_id": 160,
@@ -780,7 +780,7 @@
   },
   {
     "id": 76693,
-    "name": "Département de Dakoro",
+    "name": "Dakoro Department",
     "state_id": 70,
     "state_code": "4",
     "country_id": 160,
@@ -821,7 +821,7 @@
   },
   {
     "id": 76694,
-    "name": "Département de Diffa",
+    "name": "Diffa Department",
     "state_id": 72,
     "state_code": "2",
     "country_id": 160,
@@ -862,7 +862,7 @@
   },
   {
     "id": 76695,
-    "name": "Département de Dogondoutchi",
+    "name": "Dogondoutchi Department",
     "state_id": 68,
     "state_code": "3",
     "country_id": 160,
@@ -903,7 +903,7 @@
   },
   {
     "id": 76696,
-    "name": "Département de Dosso",
+    "name": "Dosso Department",
     "state_id": 68,
     "state_code": "3",
     "country_id": 160,
@@ -944,7 +944,7 @@
   },
   {
     "id": 76697,
-    "name": "Département de Filingué",
+    "name": "Filingué Department",
     "state_id": 67,
     "state_code": "6",
     "country_id": 160,
@@ -958,7 +958,7 @@
     "population": null,
     "timezone": "Africa/Niamey",
     "translations": {
-      "ar": "قسم الملفات",
+      "ar": "فيلينقي",
       "br": "Département de Filingué",
       "de": "Département de Filingué",
       "es": "Département de Filingué",
@@ -976,7 +976,7 @@
       "ru": "Департамент Филинге",
       "tr": "Département de Filingué",
       "uk": "Департамент Філінге",
-      "zh-CN": "档案部"
+      "zh-CN": "菲林盖省"
     },
     "created_at": "2019-10-05T23:10:40",
     "updated_at": "2025-12-02T16:59:27",
@@ -985,7 +985,7 @@
   },
   {
     "id": 76698,
-    "name": "Département de Gaya",
+    "name": "Gaya Department",
     "state_id": 68,
     "state_code": "3",
     "country_id": 160,
@@ -1026,7 +1026,7 @@
   },
   {
     "id": 76699,
-    "name": "Département de Gouré",
+    "name": "Goure Department",
     "state_id": 69,
     "state_code": "7",
     "country_id": 160,
@@ -1067,7 +1067,7 @@
   },
   {
     "id": 76700,
-    "name": "Département de Kantché",
+    "name": "Matameye Department",
     "state_id": 69,
     "state_code": "7",
     "country_id": 160,
@@ -1108,7 +1108,7 @@
   },
   {
     "id": 76701,
-    "name": "Département de Keïta",
+    "name": "Keita Department",
     "state_id": 73,
     "state_code": "5",
     "country_id": 160,
@@ -1149,7 +1149,7 @@
   },
   {
     "id": 76702,
-    "name": "Département de Loga",
+    "name": "Loga Department",
     "state_id": 68,
     "state_code": "3",
     "country_id": 160,
@@ -1190,7 +1190,7 @@
   },
   {
     "id": 76703,
-    "name": "Département de Madaoua",
+    "name": "Madaoua Department",
     "state_id": 73,
     "state_code": "5",
     "country_id": 160,
@@ -1231,7 +1231,7 @@
   },
   {
     "id": 76704,
-    "name": "Département de Mayahi",
+    "name": "Mayahi Department",
     "state_id": 70,
     "state_code": "4",
     "country_id": 160,
@@ -1272,7 +1272,7 @@
   },
   {
     "id": 76705,
-    "name": "Département de Maïné-Soroa",
+    "name": "Mainé-Soroa Department",
     "state_id": 72,
     "state_code": "2",
     "country_id": 160,
@@ -1313,7 +1313,7 @@
   },
   {
     "id": 76706,
-    "name": "Département de Nguigmi",
+    "name": "N'guigmi Department",
     "state_id": 72,
     "state_code": "2",
     "country_id": 160,
@@ -1354,7 +1354,7 @@
   },
   {
     "id": 76707,
-    "name": "Département de Ouallam",
+    "name": "Ouallam Department",
     "state_id": 67,
     "state_code": "6",
     "country_id": 160,
@@ -1395,7 +1395,7 @@
   },
   {
     "id": 76708,
-    "name": "Département de Say",
+    "name": "Say Department",
     "state_id": 67,
     "state_code": "6",
     "country_id": 160,
@@ -1419,7 +1419,6 @@
       "hr": "Département de Say",
       "it": "Département de Say",
       "ja": "セイ県",
-      "ko": "세이 주",
       "nl": "Département de Say",
       "pl": "Département de Say",
       "pt": "Département de Say",
@@ -1436,7 +1435,7 @@
   },
   {
     "id": 76709,
-    "name": "Département de Tahoua",
+    "name": "Tahoua Department",
     "state_id": 73,
     "state_code": "5",
     "country_id": 160,
@@ -1450,7 +1449,7 @@
     "population": null,
     "timezone": "Africa/Niamey",
     "translations": {
-      "ar": "طاوة",
+      "ar": "مقاطعة طاوة",
       "br": "Département de Tahoua",
       "de": "Département de Tahoua",
       "es": "Département de Tahoua",
@@ -1477,7 +1476,7 @@
   },
   {
     "id": 76710,
-    "name": "Département de Tchin-Tabaraden",
+    "name": "Tchintabaraden Department",
     "state_id": 73,
     "state_code": "5",
     "country_id": 160,
@@ -1518,7 +1517,7 @@
   },
   {
     "id": 76711,
-    "name": "Département de Tchirozérine",
+    "name": "Tchirozerine Department",
     "state_id": 71,
     "state_code": "1",
     "country_id": 160,
@@ -1559,7 +1558,7 @@
   },
   {
     "id": 76712,
-    "name": "Département de Tessaoua",
+    "name": "Tessaoua Department",
     "state_id": 70,
     "state_code": "4",
     "country_id": 160,
@@ -1600,7 +1599,7 @@
   },
   {
     "id": 76713,
-    "name": "Département de Tânout",
+    "name": "Tanout Department",
     "state_id": 69,
     "state_code": "7",
     "country_id": 160,
@@ -1829,7 +1828,7 @@
       "hr": "Guidan Roumdji Department",
       "it": "Dipartimento di Guidan Roumdji",
       "ja": "グルームジ県",
-      "ko": "귀단 롬지 부서",
+      "ko": "기단룸지군",
       "nl": "Guidan Roumdji Department",
       "pl": "Guidan Roumdji Department",
       "pt": "Guidan Roumdji Department",
@@ -1993,7 +1992,7 @@
       "hr": "Kollo Department",
       "it": "Kollo Department",
       "ja": "コロ県",
-      "ko": "콜로 부서",
+      "ko": "콜로군",
       "nl": "Kollo Department",
       "pl": "Kollo Department",
       "pt": "Kollo Department",
@@ -2514,7 +2513,7 @@
       "es": "Tanout",
       "fa": "تانوت",
       "fr": "Tanout",
-      "hi": "बाहर पकाया",
+      "hi": "टेनाऊट",
       "hr": "Tanout",
       "it": "Tanout",
       "ja": "タヌート",
@@ -2599,8 +2598,8 @@
       "hi": "टेरा विभाग",
       "hr": "Tera Department",
       "it": "Tera Department",
-      "ja": "テラ部門",
-      "ko": "테라 부서",
+      "ja": "テラ県",
+      "ko": "테라군",
       "nl": "Tera Department",
       "pl": "Tera Department",
       "pt": "Tera Department",
@@ -2723,7 +2722,7 @@
       "hr": "Tillaberi Department",
       "it": "Tillaberi Department",
       "ja": "ティラベリ県",
-      "ko": "틸라베리 부서",
+      "ko": "틸라베리군",
       "nl": "Tillaberi Department",
       "pl": "Tillaberi Department",
       "pt": "Tillaberi Department",

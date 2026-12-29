@@ -4950,6 +4950,16 @@ Dataset: OpenStreetMap town nodes, ODbL 1.0 (https://www.openstreetmap.org/copyr
 Dataset: English, German, French, Italian, Dutch and Portuguese Wikipedia (https://www.wikipedia.org/), article titles only. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Fields: name (English); translations de, fr, it, nl and pt on row 82736.
 City rows: 82367, 82736, 83093, 83217, 83481, 83731, 84859, 85096, 85202, 230000, 230001, 230002, 230003, 230004, 230005, 230006, 230007, 230008, 230009, 230010, 230011, 230012, 230013, 230014, 230015, 230016, 230017, 230018, 230019, 230020, 230021, 230022, 230023, 230024, 230025, 230026, 230027, 230028, 230029, 230030, 230031, 230032, 230033, 230034, 230035, 230036, 230037, 230038.
 
+#2695 — 2024 populations for 31 Philippine cities and towns, and seven points
+Source: Philippine Statistics Authority (PSA), 2024 Census of Population (2024 POPCEN), resident population on 1 July 2024
+https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president
+Licence: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/ ; terms: https://psa.gov.ph/terms-of-use
+Fields: population, population_year=2024. City rows: 83061, 84988, 143933, 143938, 144396, 144533, 144593, 144607, 144622, 144635, 144685, 144686, 144719, 144720, 144726, 144730, 145709, 154523, 154524, 154527, 154685, 154692, 154695, 154696, 154697, 154698, 154700, 154702, 154765, 154816, 154850. Changes: selected the municipal totals; no endorsement by the PSA.
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/). Fields: latitude, longitude on rows 144622, 144635, 144720, 154697, 154700, 154702; translated names on row 83061.
+Dataset: OpenStreetMap town node 198500189, ODbL 1.0 (https://www.openstreetmap.org/copyright). Credit: © OpenStreetMap contributors. Fields: latitude, longitude on row 154765.
+Dataset: Wikipedia (https://www.wikipedia.org/), article titles only. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Fields: translated names on row 83061.
+OCHA COD-AB Philippines boundaries (https://data.humdata.org/dataset/cod-ab-phl) were used to check the points only.
+
 in_tail_v6x — 41 Indian towns given their own item, point or census count
 Dataset: GeoNames cities1000, 14 November 2026. Data URL: https://download.geonames.org/export/dump/cities1000.zip
 Terms URL: https://creativecommons.org/licenses/by/4.0/
@@ -5374,3 +5384,249 @@ Checked against: Philippine Statistics Authority, censuses of 2020 and 2024. htt
 Checked against: Philippine Statistics Authority, censuses of 2020 and 2024. https://rsso03.psa.gov.ph/sites/default/files/infographics/2025-QS-Jul2025-111.pdf#page=2
 Checked against: State Statistical Office of the Republic of North Macedonia, Census 2021. https://www.stat.gov.mk/pdf/2022/2.1.22.10-mk-en.pdf#page=46
 Checked against: United States Census Bureau, 2020 census, municipalities of Guam. https://tigerweb.geo.census.gov/tigerwebmain/Files/acs25/tigerweb_acs25_cousub_2020_tab20_gu.html
+
+countries (#2677) — Afghanistan's postcode format, Bangladesh's area and 22 time zone labels
+Fields: countries postal_code_format and postal_code_regex (Afghanistan), area_sq_km (Bangladesh), timezones tzName and abbreviation (22 zones).
+Universal Postal Union, addressing guide for Afghanistan, https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/afgEn.pdf. Used for one fact only: "A new six-digit postcode system came into force on 1 October 2024." The guide names no licence; no text, example or table of it is copied into the data.
+World Bank, World Development Indicators, surface area (AG.SRF.TOTL.K2), 2023, https://data.worldbank.org/indicator/AG.SRF.TOTL.K2 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The World Bank names the FAO, Food and Agriculture Organization of the United Nations, as the source of these figures.
+tz database, https://www.iana.org/time-zones (public domain). Offset of America/Cuiaba.
+
+word_names_v6x — translations of 5,817 cities and counties
+Fields: cities and counties translations. The rows and languages are listed in .github/fixes-docs/ledgers/word_names_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 831 labels.
+Changes by CSC: extra words such as village or district taken off some labels.
+
+word_names2_v6x — translations of 5,672 cities, counties and states
+Fields: cities, counties and states translations. The rows and languages are listed in .github/fixes-docs/ledgers/word_names2_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 1,203 labels.
+Changes by CSC: extra words such as province or parish taken off some labels. 115 other values are our own text with a note in brackets or a word for the local government taken off.
+
+word_names3_v6x — translations of 1,834 cities, counties and states
+Fields: cities, counties and states translations. The rows and languages are listed in .github/fixes-docs/ledgers/word_names3_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 1,291 labels.
+Changes by CSC: words such as district or parish added to or taken off some labels, and notes in brackets taken off. 2,270 other values are the name we store, or our own text with a note taken off.
+
+names4_v6x — names of 684 cities, counties and states
+Fields: name, native, translations, wikiDataId. The rows are listed in .github/fixes-docs/ledgers/names4_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): labels, other names, items and the titles of linked Wikipedia articles.
+GeoNames, https://download.geonames.org/export/dump/allCountries.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): names.
+Changes by CSC: class words, notes and stray signs taken off some names. The ledger names the source of each value.
+
+country_labels_v6x — 13 time zone labels, 4 country areas and 16 postcode formats
+Fields: countries timezones (tzName, abbreviation), area_sq_km, postal_code_format and postal_code_regex. The rows are listed in .github/fixes-docs/ledgers/country_labels_v6x.jsonl.
+Unicode CLDR 48, English time zone names, https://cldr.unicode.org/ (Unicode License v3, https://www.unicode.org/license.txt). Used to check which name belongs to each zone.
+tz database, https://www.iana.org/time-zones (public domain). Offsets and abbreviations.
+World Bank, World Development Indicators, surface area (AG.SRF.TOTL.K2), 2023, https://data.worldbank.org/indicator/AG.SRF.TOTL.K2 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The World Bank names the FAO, Food and Agriculture Organization of the United Nations, as the source of these figures.
+Universal Postal Union (UPU). The UPU is the source of these postcode formats, taken from its addressing guides: Egypt https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/egyEn.pdf; Mauritius https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/musEn.pdf; Palau https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/plwEn.pdf; Azerbaijan https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/azeEn.pdf; Aland Islands https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/alaEn.pdf; Cyprus https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/cypEn.pdf; Faroe Islands https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/froEn.pdf; Croatia https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/hrvEn.pdf; Democratic Republic of the Congo https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/codEn.pdf; Djibouti https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/djiEn.pdf; Ghana https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/ghaEn.pdf; Kiribati https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/kirEn.pdf; Saint Kitts and Nevis https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/knaEn.pdf; Saint Lucia https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/lcaEn.pdf; Montserrat https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/msrEn.pdf; Palestine https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/pseEn.pdf. The guides name no licence. The UPU's disclaimer (https://www.upu.int/en/Disclaimer) allows its information to be used with "an acknowledgement that the UPU is the source". Only the shape of the codes is used; no text or table of the guides is copied into the data.
+Changes by CSC: postcode formats written as this file's own masks and patterns; areas copied unchanged; label wording follows the other rows of this file.
+
+region_names_v6x — 121 names of regions, subregions and countries, and the Vatican's phone code
+Fields: translations of regions, subregions and 4 countries; phonecode of the Vatican. The rows are listed in .github/fixes-docs/ledgers/region_names_v6x.jsonl.
+Unicode CLDR 48, names of regions and countries, https://cldr.unicode.org/ (Unicode License v3, https://www.unicode.org/license.txt).
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): labels of 4 names, and a second check of the others.
+International Telecommunication Union, List of ITU-T Recommendation E.164 assigned country codes, position on 15 December 2016, https://www.itu.int/pub/T-SP-E.164D: the fact that the Vatican uses 39.
+
+class_names_v6x — main names of 1,604 city rows and 1,868 translations
+Fields: name, translations. The rows are listed in .github/fixes-docs/ledgers/class_names_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the titles of the English Wikipedia articles linked to the items, and the items' labels.
+Changes by CSC: qualifiers after a comma or in brackets taken off some titles; the word for the kind of unit replaced in our own translations.
+
+in_native_south_v6x — local names of 870 places in India
+Fields: native; translations.hi on 18 of these rows; population emptied on three cities in Pakistan; translations of North Macedonia. The rows are listed in .github/fixes-docs/ledgers/in_native_south_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): labels, other names and the titles of linked Wikipedia articles.
+GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): names.
+Source: Local Government Directory, Ministry of Panchayati Raj, Government of India, https://lgdirectory.gov.in/ (https://lgdirectory.gov.in/copyRightPolicy.do), downloaded 12 October 2026: local names of 174 places.
+Unicode CLDR 48, https://cldr.unicode.org/ (Unicode License v3, https://www.unicode.org/license.txt): the Arabic name of North Macedonia.
+Changes by CSC: class words and notes taken off some names; old forms of Malayalam letters written in today's form. The ledger names the source of each name.
+
+in_native_north_v6x — local names of 799 places in India
+Fields: native; translations.hi on 6 of these rows. The rows are listed in .github/fixes-docs/ledgers/in_native_north_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): labels, other names and the titles of linked Wikipedia articles.
+GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): names.
+Source: Local Government Directory, Ministry of Panchayati Raj, Government of India, https://lgdirectory.gov.in/ (https://lgdirectory.gov.in/copyRightPolicy.do), downloaded 12 October 2026: local names of 28 places.
+Changes by CSC: class words and notes taken off some names. The ledger names the source of each name.
+
+refill_names2_v6x — 640 translations of place names
+Fields: translations; population emptied on one state. The rows are listed in .github/fixes-docs/ledgers/refill_names2_v6x.jsonl.
+GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), downloaded 11 October 2026: 555 names.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 92 names, from labels, other names and the titles of linked Wikipedia articles.
+Changes by CSC: Chinese names written in simplified letters; Russian names of several words written with hyphens; the word for the kind of place taken off some names. The ledger names the source of each name.
+
+nl_pops_v6x — populations of 514 Dutch towns and villages
+Publisher: Statistics Netherlands (CBS)
+Dataset: Bevolkingskernen 2021 (population centres, 1 January 2021)
+Source: https://service.pdok.nl/cbs/bevolkingskernen/2021/wfs/v1_0?request=GetCapabilities&service=WFS (downloaded 19 October 2026)
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Terms: https://www.cbs.nl/en-gb/about-us/website/copyright
+Credit: Source: Statistics Netherlands (CBS), Bevolkingskernen 2021.
+Fields: population and population_year. The rows are listed in .github/fixes-docs/ledgers/nl_pops_v6x.jsonl.
+Changes by CSC: the counts are stored as published, rounded to 5 by CBS; matching them to our rows is our own work. Statistics Netherlands does not endorse this database.
+
+hu_pops_v6x — populations of 564 places in Hungary
+Publisher: Hungarian Central Statistical Office (KSH / HCSO)
+Dataset: Detailed Gazetteer of Hungary 2026, sheet Localities 01.01.2026, resident population
+Source: https://www.ksh.hu/docs/helysegnevtar/dgh_download_2026.xlsx (downloaded 24 October 2026)
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Terms: https://www.ksh.hu/copyright_eng
+Credit: Source: HCSO / https://www.ksh.hu/
+Fields: population and population_year of cities and states. The rows are listed in .github/fixes-docs/ledgers/hu_pops_v6x.jsonl.
+Changes by CSC: the counts are stored as published; matching them to our rows is our own work. The office does not endorse this database.
+
+dec_pops_v6x — populations of 1,792 places and districts
+Publisher: Statistik Austria
+Dataset: Population of municipalities, districts and settlements, 1 January 2026 (Bev_Ortschaften_2026.ods and the municipality time series)
+Source: https://www.statistik.at/fileadmin/pages/405/Bev_Ortschaften_2026.ods (downloaded 2026-10-20)
+Licence and terms: CC BY 4.0, https://data.statistik.gv.at/web/?page=terms
+Credit: Datenquelle: Statistik Austria — data.statistik.gv.at
+Rows: 341
+
+Publisher: Statistisches Bundesamt (Destatis)
+Dataset: Gemeindeverzeichnis GV-ISys, third quarter 2026, population on 31 December 2025
+Source: https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugQ/AuszugGV3QAktuell.xlsx?__blob=publicationFile (downloaded 2026-10-20)
+Licence and terms: dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0
+Credit: Statistisches Bundesamt (Destatis), Gemeindeverzeichnis GV-ISys, dl-de/by-2-0; data changed
+Rows: 506
+
+Publisher: Statistics Poland (GUS)
+Dataset: Population by territorial division, 30 June 2026 (Tabela_III.xls)
+Source: https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5468/6/41/1/ludnosc_stan_i_struktura_30.06.2026.zip (downloaded 2026-10-20)
+Licence and terms: reuse with credit, https://stat.gov.pl/copyright
+Credit: Statistics Poland (GUS), population by territorial division, 30 June 2026
+Rows: 380
+
+Publisher: Statistical Office of the Republic of Serbia (RZS)
+Dataset: 2022 Census, total population by settlements
+Source: https://www.stat.gov.rs/ (downloaded 2026-10-24)
+Licence and terms: reproduction and distribution with credit, https://www.stat.gov.rs/sr-latn/copyright/
+Credit: Statistical Office of the Republic of Serbia, 2022 Census, https://www.stat.gov.rs/
+Rows: 226
+
+Publisher: Statistical Office of the Republic of Slovenia (SURS)
+Dataset: SiStat 05C5003S, population of settlements, 1 January 2026
+Source: https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05C5003S.px/ (downloaded 2026-10-24)
+Licence and terms: reuse with credit, https://www.stat.si/StatWeb/en/StaticPages/Index/Copyright
+Credit: Source: SURS, SiStat 05C5003S, population at 1 January 2026
+Rows: 112
+
+Publisher: Federal State Statistics Service (Rosstat)
+Dataset: Open dataset 7708234640-population, 2015 release, towns
+Source: https://rosstat.gov.ru/opendata/7708234640-population/data-20151101-structure-20141013.csv (downloaded 2026-10-20)
+Licence and terms: open data terms, https://rosstat.gov.ru/opendata/
+Credit: Rosstat, open dataset 7708234640-population, 2015
+Rows: 227
+
+Fields: population and population_year of cities and counties. The rows are listed in .github/fixes-docs/ledgers/dec_pops_v6x.jsonl.
+Changes by CSC: the counts are stored as published. For districts in Poland and Germany the published municipality counts were added up. Matching them to our rows is our own work. None of the offices endorses this database.
+
+other_place_names_v6x — 787 translations of place names
+Fields: translations. The rows are listed in .github/fixes-docs/ledgers/other_place_names_v6x.jsonl.
+GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), downloaded 11 October 2026: 45 names.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 50 names, from the labels of the row's own item.
+Dataset: Japanese Wikipedia (https://ja.wikipedia.org/), article title only, read 28 December 2026. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Field: translations ja on row 85533.
+Changes by CSC: the word for the kind of place, or for a language or person, taken off some names. The other names are the row's own name.
+
+five_pops_v6x — populations of 792 places
+
+Publisher: Statistical Institute of Jamaica (STATIN)
+Dataset: Census 2022, preliminary population and dwelling counts by community
+Source: https://new.statinja.gov.jm/PopCensus/Census2022/Population%20and%20Dwelling%20counts%20by%20Community.aspx (downloaded 2026-10-24)
+Licence and terms: “The Data User is permitted to produce and distribute derived works from STATIN’s Data subject to proper attribution.”, https://new.statinja.gov.jm/terms-of-use.aspx
+Credit: Source: Statistical Institute of Jamaica (STATIN), Census 2022, preliminary community data. Copyright in the source data is held by STATIN.
+Rows: 602
+
+Publisher: Haut-Commissariat au Plan (HCP), Morocco
+Dataset: Population légale du Royaume du Maroc, census of September 2024
+Source: https://www.hcp.ma/file/242341/ (downloaded 2026-10-27)
+Licence and terms: CC BY 4.0, https://www.hcp.ma/Conditions-generales-d-utilisation-Version-1-0_a2194.html
+Credit: Haut-Commissariat au Plan (HCP), Morocco
+Rows: 84
+
+Publisher: Bureau of National Statistics, Kazakhstan
+Dataset: Population by gender and type of locality, table 3, 1 July 2026
+Source: https://stat.gov.kz/api/iblock/element/511983/file/en/ (downloaded 2026-10-27)
+Licence and terms: reuse for any purpose with a reference to the source, https://stat.gov.kz/en/description/
+Credit: Bureau of National Statistics, Kazakhstan
+Rows: 63
+
+Publisher: National Statistics Office of Georgia (Geostat)
+Dataset: Population as of 1 January 2026 by cities and boroughs
+Source: https://geostat.ge/media/78358/1-3-population-by-cities-and-boroughs.xlsx (downloaded 2026-10-27)
+Licence and terms: use, changes and sharing allowed for any purpose, https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi
+Credit: Source: Geostat
+Rows: 26
+
+Publisher: National Bureau of Statistics of the Republic of Moldova
+Dataset: 2024 Population and Housing Census, final results by locality, annex 8.3
+Source: https://statistica.gov.md/files/files/ComPresa/Recensamant/2024/Ro/Anexa_Localitati_RPL2024.xlsx (downloaded 2026-10-27)
+Licence and terms: CC BY 4.0, https://statistica.gov.md/en/terms-and-conditions-139_4417.html
+Credit: Source: National Bureau of Statistics of the Republic of Moldova
+Rows: 9
+
+Publisher: Federal State Statistics Service (Rosstat)
+Dataset: Open dataset 7708234640-population, 2015 release, towns
+Source: https://rosstat.gov.ru/opendata/7708234640-population/data-20151101-structure-20141013.csv (downloaded 2026-10-20)
+Licence and terms: open data terms, https://rosstat.gov.ru/opendata/
+Credit: Rosstat, open dataset 7708234640-population, 2015
+Rows: 4
+
+Publisher: Instituto Nacional de Estatística (INE), Portugal
+Dataset: Censos 2021, resident population by municipality, sex and age (indicator 0011609)
+Source: https://tabulador.ine.pt/download/IND0011609PT.XLSX (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_cont_inst&INST=3585857
+Credit: Instituto Nacional de Estatística (Statistics Portugal), Censos 2021
+Rows: 2
+
+Publisher: Statistik Austria
+Dataset: Population of municipalities and districts, 1 January 2026
+Source: https://www.statistik.at/fileadmin/pages/405/Bev_Zeitreihe_Jahresbeginn_Gebietseinheiten.ods (downloaded 2026-10-20)
+Licence and terms: CC BY 4.0, https://data.statistik.gv.at/web/?page=terms
+Credit: Datenquelle: Statistik Austria, data.statistik.gv.at
+Rows: 1
+
+Publisher: Croatian Bureau of Statistics (DZS)
+Dataset: Census 2021, final population by settlement
+Source: https://podaci.dzs.hr/media/rqybclnx/popis_2021-stanovnistvo_po_naseljima.xlsx (downloaded 2026-10-20)
+Licence and terms: Croatian Open Licence, https://data.gov.hr/id/licence/otvorena-dozvola-rh
+Credit: Croatian Bureau of Statistics (DZS), Census 2021. Last changed 5 June 2025
+Rows: 1
+
+Fields: population and population_year of cities. The rows are listed in .github/fixes-docs/ledgers/five_pops_v6x.jsonl.
+Changes by CSC: the counts are stored as published. Georgia's are published in thousands with three decimals and were multiplied by 1,000. Matching them to our rows is our own work. The offices' own words on reuse stand in their earlier entries in this file. None of the offices endorses this database.
+
+tr_centres_v6x — names of 29 Turkish cities
+Fields: name, native and translations of cities. The rows are listed in .github/fixes-docs/ledgers/tr_centres_v6x.jsonl.
+GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), downloaded 11 October 2026: names.
+Changes by CSC: one Russian name had a Latin letter, which was corrected. Chinese names in traditional characters were turned into simplified ones. Some translations come from our own row of the province.
+
+district_pops2_v6x — populations of 1,035 districts
+
+Publisher: Australian Bureau of Statistics (ABS)
+Dataset: Regional population 2024-25, estimated resident population by Local Government Area, 30 June 2025, preliminary
+Source: https://www.abs.gov.au/statistics/people/population/regional-population/2024-25/32180DS0002_2024-25.xlsx (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://www.abs.gov.au/website-privacy-copyright-and-disclaimer
+Credit: Source: Australian Bureau of Statistics, Regional population 2024-25. Based on ABS data.
+Rows: 540
+
+Publisher: Institut national de la statistique et des études économiques (Insee), France
+Dataset: Populations de référence 2023, municipal population of the arrondissements, updated 18 December 2025
+Source: https://www.insee.fr/fr/statistiques/fichier/8680726/ensemble.zip (downloaded 2026-10-11)
+Licence and terms: Licence Ouverte 2.0, https://www.data.gouv.fr/pages/legal/licences/etalab-2-0
+Credit: Source : Insee, Populations de référence 2023 (population municipale), 18 December 2025.
+Rows: 333
+
+Publisher: Bureau of National Statistics, Kazakhstan
+Dataset: Population by gender and type of locality, table 3, 1 July 2026
+Source: https://stat.gov.kz/api/iblock/element/511983/file/en/ (downloaded 2026-10-27)
+Licence and terms: reuse for any purpose with a reference to the source, https://stat.gov.kz/en/description/
+Credit: Source: Bureau of National Statistics, Agency for Strategic Planning and Reforms of the Republic of Kazakhstan.
+Rows: 119
+
+Publisher: Statbel, Belgium
+Dataset: Population per municipality and arrondissement on 1 January 2026
+Source: https://statbel.fgov.be/sites/default/files/files/documents/bevolking/5.1%20Structuur%20van%20de%20bevolking/Bevolking_per_gemeente.xlsx (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ and https://statbel.fgov.be/en/open-data
+Credit: Source: Statbel, population on 1 January 2026.
+Rows: 43
+
+Fields: population and population_year of counties. The rows are listed in .github/fixes-docs/ledgers/district_pops2_v6x.jsonl.
+Changes by CSC: the counts are stored as published. Matching them to our rows is our own work. The offices' own words on reuse stand in their earlier entries in this file. None of the offices endorses this database.

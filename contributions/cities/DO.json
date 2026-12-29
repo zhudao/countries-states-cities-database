@@ -32,8 +32,7 @@
       "ru": "Агуа Санта дель Юна",
       "uk": "Агуа Санта-дель-Юна",
       "pl": "Agua Santa del Yuna",
-      "hi": "अगुआ सांता डेल यूना",
-      "ar": "مياه سانتا ديل يونا"
+      "hi": "अगुआ सांता डेल यूना"
     },
     "created_at": "2019-10-06T09:45:21",
     "updated_at": "2025-12-02T14:38:56",
@@ -2229,7 +2228,6 @@
     "timezone": "America/Santo_Domingo",
     "translations": {
       "br": "Fundación",
-      "ko": "재단",
       "pt-BR": "Fundación",
       "pt": "Fundación",
       "nl": "Fundación",
@@ -2245,8 +2243,7 @@
       "ru": "Фонд",
       "uk": "Фундація",
       "pl": "Fundación",
-      "hi": "फ़ाउंडेशन",
-      "ar": "مؤسسة"
+      "hi": "फ़ाउंडेशन"
     },
     "created_at": "2019-10-06T09:45:23",
     "updated_at": "2025-12-02T14:39:31",
@@ -2593,7 +2590,7 @@
     "parent_id": null,
     "latitude": "19.61667000",
     "longitude": "-71.33333000",
-    "native": "Guayubina",
+    "native": "Guayubín",
     "population": 35923,
     "timezone": "America/Santo_Domingo",
     "translations": {
@@ -2737,7 +2734,6 @@
       "ru": "Игуэй",
       "uk": "Ігуей",
       "pl": "Higüey",
-      "hi": "सेंटो डोमिंगो",
       "ar": "هيغوي"
     },
     "created_at": "2019-10-06T09:45:23",
@@ -4042,13 +4038,13 @@
       "fr": "Licey al Medio",
       "ja": "リセイ・アル・メディオ",
       "it": "Licey al Medio",
-      "zh-CN": "中等难度",
       "tr": "Licey al Medio",
       "ru": "Licey al Medio",
       "uk": "Лісей аль Медіо",
       "pl": "Licey al Medio",
       "hi": "लिसी अल मेडियो",
-      "ar": "ليسي آل ميديو"
+      "ar": "ليسي آل ميديو",
+      "zh-CN": "利塞阿尔梅迪奥"
     },
     "created_at": "2019-10-06T09:45:24",
     "updated_at": "2025-12-02T14:39:31",
@@ -5072,8 +5068,7 @@
       "ru": "Падре Лас Касас",
       "uk": "Падре Лас Касас",
       "pl": "Padre Las Casas",
-      "hi": "पाद्रे लास कासास",
-      "ar": "الأب لاس كاساس"
+      "hi": "पाद्रे लास कासास"
     },
     "created_at": "2019-10-06T09:45:24",
     "updated_at": "2025-12-02T16:59:27",
@@ -5236,8 +5231,7 @@
       "ru": "Партидо",
       "uk": "Партідо",
       "pl": "Partido",
-      "hi": "पार्तिदो",
-      "ar": "حزب"
+      "hi": "पार्तिदो"
     },
     "created_at": "2019-10-06T09:45:24",
     "updated_at": "2025-12-02T14:39:31",
@@ -5999,7 +5993,6 @@
     "timezone": "America/Santo_Domingo",
     "translations": {
       "br": "Restauración",
-      "ko": "복원",
       "pt-BR": "Restauración",
       "pt": "Restauración",
       "nl": "Restauración",
@@ -6012,11 +6005,9 @@
       "it": "Restauración",
       "zh-CN": "雷斯陶拉西翁",
       "tr": "Restauración",
-      "ru": "Реставрация",
       "uk": "Ресторан",
       "pl": "Restauración",
-      "hi": "रेस्टोरेशन",
-      "ar": "مطعم"
+      "hi": "रेस्टोरेशन"
     },
     "created_at": "2019-10-06T09:45:24",
     "updated_at": "2025-12-02T14:39:31",
@@ -6587,7 +6578,6 @@
       "zh-CN": "萨尔西普埃德斯",
       "tr": "Salsipuedes",
       "ru": "Сальсипуэдес",
-      "uk": "Козляки",
       "pl": "Salsipuedes",
       "hi": "साल्सिपुएडेस",
       "ar": "سالسيبويديس"
@@ -7896,7 +7886,7 @@
       "fr": "Villa Altagracia",
       "ja": "ヴィラ・アルタグラシア",
       "it": "Villa Altagracia",
-      "zh-CN": "阿尔塔格拉西亚别墅",
+      "zh-CN": "阿尔塔格拉西亚市镇",
       "tr": "Villa Altagracia",
       "ru": "Вилла Альтаграсия",
       "uk": "Вілла Альтаграсія",
@@ -7937,7 +7927,7 @@
       "fr": "Villa Bisonó",
       "ja": "ヴィラ・ビソノ",
       "it": "Villa Bisonó",
-      "zh-CN": "比索诺别墅",
+      "zh-CN": "比索诺镇",
       "tr": "Villa Bisonó",
       "ru": "Вилла Бизоно",
       "uk": "Вілла Бісоно",
@@ -7978,7 +7968,7 @@
       "fr": "Villa Consuelo",
       "ja": "ヴィラ・コンスエロ",
       "it": "Villa Consuelo",
-      "zh-CN": "康苏埃洛别墅",
+      "zh-CN": "康苏埃洛街区",
       "tr": "Villa Consuelo",
       "ru": "Вилла Консуэло",
       "uk": "Вілла Консуело",
@@ -8019,7 +8009,6 @@
       "fr": "Villa Elisa",
       "ja": "ヴィラ・エリサ",
       "it": "Villa Elisa",
-      "zh-CN": "伊莉莎别墅",
       "tr": "Villa Elisa",
       "ru": "Вилла Элиза",
       "uk": "Вілла Еліза",
@@ -8060,7 +8049,7 @@
       "fr": "Villa Francisca",
       "ja": "ヴィラ・フランシスカ",
       "it": "Villa Francisca",
-      "zh-CN": "弗朗西斯卡别墅",
+      "zh-CN": "弗朗西斯卡街区",
       "tr": "Villa Francisca",
       "ru": "Вилла Франциска",
       "uk": "Вілла Франциска",
@@ -8183,7 +8172,7 @@
       "fr": "Villa Jaragua",
       "ja": "ヴィラ・ジャラグア",
       "it": "Villa Jaragua",
-      "zh-CN": "雅拉瓜别墅",
+      "zh-CN": "哈拉瓜镇",
       "tr": "Villa Jaragua",
       "ru": "Вилла Харагуа",
       "uk": "Вілла Харагуа",
@@ -8224,7 +8213,7 @@
       "fr": "Villa Riva",
       "ja": "ヴィラ リヴァ",
       "it": "Villa Riva",
-      "zh-CN": "里瓦别墅",
+      "zh-CN": "里瓦镇",
       "tr": "Villa Riva",
       "ru": "Вилла Рива",
       "uk": "Вілла Ріва",
@@ -8306,7 +8295,7 @@
       "fr": "Villa Vásquez",
       "ja": "ヴィラ・バスケス",
       "it": "Villa Vásquez",
-      "zh-CN": "巴斯克斯别墅",
+      "zh-CN": "巴斯克斯镇",
       "tr": "Villa Vásquez",
       "ru": "Вилла Васкес",
       "uk": "Вілла Васкес",
@@ -8413,7 +8402,7 @@
     "parent_id": null,
     "latitude": "18.77315000",
     "longitude": "-70.02583000",
-    "native": "Yamasaka",
+    "native": "Yamasá",
     "population": 11595,
     "timezone": "America/Santo_Domingo",
     "translations": {

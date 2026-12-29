@@ -1672,7 +1672,7 @@
       "ru": "Кретинга",
       "uk": "Кретинга",
       "pl": "Kretynga",
-      "hi": "विनियस",
+      "hi": "क्रेटिंगा",
       "ar": "كريتينجا"
     },
     "created_at": "2019-10-06T10:07:58",
@@ -1918,7 +1918,6 @@
       "ru": "Кедайняй",
       "uk": "Кедайняй",
       "pl": "Kėdainiai",
-      "hi": "विनियस",
       "ar": "كيداينياي"
     },
     "created_at": "2019-10-06T10:07:58",
@@ -2610,7 +2609,7 @@
       "fr": "Pagėgiai",
       "ja": "パゲギアイ",
       "it": "Pagėgiai",
-      "zh-CN": "页面",
+      "zh-CN": "帕盖吉艾",
       "tr": "Pagėgiai",
       "ru": "Пагегяй",
       "uk": "Пагегяй",
@@ -2645,7 +2644,6 @@
       "pt": "Pakruojis",
       "nl": "Pakruojis",
       "hr": "Pakruojis",
-      "fa": "پاکروجی‌ها",
       "de": "Pakruojis",
       "es": "Pakruojis",
       "fr": "Pakruojis",
@@ -2657,7 +2655,8 @@
       "uk": "Пакруойс",
       "pl": "Pakruojis",
       "hi": "पकरुओजिस",
-      "ar": "باكروجيس"
+      "ar": "باكروجيس",
+      "fa": "پاکروییس"
     },
     "created_at": "2019-10-06T10:07:58",
     "updated_at": "2025-12-02T17:11:50",
@@ -2774,7 +2773,7 @@
       "fr": "Panevėžys District Municipality",
       "ja": "パネヴェジース地区自治体",
       "it": "Panevėžys District Municipality",
-      "zh-CN": "帕内韦日斯区市政府",
+      "zh-CN": "帕内韦日斯区",
       "tr": "Panevėžys District Municipality",
       "ru": "Самоуправление Паневежского района",
       "uk": "Паневежська районна самоуправа",
@@ -3453,7 +3452,7 @@
     "parent_id": null,
     "latitude": "54.95000000",
     "longitude": "23.05000000",
-    "native": "Sakiai",
+    "native": "Šakiai",
     "population": 5440,
     "timezone": "Europe/Vilnius",
     "translations": {

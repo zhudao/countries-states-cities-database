@@ -288,7 +288,7 @@
   },
   {
     "id": 104709,
-    "name": "Département de Salémata",
+    "name": "Salémata Department",
     "state_id": 481,
     "state_code": "KE",
     "country_id": 195,
@@ -344,7 +344,7 @@
     "timezone": "Africa/Dakar",
     "translations": {
       "br": "Fatick Department",
-      "ko": "패틱 부서",
+      "ko": "파티크군",
       "pt-BR": "Fatick Department",
       "pt": "Fatick Department",
       "nl": "Fatick Department",
@@ -353,9 +353,9 @@
       "de": "Fatick Department",
       "es": "Fatick Department",
       "fr": "Fatick Department",
-      "ja": "ファティック部門",
+      "ja": "ファティック県",
       "it": "Fatick Department",
-      "zh-CN": "法蒂克部门",
+      "zh-CN": "法蒂克县",
       "tr": "Fatick Department",
       "ru": "Фатик департамент",
       "uk": "Департамент Фатік",
@@ -508,7 +508,7 @@
     "timezone": "Africa/Dakar",
     "translations": {
       "br": "Goudomp Department",
-      "ko": "구돔프 부서",
+      "ko": "구돔군",
       "pt-BR": "Goudomp Department",
       "pt": "Goudomp Department",
       "nl": "Goudomp Department",
@@ -590,7 +590,7 @@
     "timezone": "Africa/Dakar",
     "translations": {
       "br": "Guédiawaye Department",
-      "ko": "게디아와예 부서",
+      "ko": "게디아와이군",
       "pt-BR": "Guédiawaye",
       "pt": "Guédiawaye",
       "nl": "Guédiawaye Department",
@@ -1122,7 +1122,6 @@
     "timezone": "Africa/Dakar",
     "translations": {
       "br": "Linguere Department",
-      "ko": "언어학과",
       "pt-BR": "Linguere Department",
       "pt": "Linguere Department",
       "nl": "Linguere Department",
@@ -1131,15 +1130,14 @@
       "de": "Linguere Department",
       "es": "Linguere Department",
       "fr": "Linguere Department",
-      "ja": "リンゲール部門",
+      "ja": "リンゲール県",
       "it": "Linguere Department",
-      "zh-CN": "语言系",
+      "zh-CN": "林盖尔省",
       "tr": "Linguere Department",
-      "ru": "Отделение лингвере",
       "uk": "Департамент Лінгвер",
       "pl": "Linguere Department",
       "hi": "लिंगुएरे विभाग",
-      "ar": "قسم اللغات"
+      "ar": "مقاطعة لينغير"
     },
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T17:11:50",
@@ -1286,7 +1284,7 @@
     "timezone": "Africa/Dakar",
     "translations": {
       "br": "Matam Department",
-      "ko": "마탐 부서",
+      "ko": "마탐군",
       "pt-BR": "Matam Department",
       "pt": "Matam Department",
       "nl": "Matam Department",
@@ -1300,7 +1298,6 @@
       "zh-CN": "马塔姆省",
       "tr": "Matam Department",
       "ru": "Департамент Матам",
-      "uk": "Відділ Матам",
       "pl": "Matam Department",
       "hi": "मातम विभाग",
       "ar": "قسم ماتام"
@@ -1942,7 +1939,6 @@
     "timezone": "Africa/Dakar",
     "translations": {
       "br": "Pikine Department",
-      "ko": "피킨 부서",
       "pt-BR": "Pikine Department",
       "pt": "Pikine Department",
       "nl": "Pikine Department",
@@ -1953,13 +1949,13 @@
       "fr": "Pikine Department",
       "ja": "ピキン県",
       "it": "Pikine Department",
-      "zh-CN": "皮金部门",
+      "zh-CN": "皮金县",
       "tr": "Pikine Department",
       "ru": "Департамент Пикин",
       "uk": "Департамент Пікіне",
       "pl": "Pikine Department",
       "hi": "पिकाइन विभाग",
-      "ar": "قسم البيكيني"
+      "ar": "مقاطعة بايكين"
     },
     "created_at": "2019-10-06T10:18:06",
     "updated_at": "2025-12-02T17:11:50",
@@ -2221,7 +2217,7 @@
     "timezone": "Africa/Dakar",
     "translations": {
       "br": "Rufisque Department",
-      "ko": "루피스크 부서",
+      "ko": "뤼피스크군",
       "pt-BR": "Rufisque Department",
       "pt": "Rufisque Department",
       "nl": "Rufisque Department",
@@ -2595,7 +2591,6 @@
       "pt": "Thiès Nones",
       "nl": "Thiès Nones",
       "hr": "Thiès Nones",
-      "fa": "این نون‌ها",
       "de": "Thiès Nones",
       "es": "Thiès Nones",
       "fr": "Thiès Nones",

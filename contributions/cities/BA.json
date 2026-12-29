@@ -504,7 +504,6 @@
     "latitude": "44.55537000",
     "longitude": "16.36897000",
     "native": "Bosanski Petrovac",
-    "population": 4,
     "timezone": "Europe/Sarajevo",
     "translations": {
       "br": "Bosanski Petrovac",
@@ -1242,7 +1241,6 @@
     "latitude": "45.06110000",
     "longitude": "18.58612000",
     "native": "Domaljevac",
-    "population": 4,
     "timezone": "Europe/Sarajevo",
     "translations": {
       "br": "Domaljevac",
@@ -3168,7 +3166,7 @@
     "parent_id": null,
     "latitude": "44.57065000",
     "longitude": "18.01775000",
-    "native": "Karadagli",
+    "native": "Karadaglije",
     "population": 3700,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -3558,8 +3556,7 @@
       "ru": "Коран",
       "uk": "Коран",
       "pl": "Koran",
-      "hi": "कुरान",
-      "ar": "القرآن الكريم"
+      "hi": "कुरान"
     },
     "created_at": "2019-10-06T09:29:24",
     "updated_at": "2025-12-02T14:39:31",
@@ -5709,7 +5706,6 @@
     "latitude": "44.90105000",
     "longitude": "18.59185000",
     "native": "Pelagićevo",
-    "population": 4,
     "timezone": "Europe/Sarajevo",
     "translations": {
       "br": "Pelagićevo",
@@ -6711,7 +6707,6 @@
       "zh-CN": "桑斯基莫斯特",
       "tr": "Sanski Most",
       "ru": "Сански Мост",
-      "uk": "Санський Міст",
       "pl": "Sanski Most",
       "hi": "संस्की मोस्ट",
       "ar": "سانسكي موست"
@@ -6938,7 +6933,7 @@
     "parent_id": null,
     "latitude": "44.56226000",
     "longitude": "18.69322000",
-    "native": "Solin",
+    "native": "Solina",
     "population": 4780,
     "timezone": "Europe/Sarajevo",
     "translations": {
@@ -7733,7 +7728,6 @@
       "fr": "Trn",
       "ja": "トラン",
       "it": "Trn",
-      "zh-CN": "转氨酶",
       "tr": "Trn",
       "ru": "Трн",
       "uk": "Трн",
@@ -7804,7 +7798,6 @@
     "timezone": "Europe/Sarajevo",
     "translations": {
       "br": "Turbe",
-      "ko": "튜브",
       "pt-BR": "Turbe",
       "pt": "Turbe",
       "nl": "Turbe",
@@ -7815,7 +7808,6 @@
       "fr": "Turbe",
       "ja": "ターベ",
       "it": "Turbe",
-      "zh-CN": "涡轮",
       "tr": "Turbe",
       "ru": "Турбе",
       "uk": "Турбе",
@@ -8948,7 +8940,6 @@
     "latitude": "44.72524000",
     "longitude": "18.81474000",
     "native": "Celić",
-    "population": 4,
     "timezone": "Europe/Sarajevo",
     "translations": {
       "br": "Čelić",
@@ -9091,7 +9082,7 @@
       "ru": "Шамац",
       "uk": "Босанські-Шамаць",
       "pl": "Šamac",
-      "hi": "रेगिस्तान",
+      "hi": "शामाच",
       "ar": "شاميتس"
     },
     "created_at": "2019-10-06T09:29:24",

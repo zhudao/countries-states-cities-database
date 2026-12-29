@@ -44,7 +44,7 @@
   },
   {
     "id": 30574,
-    "name": "Aabenraa Kommune",
+    "name": "Aabenraa Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -214,7 +214,7 @@
   },
   {
     "id": 30578,
-    "name": "Albertslund Kommune",
+    "name": "Albertslund Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -256,7 +256,7 @@
   },
   {
     "id": 30579,
-    "name": "Allerød Kommune",
+    "name": "Allerød Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -470,7 +470,7 @@
   },
   {
     "id": 30584,
-    "name": "Assens Kommune",
+    "name": "Assens Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -726,7 +726,7 @@
   },
   {
     "id": 30590,
-    "name": "Ballerup Kommune",
+    "name": "Ballerup Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -893,7 +893,7 @@
   },
   {
     "id": 30594,
-    "name": "Billund Kommune",
+    "name": "Billund Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -1177,11 +1177,8 @@
       "it": "Bording Kirkeby",
       "zh-CN": "博丁·柯克比",
       "tr": "Bording Kirkeby",
-      "ru": "Граничит с Киркеби",
-      "uk": "Межує з Кіркебю",
       "pl": "Bording Kirkeby",
-      "hi": "बोर्डिंग किर्केबी",
-      "ar": "حدود كيركبي"
+      "hi": "बोर्डिंग किर्केबी"
     },
     "created_at": "2019-10-06T09:45:15",
     "updated_at": "2025-12-02T14:38:56",
@@ -1190,7 +1187,7 @@
   },
   {
     "id": 30601,
-    "name": "Bornholm Kommune",
+    "name": "Bornholm Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -1576,7 +1573,7 @@
   },
   {
     "id": 30610,
-    "name": "Brøndby Kommune",
+    "name": "Brøndby Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -1661,7 +1658,7 @@
   },
   {
     "id": 30612,
-    "name": "Brønderslev Kommune",
+    "name": "Brønderslev Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -1777,7 +1774,6 @@
       "ru": "Буллеруп",
       "uk": "Буллерап",
       "pl": "Bullerup",
-      "hi": "कोपेनहैगन",
       "ar": "بولروب"
     },
     "created_at": "2019-10-06T09:45:15",
@@ -2113,7 +2109,7 @@
       "ru": "Драгёр",
       "uk": "Драгер",
       "pl": "Dragør",
-      "hi": "कोपेनहैगन",
+      "hi": "ड्रागोर",
       "ar": "دراغور"
     },
     "created_at": "2019-10-06T09:45:15",
@@ -2123,7 +2119,7 @@
   },
   {
     "id": 30623,
-    "name": "Dragør Kommune",
+    "name": "Dragør Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -2294,7 +2290,7 @@
   },
   {
     "id": 30627,
-    "name": "Egedal Kommune",
+    "name": "Egedal Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -2508,7 +2504,7 @@
   },
   {
     "id": 30632,
-    "name": "Esbjerg Kommune",
+    "name": "Esbjerg Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -2634,7 +2630,7 @@
   },
   {
     "id": 30635,
-    "name": "Faaborg-Midtfyn Kommune",
+    "name": "Faaborg-Midtfyn Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -2676,7 +2672,7 @@
   },
   {
     "id": 30636,
-    "name": "Fanø Kommune",
+    "name": "Fanø Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -2804,7 +2800,7 @@
   },
   {
     "id": 30639,
-    "name": "Favrskov Kommune",
+    "name": "Favrskov Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -2889,7 +2885,7 @@
   },
   {
     "id": 30641,
-    "name": "Faxe Kommune",
+    "name": "Faxe Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -3229,7 +3225,7 @@
   },
   {
     "id": 30649,
-    "name": "Fredensborg Kommune",
+    "name": "Fredensborg Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -3314,7 +3310,7 @@
   },
   {
     "id": 30651,
-    "name": "Fredericia Kommune",
+    "name": "Fredericia Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -3441,7 +3437,7 @@
   },
   {
     "id": 30654,
-    "name": "Frederiksberg Kommune",
+    "name": "Frederiksberg Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -3526,7 +3522,7 @@
   },
   {
     "id": 30656,
-    "name": "Frederikshavn Kommune",
+    "name": "Frederikshavn Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -3611,7 +3607,7 @@
   },
   {
     "id": 30658,
-    "name": "Frederikssund Kommune",
+    "name": "Frederikssund Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -3782,7 +3778,7 @@
   },
   {
     "id": 30662,
-    "name": "Furesø Kommune",
+    "name": "Furesø Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -3910,7 +3906,7 @@
   },
   {
     "id": 30665,
-    "name": "Gentofte Kommune",
+    "name": "Gentofte Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -4243,7 +4239,7 @@
   },
   {
     "id": 30673,
-    "name": "Glostrup Kommune",
+    "name": "Glostrup Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -4313,7 +4309,6 @@
       "fr": "Gram",
       "ja": "グラム",
       "it": "Gram",
-      "zh-CN": "克",
       "tr": "Gram",
       "ru": "Грамм",
       "uk": "Грам",
@@ -4413,7 +4408,7 @@
   },
   {
     "id": 30677,
-    "name": "Greve Kommune",
+    "name": "Greve Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -4455,7 +4450,7 @@
   },
   {
     "id": 30678,
-    "name": "Gribskov Kommune",
+    "name": "Gribskov Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -4669,7 +4664,7 @@
   },
   {
     "id": 30683,
-    "name": "Guldborgsund Kommune",
+    "name": "Guldborgsund Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -4840,7 +4835,7 @@
   },
   {
     "id": 30687,
-    "name": "Haderslev Kommune",
+    "name": "Haderslev Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -5011,7 +5006,7 @@
   },
   {
     "id": 30691,
-    "name": "Halsnæs Kommune",
+    "name": "Halsnæs Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -5350,7 +5345,7 @@
   },
   {
     "id": 30699,
-    "name": "Hedensted Kommune",
+    "name": "Hedensted Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -5519,7 +5514,7 @@
   },
   {
     "id": 30703,
-    "name": "Helsingør Kommune",
+    "name": "Helsingør Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -5561,7 +5556,7 @@
   },
   {
     "id": 30704,
-    "name": "Herlev Kommune",
+    "name": "Herlev Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -5646,7 +5641,7 @@
   },
   {
     "id": 30706,
-    "name": "Herning Kommune",
+    "name": "Herning Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -5729,7 +5724,7 @@
   },
   {
     "id": 30708,
-    "name": "Hillerød Kommune",
+    "name": "Hillerød Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -5986,7 +5981,7 @@
   },
   {
     "id": 30714,
-    "name": "Hjørring Kommune",
+    "name": "Hjørring Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -6114,7 +6109,7 @@
   },
   {
     "id": 30717,
-    "name": "Holbæk Kommune",
+    "name": "Holbæk Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -6242,7 +6237,7 @@
   },
   {
     "id": 30720,
-    "name": "Holstebro Kommune",
+    "name": "Holstebro Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -6497,7 +6492,7 @@
   },
   {
     "id": 30726,
-    "name": "Horsens Kommune",
+    "name": "Horsens Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -6752,7 +6747,7 @@
   },
   {
     "id": 30732,
-    "name": "Hvidovre Kommune",
+    "name": "Hvidovre Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -6921,7 +6916,7 @@
   },
   {
     "id": 30736,
-    "name": "Høje-Taastrup Kommune",
+    "name": "Høje-Taastrup Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -7090,7 +7085,7 @@
   },
   {
     "id": 30740,
-    "name": "Hørsholm Kommune",
+    "name": "Hørsholm Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -7261,7 +7256,7 @@
   },
   {
     "id": 30744,
-    "name": "Ikast-Brande Kommune",
+    "name": "Ikast-Brande Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -7345,7 +7340,7 @@
   },
   {
     "id": 30746,
-    "name": "Ishøj Kommune",
+    "name": "Ishøj Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -7387,7 +7382,7 @@
   },
   {
     "id": 30747,
-    "name": "Jammerbugt Kommune",
+    "name": "Jammerbugt Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -7686,7 +7681,7 @@
   },
   {
     "id": 30754,
-    "name": "Kalundborg Kommune",
+    "name": "Kalundborg Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -7814,7 +7809,7 @@
   },
   {
     "id": 30757,
-    "name": "Kerteminde Kommune",
+    "name": "Kerteminde Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -7932,8 +7927,7 @@
       "ru": "Кирке Хвальсё",
       "uk": "Кірке Хвальсе",
       "pl": "Kirke Hvalsø",
-      "hi": "किर्के ह्वाल्सो",
-      "ar": "كنيسة هفالسو"
+      "hi": "किर्के ह्वाल्सो"
     },
     "created_at": "2019-10-06T09:45:15",
     "updated_at": "2025-12-02T14:38:56",
@@ -8112,7 +8106,7 @@
   },
   {
     "id": 30764,
-    "name": "Kolding Kommune",
+    "name": "Kolding Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -8451,7 +8445,7 @@
   },
   {
     "id": 30772,
-    "name": "Køge Kommune",
+    "name": "Køge Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -8478,7 +8472,7 @@
       "fr": "Køge Kommune",
       "ja": "ケーゲ・コムネ",
       "it": "Køge Kommune",
-      "zh-CN": "克厄公社",
+      "zh-CN": "克厄自治市",
       "tr": "Køge Kommune",
       "ru": "Køge Kommune",
       "uk": "Комуна Кеге",
@@ -8493,7 +8487,7 @@
   },
   {
     "id": 30773,
-    "name": "Langeland Kommune",
+    "name": "Langeland Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -8663,7 +8657,7 @@
   },
   {
     "id": 30777,
-    "name": "Lejre Kommune",
+    "name": "Lejre Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -8690,7 +8684,7 @@
       "fr": "Lejre Kommune",
       "ja": "レイレ・コムネ",
       "it": "Lejre Kommune",
-      "zh-CN": "公社法",
+      "zh-CN": "莱尔市镇",
       "tr": "Lejre Kommune",
       "ru": "Лайре",
       "uk": "Лейре Коммуна",
@@ -8748,7 +8742,7 @@
   },
   {
     "id": 30779,
-    "name": "Lemvig Kommune",
+    "name": "Lemvig Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -8916,7 +8910,7 @@
   },
   {
     "id": 30783,
-    "name": "Lolland Kommune",
+    "name": "Lolland Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -9001,7 +8995,7 @@
   },
   {
     "id": 30785,
-    "name": "Lyngby-Tårbæk Kommune",
+    "name": "Lyngby-Taarbæk Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -9129,7 +9123,7 @@
   },
   {
     "id": 30788,
-    "name": "Læso Kommune",
+    "name": "Læsø Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -9469,7 +9463,7 @@
   },
   {
     "id": 30796,
-    "name": "Mariagerfjord Kommune",
+    "name": "Mariagerfjord Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -9496,7 +9490,7 @@
       "fr": "Mariagerfjord Kommune",
       "ja": "マリアガーフィヨルド自治体",
       "it": "Mariagerfjord Kommune",
-      "zh-CN": "玛丽亚峡湾公社",
+      "zh-CN": "玛丽艾厄湾市镇",
       "tr": "Mariagerfjord Kommune",
       "ru": "Мариагер-фьорд",
       "uk": "Комуна Маріагерфйорд",
@@ -9640,7 +9634,7 @@
   },
   {
     "id": 30800,
-    "name": "Middelfart Kommune",
+    "name": "Middelfart Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -9682,7 +9676,7 @@
   },
   {
     "id": 30801,
-    "name": "Morsø Kommune",
+    "name": "Morsø Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -10192,7 +10186,7 @@
   },
   {
     "id": 30813,
-    "name": "Norddjurs Kommune",
+    "name": "Norddjurs Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -10219,7 +10213,7 @@
       "fr": "Norddjurs Kommune",
       "ja": "ノルドジュールス・コムーネ",
       "it": "Norddjurs Kommune",
-      "zh-CN": "北约克郡",
+      "zh-CN": "北久斯兰自治市",
       "tr": "Norddjurs Kommune",
       "ru": "Норддюрс",
       "uk": "Комуна Норддюрс",
@@ -10234,7 +10228,7 @@
   },
   {
     "id": 30814,
-    "name": "Nordfyns Kommune",
+    "name": "Nordfyn Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -10319,7 +10313,7 @@
   },
   {
     "id": 30816,
-    "name": "Nyborg Kommune",
+    "name": "Nyborg Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -10576,7 +10570,7 @@
   },
   {
     "id": 30822,
-    "name": "Næstved Kommune",
+    "name": "Næstved Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -10823,8 +10817,7 @@
       "ru": "Оддер",
       "uk": "Оддер",
       "pl": "Odder",
-      "hi": "अजीब",
-      "ar": "أغرب"
+      "hi": "ओडर"
     },
     "created_at": "2019-10-06T09:45:16",
     "updated_at": "2025-12-02T14:38:56",
@@ -10833,7 +10826,7 @@
   },
   {
     "id": 30828,
-    "name": "Odder Kommune",
+    "name": "Odder Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -10860,7 +10853,7 @@
       "fr": "Odder Kommune",
       "ja": "オッダーコムーネ",
       "it": "Odder Kommune",
-      "zh-CN": "奥德公社",
+      "zh-CN": "奥泽自治市",
       "tr": "Odder Kommune",
       "ru": "Odder Kommune",
       "uk": "Комуна Оддер",
@@ -10918,7 +10911,7 @@
   },
   {
     "id": 30830,
-    "name": "Odense Kommune",
+    "name": "Odense Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -10960,7 +10953,7 @@
   },
   {
     "id": 30831,
-    "name": "Odsherred Kommune",
+    "name": "Odsherred Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -11303,7 +11296,7 @@
   },
   {
     "id": 30839,
-    "name": "Randers Kommune",
+    "name": "Randers Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -11345,7 +11338,7 @@
   },
   {
     "id": 30840,
-    "name": "Rebild Kommune",
+    "name": "Rebild Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -11375,7 +11368,7 @@
       "zh-CN": "雷比尔德公社",
       "tr": "Rebild Kommune",
       "ru": "Ребилль",
-      "uk": "Відродження комуни",
+      "uk": "Ребілль",
       "pl": "Rebild Kommune",
       "hi": "Rebild Kommune",
       "ar": "بلدية ريبيلد"
@@ -11516,7 +11509,7 @@
   },
   {
     "id": 30844,
-    "name": "Ringkøbing-Skjern Kommune",
+    "name": "Ringkøbing-Skjern Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -11601,7 +11594,7 @@
   },
   {
     "id": 30846,
-    "name": "Ringsted Kommune",
+    "name": "Ringsted Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -11686,7 +11679,7 @@
   },
   {
     "id": 30848,
-    "name": "Roskilde Kommune",
+    "name": "Roskilde Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -11728,7 +11721,7 @@
   },
   {
     "id": 30849,
-    "name": "Rudersdal Kommune",
+    "name": "Rudersdal Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -12113,7 +12106,7 @@
   },
   {
     "id": 30858,
-    "name": "Rødovre Kommune",
+    "name": "Rødovre Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -12413,7 +12406,7 @@
   },
   {
     "id": 30865,
-    "name": "Samsø Kommune",
+    "name": "Samsø Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -12539,7 +12532,7 @@
   },
   {
     "id": 30868,
-    "name": "Silkeborg Kommune",
+    "name": "Silkeborg Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -12753,7 +12746,7 @@
   },
   {
     "id": 30873,
-    "name": "Skanderborg Kommune",
+    "name": "Skanderborg Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -12855,7 +12848,6 @@
     "timezone": "Europe/Copenhagen",
     "translations": {
       "br": "Skive",
-      "ko": "깎다",
       "pt-BR": "Skive",
       "pt": "Skive",
       "nl": "Skive",
@@ -12871,7 +12863,7 @@
       "ru": "Скиве",
       "uk": "Сківе",
       "pl": "Skive",
-      "hi": "ढिलाई से काम करना",
+      "hi": "स्काइवे",
       "ar": "سكيف"
     },
     "created_at": "2019-10-06T09:45:16",
@@ -12881,7 +12873,7 @@
   },
   {
     "id": 30876,
-    "name": "Skive Kommune",
+    "name": "Skive Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -13179,7 +13171,7 @@
   },
   {
     "id": 30883,
-    "name": "Slagelse Kommune",
+    "name": "Slagelse Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -13472,7 +13464,7 @@
   },
   {
     "id": 30890,
-    "name": "Solrød Kommune",
+    "name": "Solrød Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -13600,7 +13592,7 @@
   },
   {
     "id": 30893,
-    "name": "Sorø Kommune",
+    "name": "Sorø Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -13718,8 +13710,7 @@
       "ru": "Стартап",
       "uk": "Старап",
       "pl": "Starup",
-      "hi": "स्टार बनाए",
-      "ar": "شركة ناشئة"
+      "hi": "स्टार बनाए"
     },
     "created_at": "2019-10-06T09:45:16",
     "updated_at": "2025-12-02T14:38:56",
@@ -13938,7 +13929,7 @@
   },
   {
     "id": 30901,
-    "name": "Stevns Kommune",
+    "name": "Stevns Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -14041,19 +14032,15 @@
       "pt": "Stilling",
       "nl": "Stilling",
       "hr": "Stilling",
-      "fa": "سکون",
       "de": "Stilling",
       "es": "Stilling",
       "fr": "Stilling",
       "ja": "スティリング",
       "it": "Stilling",
-      "zh-CN": "静压",
       "tr": "Stilling",
-      "ru": "Успокоение",
       "uk": "Стиллінг",
       "pl": "Stilling",
-      "hi": "स्टिलिंग",
-      "ar": "تهدئة"
+      "hi": "स्टिलिंग"
     },
     "created_at": "2019-10-06T09:45:16",
     "updated_at": "2025-12-02T14:38:56",
@@ -14138,8 +14125,7 @@
       "ru": "Сторе Хеддинге",
       "uk": "Стуре Геддінґе",
       "pl": "Store Heddinge",
-      "hi": "स्टोर हेडिंग",
-      "ar": "متجر هيدينجي"
+      "hi": "स्टोर हेडिंग"
     },
     "created_at": "2019-10-06T09:45:16",
     "updated_at": "2025-12-02T14:38:56",
@@ -14320,7 +14306,7 @@
   },
   {
     "id": 30910,
-    "name": "Struer Kommune",
+    "name": "Struer Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -14703,7 +14689,7 @@
   },
   {
     "id": 30919,
-    "name": "Svendborg Kommune",
+    "name": "Svendborg Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -14873,7 +14859,7 @@
   },
   {
     "id": 30923,
-    "name": "Syddjurs Kommune",
+    "name": "Syddjurs Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -14975,23 +14961,20 @@
     "timezone": "Europe/Copenhagen",
     "translations": {
       "br": "Søften",
-      "ko": "부드럽게 하다",
       "pt-BR": "Søften",
       "pt": "Søften",
       "nl": "Søften",
       "hr": "Søften",
-      "fa": "نرمتن",
       "de": "Søften",
       "es": "Søften",
       "fr": "Søften",
       "ja": "ソフテン",
       "it": "Søften",
-      "zh-CN": "软化",
       "tr": "Søften",
       "ru": "Сёфтен",
       "uk": "Сьофтен",
       "pl": "Søften",
-      "hi": "नरम",
+      "hi": "सॉफ्टन",
       "ar": "سوفتن"
     },
     "created_at": "2019-10-06T09:45:16",
@@ -15087,7 +15070,7 @@
   },
   {
     "id": 30928,
-    "name": "Sønderborg Kommune",
+    "name": "Sønderborg Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -15114,7 +15097,7 @@
       "fr": "Sønderborg Kommune",
       "ja": "ソンダーボルグ市",
       "it": "Sønderborg Kommune",
-      "zh-CN": "森德堡公社",
+      "zh-CN": "森讷堡市镇",
       "tr": "Sønderborg Kommune",
       "ru": "Сённерборгская коммуна",
       "uk": "Комуна Сендерборг",
@@ -15344,7 +15327,7 @@
   },
   {
     "id": 30934,
-    "name": "Thisted Kommune",
+    "name": "Thisted Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -15408,7 +15391,6 @@
       "pt": "Thurø By",
       "nl": "Thurø By",
       "hr": "Thurø By",
-      "fa": "نوشته شده توسط",
       "de": "Thurø By",
       "es": "Thurø By",
       "fr": "Thurø By",
@@ -15666,7 +15648,6 @@
       "pt": "Tommerup Stationsby",
       "nl": "Tommerup Stationsby",
       "hr": "Tommerup Stationsby",
-      "fa": "ایستگاه‌های تومرواپ",
       "de": "Tommerup Stationsby",
       "es": "Tommerup Stationsby",
       "fr": "Tommerup Stationsby",
@@ -15677,8 +15658,7 @@
       "ru": "Tommerup Stationsby",
       "uk": "Томмеруп Стейшнсбі",
       "pl": "Tommerup Stationsby",
-      "hi": "टॉमरुप स्टेशन्सबी",
-      "ar": "محطة توميروب"
+      "hi": "टॉमरुप स्टेशन्सबी"
     },
     "created_at": "2019-10-06T09:45:16",
     "updated_at": "2025-12-02T14:38:56",
@@ -15756,7 +15736,6 @@
       "fr": "Trige",
       "ja": "トリゲ",
       "it": "Trige",
-      "zh-CN": "三叉戟",
       "tr": "Trige",
       "ru": "Триге",
       "uk": "Триге",
@@ -15829,7 +15808,6 @@
     "timezone": "Europe/Copenhagen",
     "translations": {
       "br": "Tune",
-      "ko": "곡조",
       "pt-BR": "Tune",
       "pt": "Tune",
       "nl": "Tune",
@@ -15838,15 +15816,11 @@
       "de": "Tune",
       "es": "Tune",
       "fr": "Tune",
-      "ja": "チューニング",
       "it": "Tune",
-      "zh-CN": "调",
       "tr": "Tune",
       "ru": "Туне",
-      "uk": "Налаштувати",
       "pl": "Tune",
-      "hi": "धुन",
-      "ar": "لحن"
+      "hi": "ट्यूने"
     },
     "created_at": "2019-10-06T09:45:16",
     "updated_at": "2025-12-02T14:38:56",
@@ -15897,7 +15871,7 @@
   },
   {
     "id": 30947,
-    "name": "Tårnby Kommune",
+    "name": "Tårnby Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -16068,7 +16042,7 @@
   },
   {
     "id": 30951,
-    "name": "Tønder Kommune",
+    "name": "Tønder Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -16345,7 +16319,6 @@
       "pt": "Vallensbæk Strand",
       "nl": "Vallensbæk Strand",
       "hr": "Vallensbæk Strand",
-      "fa": "رشته والنسبک",
       "de": "Vallensbæk Strand",
       "es": "Vallensbæk Strand",
       "fr": "Vallensbæk Strand",
@@ -16366,7 +16339,7 @@
   },
   {
     "id": 30958,
-    "name": "Vallensbæk Kommune",
+    "name": "Vallensbæk Municipality",
     "state_id": 1530,
     "state_code": "84",
     "country_id": 59,
@@ -16536,7 +16509,7 @@
   },
   {
     "id": 30962,
-    "name": "Varde Kommune",
+    "name": "Varde Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -16621,7 +16594,7 @@
   },
   {
     "id": 30964,
-    "name": "Vejen Kommune",
+    "name": "Vejen Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -16706,7 +16679,7 @@
   },
   {
     "id": 30966,
-    "name": "Vejle Kommune",
+    "name": "Vejle Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,
@@ -16920,7 +16893,7 @@
   },
   {
     "id": 30971,
-    "name": "Vesthimmerland Kommune",
+    "name": "Vesthimmerland Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -17005,7 +16978,7 @@
   },
   {
     "id": 30973,
-    "name": "Viborg Kommune",
+    "name": "Viborg Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -17563,7 +17536,7 @@
   },
   {
     "id": 30986,
-    "name": "Vordingborg Kommune",
+    "name": "Vordingborg Municipality",
     "state_id": 1528,
     "state_code": "85",
     "country_id": 59,
@@ -17777,7 +17750,7 @@
   },
   {
     "id": 30991,
-    "name": "Ålborg Kommune",
+    "name": "Aalborg Municipality",
     "state_id": 1532,
     "state_code": "81",
     "country_id": 59,
@@ -17905,7 +17878,7 @@
   },
   {
     "id": 30994,
-    "name": "Aarhus Kommune",
+    "name": "Aarhus Municipality",
     "state_id": 1531,
     "state_code": "82",
     "country_id": 59,
@@ -18033,7 +18006,7 @@
   },
   {
     "id": 30997,
-    "name": "Ærø Kommune",
+    "name": "Ærø Municipality",
     "state_id": 1529,
     "state_code": "83",
     "country_id": 59,

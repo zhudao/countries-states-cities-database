@@ -1304,7 +1304,7 @@
       "uk": "Малі",
       "pl": "Mali",
       "hi": "माली",
-      "ar": "دولة مالي"
+      "ar": "مالي"
     },
     "created_at": "2019-10-06T09:53:21",
     "updated_at": "2025-12-02T14:38:56",
@@ -1569,7 +1569,7 @@
     "parent_id": null,
     "latitude": "7.75624000",
     "longitude": "-8.81790000",
-    "native": "Nzérékor",
+    "native": "Nzérékoré",
     "population": 280256,
     "timezone": "Africa/Conakry",
     "translations": {
@@ -1626,7 +1626,6 @@
       "fr": "Pita",
       "ja": "ピタ",
       "it": "Pita",
-      "zh-CN": "皮塔饼",
       "tr": "Pita",
       "ru": "Пита",
       "uk": "Піта",

@@ -94,7 +94,8 @@
     "latitude": "41.71667000",
     "longitude": "42.73333000",
     "native": "ადიგენის მუნიციპალიტეტი",
-    "population": 16305,
+    "population": 14292,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Adigeni Municipality",
@@ -134,8 +135,9 @@
     "parent_id": null,
     "latitude": "42.03761000",
     "longitude": "43.82382000",
-    "native": "სიზარმაცე",
-    "population": 2886,
+    "native": "აგარა",
+    "population": 3149,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Agara",
@@ -176,7 +178,8 @@
     "latitude": "41.92945000",
     "longitude": "43.48762000",
     "native": "ახალდაბა",
-    "population": 1777,
+    "population": 1521,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Akhaldaba",
@@ -216,7 +219,7 @@
     "parent_id": null,
     "latitude": "41.65395000",
     "longitude": "42.15163000",
-    "native": "დამალვა",
+    "native": "ახალდაბა",
     "population": 3640,
     "timezone": "Asia/Tbilisi",
     "translations": {
@@ -312,7 +315,7 @@
       "de": "Akhalk’alak’i",
       "es": "Akhalk’alak’i",
       "fr": "Akhalk’alak’i",
-      "ja": "アハルカラキ語",
+      "ja": "アハルカラキ",
       "it": "Akhalk’alak’i",
       "zh-CN": "阿哈尔卡拉基",
       "tr": "Akhalk’alak’i",
@@ -360,7 +363,7 @@
       "ru": "Ахалцихе",
       "uk": "Ахалцихе",
       "pl": "Achalciche",
-      "hi": "त्बिलिसी",
+      "hi": "अख़ाल्त्सिखे",
       "ar": "آخالتسيخه"
     },
     "created_at": "2019-10-06T09:53:20",
@@ -370,7 +373,7 @@
   },
   {
     "id": 52044,
-    "name": "Akhaltsikhis Munitsip’alit’et’i",
+    "name": "Akhaltsikhe Municipality",
     "state_id": 906,
     "state_code": "SJ",
     "country_id": 81,
@@ -381,7 +384,8 @@
     "latitude": "41.63333000",
     "longitude": "43.00000000",
     "native": "ახალციხის მუნიციპალიტეტი",
-    "population": null,
+    "population": 38419,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Akhaltsikhis Munitsip’alit’et’i",
@@ -390,7 +394,7 @@
       "pt": "Akhaltsikhis Munitsip’alit’et’i",
       "nl": "Akhaltsikhis Munitsip’alit’et’i",
       "hr": "Akhaltsikhis Munitsip’alit’et’i",
-      "fa": "آخالتسیخیس Munitsip’alit’et’i",
+      "fa": "شهرداری آخالتسیخه",
       "de": "Akhaltsikhis Munitsip’alit’et’i",
       "es": "Akhaltsikhis Munitsip’alit’et’i",
       "fr": "Akhaltsikhis Munitsip’alit’et’i",
@@ -493,7 +497,7 @@
   },
   {
     "id": 52048,
-    "name": "Ambrolauris Munitsip’alit’et’i",
+    "name": "Ambrolauri Municipality",
     "state_id": 909,
     "state_code": "RL",
     "country_id": 81,
@@ -504,7 +508,8 @@
     "latitude": "42.56667000",
     "longitude": "43.10000000",
     "native": "ამბროლაურის მუნიციპალიტეტი",
-    "population": null,
+    "population": 10564,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Ambrolauris Munitsip’alit’et’i",
@@ -575,7 +580,7 @@
   },
   {
     "id": 52050,
-    "name": "Asp’indzis Munitsip’alit’et’i",
+    "name": "Aspindza Municipality",
     "state_id": 906,
     "state_code": "SJ",
     "country_id": 81,
@@ -586,7 +591,8 @@
     "latitude": "41.50000000",
     "longitude": "43.25000000",
     "native": "ასპინძის მუნიციპალიტეტი",
-    "population": null,
+    "population": 9350,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Asp’indzis Munitsip’alit’et’i",
@@ -616,7 +622,7 @@
   },
   {
     "id": 52051,
-    "name": "Baghdatis Munitsip’alit’et’i",
+    "name": "Baghdati Municipality",
     "state_id": 905,
     "state_code": "IM",
     "country_id": 81,
@@ -626,8 +632,9 @@
     "parent_id": null,
     "latitude": "42.00000000",
     "longitude": "42.90000000",
-    "native": "მე",
-    "population": null,
+    "native": "ბაღდათის მუნიციპალიტეტი",
+    "population": 18975,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Baghdatis Munitsip’alit’et’i",
@@ -668,7 +675,8 @@
     "latitude": "41.74972000",
     "longitude": "43.53250000",
     "native": "ბაკურიანი",
-    "population": 1737,
+    "population": 1909,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Bakuriani",
@@ -709,7 +717,8 @@
     "latitude": "41.64228000",
     "longitude": "41.63392000",
     "native": "ბათუმი",
-    "population": 169095,
+    "population": 246267,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Batoumi",
@@ -821,7 +830,7 @@
   },
   {
     "id": 52056,
-    "name": "Bolnisis Munitsip’alit’et’i",
+    "name": "Bolnisi Municipality",
     "state_id": 904,
     "state_code": "KK",
     "country_id": 81,
@@ -832,7 +841,8 @@
     "latitude": "41.36667000",
     "longitude": "44.51667000",
     "native": "ბოლნისის მუნიციპალიტეტი",
-    "population": null,
+    "population": 53568,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Bolnisis Munitsip’alit’et’i",
@@ -914,7 +924,8 @@
     "latitude": "41.72528000",
     "longitude": "41.73278000",
     "native": "ჩაქვი",
-    "population": 7647,
+    "population": 6694,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Chakvi",
@@ -1067,7 +1078,7 @@
   },
   {
     "id": 52062,
-    "name": "Dmanisis Munitsip’alit’et’i",
+    "name": "Dmanisi Municipality",
     "state_id": 904,
     "state_code": "KK",
     "country_id": 81,
@@ -1078,7 +1089,8 @@
     "latitude": "41.35000000",
     "longitude": "44.13333000",
     "native": "დმანისის მუნიციპალიტეტი",
-    "population": null,
+    "population": 19571,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Dmanisis Munitsip’alit’et’i",
@@ -1159,7 +1171,7 @@
     "parent_id": null,
     "latitude": "41.84569000",
     "longitude": "44.60097000",
-    "native": "ჟელე",
+    "native": "ძეგვი",
     "population": 2840,
     "timezone": "Asia/Tbilisi",
     "translations": {
@@ -1344,7 +1356,7 @@
       "ru": "Гардабани",
       "uk": "Гардабані",
       "pl": "Gardabani",
-      "hi": "त्बिलिसी",
+      "hi": "गार्दाबानी",
       "ar": "جارداباني"
     },
     "created_at": "2019-10-06T09:53:20",
@@ -1354,7 +1366,7 @@
   },
   {
     "id": 52069,
-    "name": "Gardabnis Munitsip’alit’et’i",
+    "name": "Gardabani Municipality",
     "state_id": 904,
     "state_code": "KK",
     "country_id": 81,
@@ -1436,7 +1448,7 @@
   },
   {
     "id": 52071,
-    "name": "Goris Munitsip’alit’et’i",
+    "name": "Gori Municipality",
     "state_id": 903,
     "state_code": "SK",
     "country_id": 81,
@@ -1446,8 +1458,9 @@
     "parent_id": null,
     "latitude": "42.06667000",
     "longitude": "44.11667000",
-    "native": "Goris Munitsip'alit'i",
-    "population": null,
+    "native": "გორის მუნიციპალიტეტი",
+    "population": 120149,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Goris Munitsip’alit’et’i",
@@ -1456,7 +1469,7 @@
       "pt": "Goris Munitsip’alit’et’i",
       "nl": "Goris Munitsip’alit’et’i",
       "hr": "Goris Munitsip’alit’et’i",
-      "fa": "Munitsip’alit’et’i گوریس",
+      "fa": "شهرداری گوری",
       "de": "Goris Munitsip’alit’et’i",
       "es": "Goris Munitsip’alit’et’i",
       "fr": "Goris Munitsip’alit’et’i",
@@ -1652,7 +1665,8 @@
     "latitude": "42.71693000",
     "longitude": "42.05200000",
     "native": "ჯვარი",
-    "population": 1302,
+    "population": 3171,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Jvari",
@@ -2062,7 +2076,8 @@
     "latitude": "42.26791000",
     "longitude": "42.69459000",
     "native": "ქუთაისი",
-    "population": 129305,
+    "population": 153799,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Kutaisi",
@@ -2390,7 +2405,8 @@
     "latitude": "41.69698000",
     "longitude": "44.38448000",
     "native": "მანგლისი",
-    "population": 1689,
+    "population": 1674,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Manglisi",
@@ -2461,7 +2477,7 @@
   },
   {
     "id": 52096,
-    "name": "Marneulis Munitsip’alit’et’i",
+    "name": "Marneuli Municipality",
     "state_id": 904,
     "state_code": "KK",
     "country_id": 81,
@@ -2553,7 +2569,7 @@
     "parent_id": null,
     "latitude": "43.04581000",
     "longitude": "42.72780000",
-    "native": "უნდა",
+    "native": "მესტია",
     "population": null,
     "timezone": "Asia/Tbilisi",
     "translations": {
@@ -2584,7 +2600,7 @@
   },
   {
     "id": 52099,
-    "name": "Mest’iis Munitsip’alit’et’i",
+    "name": "Mestia Municipality",
     "state_id": 908,
     "state_code": "SZ",
     "country_id": 81,
@@ -2657,7 +2673,7 @@
       "uk": "Мцхета",
       "pl": "Mccheta",
       "hi": "म्टस्खेटा",
-      "ar": "محمية المدينة ومتحف متسخيتا"
+      "ar": "متسخيتا"
     },
     "created_at": "2019-10-06T09:53:20",
     "updated_at": "2025-12-02T14:38:56",
@@ -2681,7 +2697,6 @@
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Shaumiani",
-      "ko": "나그바레비",
       "pt-BR": "Shaumiani",
       "pt": "Shaumiani",
       "nl": "Shaumiani",
@@ -2697,7 +2712,6 @@
       "ru": "Шаумяни",
       "uk": "Шаумяні",
       "pl": "Szaumiani",
-      "hi": "नागवारेवी",
       "ar": "نغفاريفي"
     },
     "created_at": "2019-10-06T09:53:20",
@@ -2801,7 +2815,8 @@
     "latitude": "41.85975000",
     "longitude": "41.85309000",
     "native": "ოჩხამური",
-    "population": 3568,
+    "population": 3098,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Ochkhamuri",
@@ -3006,7 +3021,8 @@
     "latitude": "42.35060000",
     "longitude": "44.68912000",
     "native": "P'asanauri",
-    "population": 1084,
+    "population": 1196,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "P’asanauri",
@@ -3047,7 +3063,8 @@
     "latitude": "42.14616000",
     "longitude": "41.67197000",
     "native": "P'ot'i",
-    "population": 41175,
+    "population": 38492,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "P’ot’i",
@@ -3170,7 +3187,8 @@
     "latitude": "41.54949000",
     "longitude": "44.99323000",
     "native": "Rust'avi",
-    "population": null,
+    "population": 130174,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Rust’avi",
@@ -3313,7 +3331,6 @@
       "ru": "Самтредиа",
       "uk": "Самтредія",
       "pl": "Samtredia",
-      "hi": "त्बिलिसी",
       "ar": "سامتريديا"
     },
     "created_at": "2019-10-06T09:53:20",
@@ -3347,7 +3364,7 @@
       "de": "Senak’i",
       "es": "Senak’i",
       "fr": "Senak’i",
-      "ja": "セナキ語",
+      "ja": "セナキ",
       "it": "Senak’i",
       "zh-CN": "塞纳基",
       "tr": "Senak’i",
@@ -3375,7 +3392,8 @@
     "latitude": "42.08980000",
     "longitude": "43.08662000",
     "native": "შორაპანი",
-    "population": 1644,
+    "population": 1141,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Shorapani",
@@ -3579,7 +3597,8 @@
     "latitude": "42.65667000",
     "longitude": "44.64333000",
     "native": "Step’antsminda",
-    "population": 1552,
+    "population": 1917,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Step’antsminda",
@@ -3702,7 +3721,7 @@
     "parent_id": null,
     "latitude": "41.91978000",
     "longitude": "45.47315000",
-    "native": "ტელეკომუნიკაცია",
+    "native": "თელავი",
     "population": 20023,
     "timezone": "Asia/Tbilisi",
     "translations": {
@@ -3733,7 +3752,7 @@
   },
   {
     "id": 52128,
-    "name": "Tetrits’q’alos Munitsip’alit’et’i",
+    "name": "Tetritsqaro Municipality",
     "state_id": 904,
     "state_code": "KK",
     "country_id": 81,
@@ -3744,7 +3763,8 @@
     "latitude": "41.60000000",
     "longitude": "44.50000000",
     "native": "Tetrits'q'alos Munitsip'alit'et'i",
-    "population": null,
+    "population": 19715,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Tetrits’q’alos Munitsip’alit’et’i",
@@ -3867,7 +3887,8 @@
     "latitude": "41.80365000",
     "longitude": "43.48194000",
     "native": "წაღვერი",
-    "population": 627,
+    "population": 723,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Tsaghveri",
@@ -3989,7 +4010,7 @@
     "parent_id": null,
     "latitude": "41.76659000",
     "longitude": "41.75517000",
-    "native": "სულელი",
+    "native": "ციხისძირი",
     "population": 1500,
     "timezone": "Asia/Tbilisi",
     "translations": {
@@ -4072,7 +4093,8 @@
     "latitude": "41.62088000",
     "longitude": "45.96943000",
     "native": "წნორი",
-    "population": 4796,
+    "population": 4829,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Tsnori",
@@ -4143,7 +4165,7 @@
   },
   {
     "id": 52138,
-    "name": "Ts’alk’is Munitsip’alit’et’i",
+    "name": "Tsalka Municipality",
     "state_id": 904,
     "state_code": "KK",
     "country_id": 81,
@@ -4154,7 +4176,8 @@
     "latitude": "41.63333000",
     "longitude": "43.96667000",
     "native": "წალკის მუნიციპალიტეტი",
-    "population": null,
+    "population": 17807,
+    "population_year": 2026,
     "timezone": "Asia/Tbilisi",
     "translations": {
       "br": "Ts’alk’is Munitsip’alit’et’i",
@@ -4340,8 +4363,7 @@
       "ru": "Вале",
       "uk": "Вале",
       "pl": "Wale",
-      "hi": "घाटी",
-      "ar": "وادي"
+      "hi": "वेल"
     },
     "created_at": "2019-10-06T09:53:20",
     "updated_at": "2025-12-02T17:11:50",

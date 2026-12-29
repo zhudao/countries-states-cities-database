@@ -565,8 +565,7 @@
       "pt-BR": "Ayamé",
       "ru": "Аяме",
       "tr": "Ayamé",
-      "uk": "Аяме",
-      "zh-CN": "绫"
+      "uk": "Аяме"
     },
     "created_at": "2019-10-05T22:36:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -1870,7 +1869,7 @@
       "ja": "グラン・ラウ",
       "ko": "그랑 라후",
       "nl": "Grand-Lahou",
-      "pl": "Wielki Lahou",
+      "pl": "Grand-Lahou",
       "pt": "Grand-Lahou",
       "pt-BR": "Grand-Lahou",
       "ru": "Гранд-Лаху",
@@ -2477,7 +2476,6 @@
       "br": "Man",
       "de": "Man",
       "es": "Man",
-      "fa": "مرد",
       "fr": "Man",
       "hi": "माँ",
       "hr": "Man",
@@ -2491,7 +2489,8 @@
       "ru": "Ман",
       "tr": "Man",
       "uk": "Ман",
-      "zh-CN": "曼镇"
+      "zh-CN": "曼镇",
+      "fa": "مان"
     },
     "created_at": "2019-10-05T22:36:02",
     "updated_at": "2025-12-02T14:38:56",
@@ -3752,7 +3751,6 @@
       "fr": "Kong",
       "it": "Kong",
       "ja": "コング",
-      "ko": "콩 (동음이의)",
       "nl": "Kong",
       "pl": "Kong",
       "pt": "Kong",
