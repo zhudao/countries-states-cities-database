@@ -2056,5 +2056,58 @@
     "updated_at": "2025-12-02T17:11:50",
     "flag": 1,
     "wikiDataId": "Q3560201"
+  },
+  {
+    "id": 230238,
+    "name": "St Helier",
+    "state_id": 5312,
+    "state_code": "04",
+    "country_id": 110,
+    "country_code": "JE",
+    "type": "capital",
+    "level": null,
+    "parent_id": null,
+    "latitude": "49.18804000",
+    "longitude": "-2.10491000",
+    "native": "St Helier",
+    "timezone": "Europe/Jersey",
+    "translations": {
+      "ko": "세인트헬리어",
+      "pt": "Saint Helier",
+      "nl": "Saint Helier",
+      "hr": "Saint Helier",
+      "fa": "سن هلیه",
+      "de": "Saint Helier",
+      "es": "Saint Helier",
+      "fr": "Saint-Hélier",
+      "ja": "セント・ヘリア",
+      "it": "Saint Helier",
+      "zh-CN": "圣赫利尔",
+      "tr": "Saint Helier",
+      "ru": "Сент-Хелиер",
+      "uk": "Сент-Гелієр",
+      "pl": "Saint Helier",
+      "ar": "ساينت هيلير"
+    },
+    "wikiDataId": "Q147738"
+  },
+  {
+    "id": 230422,
+    "name": "Le Hocq",
+    "state_id": 5311,
+    "state_code": "03",
+    "country_id": 110,
+    "country_code": "JE",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "49.16823000",
+    "longitude": "-2.06178000",
+    "native": "Le Hocq",
+    "timezone": "Europe/Jersey",
+    "translations": {
+      "fr": "Le Hocq"
+    },
+    "wikiDataId": "Q6507067"
   }
 ]

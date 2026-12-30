@@ -586,9 +586,15 @@ A `population` covers the unit the row stands for, and `population_year` is the 
 - In Jamaica a population dated 2022 is one census community, and the office calls it preliminary.
 - A row with a population and no year has no known source. Don't rank it against dated rows.
 
-**County files.** The United States, Austria, Poland, Germany, France, Belgium, Australia and Kazakhstan have populations in `contributions/counties/`. They count the same people as the towns inside them, so use one file or the other. Vienna, Berlin and Hamburg have no county row. Germany's 19 Regierungsbezirke are empty on purpose, because their districts already hold the same people.
+**State file.** A population with a year is the office's count for the whole state, province or region. Regions and their provinces count the same people, and the years can differ between the two. In the Philippines a province's count leaves out the highly urbanised cities.
+
+**County files.** The United States, Canada, Austria, Poland, Germany, France, Belgium, Hungary, Slovakia, Switzerland, Australia, Kazakhstan, New Zealand and England have populations in `contributions/counties/`. They count the same people as the towns inside them, so use one file or the other. Vienna, Berlin and Hamburg have no county row. Germany's 19 Regierungsbezirke are empty on purpose, because their districts already hold the same people.
+
+In England and Wales a population dated 2025 is the office's estimate for the council's own area, and in New Zealand one dated 2026 is a rounded, provisional estimate. A town can have more people than its district there, because its built-up area can cross the border. Sheffield and Barnsley are empty, because their border moved in April 2025.
 
 In Australia a county row is a council, and a council can cover only the centre of the city it is named after. The council of Sydney has 241,797 people, while the city row Sydney holds 4,830,047 for the whole urban area. The Australian and Kazakh rows don't add up to the whole country, because some areas have no row.
+
+In Canada the count covers the county itself, not the census area of the same name. The County of Middlesex has 78,110 people, because the city of London doesn't belong to it. First Nations reserves are left out in Ontario, Quebec and Nova Scotia. The regional districts of British Columbia include the reserves that the census counted. Four Quebec rows are empty, because their borders changed after the census.
 
 ## Related
 

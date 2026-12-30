@@ -162220,3 +162220,222 @@ If you store city names from this file, the 29 names above change. The ids stay 
 **How I checked.** Every count was read again from the office's own file by a second script, with the unit's code or cell found separately. The totals of the French and Belgian tables fit the national totals, and no French, Belgian or Kazakh district has fewer people than a town in it that has a dated count. I could not check whether an office corrected a figure later.
 
 Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/district_pops2_v6x.jsonl`.
+
+## 279 missing places (new_places_v6x)
+
+**279 places in 79 countries and territories are new.** 148 states and 15 territories get their first city row with this change.
+
+**Capitals.** 18 of the new rows are the capital of a country or territory: Adamstown (Pitcairn Island), Antananarivo (Madagascar), Asunción (Paraguay), Avarua (Cook Islands), Buenos Aires (Argentina), Flying Fish Cove (Christmas Island), Gibraltar, Kingston (Norfolk Island), Kralendijk (Bonaire, Sint Eustatius and Saba), Longyearbyen (Svalbard and Jan Mayen Islands), Pago Pago (American Samoa), Philipsburg (Sint Maarten (Dutch part)), Road Town (Virgin Islands (British)), St Helier (Jersey), The Valley (Anguilla), Vatican City (Vatican City State (Holy See)), West Island (Cocos (Keeling) Islands) and Willemstad (Curaçao).
+
+**New city files.** Anguilla, Christmas Island, Cocos (Keeling) Islands, Cook Islands, Curaçao, Gibraltar, Montserrat, Norfolk Island, Northern Mariana Islands, Pitcairn Island, Saint Helena, Sint Maarten (Dutch part), Svalbard and Jan Mayen Islands, Vatican City State (Holy See) and Virgin Islands (British) had no city file until now.
+
+**Where the most are.** Uganda 36, Germany 18, Anguilla 14, Malaysia 10, Aland Islands 9, Iceland 9, The Bahamas 8, Seychelles 8 and Vietnam 8. Every new row is listed in `.github/fixes-docs/ledgers/new_places_v6x.jsonl`.
+
+**They come without a population.** I leave it empty until I have an official count that I may use.
+
+**What a row holds.** The name, the state, the point, the time zone and the kind of place. 271 rows have a local name, 189 have their own Wikidata item, and together they carry 1,851 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`. 15 places lie in a country or territory without states here, so their state is empty. 7 towns in Nigeria and China are linked through `parent_id` to the area or district they belong to.
+
+**How I found them.** I looked for states and territories without any city, and for bigger towns in GeoNames that match none of our rows. Before adding a place I looked for a row of the same place under another name nearby. The points come from GeoNames, except for 2 places where GeoNames' point lies away from the town and I use Wikidata's. 3 places take the point of another GeoNames record that marks the town better.
+
+**What is still missing.** This list is not complete. Nouakchott, the capital of Mauritania, is left out for now because it lies in three of our regions at once. Bou Saâda in Algeria waits until we have its new province. Glacis and Grand'Anse on Mahé in Seychelles wait until I have a sure point for each. A state that already had one city can still lack others.
+
+**Madagascar.** Ampasimanolotra (67377), Mahanoro (67379), Marolambo (67381) and Vohibinany (67385) move from the state of Antsiranana to Toamasina, where they lie. Nothing else changes on existing rows.
+
+**One test changed.** The export check assumed that only one city in the whole database has no state. It now allows a city without a state only when its country has no states here, so a city that loses its state still fails the check.
+
+## Official populations for 554 districts in Hungary, Canada, Switzerland and Slovakia (district_pops3_v6x)
+
+**554 districts in four countries now have an official population with its year.** None of them had one before.
+
+| Country | Rows | Kind of district | Date of the count |
+|---|---|---|---|
+| Hungary | 195 | járás and districts of Budapest | 1 January 2026 |
+| Canada | 155 | counties, regional districts and regional county municipalities | 11 May 2021, census |
+| Switzerland | 125 | districts | 31 December 2025 |
+| Slovakia | 79 | okres | 1 January 2025 |
+
+**Don't add the county file and the city file together.** A district holds the same people as the towns inside it.
+
+**Canada: a county is often smaller than the census area of the same name.** The census area of Middlesex has 500,563 people, but the County of Middlesex has 78,110, because the city of London doesn't belong to it. In 58 rows I therefore added up only the municipalities that belong to the unit. Separate cities and First Nations reserves are not part of those counts. The regional districts of British Columbia include the reserves that the census counted. In 8 of them the census could not count some reserves in full, so the figure can be too low.
+
+**Four Quebec rows stay empty:** Arthabaska, Les Sources, La Rivière-du-Nord and Argenteuil. Small areas with five or six people changed sides there after the census, and the census table doesn't count them apart.
+
+**Hungary.** The office prints each town and village, and I added them up by district. Budapest V. and IX. kerület have no row here, so the rows don't add up to the whole country.
+
+**Switzerland.** The count is older than the move of Moutier to the canton of Jura on 1 January 2026, so the Jura bernois still includes Moutier's 7,053 people. The old District de Moutier stays empty. Cantons without districts have no row, and neither have the old districts of Schaffhausen and Appenzell Ausserrhoden, so the rows don't add up to the whole country.
+
+**Slovakia.** The 79 districts add up to the office's figure for the whole country.
+
+**How I checked.** Every count was read again from the office's own file by a second script. No district has fewer people than a town in it that has a dated count. I could not check whether an office corrected a figure later.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/district_pops3_v6x.jsonl`.
+
+## Local names in India, last part: 203 rows (in_native_last_v6x)
+
+**This is the last part of the Indian local names.** 203 towns and districts still had a Hindi local name although their state uses another language. 58 now have their name in the state's language, and 145 have no local name, because I found none that I trust in a language used there. The Hindi names stay under translations.
+
+| Row | Place | Old local name | New local name |
+|---|---|---|---|
+| 134050 | Surendranagar, Gujarat | सुरेंद्रनगर | સુરેન્દ્રનગર |
+| 141969 | Ingraj Bazar, West Bengal | इंग्रज बाजार | ইংরেজ বাজার |
+| 134287 | Uppal Kalan, Telangana | उप्पल कलां | ఉప్పల్ కలాన్ |
+| 133598 | Ramanagara, Karnataka | रामनगर | ರಾಮನಗರ |
+| 131970 | Gokak, Karnataka | गोकक | ಗೋಕಾಕ |
+| 133535 | Paloncha, Telangana | पलोंचा | పాల్వంచ |
+| 57866 | Barbil, Odisha | बारबिल | ବଡ଼ବିଲ |
+| 131887 | Gaddi Annaram, Telangana | गद्दी अन्नाराम | గడ్డి అన్నారం |
+| 132285 | Jodhpur, Gujarat | जोधपुर | જામજોધપુર |
+| 133865 | Shertallai, Kerala | शेरतल्लई | ചേർത്തല |
+| 133253 | Nadapuram, Kerala | नादापुरम | നാദാപുരം |
+| 132223 | Jalalabad, Punjab | जलालाबाद | ਜਲਾਲਾਬਾਦ |
+
+These are the 12 biggest. By language: Gujarati 11, Kannada 9, Bengali 9, Malayalam 7, Tamil 6, Punjabi 5, Odia 5, Telugu 4, Assamese 2.
+
+**Where the names come from.** All 58 come from Wikidata. 57 of them are read from an item this row does not store, mostly another item for the same town, and in some cases a constituency, a council or a school that carries the town's name. The ledger names each item and says what it is. None was made by turning the Hindi letters into another script.
+
+**The places without a local name.** Please use `name` there. For Ponmana (133472) and Rabkavi (133577) the only names I found belong to another village and to a merged town, so both stay empty too.
+
+**The Hindi names.** They stay in `translations.hi`. On two rows (132599 Kothapet, 133140 Nandambakkam) that field only had the name in English letters, so I put the Hindi name there. On 147652 Samakhiali the old Hindi form was badly spelt, so the Hindi translation keeps the English letters.
+
+**Three places keep their Hindi local name.** Karimganj (132402) keeps it until its renaming is clear. Bakloh (57819) and Loyabad (142012) are stored under Punjab and West Bengal, but the sources I read place the towns in Himachal Pradesh and Jharkhand, where Hindi is used. I have not changed their state here.
+
+**How I checked.** Each name was compared with the main name, the point and the description of the item. I did not check road signs, official spellings or local usage.
+
+## Official populations for 414 areas in England, Wales and New Zealand (uk_nz_pops_v6x)
+
+**414 areas in England, Wales and New Zealand now have the official population with its year.** 347 of them were empty and 65 had a figure without a year. Southend-on-Sea and Thurrock move from their 2021 census count to the 2025 estimate.
+
+| Country | County file | State file | What the figure is |
+|---|---|---|---|
+| England and Wales | 164 | 172 | estimated usual residents at 30 June 2025, on April 2024 local authority boundaries, published unrounded |
+| New Zealand | 61 | 17 | rounded provisional estimated resident population at 30 June 2026, on 1 January 2026 boundaries, corrected workbook of 27 November 2026 |
+
+**Don't add the levels together.** England, its counties, their districts and the towns inside them count the same people. The British state file holds England and Wales next to their own counties and councils.
+
+**A town can have more people than its district.** That is the case for 15 British and 4 New Zealand towns and cities, mostly because the built-up area crosses the border or the town's figure is from another year. Ipswich is one of them.
+
+**Left as they were.** Sheffield and Barnsley stay empty, because their border moved on 1 April 2025 and the file still uses the old one. The City of London already has its 2025 figure. Scotland, Northern Ireland and the former county of Cumbria are not in these two files.
+
+**How I checked.** A second script read every figure again from another table of the English file, by adding up women and men, and from the New Zealand column headed 2026. New Zealand's figures are provisional, so the office may still correct them.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/uk_nz_pops_v6x.jsonl`.
+
+## 22 cities hidden behind a state or district of the same name (hidden_cities_v6x)
+
+**22 cities and towns in 7 countries are new.** They were easy to miss: most share their name with a state or a district here, so a search by name found something, but the city itself was not in the city list. For the bigger ones, such as Shanghai, Tianjin and Konya, people could only pick a district.
+
+- Turkey: Balıkesir, Bingöl, Denizli, Eskişehir, Gürpınar (İstanbul), Kahramanmaraş, Kestel (Antalya), Konya, Malatya, Manisa, Samsun, Çankırı and Şanlıurfa
+- Argentina: Belén (Catamarca) and Colonia Santa Rosa (Salta)
+- China: Shanghai and Tianjin
+- India: Chittorgarh (Rajasthan) and Shivamogga (Karnataka)
+- Algeria: Ouled Djellal
+- Czech Republic: Ústí nad Labem
+- Pakistan: Washuk (Balochistan)
+
+**The districts stay.** Nothing changes on existing rows. A city and its districts now stand side by side, as with Beijing and Istanbul.
+
+**They come without a population.** I leave it empty until I have an official count that I may use. The city and its districts would count the same people, so please don't add them up.
+
+**What a row holds.** The name, the local name, the state, the point, the time zone and the kind of place. 20 rows have a Wikidata item, and together they carry 300 translations. Shanghai shares its item with its state, as Beijing does. Tianjin has none yet, because its item only carries the GeoNames number of the whole municipality. Gürpınar and Kestel are neighbourhoods (`mahalle`) one level below their district. Where I found no name I trust, the field stays empty, so please fall back to `name`.
+
+**Bingöl and Çankırı** are the province centres. The rows called Merkez (108182 and 153353) stay, because they stand for the central district.
+
+**What is still missing.** Kiphire in Nagaland waits until I have a sure point for the town. This list is not complete either.
+
+## Official populations for 750 states and provinces in 28 countries, with Oslo and Rabat (state_pops3_v6x)
+
+**750 states, provinces and regions in 28 countries now have the official population with its year.** 269 were empty, 136 already had the right number and only gain the year, and 344 had another number without a year. Zambales in the Philippines moves from its 2020 count, which included the city of Olongapo, to its own count of 2024.
+
+**Some old numbers were far off.** 42 of the changed states move by 10% or more. 23 provinces in Italy and Portugal held about the number of their largest town only: Vicenza goes from 111,980 to 855,212.
+
+| Country | Rows | What the figure is |
+|---|---|---|
+| Australia | 8 | preliminary estimate, 30 June 2025 |
+| Belgium | 11 | 1 January 2026 |
+| Brazil | 26 | estimate, 1 July 2026, municipalities added up |
+| Canada | 12 | census, 11 May 2021 |
+| Croatia | 20 | census, 31 August 2021 |
+| Czechia | 21 | 1 January 2026 |
+| Denmark | 5 | 1 January 2026 |
+| France | 112 | reference population 2023 |
+| Georgia | 8 | 1 January 2026, published in thousands |
+| Germany | 16 | 31 December 2025, municipalities added up |
+| Guatemala | 22 | census of 2018, places added up |
+| Hungary | 2 | 1 January 2026 |
+| Italy | 63 | provisional, 1 January 2026, municipalities added up |
+| Kazakhstan | 16 | 1 July 2026 |
+| Mexico | 31 | census, 15 March 2020 |
+| Morocco | 31 | census of September 2024 |
+| Netherlands | 12 | 1 January 2026 |
+| Norway | 15 | 1 January 2026 |
+| Philippines | 86 | census, 1 July 2024 |
+| Poland | 14 | 30 June 2026 |
+| Portugal | 19 | census, 19 April 2021, municipalities added up |
+| Romania | 39 | census, 1 December 2021 |
+| Serbia | 24 | census, 30 September 2022 |
+| Slovakia | 4 | 1 January 2025 |
+| Spain | 50 | register, 1 January 2025, municipalities added up |
+| Sweden | 19 | 31 December 2025 |
+| Switzerland | 13 | 31 December 2025 |
+| United States | 51 | estimate, 1 July 2025 |
+
+**Oslo and Rabat change with their state.** Both cities had an old figure without a year that was larger than their own state. They now have the count of the same office: Oslo goes from 1,082,575 to 728,714 (2026) and Rabat goes from 1,655,753 to 509,916 (2024). Oslo covers the same area as its state. The prefecture of Rabat also holds the commune of Touarga.
+
+**Mexico City waits.** Our city row doesn't say yet whether it stands for the whole federal entity, so the city and its state stay as they are for now.
+
+**Not solved here.** 220 other cities still show more people than their state. For most of them neither figure has a year, so each one needs its own look.
+
+**Where the office prints no state total, I added up its own towns.** That is the case for Germany, Spain, Italy, Portugal, Brazil, Guatemala, two Hungarian rows and Saint-Pierre-et-Miquelon. Georgia's office prints thousands, so its last digits are rounded.
+
+**Don't add the levels together.** A region and its provinces count the same people, and so do the districts and towns below them. The years can differ too: a Czech region has its 2026 count while most of its districts still have the one of 2023.
+
+**Independent cities.** In the Philippines a province's count leaves out the highly urbanised cities, so the provinces of a region can add up to less than the region. The row "Autonomous Region in Muslim Mindanao" has the count of the Bangsamoro region that replaced it.
+
+**How I checked.** Every figure was read twice from the office's file by two separate scripts. In the United States, Germany, France, Poland and Belgium the states also agree with their districts added up, within 1%. Rows whose border differs from the office's stay as they were. Later corrections by the offices were not checked.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/state_pops3_v6x.jsonl`.
+
+## 58 missing regional capitals and 5 corrected rows (regional_capitals_v6x)
+
+**58 places in 26 countries and territories are new.** Most are the capital or main town of a state, region or district that had other places here, but not its own seat.
+
+- Madagascar: Ambatondrazaka, Ambositra, Ambovombe, Antsohihy, Farafangana, Fenoarivo Atsinanana, Fort-Dauphin, Ihosy, Maevatanana, Maintirano, Manakara, Miarinarivo, Morondava, Sambava and Tsiroanomandidy
+- Man (Isle of): Ballabeg, Ballasalla, Castletown, Crosby, Douglas, Kirk Michael, Laxey, Peel, Port Erin, Port St Mary and Ramsey
+- Turkey: Aydın, Mardin, Muğla, Ordu and Trabzon
+- Ghana: Dambai and Damongo
+- Marshall Islands: Airuk and Loen
+- New Caledonia: La Foa and Wé
+- Panama: La Palma and Llano Tugrí
+- Algeria: El M'Ghair
+- Benin: Aplahoué
+- Bhutan: Tsimasham
+- Faroe Islands: Miðvágur
+- French Polynesia: Taioha'e
+- Greece: Karyes
+- Guyana: Fort Wellington
+- India: Imphal
+- Jersey: Le Hocq
+- Kenya: Kathwana
+- Kuwait: Mubarak Al-Kabeer
+- Latvia: Ādaži
+- Lebanon: Halba
+- Mali: Ménaka
+- North Korea: Rajin
+- Northern Mariana Islands: San Jose
+- Norway: Arendal
+- Qatar: Umm Salal Ali
+- Saint Helena: Jamestown
+
+**They come without a population.** I leave it empty until I have an official count that I may use.
+
+**What a row holds.** The name, the state, the point, the time zone and the kind of place. 51 rows have a Wikidata item, and together they carry 583 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`. Tsimasham, Airuk and Loen have no local name yet.
+
+**Districts, parishes and communes stay.** Some of the new towns lie in one that already has a row, such as Muğla in Menteşe and Wé in Lifou. Both rows count some of the same people, so please don't add them up.
+
+**Mexico City** now shows 9,209,944 people, from the census of 2020, in place of 12,294,193 with no year. The state gets the same figure, because Mexico City is both a city and a state.
+
+**Tiznit in Morocco** now shows 86,595, the town's own count in the census of 2024, in place of 196,348 with no year, which was close to the count of the whole province. Its point and its Wikidata link now belong to the town as well.
+
+**Two points were wrong.** Dahod in India and Ceiba in Puerto Rico now stand on the town.
+
+**What is still missing.** This list is not complete. I looked for the seats of states, regions and districts, so other towns can still be missing.

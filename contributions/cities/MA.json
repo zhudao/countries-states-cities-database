@@ -5758,7 +5758,8 @@
     "latitude": "34.01325000",
     "longitude": "-6.83255000",
     "native": "الرباط",
-    "population": 1655753,
+    "population": 509916,
+    "population_year": 2024,
     "timezone": "Africa/Casablanca",
     "translations": {
       "br": "Rabat",
@@ -8459,10 +8460,11 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "29.58333000",
-    "longitude": "-9.50000000",
+    "latitude": "29.69742000",
+    "longitude": "-9.73162000",
     "native": "تزنيت",
-    "population": 196348,
+    "population": 86595,
+    "population_year": 2024,
     "timezone": "Africa/Casablanca",
     "translations": {
       "br": "Tiznit",
@@ -8488,7 +8490,7 @@
     "created_at": "2019-10-06T10:08:02",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": "Q2339589"
+    "wikiDataId": "Q587107"
   },
   {
     "id": 67260,
@@ -9038,5 +9040,45 @@
     "updated_at": "2026-10-05T14:45:49",
     "flag": 1,
     "wikiDataId": "Q667275"
+  },
+  {
+    "id": 230247,
+    "name": "Dar Bouazza",
+    "state_id": 3287,
+    "state_code": "NOU",
+    "country_id": 149,
+    "country_code": "MA",
+    "type": "municipality",
+    "type_local": "جماعة",
+    "level": null,
+    "parent_id": null,
+    "latitude": "33.51535000",
+    "longitude": "-7.81677000",
+    "native": "دار بوعزة",
+    "timezone": "Africa/Casablanca",
+    "translations": {
+      "fa": "دار بوعزه",
+      "de": "Dar Bouazza",
+      "uk": "Дар-Буазза",
+      "hi": "दार बूअज़्ज़ा",
+      "ar": "دار بوعزة"
+    },
+    "wikiDataId": "Q12211296"
+  },
+  {
+    "id": 230248,
+    "name": "Sidi Ahmed",
+    "state_id": 4951,
+    "state_code": "YUS",
+    "country_id": 149,
+    "country_code": "MA",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "32.20807000",
+    "longitude": "-8.49141000",
+    "native": null,
+    "timezone": "Africa/Casablanca",
+    "translations": {}
   }
 ]

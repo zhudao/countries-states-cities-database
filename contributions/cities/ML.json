@@ -1984,5 +1984,49 @@
     "updated_at": "2026-10-05T14:45:49",
     "flag": 1,
     "wikiDataId": "Q3574261"
+  },
+  {
+    "id": 230256,
+    "name": "Kalabancoro",
+    "state_id": 250,
+    "state_code": "2",
+    "country_id": 134,
+    "country_code": "ML",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "12.57329000",
+    "longitude": "-8.02907000",
+    "native": "Kalabancoro",
+    "timezone": "Africa/Bamako",
+    "translations": {}
+  },
+  {
+    "id": 230445,
+    "name": "Ménaka",
+    "state_id": 251,
+    "state_code": "9",
+    "country_id": 134,
+    "country_code": "ML",
+    "type": "adm1",
+    "level": null,
+    "parent_id": null,
+    "latitude": "15.91985000",
+    "longitude": "2.39609000",
+    "native": "Ménaka",
+    "timezone": "Africa/Bamako",
+    "translations": {
+      "nl": "Ménaka",
+      "de": "Ménaka",
+      "es": "Ménaka",
+      "fr": "Ménaka",
+      "ja": "メナカ",
+      "it": "Ménaka",
+      "zh-CN": "梅纳卡",
+      "ru": "Менака",
+      "uk": "Менака",
+      "ar": "ميناكا"
+    },
+    "wikiDataId": "Q855986"
   }
 ]
