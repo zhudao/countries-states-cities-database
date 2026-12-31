@@ -5991,3 +5991,238 @@ Kartverket, Sentralt stedsnavnregister (SSR), CC BY 4.0, https://creativecommons
 
 The rows are listed in .github/fixes-docs/ledgers/regional_capitals_v6x.jsonl.
 Changes by CSC: choosing the places, matching them to our states and mapping the kinds of place are our own work. None of the publishers endorses this database.
+
+Belarus, populations of six regions (30 December 2026, #2707)
+
+Publisher: National Statistical Committee of the Republic of Belarus (Belstat)
+Dataset: The population as of January 1, 2026 and the average annual population for 2025 in the Republic of Belarus by regions, districts, cities and urban-type settlements, 27 March 2026 (Russian title: Численность населения на 1 января 2026 г. и среднегодовая численность населения за 2025 год по Республике Беларусь в разрезе областей, районов, городов, посёлков городского типа)
+Source: https://www.belstat.gov.by/upload/iblock/d61/vjqb7qgm1dqzb0eql69uaemh9bxokmvd.pdf (not opened: the site did not answer on 30 December 2026; the counts were read from Wikidata, below)
+Licence and terms: not checked, because the site did not answer
+Credit: Source: National Statistical Committee of the Republic of Belarus (Belstat)
+Used for: the populations of the Mogilev, Gomel, Grodno, Minsk, Brest and Vitebsk regions (states 2954, 2955, 2956, 2957, 2959 and 2960) on 1 January 2026
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, population statements of Q189822, Q188732, Q191061, Q192959, Q173822 and Q185700, checked 30 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (read 2026-12-30)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: the same six counts, each of which cites the Belstat publication above
+
+approved_counts_v6x — counts of 102 states and 28 places, and the credit for Turkey
+
+Publisher: Statistik Austria
+Dataset: Population at the start of the year, 1 January 2026
+Source: https://www.statistik.at/fileadmin/pages/405/Bev_Zeitreihe_Jahresbeginn_Gebietseinheiten.ods (downloaded 2026-10-20)
+Licence and terms: CC BY 4.0, https://data.statistik.gv.at/web/?page=terms
+Credit: Datenquelle: Statistik Austria — data.statistik.gv.at
+Used for: 8 Austrian states
+
+Publisher: Statistics Finland
+Dataset: StatFin table 11ra, population of regions and municipalities, 31 December 2025
+Source: https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vaerak/statfin_vaerak_pxt_11ra.px/ (downloaded 2026-10-22)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Statistics Finland, table 11ra, 31 December 2025
+Used for: 19 Finnish regions and 16 municipalities of Åland
+
+Publisher: Central Statistical Bureau of Latvia
+Dataset: Table IRS031, population at the beginning of 2026
+Source: https://api.stat.gov.lv/api/v2/tables/IRS031/metadata?lang=en (downloaded 2026-10-22)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Central Statistical Bureau of Latvia, table IRS031
+Used for: 12 Latvian cities and municipalities in the state file
+
+Publisher: State Statistical Office of the Republic of North Macedonia
+Dataset: Census of Population, Households and Dwellings 2021, table T-01, 5 September 2021
+Source: https://www.stat.gov.mk/pdf/2022/2.1.22.10-mk-en.pdf (downloaded 2026-12-26)
+Licence and terms: free for all users, on the condition that the source is named, https://www.stat.mk/en/about-us/policies-and-strategies/open-data/
+Credit: Извор: Државен завод за статистика
+Used for: 36 municipalities
+
+Publisher: Northern Ireland Statistics and Research Agency (NISRA)
+Dataset: Census 2021, table MS-A01, 21 March 2021
+Source: https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a01.xlsx (downloaded 2026-12-22)
+Licence and terms: Open Government Licence v3.0, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Credit: Source: NISRA : Website: www.nisra.gov.uk. Contains public sector information licensed under the Open Government Licence v3.0.
+Used for: 11 districts of Northern Ireland
+
+Publisher: Statistisches Bundesamt (Destatis), Germany
+Dataset: Gemeindeverzeichnis GV-ISys, third quarter 2026, population on 31 December 2025
+Source: https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugQ/AuszugGV3QAktuell.xlsx?__blob=publicationFile (downloaded 2026-10-20)
+Licence and terms: dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0
+Credit: Statistisches Bundesamt (Destatis), Gemeindeverzeichnis GV-ISys, dl-de/by-2-0; data changed
+Used for: 18 German places
+
+Publisher: Office of the Registrar General & Census Commissioner, India
+Dataset: Census of India 2011, Primary Census Abstract, towns
+Source: https://censusindia.gov.in/nada/index.php/catalog/42559 (downloaded 2026-12-26)
+Licence and terms: Government Open Data Licence - India
+Credit: Source: Office of the Registrar General & Census Commissioner, India, Census of India 2011
+Used for: 5 Indian towns
+
+Publisher: Bureau of National Statistics, Kazakhstan
+Dataset: Population by gender and type of locality, regions and cities of republican importance, 1 July 2026
+Source: https://stat.gov.kz/api/iblock/element/511983/file/en/ (downloaded 2026-10-27)
+Licence and terms: reuse for any purpose with a reference to the source, https://stat.gov.kz/en/description/
+Credit: Bureau of National Statistics, Kazakhstan
+Used for: Shymkent
+
+Publisher: Haut-Commissariat au Plan (HCP), Morocco
+Dataset: Population légale du Royaume du Maroc, communes, census of September 2024
+Source: https://www.hcp.ma/file/242341/ (downloaded 2026-10-27)
+Licence and terms: CC BY 4.0, https://www.hcp.ma/Conditions-generales-d-utilisation-Version-1-0_a2194.html
+Credit: Haut-Commissariat au Plan (HCP), Morocco
+Used for: Dar Bouazza
+
+Publisher: Statistics Canada
+Dataset: Table 98-10-0002, population and dwelling counts, 2021 census, 11 May 2021
+Source: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201 (downloaded 2026-10-11)
+Licence and terms: Statistics Canada Open Licence, https://www.statcan.gc.ca/en/terms-conditions/open-licence
+Credit: Adapted from Statistics Canada, 2021 Census of Population, table 98-10-0002, 11 May 2021. This does not constitute an endorsement by Statistics Canada of this product.
+Used for: Whitby
+
+Publisher: Statbel, Belgium
+Dataset: Population per municipality on 1 January 2026
+Source: https://statbel.fgov.be/sites/default/files/files/documents/bevolking/5.1%20Structuur%20van%20de%20bevolking/Bevolking_per_gemeente.xlsx (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ and https://statbel.fgov.be/en/open-data
+Credit: Source: Statbel, population on 1 January 2026
+Used for: Schaerbeek
+
+Publisher: Czech Statistical Office (ČSÚ)
+Dataset: Open data set OBY02A, population at the start of the year, 1 January 2026
+Source: https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/csv (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://csu.gov.cz
+Credit: Source: Czech Statistical Office, OBY02A
+Used for: Ústí nad Labem
+
+Publisher: Türkiye İstatistik Kurumu (TÜİK, Turkey's statistics office)
+Dataset: Adrese Dayalı Nüfus Kayıt Sistemi Sonuçları 2025 (address-based register), table T22, 31 December 2025
+Source: https://veriportali.tuik.gov.tr/api/tr/dataflows/DF_ADNKS_T22+V1.1/file/json (downloaded 2026-10-11)
+Licence and terms: https://www.tuik.gov.tr/Kurumsal/Yasal_Uyari : “İnternet sitemizden, yayınlarımızdan veya veri tabanlarımızdan elde edilen verilerin, kaynak gösterilmek suretiyle herhangi bir izine gerek duymaksızın yeniden kullanımı mümkündür.” (Data from the site, publications or databases may be reused without permission if the source is cited.)
+Credit: Kaynak: TÜİK, Adrese Dayalı Nüfus Kayıt Sistemi Sonuçları, 2025
+Used for: the 485 Turkish rows in contributions/cities/TR.json with population_year 2025
+
+The rows, except Turkey's, are listed in .github/fixes-docs/ledgers/approved_counts_v6x.jsonl.
+Changes by CSC: matching the counts to our rows is our own work. No office endorses this database.
+
+new_states_v6x — four new provinces, and names, states and points corrected
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: points and codes of the four provinces, new points of towns, local names
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, checked 30 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-30)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: item links, names, translations and three new points in China and Malawi
+
+Laws and official lists, used only to check facts, not copied:
+Angola, Law 14/24 of 5 September 2024: https://minea.gov.ao/media/uploads/Lei_14_24_de_5_de_Setembro_Moxico_4f25b89e00.pdf
+Angola, towns of Moxico Leste: https://www.governo.gov.ao/provincia/moxico-leste
+United Kingdom, The Cumbria (Structural Changes) Order 2022: https://www.legislation.gov.uk/uksi/2022/331/body/made/data.htm
+
+The rows are listed in .github/fixes-docs/ledgers/new_states_v6x.jsonl.
+Changes by CSC: matching the sources to our rows is our own work. None of the publishers endorses this database.
+
+missing_towns_v6x — 771 new towns and Lumban
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: names, points and time zones of the new towns
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, checked 30 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-30)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: item links, local names and translations
+
+Publisher: Philippine Statistics Authority (PSA)
+Dataset: 2024 Census of Population (2024 POPCEN), population counts as of 1 July 2024
+Source: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president (downloaded 2026-10-24)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ and https://psa.gov.ph/terms-of-use
+Credit: Source: Philippine Statistics Authority (PSA), 2024 Census of Population (2024 POPCEN)
+Used for: the population of Lumban, Laguna (city 83217)
+
+The rows are listed in .github/fixes-docs/ledgers/missing_towns_v6x.jsonl.
+Changes by CSC: choosing the towns, matching them to our states and districts and mapping the kinds of place are our own work. None of the publishers endorses this database.
+
+more_states_v6x — new provinces, and types, names, links and points corrected
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: points of new provinces and of six places in the Philippines
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, checked 30 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-30)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: points of twelve new provinces and one administrative division, item links and translations
+
+Publisher: Hungarian Central Statistical Office (KSH / HCSO)
+Dataset: Detailed Gazetteer of Hungary, 1 January 2026
+Source: https://www.ksh.hu/docs/helysegnevtar/hnt_letoltes_2026.xlsx (downloaded 2026-10-14)
+Licence and terms: CC BY 4.0, https://www.ksh.hu/copyright
+Credit: Source: KSH, https://www.ksh.hu/
+Used for: codes and status of Baja and Esztergom
+
+Laws and official lists, used only to check facts, not copied:
+Burkina Faso, Decree 2025-1012 with its annex: https://gouvernement.gov.bf/actualites/decret-n2025-1012-pf-prim-matm-mef-portant-reorganisation-du-territoire-national-en-circonscriptions-administratives/
+Burkina Faso, Decree 2025-1003 on the names, official gazette, special number 29 of 2025
+Mali, Law 2023-006: https://cetigtopo.com/assets/docs/Loi%20No.2023-006%20Circonscriptions%20Administratives%20Mali.pdf
+Mali, Law 2023-007: https://cetigtopo.com/assets/docs/Loi%20No.2023-007%20Creation%20Collectivites%20Territoriales%20Republique%20Mali.pdf
+Republic of the Congo, Laws 25-2024, 26-2024 and 27-2024: https://www.sgg.cg/JO/2024/congo-jo-2024-42.pdf
+Central African Republic, Decrees 24.150 and 24.151 of 2024: https://oubanguimedias.com/2024/06/03/centrafrique-decrets-portant-nomination-des-gouverneurs-des-prefets-et-des-sous-prefets/
+Guinea, Decree D/2026/0258: https://guineelex.com/decrets-arretes/decret-d-2026-0258-prg-sgg
+Guinea, Order A/2026/1388: https://guineelex.com/decrets-arretes/arrete-a-2026-1388-matd-cab-sgg
+Timor-Leste, Law 19/2023: https://www.mj.gov.tl/jornal/public/docs/2023/serie_1/SERIE_I_NO_45_D.pdf
+United Nations, M49 list of regions: https://unstats.un.org/unsd/methodology/m49/
+ISO 3166-2, codes and types of country subdivisions, read in the copy of the Debian iso-codes project saved on 7 October 2026: https://salsa.debian.org/iso-codes-team/iso-codes
+France, INSEE, Code officiel géographique 2026, for Mayotte: https://www.insee.fr/fr/statistiques/fichier/8740222/cog_ensemble_2026_csv.zip
+Trinidad and Tobago, Ministry of Rural Development and Local Government, municipal corporations: https://rdlg.gov.tt/municipal-corporations/
+Bermuda, government directory: https://www.gov.bm/government-directory
+United Kingdom, council structure, for Dorset: https://www.gov.uk/guidance/local-government-structure-and-elections
+United Kingdom, Ministry of Justice, list of the jurisdictions of the Bailiwick of Guernsey
+Hungary, Act LIV of 2021 on cities with county rights
+Mexico, Constitution, article 44: https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Constitucion_Politica.pdf
+India, Local Government Directory, for Rosera: https://lgdirectory.gov.in/
+
+The rows are listed in .github/fixes-docs/ledgers/more_states_v6x.jsonl.
+Changes by CSC: matching the sources to our rows is our own work. None of the publishers endorses this database.
+
+near_towns_v6x — 98 places next to a bigger city or at the head of a new province
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: names, points and time zones of the new towns
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, checked 30 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-30)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: item links, local names, translations and a few points
+
+Official lists, used only to check that a place is a unit of its own, not copied:
+Ministry of Panchayati Raj, India, Local Government Directory, urban local bodies, 24 December 2026: https://lgdirectory.gov.in/
+Ministry of Land, Infrastructure, Transport and Tourism, Japan, Codes of administrative areas: https://nlftp.mlit.go.jp/ksj/gml/codelist/AdminAreaCd.html
+Statistics Canada, Standard Geographical Classification 2021: https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=1&CPV=5917&CST=01012021&CVD=1346800&Function=getVD&MLV=4&TVD=1346772
+Burkina Faso, Decree 2025-1012 with its annex: https://gouvernement.gov.bf/actualites/decret-n2025-1012-pf-prim-matm-mef-portant-reorganisation-du-territoire-national-en-circonscriptions-administratives/
+Guinea, Order A/2026/1388 of the Ministry of Territorial Administration: https://guineelex.com/decrets-arretes/arrete-a-2026-1388-matd-cab-sgg
+
+The rows are listed in .github/fixes-docs/ledgers/near_towns_v6x.jsonl.
+Changes by CSC: choosing the places, matching them to our states and districts and mapping the kinds of place are our own work. None of the publishers endorses this database.

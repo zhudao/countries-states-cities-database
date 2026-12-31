@@ -162439,3 +162439,338 @@ Only `population` and `population_year` change. No row is added or removed. All 
 **Two points were wrong.** Dahod in India and Ceiba in Puerto Rico now stand on the town.
 
 **What is still missing.** This list is not complete. I looked for the seats of states, regions and districts, so other towns can still be missing.
+
+## Official counts for states and new places, and wrong state figures emptied (approved_counts_v6x)
+
+**102 states and municipalities get their official count.** They are in Austria, Finland, Åland, Latvia, North Macedonia and Northern Ireland. Vienna was empty and now shows 2,040,914.
+
+**72 states lose a figure that was too low for the whole state.** Lilongwe in Malawi showed 989,318, which is the city's figure. An empty population means unknown, not zero.
+
+**28 recently added places get their official count,** Shymkent (1,310,681) and Maheshtala (448,317) among them. Three small places lose a figure that was too high for them: Camayenne, Tofol and Ytterby.
+
+**Turkey's statistics office is now credited** for the 485 town counts of 2025 that were already here.
+
+Other states can still hold the figure of a town. The search only finds a state whose number matches one of its towns or is lower than one of them.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/approved_counts_v6x.jsonl`.
+
+### Six regions of Belarus (#2707)
+
+A contributor corrected these six rows in #2707. The new figures are Belstat's for 1 January 2026, read from Wikidata. They leave out the city of Minsk. I have not read Belstat's reuse terms, because its site did not answer.
+
+| id | Region | Before | After | Year |
+|---|---|---|---|---|
+| 2954 | Mogilev | 352,896 | 962,053 | 2026 |
+| 2955 | Gomel | 501,193 | 1,316,666 | 2026 |
+| 2956 | Grodno | 363,718 | 976,218 | 2026 |
+| 2957 | Minsk | 1,996,730 | 1,454,737 | 2026 |
+| 2959 | Brest | empty | 1,290,628 | 2026 |
+| 2960 | Vitebsk | empty | 1,060,687 | 2026 |
+
+## Four new provinces, and names, states and points corrected (new_states_v6x)
+
+**4 provinces are new.** Angola made two in 2024, and Cumbria in England was replaced by two councils in 2023. 45 towns move to them.
+
+| id | Province | Country | Taken from | Law and date | Seat | Code | Towns moved |
+|---|---|---|---|---|---|---|---|
+| 5859 | Icolo e Bengo | Angola | Luanda (222) | Law 14/24 of 5 September 2024, in use from 1 January 2025 | Catete | ICB | 0 |
+| 5860 | Moxico Leste | Angola | Moxico (219) | Law 14/24 of 5 September 2024, in use from 1 January 2025 | Cazombo | MLE | 2 |
+| 5861 | Cumberland | United Kingdom | Cumbria (2334): former Allerdale, Carlisle and Copeland | SI 2022/331, in force 1 April 2023 | Carlisle | E06000063 | 23 |
+| 5862 | Westmorland and Furness | United Kingdom | Cumbria (2334): former Barrow-in-Furness, Eden and South Lakeland | SI 2022/331, in force 1 April 2023 | Kendal | E06000064 | 20 |
+
+**The codes are not ISO codes.** ISO 3166-2 has none for these four that I could find, so `iso3166_2` is empty. The Angolan codes are GeoNames' codes and the English ones are the national statistics codes. They can change once ISO publishes its own.
+
+**Cumbria (2334) stays for now,** because I only remove rows in a major version. It no longer has towns, apart from the row for the whole county (49207). Please use the two new rows for today's councils.
+
+**Icolo e Bengo starts without a town.** Two rows belong to that area and keep their present province for now: Icolo e Bengo (611) stands for the former municipality, and the saved point of Muxima (153648) needs checking first. I'll settle both separately.
+
+**47 places get their present name.** They had an old, misspelt or foreign name, such as Syriam for Thanlyin. The ids stay the same. If you search by name, look for the new one.
+
+| id | Country | Before | After |
+|---|---|---|---|
+| 80 | Afghanistan | Kafir Qala | Islam Qala |
+| 157068 | Angola | Namibe | Moçâmedes |
+| 795 | Argentina | Contraalmirante Cordero | Contralmirante Cordero |
+| 2789 | Austria | Neudorf bei Staatz | Neudorf im Weinviertel |
+| 8181 | Azerbaijan | Tazakend | Babek |
+| 8082 | Azerbaijan | Geoktschai | Goychay |
+| 8125 | Azerbaijan | Novyy Karanlug | Khojavend |
+| 8107 | Azerbaijan | Kyzyl-Burun | Siyazan |
+| 64961 | Cambodia | Krong Kep | Kep |
+| 158743 | China | Baima | Banma |
+| 31833 | Egypt | Madīnat Sittah Uktūbar | 6th of October City |
+| 31831 | Egypt | Kousa | Qus |
+| 38586 | Ethiopia | Addiet Canna | Adet |
+| 25882 | Germany | Hanau am Main | Hanau |
+| 26304 | Germany | Höchstädt bei Thiersheim | Höchstädt im Fichtelgebirge |
+| 26791 | Germany | Kueps Oberfranken | Küps |
+| 55134 | Haiti | Okap | Cap-Haïtien |
+| 131627 | India | Cuddapah | Kadapa |
+| 141969 | India | Ingraj Bazar | Malda |
+| 63174 | Jordan | Petra | Wadi Musa |
+| 65646 | Kazakhstan | Belyye Vody | Aqsukent |
+| 65740 | Kazakhstan | Ordzhonikidze | Denisovka |
+| 65714 | Kazakhstan | Leninskoye | Kazygurt |
+| 65710 | Kazakhstan | Kzyltu | Kishkenekol |
+| 65644 | Kazakhstan | Belogor’ye | Koktobe |
+| 65680 | Kazakhstan | Georgiyevka | Korday |
+| 65829 | Kazakhstan | Yeraliyev | Kuryk |
+| 65711 | Kazakhstan | Kīevka | Nura |
+| 65701 | Kazakhstan | Komsomolets | Qarabalyq |
+| 65826 | Kazakhstan | Volodarskoye | Saumalkol |
+| 65677 | Kazakhstan | Fedorovka | Terekti |
+| 65756 | Kazakhstan | Qashyr | Terengkol |
+| 65623 | Kazakhstan | Atasū | Zhanaarka |
+| 65827 | Kazakhstan | Yanykurgan | Zhanakorgan |
+| 64871 | Kenya | Sotik Post | Bomet |
+| 67016 | Libya | Giado | Jadu |
+| 67017 | Libya | Gialo | Jalu |
+| 67743 | Mauritania | Aioun | Ayoun el Atrous |
+| 67726 | Mongolia | Murun-kuren | Mörön |
+| 67688 | Myanmar | Syriam | Thanlyin |
+| 77208 | Nicaragua | Laguna de Perlas | Pearl Lagoon |
+| 85607 | Pakistan | Mianke Mor | Phool Nagar |
+| 131298 | South Africa | Warmbaths | Bela-Bela |
+| 65314 | South Korea | Eisen | Yeongju |
+| 129646 | United States | Y | Susitna North |
+| 129993 | Uzbekistan | Romiton | Romitan |
+| 130566 | Vietnam | Kwang Binh | Đồng Hới |
+
+**19 towns move to the state they are in.**
+
+| id | Town | Country | Before | After |
+|---|---|---|---|---|
+| 164480 | Uttar Char Fasson | Bangladesh | Khulna | Bhola |
+| 22740 | Teplá | Czech Republic | Karlovarský kraj | Cheb |
+| 57819 | Bakloh | India | Punjab | Himachal Pradesh |
+| 57091 | Baldoyle | Ireland | Leinster | Dublin |
+| 57387 | Rosslare | Ireland | Leinster | Wexford |
+| 57397 | Skerries | Ireland | Leinster | Dublin |
+| 67993 | Ntchisi | Malawi | Central | Ntchisi |
+| 70354 | Estación San Manuel | Mexico | Chiapas | Tabasco |
+| 67097 | Cap Negro II | Morocco | Tanger-Tétouan-Al Hoceïma | M’diq-Fnideq |
+| 67206 | Sidi Bennour | Morocco | Casablanca-Settat | Sidi Bennour |
+| 67264 | Zagora | Morocco | Drâa-Tafilalet | Zagora |
+| 83531 | Manogpi | Philippines | Central Luzon | Oriental Mindoro |
+| 84747 | Sapu Padidu | Philippines | Soccsksargen | Sarangani |
+| 66093 | De Mailly | Saint Lucia | Vieux Fort | Micoud |
+| 66211 | La Croix Chabourgh | Saint Lucia | Gros Islet | Castries |
+| 97385 | Sokolovo Brdo | Serbia | Šumadija | Zlatibor |
+| 66492 | Katunayaka | Sri Lanka | Western | Gampaha |
+| 50287 | Letchworth | United Kingdom | Central Bedfordshire | Hertfordshire |
+| 51054 | Redlynch | United Kingdom | Bath and North East Somerset | Somerset |
+
+**10 places now stand at their own point:** Qianzhou (China), Hanyang (China), Aihui Town (China), Linzhi (China), Flores (Honduras), Mojimán (Honduras), Ntchisi (Malawi), Gingoog (Philippines), Șapartoc (Romania) and Edgewater (United States). Their old point lay elsewhere, often in a neighbouring town.
+
+**9 of the renamed towns get their own Wikidata link:** Moçâmedes (Angola), Malda (India), Zhanaarka (Kazakhstan), Koktobe (Kazakhstan), Nura (Kazakhstan), Saumalkol (Kazakhstan), Jalu (Libya), Thanlyin (Myanmar) and Mörön (Mongolia).
+
+**The names now follow ISO 3166-2** for state 568, which becomes Khojavend, and its town 8125.
+
+**Translations.** For the renamed rows I replaced 399 translations of the old name and removed 445 for which I found no source. Where a language is missing, please fall back to `name`.
+
+**What I did not check.** I compared the rows with saved copies of maps, registers and laws from October to December 2026, so other places can still have an old name or a wrong state. No population changes, and no row is removed.
+
+All rows are listed in `.github/fixes-docs/ledgers/new_states_v6x.jsonl`.
+
+## 771 missing towns (missing_towns_v6x)
+
+**771 towns in 71 countries are new.** They had no row here, although towns around them did.
+
+**Some of the biggest.** Khartoum North (Sudan), Shibganj (Bangladesh), Wanyjok (South Sudan), Paechon (North Korea), Chongdan (North Korea), Sinchon (North Korea), Manjhand (Pakistan), Saanich (Canada), Tungipara (Bangladesh), Abu Gharaq (Iraq), Ullyul (North Korea) and Kangnyong (North Korea). Every new row is listed in `.github/fixes-docs/ledgers/missing_towns_v6x.jsonl`.
+
+**Where the most are.** China 64, Madagascar 54, India 51, Ethiopia 42, Morocco 38, Ivory Coast 36, Malaysia 33, Angola 32, Venezuela 31 and Bangladesh 30. For China I only add towns (镇) that are large in GeoNames' rough figures. Many smaller ones are still missing.
+
+**They come without a population.** I leave it empty until I have an official count that I may use.
+
+**What a row holds.** The name, the state, the point, the time zone and the kind of place. 715 rows have a local name, 557 have their own Wikidata item, and together they carry 3,417 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`.
+
+**How I found them.** I took the towns in GeoNames that match none of our rows, by name in any language or by place, and checked each one for a row of the same town under another name. The points come from GeoNames. The check used saved copies of the sources from October to December 2026, so a town that was renamed or merged since then could still be wrong.
+
+**What is still missing.** This list is not complete. Places that lie close to a town we already have, such as the communes of Brussels, are checked separately. I left out every town I was not sure about.
+
+**Lumban.** The row for Lumban in Laguna, Philippines (83217) is the municipality, so it now has that type. Its population becomes the census count of 1 July 2024, 32,793. It was 30,269 without a year.
+
+## 26 new provinces, and types, names, links and points corrected (more_states_v6x)
+
+**26 provinces are new,** in 6 countries: 9 in Mali, 6 in Burkina Faso, 4 in Guinea, 3 in Congo, 3 in Central African Republic and 1 in Timor-Leste. 26 towns move to them. 10 start without a town.
+
+| id | Province | Country | Type | Belongs to | Code | Towns moved |
+|---|---|---|---|---|---|---|
+| 5863 | Sirba | Burkina Faso | region |  | RSRB | 0 |
+| 5864 | Soum | Burkina Faso | region |  | RSUM | 0 |
+| 5865 | Sourou | Burkina Faso | region |  | RSRU | 0 |
+| 5866 | Tapoa | Burkina Faso | region |  | RTPA | 0 |
+| 5867 | Dyamongou | Burkina Faso | province | Tapoa | PDMG | 0 |
+| 5868 | Karo Peli | Burkina Faso | province | Soum | PKPL | 1 |
+| 5869 | Djoué-Léfini | Congo | department |  | DL | 0 |
+| 5870 | Nkéni-Alima | Congo | department |  | NA | 1 |
+| 5871 | Congo-Oubangui | Congo | department |  | CO | 1 |
+| 5872 | Nioro | Mali | region |  | 11 | 1 |
+| 5873 | Kita | Mali | region |  | 12 | 2 |
+| 5874 | Dioïla | Mali | region |  | 13 | 1 |
+| 5875 | Nara | Mali | region |  | 14 | 0 |
+| 5876 | Bougouni | Mali | region |  | 15 | 3 |
+| 5877 | Koutiala | Mali | region |  | 16 | 4 |
+| 5878 | San | Mali | region |  | 17 | 2 |
+| 5879 | Douentza | Mali | region |  | 18 | 1 |
+| 5880 | Bandiagara | Mali | region |  | 19 | 2 |
+| 5881 | Lim-Pendé | Central African Republic | prefecture |  | LP | 1 |
+| 5882 | Mambéré | Central African Republic | prefecture |  | MR | 1 |
+| 5883 | Ouham-Fafa | Central African Republic | prefecture |  | OF | 3 |
+| 5884 | Kamsar | Guinea | prefecture | Boké | KM | 1 |
+| 5885 | Timbo | Guinea | prefecture | Mamou | TB | 0 |
+| 5886 | Tokounou | Guinea | prefecture | Kankan | TK | 0 |
+| 5887 | Sabadou-Baranama | Guinea | prefecture | Kankan | SB | 0 |
+| 5888 | Ataúro | Timor-Leste | administrative division |  | AT | 1 |
+
+**The codes are not ISO codes.** I found no ISO 3166-2 code for these provinces, so `iso3166_2` is empty. In `iso2`, 15 provinces have the national number or abbreviation from the law. The other 11 have a short code I made from the name: Djoué-Léfini DL, Nkéni-Alima NA, Congo-Oubangui CO, Lim-Pendé LP, Mambéré MR, Ouham-Fafa OF, Kamsar KM, Timbo TB, Tokounou TK, Sabadou-Baranama SB and Ataúro AT. If ISO publishes another code later, that short code may change. Please store the `id`, which stays the same.
+
+**19 provinces have a new name.** Burkina Faso gave 18 of its regions and provinces new names in 2025. The ids and ISO codes stay the same, but a search for "Boucle du Mouhoun" or "Hauts-Bassins" finds nothing any more. Please look for the new name.
+
+| id | Country | Before | After | Code |
+|---|---|---|---|---|
+| 256 | Mali | Taoudénit | Taoudenni | ML-10 |
+| 3114 | Burkina Faso | Sahel | Liptako | BF-12 |
+| 3115 | Burkina Faso | Centre-Ouest | Nando | BF-06 |
+| 3125 | Burkina Faso | Plateau-Central | Oubri | BF-11 |
+| 3126 | Burkina Faso | Sanmatenga | Sandbondtenga | BF-SMT |
+| 3127 | Burkina Faso | Centre-Nord | Koulsé | BF-05 |
+| 3128 | Burkina Faso | Tapoa | Gobnangou | BF-TAP |
+| 3136 | Burkina Faso | Centre | Kadiogo | BF-03 |
+| 3138 | Burkina Faso | Boucle du Mouhoun | Bankui | BF-01 |
+| 3140 | Burkina Faso | Sud-Ouest | Djôrô | BF-13 |
+| 3141 | Burkina Faso | Oubritenga | Bassitenga | BF-OUB |
+| 3146 | Burkina Faso | Kossi | Koosin | BF-KOS |
+| 3149 | Burkina Faso | Centre-Sud | Nazinon | BF-07 |
+| 3153 | Burkina Faso | Cascades | Tannounyan | BF-02 |
+| 3158 | Burkina Faso | Est | Goulmou | BF-08 |
+| 3162 | Burkina Faso | Centre-Est | Nakambé | BF-04 |
+| 3164 | Burkina Faso | Nord | Yaadga | BF-10 |
+| 3165 | Burkina Faso | Hauts-Bassins | Guiriko | BF-09 |
+| 3166 | Burkina Faso | Soum | Djelgodji | BF-SOM |
+
+**7 provinces of Burkina Faso now belong to another region.**
+
+| id | Province | Before | After |
+|---|---|---|---|
+| 3122 | Gnagna | Goulmou | Sirba |
+| 3128 | Gobnangou | Goulmou | Tapoa |
+| 3132 | Komondjari | Goulmou | Sirba |
+| 3137 | Sourou | Bankui | Sourou |
+| 3142 | Nayala | Bankui | Sourou |
+| 3146 | Koosin | Bankui | Sourou |
+| 3166 | Djelgodji | Liptako | Soum |
+
+**36 states get another type.** The ids stay the same. If your app filters states by `type`, it will get another list.
+
+| id | State | Country | Before | After |
+|---|---|---|---|---|
+| 558 | Lankaran | Azerbaijan | district | municipality |
+| 587 | Lankaran | Azerbaijan | municipality | district |
+| 4860 | Devonshire | Bermuda | municipality | parish |
+| 4861 | Hamilton | Bermuda | municipality | parish |
+| 4863 | Paget | Bermuda | municipality | parish |
+| 4864 | Pembroke | Bermuda | municipality | parish |
+| 4866 | Saint George's | Bermuda | municipality | parish |
+| 4867 | Sandys | Bermuda | municipality | parish |
+| 4868 | Smith's | Bermuda | municipality | parish |
+| 4869 | Southampton | Bermuda | municipality | parish |
+| 4870 | Warwick | Bermuda | municipality | parish |
+| 460 | Brčko | Bosnia and Herzegovina | district | district with special status |
+| 4797 | Mayotte | France | overseas region | overseas unique territorial collectivity |
+| 4806 | Corse | France | metropolitan region | metropolitan collectivity with special status |
+| 5389 | Alderney | Guernsey | parish | island jurisdiction |
+| 5392 | Sark | Guernsey | parish | island jurisdiction |
+| 1050 | Zalaegerszeg | Hungary | county | city with county rights |
+| 1830 | Phoenix | Kiribati | island | island group |
+| 1831 | Gilbert | Kiribati | island | island group |
+| 1832 | Line | Kiribati | island | island group |
+| 1580 | Kaunas | Lithuania | district municipality | city municipality |
+| 1588 | Palanga | Lithuania | district municipality | city municipality |
+| 1605 | Alytus | Lithuania | district municipality | city municipality |
+| 1606 | Vilnius | Lithuania | district municipality | city municipality |
+| 1609 | Šiauliai | Lithuania | district municipality | city municipality |
+| 2609 | Malé | Maldives | administrative atoll | city |
+| 3473 | Ciudad de México | Mexico | federal district | federal entity |
+| 5221 | Asunción | Paraguay | department | capital |
+| 1836 | Nenets | Russia | autonomous city | autonomous district |
+| 3733 | Vojvodina | Serbia | province | autonomous province |
+| 3507 | Pattaya | Thailand | metropolitan administration | special administrative city |
+| 3359 | San Fernando | Trinidad and Tobago | region | city |
+| 3364 | Siparia | Trinidad and Tobago | region | borough |
+| 3367 | Diego Martin | Trinidad and Tobago | region | borough |
+| 2345 | Dorset | United Kingdom | two-tier county | unitary authority |
+| 2424 | City of London | United Kingdom | city | city corporation |
+
+**Four types differ from the saved ISO list on purpose.** Mayotte has been one authority for both the department and the region since 1 January 2026, and the list calls it an overseas departmental collectivity. Dorset is a unitary authority, and the list calls it a two-tier county. Siparia and Diego Martin are boroughs, and the list calls them regions. For these four I followed the national source.
+
+**Two Hungarian cities get their own state row:** Baja (5889) and Esztergom (5890). They are cities with county rights, like the other 23. Both towns move there from their county and now have no district. The code is the settlement code of the statistics office.
+
+**Five country rows change.** South Georgia is now called South Georgia and the South Sandwich Islands, and its Wikidata link is now the territory's instead of the main island's. Bouvet Island is filed under South America, Heard Island and McDonald Islands under Australia and New Zealand, and the United States Minor Outlying Islands under Micronesia, as the United Nations lists them. Antarctica no longer has a currency, because AAD is not a real currency code.
+
+**London (2424) is now called City of London,** because the row stands for the City and not for the whole of London.
+
+**3 towns get their right name.**
+
+| id | Country | Before | After |
+|---|---|---|---|
+| 4506 | Australia | Busselton city cenre | Busselton City Centre |
+| 133656 | India | Rusera | Rosera |
+| 150289 | Iran | Hashtgerd New City | Mehestan |
+
+**6 places in the Philippines** stand at a new point, because the old one lay outside the municipality: Bayabas (81652), Santa Rita (84697), Maluso (144584), Meycauayan (145566), Santa Rita (145724) and San Juan (154572).
+
+**20 Wikidata links** belonged to a whole city or to another place. 3 rows get their own link and 17 are now empty.
+
+**Mahé (132852) moves from Kerala to Puducherry,** because it is part of that union territory.
+
+**Translations.** For the renamed rows I replaced 63 translations and removed 360. The removed ones gave the old name, or I found no source for them. Where a language is missing, please fall back to `name`.
+
+**What I did not check.** I used the laws and decrees, saved copies of the ISO list and saved maps. Two sources stand alone: a published list of appointments for the towns in the Central African Republic, and one copy of a ministry order for Sabadou-Baranama and Tokounou in Guinea. The points of Djoué-Léfini, Nkéni-Alima and Congo-Oubangui are rough. The law places Mossaka in Congo-Oubangui, but I could not confirm that on a map. I did not check who runs each area today. No population changes and no row is removed. Some population figures of provinces that lost land still describe the larger area.
+
+All rows are listed in `.github/fixes-docs/ledgers/more_states_v6x.jsonl`.
+
+## 98 places next to a bigger city or at the head of a new province (near_towns_v6x)
+
+**98 towns and municipalities in 28 countries are new.** 88 of them lie close to a bigger city and had no row here for that reason. Each has its own council or its own entry in an official list. Ixelles beside Brussels is one of them. The other 10 are the main towns of new provinces: Catete, Cazombo, Dioïla, Kantchari, Nara, Nioro du Sahel, Odziba, Sabadou-Baranama, Timbo, Vila Maumeta.
+
+| Country | New rows |
+|---|---|
+| Algeria | Bordj El Bahri (231256, Algiers), Béni Tamou (231257, Blida), Hassi Bounif (231258, Oran), Miliana (231259, Aïn Defla), Ouled Hedadj (231260, Boumerdès), Sidi Amar (231261, Annaba) |
+| Angola | Catete (231231, Icolo e Bengo), Cazombo (231232, Moxico Leste) |
+| Argentina | Mar del Tuyú (231233, Buenos Aires) |
+| Azerbaijan | Mehdiabad (231234, Absheron) |
+| Belgium | Auderghem (231236, Brussels-Capital), Berchem-Sainte-Agathe (231237, Brussels-Capital), Etterbeek (231238, Brussels-Capital), Forest (231239, Brussels-Capital), Ganshoren (231240, Brussels-Capital), Ixelles (231241, Brussels-Capital), Jette (231242, Brussels-Capital), Koekelberg (231243, Brussels-Capital), Molenbeek-Saint-Jean (231244, Brussels-Capital), Saint-Gilles (231245, Brussels-Capital), Saint-Josse-ten-Noode (231246, Brussels-Capital), Uccle (231247, Brussels-Capital), Woluwe-Saint-Lambert (231248, Brussels-Capital) |
+| Bosnia and Herzegovina | Gračanica, Bosnia and Herzegovina (231235, Federation of Bosnia and Herzegovina) |
+| Burkina Faso | Kantchari (231249, Dyamongou) |
+| Canada | Esquimalt (231250, British Columbia), Niagara-on-the-Lake (231251, Ontario), Quispamsis (231252, New Brunswick) |
+| Chile | Ñuñoa (231255, Región Metropolitana de Santiago) |
+| Congo | Odziba (231253, Djoué-Léfini) |
+| Egypt | Assarw (231262, Damietta), Port Fuad (231263, Port Said), Sidfa (231264, Asyut), Sirs El Layan (231265, Monufia) |
+| Guinea | Sabadou-Baranama (231266, Sabadou-Baranama), Timbo (231267, Timbo) |
+| India | Alampalayam (231268, Tamil Nadu), Aralvaimozhi (231269, Tamil Nadu), Bhilai Charoda (231270, Chhattisgarh), Jalalabad, Shahjahanpur (231271, Uttar Pradesh), Kanjari (231272, Gujarat), Kishangarh Renwal (231273, Rajasthan), Mahadula (231274, Maharashtra), Nayagaon (231275, Punjab), Panoor (231276, Kerala), Reethapuram (231277, Tamil Nadu), Sivagiri, Erode (231278, Tamil Nadu), Sumerpur (231279, Rajasthan), Tarasadi (231280, Gujarat), Thirumazhisai (231281, Tamil Nadu), Wanadongri (231282, Maharashtra), Watrap (231283, Tamil Nadu) |
+| Japan | Fuchū, Hiroshima (town) (231285, Hiroshima), Shōwa (231286, Yamanashi), Yabuki (231287, Fukushima), Ōyamazaki (231288, Kyōto) |
+| Jordan | Fuheis (231284, Balqa) |
+| Malaysia | Balik Pulau (231293, Penang), Bandar Baharu (231294, Kedah), Telok Panglima Garang (231295, Selangor) |
+| Mali | Dioïla (231290, Dioïla), Nara (231291, Nara), Nioro du Sahel (231292, Nioro) |
+| Moldova | Codru (231289, Chișinău) |
+| Peru | Alto Selva Alegre (231296, Arequipa), Belén (231297, Loreto), Breña (231298, Municipalidad Metropolitana de Lima), Carmen de la Legua Reynoso (231299, Callao), Chilca (231300, Junín), Jacobo Hunter (231301, Arequipa), La Banda de Shilcayo (231302, San Martín), Santiago (231303, Cusco) |
+| Russia | Bely Yar (231307, Khanty-Mansi), Drozhzhino (231308, Moscow) |
+| Serbia | Futog (231304, South Bačka), Loznica (231305, Mačva), New Belgrade (231306, Belgrade) |
+| Slovakia | Karlova Ves (231310, Bratislava), Petržalka (231311, Bratislava) |
+| South Africa | Mandeni (231328, KwaZulu-Natal) |
+| Sweden | Täby (231309, Stockholm) |
+| Switzerland | Reinach (231254, Basel-Land) |
+| Timor-Leste | Vila Maumeta (231312, Ataúro) |
+| Tunisia | Bou Mhel el-Bassatine (231313, Ben Arous), Douar Hicher (231314, Manouba), El Ksar (231315, Gafsa), Ezzahra (231316, Ben Arous), Fouchana (231317, Ben Arous), Kalâa Kebira (231318, Sousse), Le Bardo (231319, Tunis), Le Kram (231320, Tunis), Moknine (231321, Monastir), Tebourba (231322, Manouba), Téboulba (231323, Monastir) |
+| Venezuela | Capacho Nuevo (231324, Táchira), Cocorote (231325, Yaracuy), Río Chico (231326, Miranda), Soledad (231327, Anzoátegui) |
+
+**A city and its neighbour are now two rows.** If your app finds the nearest city by its point, it can now return the neighbour instead of the big city.
+
+**They come without a population.** I leave it empty until I have an official count that I may use. 90 have their own Wikidata item, and together they carry 774 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`.
+
+**How I checked them.** I compared each one with the rows around it, by name and by place, and with its official entry. The check used saved copies of the sources from October to December 2026. Some places in Tunisia, Algeria, Egypt, Venezuela, Jordan and Sweden rest on one source. I could not test every point against a border. For Bou Mhel el-Bassatine, Panoor, Reethapuram and Cocorote the sources do not settle it, and for Nioro du Sahel they give two points 7 km apart.
+
+**What is still missing.** This list is not complete. I left out every place I was not sure about.
+
+All rows are listed in `.github/fixes-docs/ledgers/near_towns_v6x.jsonl`.
