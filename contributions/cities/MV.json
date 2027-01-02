@@ -257,7 +257,7 @@
     "parent_id": null,
     "latitude": "-0.60000000",
     "longitude": "73.08333000",
-    "native": "ހިޓާއޫއޫ",
+    "native": "ހިތަދޫ",
     "population": 9927,
     "timezone": "Indian/Maldives",
     "translations": {
@@ -886,7 +886,10 @@
       "pl": "Eydhafushi",
       "hi": "एधाफुशी"
     },
-    "wikiDataId": "Q2461849"
+    "wikiDataId": "Q2461849",
+    "created_at": "2026-12-30T14:31:28",
+    "updated_at": "2026-12-30T14:31:28",
+    "flag": 1
   },
   {
     "id": 230265,
@@ -911,7 +914,10 @@
       "tr": "Nilandhoo",
       "pl": "Nilandhoo"
     },
-    "wikiDataId": "Q2096454"
+    "wikiDataId": "Q2096454",
+    "created_at": "2026-12-30T14:31:28",
+    "updated_at": "2026-12-30T14:31:28",
+    "flag": 1
   },
   {
     "id": 230266,
@@ -927,6 +933,121 @@
     "longitude": "72.99209000",
     "native": null,
     "timezone": "Indian/Maldives",
+    "translations": {},
+    "created_at": "2026-12-30T14:31:28",
+    "updated_at": "2026-12-30T14:31:28",
+    "flag": 1
+  },
+  {
+    "id": 251250,
+    "name": "Guraidhoo",
+    "state_id": 2591,
+    "state_code": "08",
+    "country_id": 133,
+    "country_code": "MV",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "2.32473000",
+    "longitude": "73.31846000",
+    "native": null,
+    "timezone": "Indian/Maldives",
     "translations": {}
+  },
+  {
+    "id": 251251,
+    "name": "Madifushi",
+    "state_id": 2591,
+    "state_code": "08",
+    "country_id": 133,
+    "country_code": "MV",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "2.35582000",
+    "longitude": "73.35473000",
+    "native": null,
+    "timezone": "Indian/Maldives",
+    "translations": {}
+  },
+  {
+    "id": 251252,
+    "name": "Thulusdhoo",
+    "state_id": 2596,
+    "state_code": "26",
+    "country_id": 133,
+    "country_code": "MV",
+    "type": "adm1",
+    "level": null,
+    "parent_id": null,
+    "latitude": "4.37421000",
+    "longitude": "73.65269000",
+    "native": "ތުލުސްދޫ",
+    "timezone": "Indian/Maldives",
+    "translations": {
+      "nl": "Thulusdhoo",
+      "de": "Thulusdhoo",
+      "fr": "Thulusdhoo",
+      "pl": "Thulusdhoo",
+      "ar": "ثولوسدو"
+    },
+    "wikiDataId": "Q779848"
+  },
+  {
+    "id": 251253,
+    "name": "Vaadhoo",
+    "state_id": 2603,
+    "state_code": "28",
+    "country_id": 133,
+    "country_code": "MV",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "0.22668000",
+    "longitude": "73.27262000",
+    "native": "ވާދޫ",
+    "timezone": "Indian/Maldives",
+    "translations": {
+      "nl": "Vaadhoo"
+    },
+    "wikiDataId": "Q2049958"
+  },
+  {
+    "id": 251254,
+    "name": "Vilufushi",
+    "state_id": 2591,
+    "state_code": "08",
+    "country_id": 133,
+    "country_code": "MV",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "2.50306000",
+    "longitude": "73.30859000",
+    "native": "ވިލުފުށި",
+    "timezone": "Indian/Maldives",
+    "translations": {
+      "nl": "Vilufushi"
+    },
+    "wikiDataId": "Q967980"
+  },
+  {
+    "id": 252289,
+    "name": "Gadhdhoo",
+    "state_id": 2603,
+    "state_code": "28",
+    "country_id": 133,
+    "country_code": "MV",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "0.29015000",
+    "longitude": "73.45655000",
+    "native": "ގައްދޫ",
+    "timezone": "Indian/Maldives",
+    "translations": {
+      "ja": "ガッドゥー"
+    },
+    "wikiDataId": "Q2743007"
   }
 ]

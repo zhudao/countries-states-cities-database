@@ -2077,7 +2077,10 @@
       "hi": "अम जरस",
       "ar": "أم جرس"
     },
-    "wikiDataId": "Q2842496"
+    "wikiDataId": "Q2842496",
+    "created_at": "2026-12-30T14:31:34",
+    "updated_at": "2026-12-30T14:31:34",
+    "flag": 1
   },
   {
     "id": 231126,
@@ -2093,7 +2096,10 @@
     "longitude": "17.18643000",
     "native": "Bédjondo",
     "timezone": "Africa/Ndjamena",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:34",
+    "updated_at": "2026-12-30T14:31:34",
+    "flag": 1
   },
   {
     "id": 231127,
@@ -2119,7 +2125,10 @@
       "hi": "दूरबाली",
       "ar": "دوربالي"
     },
-    "wikiDataId": "Q9210387"
+    "wikiDataId": "Q9210387",
+    "created_at": "2026-12-30T14:31:34",
+    "updated_at": "2026-12-30T14:31:34",
+    "flag": 1
   },
   {
     "id": 231128,
@@ -2138,7 +2147,10 @@
     "translations": {
       "ru": "Дересия"
     },
-    "wikiDataId": "Q43446046"
+    "wikiDataId": "Q43446046",
+    "created_at": "2026-12-30T14:31:34",
+    "updated_at": "2026-12-30T14:31:34",
+    "flag": 1
   },
   {
     "id": 231129,
@@ -2154,7 +2166,10 @@
     "longitude": "16.51667000",
     "native": "Goré",
     "timezone": "Africa/Ndjamena",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:34",
+    "updated_at": "2026-12-30T14:31:34",
+    "flag": 1
   },
   {
     "id": 231130,
@@ -2181,7 +2196,10 @@
       "hi": "लेरे",
       "ar": "ليري"
     },
-    "wikiDataId": "Q679586"
+    "wikiDataId": "Q679586",
+    "created_at": "2026-12-30T14:31:34",
+    "updated_at": "2026-12-30T14:31:34",
+    "flag": 1
   },
   {
     "id": 231131,
@@ -2206,7 +2224,10 @@
       "hi": "मांदेलिया",
       "ar": "مانديليا"
     },
-    "wikiDataId": "Q3285620"
+    "wikiDataId": "Q3285620",
+    "created_at": "2026-12-30T14:31:34",
+    "updated_at": "2026-12-30T14:31:34",
+    "flag": 1
   },
   {
     "id": 231132,
@@ -2231,6 +2252,143 @@
       "hi": "मंगलमे",
       "ar": "مانكالمي"
     },
-    "wikiDataId": "Q3285699"
+    "wikiDataId": "Q3285699",
+    "created_at": "2026-12-30T14:31:34",
+    "updated_at": "2026-12-30T14:31:34",
+    "flag": 1
+  },
+  {
+    "id": 249667,
+    "name": "Abdi",
+    "state_id": 3582,
+    "state_code": "OD",
+    "country_id": 43,
+    "country_code": "TD",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "12.80000000",
+    "longitude": "21.30000000",
+    "native": "Abdi",
+    "timezone": "Africa/Ndjamena",
+    "translations": {}
+  },
+  {
+    "id": 249668,
+    "name": "Abou-Deïa",
+    "state_id": 3592,
+    "state_code": "SA",
+    "country_id": 43,
+    "country_code": "TD",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "11.44800000",
+    "longitude": "19.27890000",
+    "native": "Abou-Deïa",
+    "timezone": "Africa/Ndjamena",
+    "translations": {
+      "nl": "Abou-Deïa",
+      "fa": "ابو دیا",
+      "de": "Aboudeïa",
+      "fr": "Aboudeïa",
+      "ja": "アブ・デイア",
+      "it": "Aboudeïa",
+      "ru": "Абу-Деиа",
+      "hi": "अबू-देइया",
+      "ar": "أبو ديا"
+    },
+    "wikiDataId": "Q2821769"
+  },
+  {
+    "id": 249669,
+    "name": "Baga Sola",
+    "state_id": 3577,
+    "state_code": "LC",
+    "country_id": 43,
+    "country_code": "TD",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "13.53750000",
+    "longitude": "14.31395000",
+    "native": "Baga Sola",
+    "timezone": "Africa/Ndjamena",
+    "translations": {
+      "pt": "Baga Sola",
+      "nl": "Baga Sola",
+      "de": "Baga Sola",
+      "es": "Baga Sola",
+      "fr": "Baga Sola",
+      "it": "Baga Sola",
+      "ru": "Бага-Сола",
+      "pl": "Baga Sola",
+      "ar": "باغا سولا"
+    },
+    "wikiDataId": "Q29868813"
+  },
+  {
+    "id": 249670,
+    "name": "Guéréda",
+    "state_id": 3581,
+    "state_code": "WF",
+    "country_id": 43,
+    "country_code": "TD",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "14.51667000",
+    "longitude": "22.08333000",
+    "native": "Guéréda",
+    "timezone": "Africa/Ndjamena",
+    "translations": {
+      "nl": "Guéréda",
+      "fr": "Guéréda",
+      "ja": "ゲレダ",
+      "it": "Guéréda",
+      "ru": "Гереда",
+      "ar": "غيريدا"
+    },
+    "wikiDataId": "Q3122480"
+  },
+  {
+    "id": 249671,
+    "name": "Ngouri",
+    "state_id": 3577,
+    "state_code": "LC",
+    "country_id": 43,
+    "country_code": "TD",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "13.63777000",
+    "longitude": "15.36903000",
+    "native": "Ngouri",
+    "timezone": "Africa/Ndjamena",
+    "translations": {}
+  },
+  {
+    "id": 252499,
+    "name": "Ounianga Kébir",
+    "state_id": 3584,
+    "state_code": "EO",
+    "country_id": 43,
+    "country_code": "TD",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "19.05263000",
+    "longitude": "20.48887000",
+    "native": "Ounianga Kébir",
+    "timezone": "Africa/Ndjamena",
+    "translations": {
+      "nl": "Ounianga Kébir",
+      "fr": "Ounianga Kébir",
+      "it": "Ounianga-Kebir",
+      "ru": "Унианга-Кебир",
+      "hi": "ओउनियांगा केबीर",
+      "ar": "أونيانقا كبير"
+    },
+    "wikiDataId": "Q2416510"
   }
 ]

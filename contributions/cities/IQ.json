@@ -2385,7 +2385,7 @@
     "parent_id": null,
     "latitude": "32.71557000",
     "longitude": "44.27857000",
-    "native": "ناحية السادات الهندية",
+    "native": "ناحية سدة الهندية",
     "population": 30622,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -2401,13 +2401,11 @@
       "fr": "Nāḩīyat Saddat al Hindīyah",
       "ja": "ナーディーヤット サダット アル ヒンディーヤ",
       "it": "Nāḩīyat Saddat al Hindīyah",
-      "zh-CN": "Nāḩīyat Saddat al Hindīyah",
       "tr": "Nāḩīyat Saddat al Hindīyah",
       "ru": "Натият Саддат аль-Хиндия",
-      "uk": "Nāḩīyat Saddat al Hindīyah",
       "pl": "Nāḩīyat Saddat al Hindīyah",
       "hi": "नाइयत सददत अल हिंदियाह",
-      "ar": "ناحية السادات الهندية"
+      "ar": "ناحية سدة الهندية"
     },
     "created_at": "2019-10-06T10:39:02",
     "updated_at": "2025-12-02T14:39:31",
@@ -4294,7 +4292,7 @@
     "parent_id": null,
     "latitude": "33.23126860",
     "longitude": "44.36198120",
-    "native": "دورا",
+    "native": "الدورة",
     "population": null,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -4304,7 +4302,6 @@
       "pt": "Dora",
       "nl": "Dora",
       "hr": "Dora",
-      "fa": "دورا",
       "de": "Dora",
       "es": "Dora",
       "fr": "Dora",
@@ -4316,7 +4313,7 @@
       "uk": "Дора",
       "pl": "Dora",
       "hi": "डोरा",
-      "ar": "دورا"
+      "ar": "الدورة"
     },
     "created_at": "2022-08-31T16:32:38",
     "updated_at": "2025-12-02T17:11:50",
@@ -4909,7 +4906,7 @@
     "parent_id": null,
     "latitude": "33.31972470",
     "longitude": "44.28764700",
-    "native": "خضرة",
+    "native": "الخضراء",
     "population": null,
     "timezone": "Asia/Baghdad",
     "translations": {
@@ -4931,7 +4928,7 @@
       "uk": "Хадра",
       "pl": "Khadra",
       "hi": "खदरा",
-      "ar": "خضرة"
+      "ar": "الخضراء"
     },
     "created_at": "2022-08-31T16:32:38",
     "updated_at": "2025-12-02T16:59:27",
@@ -5884,7 +5881,10 @@
     "longitude": "47.87802000",
     "native": null,
     "timezone": "Asia/Baghdad",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230223,
@@ -5900,7 +5900,10 @@
     "longitude": "47.26998000",
     "native": "المدينة",
     "timezone": "Asia/Baghdad",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230224,
@@ -5932,7 +5935,10 @@
       "hi": "अल-कुर्नाह",
       "ar": "القرنة"
     },
-    "wikiDataId": "Q2574863"
+    "wikiDataId": "Q2574863",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230225,
@@ -5959,7 +5965,10 @@
       "hi": "अल-शिरक़ात",
       "ar": "الشرقاط"
     },
-    "wikiDataId": "Q4523051"
+    "wikiDataId": "Q4523051",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230226,
@@ -5975,7 +5984,10 @@
     "longitude": "44.36564000",
     "native": "المحمودية",
     "timezone": "Asia/Baghdad",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230227,
@@ -6001,7 +6013,10 @@
       "pl": "Qaladiza",
       "ar": "قلعة دزة"
     },
-    "wikiDataId": "Q2625858"
+    "wikiDataId": "Q2625858",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230228,
@@ -6026,7 +6041,10 @@
       "hi": "क़लात सुक्कर",
       "ar": "قلعة سكر"
     },
-    "wikiDataId": "Q2076861"
+    "wikiDataId": "Q2076861",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230833,
@@ -6042,7 +6060,10 @@
     "longitude": "44.34397000",
     "native": null,
     "timezone": "Asia/Baghdad",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230834,
@@ -6066,7 +6087,10 @@
       "hi": "अल-महावील",
       "ar": "المحاويل"
     },
-    "wikiDataId": "Q2507006"
+    "wikiDataId": "Q2507006",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230835,
@@ -6095,7 +6119,10 @@
       "hi": "बार्तेला",
       "ar": "برطلة"
     },
-    "wikiDataId": "Q2619715"
+    "wikiDataId": "Q2619715",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230836,
@@ -6115,7 +6142,10 @@
       "tr": "Hacıava",
       "ar": "حاجیاوة"
     },
-    "wikiDataId": "Q5990197"
+    "wikiDataId": "Q5990197",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230837,
@@ -6141,7 +6171,10 @@
       "hi": "हरीर",
       "ar": "حرير"
     },
-    "wikiDataId": "Q4122022"
+    "wikiDataId": "Q4122022",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230838,
@@ -6160,7 +6193,10 @@
     "translations": {
       "ar": "بيرمام"
     },
-    "wikiDataId": "Q135975252"
+    "wikiDataId": "Q135975252",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230839,
@@ -6182,7 +6218,10 @@
       "pl": "Kalat Salih",
       "ar": "قلعة صالح"
     },
-    "wikiDataId": "Q43966851"
+    "wikiDataId": "Q43966851",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
   },
   {
     "id": 230840,
@@ -6214,6 +6253,397 @@
       "hi": "साफवान",
       "ar": "صفوان"
     },
-    "wikiDataId": "Q2669409"
+    "wikiDataId": "Q2669409",
+    "created_at": "2026-12-30T14:31:26",
+    "updated_at": "2026-12-30T14:31:26",
+    "flag": 1
+  },
+  {
+    "id": 248731,
+    "name": "Al Hamza",
+    "state_id": 3956,
+    "state_code": "QA",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "31.72444000",
+    "longitude": "44.97694000",
+    "native": "الحمزة",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248732,
+    "name": "Al Hashimiyah",
+    "state_id": 3955,
+    "state_code": "BB",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "32.36351000",
+    "longitude": "44.66011000",
+    "native": "الهاشمية",
+    "timezone": "Asia/Baghdad",
+    "translations": {
+      "fa": "الهاشمیه",
+      "ru": "Эль-Хашимия",
+      "hi": "अल हाशिमिया",
+      "ar": "الهاشمية"
+    },
+    "wikiDataId": "Q4531414"
+  },
+  {
+    "id": 248733,
+    "name": "Al Kahla",
+    "state_id": 3966,
+    "state_code": "MA",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "31.66789000",
+    "longitude": "47.29450000",
+    "native": "الكحلاء",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248734,
+    "name": "Al Khidr",
+    "state_id": 3958,
+    "state_code": "MU",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "31.20348000",
+    "longitude": "45.56434000",
+    "native": "الخضر",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248735,
+    "name": "Al Manathera",
+    "state_id": 3962,
+    "state_code": "NA",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "31.90692000",
+    "longitude": "44.48649000",
+    "native": "المناذرة",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248736,
+    "name": "Al Maymunah",
+    "state_id": 3966,
+    "state_code": "MA",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "31.67844000",
+    "longitude": "46.96913000",
+    "native": "الميمونة",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248737,
+    "name": "Al Salman",
+    "state_id": 3958,
+    "state_code": "MU",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "30.50464000",
+    "longitude": "44.53943000",
+    "native": "السلمان",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248738,
+    "name": "Al-Ba'aj",
+    "state_id": 3963,
+    "state_code": "NI",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.04260000",
+    "longitude": "41.71632000",
+    "native": "البعاج",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248739,
+    "name": "Al-Hadar",
+    "state_id": 3963,
+    "state_code": "NI",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.57290000",
+    "longitude": "42.73395000",
+    "native": "الحضر",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248740,
+    "name": "Al-Rifai",
+    "state_id": 3954,
+    "state_code": "DQ",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "31.72079000",
+    "longitude": "46.10778000",
+    "native": "الرفاعي",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248741,
+    "name": "Ayn al-Tamr",
+    "state_id": 3957,
+    "state_code": "KA",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "32.56687000",
+    "longitude": "43.48815000",
+    "native": "عين التمر",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248742,
+    "name": "Badra",
+    "state_id": 3970,
+    "state_code": "WA",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "33.11508000",
+    "longitude": "45.93344000",
+    "native": "بدرة",
+    "timezone": "Asia/Baghdad",
+    "translations": {
+      "nl": "Badra",
+      "fa": "بدره",
+      "es": "Badra",
+      "fr": "Badra",
+      "ru": "Бадра",
+      "hi": "बद्रा",
+      "ar": "بدرة"
+    },
+    "wikiDataId": "Q2349675"
+  },
+  {
+    "id": 248743,
+    "name": "Chibayish",
+    "state_id": 3954,
+    "state_code": "DQ",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "30.96588000",
+    "longitude": "47.00196000",
+    "native": "الجبايش",
+    "timezone": "Asia/Baghdad",
+    "translations": {
+      "fa": "الجبایش",
+      "ja": "アル＝ジバーイシュ",
+      "ru": "Эль-Кабаиш",
+      "hi": "अल-चिबायिश",
+      "ar": "الجبايش"
+    },
+    "wikiDataId": "Q60761652"
+  },
+  {
+    "id": 248744,
+    "name": "Chwarta",
+    "state_id": 3969,
+    "state_code": "SU",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.72057000",
+    "longitude": "45.57138000",
+    "native": "جوارتا",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248745,
+    "name": "Dibis",
+    "state_id": 3971,
+    "state_code": "KI",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.67482000",
+    "longitude": "44.07067000",
+    "native": "دبس",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248746,
+    "name": "Dukan",
+    "state_id": 3969,
+    "state_code": "SU",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.92922000",
+    "longitude": "44.96282000",
+    "native": "دوكان",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248747,
+    "name": "Hawija",
+    "state_id": 3971,
+    "state_code": "KI",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.32592000",
+    "longitude": "43.77267000",
+    "native": "الحويجة",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 248748,
+    "name": "Suq al-Shuyukh",
+    "state_id": 3954,
+    "state_code": "DQ",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "adm2",
+    "level": null,
+    "parent_id": null,
+    "latitude": "30.89069000",
+    "longitude": "46.45437000",
+    "native": "سوق الشيوخ",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 251502,
+    "name": "Al-Alam",
+    "state_id": 3961,
+    "state_code": "SD",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.70896000",
+    "longitude": "43.69510000",
+    "native": "العلم",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 252034,
+    "name": "Baharka",
+    "state_id": 3968,
+    "state_code": "AR",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.31556000",
+    "longitude": "44.03533000",
+    "native": "بحركة",
+    "timezone": "Asia/Baghdad",
+    "translations": {}
+  },
+  {
+    "id": 252035,
+    "name": "Haqlaniyah",
+    "state_id": 3964,
+    "state_code": "AN",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.08599000",
+    "longitude": "42.36174000",
+    "native": "الحقلانية",
+    "timezone": "Asia/Baghdad",
+    "translations": {
+      "nl": "Haqlaniyah",
+      "fa": "حقلانیه",
+      "ru": "Эль-Хаклания",
+      "ar": "الحقلانية"
+    },
+    "wikiDataId": "Q5653413"
+  },
+  {
+    "id": 252036,
+    "name": "Qayyarah",
+    "state_id": 3963,
+    "state_code": "NI",
+    "country_id": 104,
+    "country_code": "IQ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.79933000",
+    "longitude": "43.29447000",
+    "native": "القيارة",
+    "timezone": "Asia/Baghdad",
+    "translations": {
+      "fa": "قیاره",
+      "fr": "Qayyarah",
+      "ja": "ケイヤラ",
+      "ru": "Кайяра",
+      "hi": "कय्यारा",
+      "ar": "القيارة"
+    },
+    "wikiDataId": "Q25302843"
   }
 ]

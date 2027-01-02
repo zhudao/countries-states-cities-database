@@ -230178,7 +230178,10 @@
       "zh-CN": "伊科洛-本戈"
     },
     "wikiDataId": "Q131747739",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5860,
@@ -230204,7 +230207,10 @@
       "zh-CN": "东莫希科"
     },
     "wikiDataId": "Q131747679",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5861,
@@ -230232,7 +230238,10 @@
       "pl": "Cumberland"
     },
     "wikiDataId": "Q110536343",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5862,
@@ -230259,7 +230268,10 @@
       "ar": "ويستمورلاند وفرنيس"
     },
     "wikiDataId": "Q110536353",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5863,
@@ -230281,7 +230293,10 @@
       "fr": "Sirba"
     },
     "wikiDataId": null,
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5864,
@@ -230303,7 +230318,10 @@
       "fr": "Soum"
     },
     "wikiDataId": null,
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5865,
@@ -230325,7 +230343,10 @@
       "fr": "Sourou"
     },
     "wikiDataId": null,
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5866,
@@ -230347,7 +230368,10 @@
       "fr": "Tapoa"
     },
     "wikiDataId": null,
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5867,
@@ -230369,7 +230393,10 @@
       "fr": "Dyamongou"
     },
     "wikiDataId": "Q135588024",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5868,
@@ -230391,7 +230418,10 @@
       "fr": "Karo Peli"
     },
     "wikiDataId": "Q135587643",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5869,
@@ -230415,7 +230445,10 @@
       "fr": "Djoué-Léfini"
     },
     "wikiDataId": "Q134457232",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5870,
@@ -230439,7 +230472,10 @@
       "fr": "Nkéni-Alima"
     },
     "wikiDataId": "Q134457202",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5871,
@@ -230463,7 +230499,10 @@
       "fr": "Congo-Oubangui"
     },
     "wikiDataId": "Q134457230",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5872,
@@ -230488,7 +230527,10 @@
       "ja": "ニオロ"
     },
     "wikiDataId": "Q131314964",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5873,
@@ -230513,7 +230555,10 @@
       "ja": "キタ"
     },
     "wikiDataId": "Q131447789",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5874,
@@ -230537,7 +230582,10 @@
       "ja": "ディオイラ"
     },
     "wikiDataId": "Q131468014",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5875,
@@ -230559,7 +230607,10 @@
       "fr": "Nara"
     },
     "wikiDataId": "Q139966928",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5876,
@@ -230583,7 +230634,10 @@
       "ja": "ブグニ"
     },
     "wikiDataId": "Q130390762",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5877,
@@ -230607,7 +230661,10 @@
       "ja": "クーティアラ"
     },
     "wikiDataId": "Q131522025",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5878,
@@ -230631,7 +230688,10 @@
       "ja": "サン"
     },
     "wikiDataId": "Q131522532",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5879,
@@ -230655,7 +230715,10 @@
       "ja": "ドゥエンツァ"
     },
     "wikiDataId": "Q130755512",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5880,
@@ -230679,7 +230742,10 @@
       "ja": "バンディアガラ"
     },
     "wikiDataId": "Q130581074",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5881,
@@ -230704,7 +230770,10 @@
       "ja": "リム・ペンデ"
     },
     "wikiDataId": "Q113895415",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5882,
@@ -230729,7 +230798,10 @@
       "ja": "マンベレ"
     },
     "wikiDataId": "Q113896904",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5883,
@@ -230754,7 +230826,10 @@
       "ja": "ウハム・ファファ"
     },
     "wikiDataId": "Q113897006",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5884,
@@ -230776,7 +230851,10 @@
       "fr": "Kamsar"
     },
     "wikiDataId": "Q141137568",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5885,
@@ -230798,7 +230876,10 @@
       "fr": "Timbo"
     },
     "wikiDataId": "Q141137569",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5886,
@@ -230820,7 +230901,10 @@
       "fr": "Tokounou"
     },
     "wikiDataId": "Q141137570",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5887,
@@ -230842,7 +230926,10 @@
       "fr": "Sabadou-Baranama"
     },
     "wikiDataId": "Q141137572",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5888,
@@ -230864,7 +230951,10 @@
       "pt": "Ataúro"
     },
     "wikiDataId": null,
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5889,
@@ -230904,7 +230994,10 @@
       "ar": "باجا"
     },
     "wikiDataId": "Q203344",
-    "population": null
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
   },
   {
     "id": 5890,
@@ -230944,6 +231037,289 @@
       "ar": "ازترغوم"
     },
     "wikiDataId": "Q171353",
+    "population": null,
+    "created_at": "2026-12-30T14:31:13",
+    "updated_at": "2026-12-30T14:31:13",
+    "flag": 1
+  },
+  {
+    "id": 5891,
+    "name": "Aflou",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "59",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "أفلو",
+    "latitude": "34.10888889",
+    "longitude": "2.10194444",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "Aflou",
+      "ar": "أفلو"
+    },
+    "wikiDataId": "Q136956694",
+    "population": null
+  },
+  {
+    "id": 5892,
+    "name": "Barika",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "60",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "بريكة",
+    "latitude": "35.39722222",
+    "longitude": "5.36583333",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "Barika",
+      "ar": "بريكة"
+    },
+    "wikiDataId": "Q131588587",
+    "population": null
+  },
+  {
+    "id": 5893,
+    "name": "El Kantara",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "61",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "القنطرة",
+    "latitude": "35.21666667",
+    "longitude": "5.71027778",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "El Kantara",
+      "ar": "القنطرة"
+    },
+    "wikiDataId": "Q136956697",
+    "population": null
+  },
+  {
+    "id": 5894,
+    "name": "Bir El Ater",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "62",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "بئر العاتر",
+    "latitude": "34.74861111",
+    "longitude": "8.05805556",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "Bir El Ater",
+      "ar": "بئر العاتر"
+    },
+    "wikiDataId": "Q136956698",
+    "population": null
+  },
+  {
+    "id": 5895,
+    "name": "El Aricha",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "63",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "العريشة",
+    "latitude": "34.22266100",
+    "longitude": "-1.25570300",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "El Aricha",
+      "ar": "العريشة"
+    },
+    "wikiDataId": "Q139936248",
+    "population": null
+  },
+  {
+    "id": 5896,
+    "name": "Ksar Chellala",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "64",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "قصر الشلالة",
+    "latitude": "35.21666667",
+    "longitude": "2.31666667",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "Ksar Chellala",
+      "ar": "قصر الشلالة"
+    },
+    "wikiDataId": "Q136956695",
+    "population": null
+  },
+  {
+    "id": 5897,
+    "name": "Aïn Oussera",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "65",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "عين وسارة",
+    "latitude": "35.44888889",
+    "longitude": "2.90444444",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "Aïn Ouessara",
+      "ar": "عين وسارة"
+    },
+    "wikiDataId": "Q136806466",
+    "population": null
+  },
+  {
+    "id": 5898,
+    "name": "Messaad",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "66",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "مسعد",
+    "latitude": "34.16666667",
+    "longitude": "3.50000000",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "Messaad",
+      "ar": "مسعد"
+    },
+    "wikiDataId": "Q131588980",
+    "population": null
+  },
+  {
+    "id": 5899,
+    "name": "Ksar El Boukhari",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "67",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "قصر البخاري",
+    "latitude": "35.88555556",
+    "longitude": "2.75083333",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "Ksar El Boukhari",
+      "ar": "قصر البخاري"
+    },
+    "wikiDataId": "Q136956696",
+    "population": null
+  },
+  {
+    "id": 5900,
+    "name": "Bou Saâda",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "68",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "بوسعادة",
+    "latitude": "35.20833333",
+    "longitude": "4.17388889",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "Bou Saâda",
+      "ar": "بوسعادة"
+    },
+    "wikiDataId": "Q131925452",
+    "population": null
+  },
+  {
+    "id": 5901,
+    "name": "El Abiodh Sidi Cheikh",
+    "country_id": 4,
+    "country_code": "DZ",
+    "fips_code": null,
+    "iso2": "69",
+    "iso3166_2": null,
+    "type": "province",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "الأبيض سيدي الشيخ",
+    "latitude": "32.89861111",
+    "longitude": "0.54444444",
+    "timezone": "Africa/Algiers",
+    "translations": {
+      "fr": "El Abiodh Sidi Cheikh",
+      "ar": "الأبيض سيدي الشيخ"
+    },
+    "wikiDataId": "Q136956700",
+    "population": null
+  },
+  {
+    "id": 5902,
+    "name": "Eastern Denmark",
+    "country_id": 59,
+    "country_code": "DK",
+    "fips_code": null,
+    "iso2": "86",
+    "iso3166_2": null,
+    "type": "region",
+    "type_local": null,
+    "level": 1,
+    "parent_id": null,
+    "native": "Region Østdanmark",
+    "latitude": "55.43790871",
+    "longitude": "11.55898119",
+    "timezone": "Europe/Copenhagen",
+    "translations": {
+      "ko": "동덴마크 지역",
+      "de": "Region Østdanmark",
+      "fr": "Danemark de l'Est",
+      "it": "Danimarca Orientale",
+      "ru": "Восточная Дания",
+      "uk": "Східна Данія"
+    },
+    "wikiDataId": "Q131281582",
     "population": null
   }
 ]

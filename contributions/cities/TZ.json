@@ -453,8 +453,8 @@
   {
     "id": 109053,
     "name": "Bukonyo",
-    "state_id": 1468,
-    "state_code": "13",
+    "state_id": 1479,
+    "state_code": "18",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -7746,8 +7746,8 @@
   {
     "id": 109236,
     "name": "Nakatunguru",
-    "state_id": 1468,
-    "state_code": "13",
+    "state_id": 1479,
+    "state_code": "18",
     "country_id": 218,
     "country_code": "TZ",
     "type": "city",
@@ -12515,7 +12515,10 @@
       "hi": "एन्ज़ेगा",
       "ar": "نزيغا"
     },
-    "wikiDataId": "Q25932601"
+    "wikiDataId": "Q25932601",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 230326,
@@ -12536,7 +12539,10 @@
       "de": "Sengerema",
       "pl": "Sengerema"
     },
-    "wikiDataId": "Q56855942"
+    "wikiDataId": "Q56855942",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 230327,
@@ -12553,7 +12559,10 @@
     "native": "Tarime",
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {},
-    "wikiDataId": "Q49368826"
+    "wikiDataId": "Q49368826",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231152,
@@ -12569,7 +12578,10 @@
     "longitude": "37.15000000",
     "native": "Bomang'ombe",
     "timezone": "Africa/Dar_es_Salaam",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231153,
@@ -12586,7 +12598,10 @@
     "native": "Igunga",
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {},
-    "wikiDataId": "Q49354354"
+    "wikiDataId": "Q49354354",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231154,
@@ -12607,7 +12622,10 @@
       "de": "Igurusi",
       "it": "Igurusi"
     },
-    "wikiDataId": "Q11048426"
+    "wikiDataId": "Q11048426",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231155,
@@ -12623,7 +12641,10 @@
     "longitude": "36.64657000",
     "native": "Kibaigwa",
     "timezone": "Africa/Dar_es_Salaam",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231156,
@@ -12646,7 +12667,10 @@
       "ja": "キルワ・マソコ",
       "hi": "किलवा मासोको"
     },
-    "wikiDataId": "Q1021534"
+    "wikiDataId": "Q1021534",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231157,
@@ -12662,7 +12686,10 @@
     "longitude": "33.44619000",
     "native": "Magu",
     "timezone": "Africa/Dar_es_Salaam",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231158,
@@ -12678,7 +12705,10 @@
     "longitude": "33.15000000",
     "native": "Makongolosi",
     "timezone": "Africa/Dar_es_Salaam",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231159,
@@ -12700,7 +12730,10 @@
       "fr": "Mutukula",
       "it": "Mutukula"
     },
-    "wikiDataId": "Q6944217"
+    "wikiDataId": "Q6944217",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231160,
@@ -12716,7 +12749,10 @@
     "longitude": "34.31513000",
     "native": "Mwanhuzi",
     "timezone": "Africa/Dar_es_Salaam",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231161,
@@ -12737,7 +12773,10 @@
       "de": "Rujewa",
       "it": "Rujewa"
     },
-    "wikiDataId": "Q7378832"
+    "wikiDataId": "Q7378832",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231162,
@@ -12757,7 +12796,10 @@
       "nl": "Shirati",
       "de": "Shirati"
     },
-    "wikiDataId": "Q7498304"
+    "wikiDataId": "Q7498304",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231163,
@@ -12773,7 +12815,10 @@
     "longitude": "37.56416000",
     "native": "Tarakea",
     "timezone": "Africa/Dar_es_Salaam",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231164,
@@ -12799,7 +12844,10 @@
       "hi": "तुंदुरू",
       "ar": "توندورو"
     },
-    "wikiDataId": "Q1514015"
+    "wikiDataId": "Q1514015",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231165,
@@ -12816,7 +12864,10 @@
     "native": "Urambo",
     "timezone": "Africa/Dar_es_Salaam",
     "translations": {},
-    "wikiDataId": "Q49369712"
+    "wikiDataId": "Q49369712",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231166,
@@ -12835,6 +12886,353 @@
     "translations": {
       "nl": "Usangi"
     },
-    "wikiDataId": "Q20746339"
+    "wikiDataId": "Q20746339",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
+  },
+  {
+    "id": 241678,
+    "name": "Kondoa",
+    "state_id": 1466,
+    "state_code": "03",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "municipality",
+    "type_local": "Halmashauri ya Mji",
+    "level": 2,
+    "parent_id": null,
+    "latitude": "-4.90000000",
+    "longitude": "35.78333000",
+    "native": "Kondoa",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {
+      "nl": "Kondoa"
+    },
+    "wikiDataId": "Q35699139"
+  },
+  {
+    "id": 249797,
+    "name": "Bahi",
+    "state_id": 1466,
+    "state_code": "03",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-5.98304000",
+    "longitude": "35.31590000",
+    "native": "Bahi",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 249798,
+    "name": "Chunya",
+    "state_id": 4955,
+    "state_code": "14",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-8.53333000",
+    "longitude": "33.41667000",
+    "native": "Chunya",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 249799,
+    "name": "Kayanga",
+    "state_id": 1465,
+    "state_code": "05",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-1.53306000",
+    "longitude": "31.15500000",
+    "native": "Kayanga",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 249800,
+    "name": "Kharumwa",
+    "state_id": 1481,
+    "state_code": "27",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-3.20000000",
+    "longitude": "32.65000000",
+    "native": "Kharumwa",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 249801,
+    "name": "Kilolo",
+    "state_id": 1489,
+    "state_code": "04",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-8.00000000",
+    "longitude": "35.85000000",
+    "native": "Kilolo",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 249802,
+    "name": "Kyerwa",
+    "state_id": 1465,
+    "state_code": "05",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-1.36889000",
+    "longitude": "30.77167000",
+    "native": "Kyerwa",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 249803,
+    "name": "Mangaka",
+    "state_id": 1476,
+    "state_code": "17",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-10.93333000",
+    "longitude": "38.40000000",
+    "native": "Mangaka",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 249804,
+    "name": "Muleba",
+    "state_id": 1465,
+    "state_code": "05",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-1.83972000",
+    "longitude": "31.65444000",
+    "native": "Muleba",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {
+      "nl": "Muleba"
+    },
+    "wikiDataId": "Q35735582"
+  },
+  {
+    "id": 249805,
+    "name": "Namtumbo",
+    "state_id": 1486,
+    "state_code": "21",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-10.46642000",
+    "longitude": "36.13009000",
+    "native": "Namtumbo",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 249806,
+    "name": "Nduguti",
+    "state_id": 1474,
+    "state_code": "23",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-4.30000000",
+    "longitude": "34.70000000",
+    "native": "Nduguti",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {
+      "nl": "Nduguti",
+      "de": "Nduguti",
+      "it": "Nduguti"
+    },
+    "wikiDataId": "Q15261342"
+  },
+  {
+    "id": 249807,
+    "name": "Songe",
+    "state_id": 1487,
+    "state_code": "25",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-5.58333000",
+    "longitude": "37.35000000",
+    "native": "Songe",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 251639,
+    "name": "Dumila",
+    "state_id": 1470,
+    "state_code": "16",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-6.38395000",
+    "longitude": "37.34331000",
+    "native": "Dumila",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 251640,
+    "name": "Kisesa",
+    "state_id": 1479,
+    "state_code": "18",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-2.55000000",
+    "longitude": "33.03333000",
+    "native": "Kisesa",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 251641,
+    "name": "Mafinga, Mufindi",
+    "state_id": 1489,
+    "state_code": "04",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-8.30019000",
+    "longitude": "35.29366000",
+    "native": "Mafinga",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 251642,
+    "name": "Mkuranga",
+    "state_id": 1485,
+    "state_code": "19",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-7.11799000",
+    "longitude": "39.20782000",
+    "native": "Mkuranga",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {
+      "nl": "Mkuranga"
+    },
+    "wikiDataId": "Q35731220"
+  },
+  {
+    "id": 251643,
+    "name": "Mombo",
+    "state_id": 1487,
+    "state_code": "25",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-4.88333000",
+    "longitude": "38.28333000",
+    "native": "Mombo",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 252520,
+    "name": "Bububu",
+    "state_id": 1475,
+    "state_code": "15",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-6.10000000",
+    "longitude": "39.21667000",
+    "native": "Bububu",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {
+      "nl": "Bububu",
+      "de": "Bububu",
+      "fr": "Bububu",
+      "ja": "ブブブ",
+      "it": "Bububu",
+      "ru": "Бубубу",
+      "hi": "बुबुबू"
+    },
+    "wikiDataId": "Q985415"
+  },
+  {
+    "id": 252521,
+    "name": "Ndungu",
+    "state_id": 1467,
+    "state_code": "09",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-4.36667000",
+    "longitude": "38.05000000",
+    "native": "Ndungu",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
+  },
+  {
+    "id": 252522,
+    "name": "Ulenje",
+    "state_id": 4955,
+    "state_code": "14",
+    "country_id": 218,
+    "country_code": "TZ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "-8.93333000",
+    "longitude": "33.68333000",
+    "native": "Ulenje",
+    "timezone": "Africa/Dar_es_Salaam",
+    "translations": {}
   }
 ]

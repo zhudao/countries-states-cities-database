@@ -216,7 +216,7 @@
     "parent_id": null,
     "latitude": "36.86012000",
     "longitude": "10.19337000",
-    "native": "أريانا",
+    "native": "أريانة",
     "population": 114486,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -238,7 +238,7 @@
       "uk": "Аріана",
       "pl": "Ariana",
       "hi": "एरियाना",
-      "ar": "أريانا"
+      "ar": "أريانة"
     },
     "created_at": "2019-10-06T10:31:09",
     "updated_at": "2025-12-02T14:39:31",
@@ -902,7 +902,7 @@
     "parent_id": null,
     "latitude": "35.23722000",
     "longitude": "11.11500000",
-    "native": "شابة",
+    "native": "الشابة",
     "population": 22227,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -1228,8 +1228,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "36.60490000",
-    "longitude": "8.97020000",
+    "latitude": "36.97616000",
+    "longitude": "9.07845000",
     "native": "نفزا",
     "population": null,
     "timezone": "Africa/Tunis",
@@ -1257,7 +1257,7 @@
     "created_at": "2019-10-06T10:31:09",
     "updated_at": "2025-12-02T16:59:27",
     "flag": 1,
-    "wikiDataId": null
+    "wikiDataId": "Q3177403"
   },
   {
     "id": 106941,
@@ -1394,7 +1394,7 @@
     "parent_id": null,
     "latitude": "33.48485000",
     "longitude": "9.00678000",
-    "native": "الغولاء",
+    "native": "القلعة",
     "population": 7912,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -1763,7 +1763,7 @@
     "parent_id": null,
     "latitude": "36.32045000",
     "longitude": "9.32424000",
-    "native": "غافور",
+    "native": "قعفور",
     "population": 10272,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -1785,7 +1785,7 @@
       "uk": "Гафур",
       "pl": "Gafour",
       "hi": "गफूर",
-      "ar": "غافور"
+      "ar": "قعفور"
     },
     "created_at": "2019-10-06T10:31:09",
     "updated_at": "2025-12-02T14:39:31",
@@ -1927,7 +1927,7 @@
     "parent_id": null,
     "latitude": "34.79117000",
     "longitude": "10.71712000",
-    "native": "غريمدا",
+    "native": "قرمدة",
     "population": 40862,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -1949,7 +1949,7 @@
       "uk": "Гремда",
       "pl": "Gremda",
       "hi": "ग्रेम्डा",
-      "ar": "غريمدا"
+      "ar": "قرمدة"
     },
     "created_at": "2019-10-06T10:31:09",
     "updated_at": "2025-12-02T14:38:56",
@@ -2745,7 +2745,7 @@
     "parent_id": null,
     "latitude": "36.67931000",
     "longitude": "10.29195000",
-    "native": "مورناج",
+    "native": "مرناق",
     "population": 33421,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -2767,7 +2767,7 @@
       "uk": "Морнаг",
       "pl": "Mornag",
       "hi": "मोर्नाग",
-      "ar": "مورناج"
+      "ar": "مرناق"
     },
     "created_at": "2019-10-06T10:31:09",
     "updated_at": "2025-12-02T17:11:50",
@@ -2991,7 +2991,7 @@
     "parent_id": null,
     "latitude": "37.04045000",
     "longitude": "9.66557000",
-    "native": "ماتور",
+    "native": "ماطر",
     "population": 32492,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -3009,11 +3009,10 @@
       "it": "Mateur",
       "zh-CN": "马特乌尔",
       "tr": "Mateur",
-      "ru": "Mateur",
       "uk": "Матер",
       "pl": "Mateur",
       "hi": "माट्यूर",
-      "ar": "ماتور"
+      "ar": "ماطر"
     },
     "created_at": "2019-10-06T10:31:09",
     "updated_at": "2025-12-02T14:39:31",
@@ -3934,7 +3933,7 @@
     "parent_id": null,
     "latitude": "35.89239000",
     "longitude": "10.59434000",
-    "native": "ميناء القنطاوي",
+    "native": "مرسى القنطاوي",
     "population": 6000,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -3956,7 +3955,7 @@
       "uk": "Порт-ель-Кантауї",
       "pl": "Port el Kantaoui",
       "hi": "पोर्ट एल कांताउई",
-      "ar": "ميناء القنطاوي"
+      "ar": "مرسى القنطاوي"
     },
     "created_at": "2019-10-06T10:31:10",
     "updated_at": "2025-12-02T14:38:56",
@@ -4180,7 +4179,7 @@
     "parent_id": null,
     "latitude": "35.75166000",
     "longitude": "10.71109000",
-    "native": "سهلين",
+    "native": "الساحلين",
     "population": 13806,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -4202,7 +4201,7 @@
       "uk": "Сахлін",
       "pl": "Sahline",
       "hi": "साहलाइन",
-      "ar": "سهلين"
+      "ar": "الساحلين"
     },
     "created_at": "2019-10-06T10:31:10",
     "updated_at": "2025-12-02T14:38:56",
@@ -5121,8 +5120,8 @@
     "type": "city",
     "level": null,
     "parent_id": null,
-    "latitude": "36.50140000",
-    "longitude": "9.66640000",
+    "latitude": "36.55130000",
+    "longitude": "9.44307000",
     "native": "تستور",
     "population": 13397,
     "timezone": "Africa/Tunis",
@@ -5205,7 +5204,7 @@
     "parent_id": null,
     "latitude": "35.63544000",
     "longitude": "10.82732000",
-    "native": "توزا",
+    "native": "طوزة",
     "population": 7236,
     "timezone": "Africa/Tunis",
     "translations": {
@@ -5215,7 +5214,6 @@
       "pt": "Touza",
       "nl": "Touza",
       "hr": "Touza",
-      "fa": "توزا",
       "de": "Touza",
       "es": "Touza",
       "fr": "Touza",
@@ -5227,7 +5225,7 @@
       "uk": "Тоуза",
       "pl": "Touza",
       "hi": "तौज़ा",
-      "ar": "توزا"
+      "ar": "طوزة"
     },
     "created_at": "2019-10-06T10:31:10",
     "updated_at": "2025-12-02T14:38:56",
@@ -6798,7 +6796,10 @@
       "hi": "अल मुरूज",
       "ar": "المروج"
     },
-    "wikiDataId": "Q2536406"
+    "wikiDataId": "Q2536406",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 230320,
@@ -6814,7 +6815,10 @@
     "longitude": "10.80617000",
     "native": null,
     "timezone": "Africa/Tunis",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 230321,
@@ -6840,7 +6844,10 @@
       "pl": "Sakijat az-Zajt",
       "ar": "ساقية الزيت"
     },
-    "wikiDataId": "Q3100259"
+    "wikiDataId": "Q3100259",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 230322,
@@ -6867,7 +6874,10 @@
       "hi": "सीदी हसीन",
       "ar": "سيدي حسين"
     },
-    "wikiDataId": "Q3129751"
+    "wikiDataId": "Q3129751",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231138,
@@ -6897,7 +6907,10 @@
       "pl": "Adżim",
       "ar": "أجيم"
     },
-    "wikiDataId": "Q979167"
+    "wikiDataId": "Q979167",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231139,
@@ -6924,7 +6937,10 @@
       "pl": "Ad-Dahmani",
       "ar": "الدهماني"
     },
-    "wikiDataId": "Q3011977"
+    "wikiDataId": "Q3011977",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231140,
@@ -6950,7 +6966,10 @@
       "pl": "Al-Dżudajda",
       "ar": "الجديدة"
     },
-    "wikiDataId": "Q3032873"
+    "wikiDataId": "Q3032873",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231141,
@@ -6978,7 +6997,10 @@
       "pl": "Firijana",
       "ar": "فريانة"
     },
-    "wikiDataId": "Q606165"
+    "wikiDataId": "Q606165",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231142,
@@ -7004,7 +7026,10 @@
       "pl": "Ghannusz",
       "ar": "غنوش"
     },
-    "wikiDataId": "Q3100723"
+    "wikiDataId": "Q3100723",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231143,
@@ -7033,7 +7058,10 @@
       "hi": "ग़ारदिमाऊ",
       "ar": "غار الدماء"
     },
-    "wikiDataId": "Q1521438"
+    "wikiDataId": "Q1521438",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231144,
@@ -7058,7 +7086,10 @@
       "pl": "Al-Kalat as-Saghira",
       "ar": "القلعة الصغرى"
     },
-    "wikiDataId": "Q3175058"
+    "wikiDataId": "Q3175058",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231145,
@@ -7087,7 +7118,10 @@
       "pl": "Al-Mahras",
       "ar": "المحرس"
     },
-    "wikiDataId": "Q3176075"
+    "wikiDataId": "Q3176075",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231146,
@@ -7112,7 +7146,10 @@
       "pl": "Marit",
       "ar": "مارث"
     },
-    "wikiDataId": "Q3105874"
+    "wikiDataId": "Q3105874",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231147,
@@ -7138,7 +7175,10 @@
       "pl": "Umm al-Arais",
       "ar": "أم العرائس"
     },
-    "wikiDataId": "Q642846"
+    "wikiDataId": "Q642846",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231148,
@@ -7165,7 +7205,10 @@
       "hi": "मेतविया",
       "ar": "المطوية"
     },
-    "wikiDataId": "Q3127824"
+    "wikiDataId": "Q3127824",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231149,
@@ -7191,7 +7234,10 @@
       "pl": "Ras al-Dżabal",
       "ar": "رأس الجبل"
     },
-    "wikiDataId": "Q3174932"
+    "wikiDataId": "Q3174932",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231150,
@@ -7223,7 +7269,10 @@
       "pl": "Subajtila",
       "ar": "سبيطلة"
     },
-    "wikiDataId": "Q6471038"
+    "wikiDataId": "Q6471038",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231151,
@@ -7249,7 +7298,10 @@
       "pl": "Zaramdin",
       "ar": "زرمدين"
     },
-    "wikiDataId": "Q2600574"
+    "wikiDataId": "Q2600574",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231313,
@@ -7275,7 +7327,10 @@
       "pl": "Bu Mahl al-Bassatin",
       "ar": "بومهل البساتين"
     },
-    "wikiDataId": "Q2911901"
+    "wikiDataId": "Q2911901",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231314,
@@ -7300,7 +7355,10 @@
       "pl": "Dawwar Hajszar",
       "ar": "دوار هيشر"
     },
-    "wikiDataId": "Q3037419"
+    "wikiDataId": "Q3037419",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231315,
@@ -7328,7 +7386,10 @@
       "pl": "Al-Kasr",
       "ar": "القصر"
     },
-    "wikiDataId": "Q2705004"
+    "wikiDataId": "Q2705004",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231316,
@@ -7356,7 +7417,10 @@
       "pl": "Az-Zahra",
       "ar": "الزهراء"
     },
-    "wikiDataId": "Q3062876"
+    "wikiDataId": "Q3062876",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231317,
@@ -7381,7 +7445,10 @@
       "pl": "Fuszana",
       "ar": "فوشانة"
     },
-    "wikiDataId": "Q3079830"
+    "wikiDataId": "Q3079830",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231318,
@@ -7409,7 +7476,10 @@
       "pl": "Al-Kala al-Kubra",
       "ar": "القلعة الكبرى"
     },
-    "wikiDataId": "Q2718742"
+    "wikiDataId": "Q2718742",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231319,
@@ -7442,7 +7512,10 @@
       "hi": "ल बार्दो",
       "ar": "باردو"
     },
-    "wikiDataId": "Q27263"
+    "wikiDataId": "Q27263",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231320,
@@ -7470,7 +7543,10 @@
       "hi": "ल क्रम",
       "ar": "الكرم"
     },
-    "wikiDataId": "Q2536593"
+    "wikiDataId": "Q2536593",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231321,
@@ -7498,7 +7574,10 @@
       "pl": "Al-Muknin",
       "ar": "المكنين"
     },
-    "wikiDataId": "Q2718752"
+    "wikiDataId": "Q2718752",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231322,
@@ -7524,7 +7603,10 @@
       "pl": "Taburba",
       "ar": "طبربة"
     },
-    "wikiDataId": "Q3099155"
+    "wikiDataId": "Q3099155",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
   },
   {
     "id": 231323,
@@ -7552,6 +7634,882 @@
       "pl": "Tabulba",
       "ar": "طبلبة"
     },
-    "wikiDataId": "Q2400416"
+    "wikiDataId": "Q2400416",
+    "created_at": "2026-12-30T14:31:35",
+    "updated_at": "2026-12-30T14:31:35",
+    "flag": 1
+  },
+  {
+    "id": 249759,
+    "name": "Aïn Draham",
+    "state_id": 2552,
+    "state_code": "32",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.77873000",
+    "longitude": "8.68735000",
+    "native": "عين دراهم",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249760,
+    "name": "Belkhir",
+    "state_id": 2556,
+    "state_code": "71",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.27418000",
+    "longitude": "9.39107000",
+    "native": "بلخير",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249761,
+    "name": "Bir Lahmar",
+    "state_id": 2559,
+    "state_code": "83",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "33.17870000",
+    "longitude": "10.44210000",
+    "native": "بئر الأحمر",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "pt": "Bir Lahmar",
+      "nl": "Bir Lahmar",
+      "fa": "بئر الاحمر",
+      "fr": "Bir Lahmar",
+      "it": "Bir Lahmar",
+      "uk": "Беер-ель-Ахмар",
+      "ar": "بئر الأحمر"
+    },
+    "wikiDataId": "Q2573446"
+  },
+  {
+    "id": 249762,
+    "name": "Bir Mcherga",
+    "state_id": 2565,
+    "state_code": "22",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.51815000",
+    "longitude": "9.95792000",
+    "native": "بئر مشارڨة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249763,
+    "name": "Bou Merdès",
+    "state_id": 2568,
+    "state_code": "53",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.45716000",
+    "longitude": "10.72809000",
+    "native": "بو مرداس",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249764,
+    "name": "Bouficha",
+    "state_id": 2571,
+    "state_code": "51",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.30031000",
+    "longitude": "10.45480000",
+    "native": "بوفيشة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249765,
+    "name": "Dehiba",
+    "state_id": 2559,
+    "state_code": "83",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "32.00799000",
+    "longitude": "10.70135000",
+    "native": "ذهيبة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249766,
+    "name": "El Ala",
+    "state_id": 2564,
+    "state_code": "41",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.61384000",
+    "longitude": "9.56256000",
+    "native": "العلا",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249767,
+    "name": "El Amra",
+    "state_id": 2557,
+    "state_code": "61",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.98308000",
+    "longitude": "10.89604000",
+    "native": "العامرة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249768,
+    "name": "El Aroussa",
+    "state_id": 2563,
+    "state_code": "34",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.38333000",
+    "longitude": "9.45000000",
+    "native": "العروسة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249769,
+    "name": "El Ayoun",
+    "state_id": 2570,
+    "state_code": "42",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.54149000",
+    "longitude": "8.88461000",
+    "native": "العيون",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "nl": "El Ayoun",
+      "fr": "El Ayoun",
+      "ru": "Эль-Аюн",
+      "hi": "एल अयून",
+      "ar": "العيون"
+    },
+    "wikiDataId": "Q3049722"
+  },
+  {
+    "id": 249770,
+    "name": "El Faouar",
+    "state_id": 2562,
+    "state_code": "73",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "33.35424000",
+    "longitude": "8.67435000",
+    "native": "الفوار",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249771,
+    "name": "El Guetar",
+    "state_id": 2556,
+    "state_code": "71",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.33628000",
+    "longitude": "8.94964000",
+    "native": "القطار",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249772,
+    "name": "El Hencha",
+    "state_id": 2557,
+    "state_code": "61",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.12226000",
+    "longitude": "10.74219000",
+    "native": "الحنشة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249773,
+    "name": "Enfidha",
+    "state_id": 2571,
+    "state_code": "51",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.13528000",
+    "longitude": "10.38083000",
+    "native": "النفيضة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249774,
+    "name": "Foussana",
+    "state_id": 2570,
+    "state_code": "42",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.35000000",
+    "longitude": "8.61667000",
+    "native": "فوسانة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249775,
+    "name": "Ghraiba",
+    "state_id": 2557,
+    "state_code": "61",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.49555000",
+    "longitude": "10.21113000",
+    "native": "الغريبة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249776,
+    "name": "Hajeb El Ayoun",
+    "state_id": 2564,
+    "state_code": "41",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.39564000",
+    "longitude": "9.54380000",
+    "native": "حاجب العيون",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249777,
+    "name": "Hammam El Ghezaz",
+    "state_id": 5116,
+    "state_code": "21",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.87483000",
+    "longitude": "11.10837000",
+    "native": "حمام الأغزاز",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249778,
+    "name": "Haïdra",
+    "state_id": 2570,
+    "state_code": "42",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.56626000",
+    "longitude": "8.44412000",
+    "native": "حيدرة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249779,
+    "name": "Hbira",
+    "state_id": 2568,
+    "state_code": "53",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.16815000",
+    "longitude": "10.22933000",
+    "native": "هبيرة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249780,
+    "name": "Jedelienne",
+    "state_id": 2570,
+    "state_code": "42",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.59316000",
+    "longitude": "9.05987000",
+    "native": "جدليان",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249781,
+    "name": "Jerissa",
+    "state_id": 2561,
+    "state_code": "33",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.84509000",
+    "longitude": "8.63028000",
+    "native": "الجريصة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249782,
+    "name": "Kalâat Khasba",
+    "state_id": 2561,
+    "state_code": "33",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.66259000",
+    "longitude": "8.58577000",
+    "native": "القلعة الخصباء",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249783,
+    "name": "Kondar",
+    "state_id": 2571,
+    "state_code": "51",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.93265000",
+    "longitude": "10.30234000",
+    "native": "كندار",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249784,
+    "name": "Majel Bel Abbès",
+    "state_id": 2570,
+    "state_code": "42",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.74917000",
+    "longitude": "8.51694000",
+    "native": "ماجل بالعباس",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249785,
+    "name": "Mdhila",
+    "state_id": 2556,
+    "state_code": "71",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.25101000",
+    "longitude": "8.74704000",
+    "native": "المظيلة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249786,
+    "name": "Meknassy",
+    "state_id": 2567,
+    "state_code": "43",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.60433000",
+    "longitude": "9.60815000",
+    "native": "المكناسي",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249787,
+    "name": "Menzel Bouzaiane",
+    "state_id": 2567,
+    "state_code": "43",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.57320000",
+    "longitude": "9.42567000",
+    "native": "منزل بوزيان",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249788,
+    "name": "Menzel Chaker",
+    "state_id": 2557,
+    "state_code": "61",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.96472000",
+    "longitude": "10.36944000",
+    "native": "منزل شاكر",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249789,
+    "name": "Nasrallah",
+    "state_id": 2564,
+    "state_code": "41",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.35609000",
+    "longitude": "9.83071000",
+    "native": "نصر الله",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249790,
+    "name": "Nouvelle Matmata",
+    "state_id": 2558,
+    "state_code": "81",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "33.63000000",
+    "longitude": "10.06000000",
+    "native": "مطماطة الجديدة",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249791,
+    "name": "Oueslatia",
+    "state_id": 2564,
+    "state_code": "41",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.84778000",
+    "longitude": "9.58944000",
+    "native": "الوسلاتية",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249792,
+    "name": "Remla",
+    "state_id": 2557,
+    "state_code": "61",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.71083000",
+    "longitude": "11.19444000",
+    "native": "الرملة",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "nl": "Remla",
+      "fa": "رمله",
+      "de": "Remla",
+      "es": "Remla",
+      "fr": "Remla",
+      "uk": "Ремла",
+      "ar": "رملة"
+    },
+    "wikiDataId": "Q11833751"
+  },
+  {
+    "id": 249793,
+    "name": "Sidi Aïch",
+    "state_id": 2556,
+    "state_code": "71",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.73263000",
+    "longitude": "8.78276000",
+    "native": "سيدي عيش",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249794,
+    "name": "Souassi",
+    "state_id": 2568,
+    "state_code": "53",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.34325000",
+    "longitude": "10.54745000",
+    "native": "السواسي",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249795,
+    "name": "Souk Jedid",
+    "state_id": 2567,
+    "state_code": "43",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.94181000",
+    "longitude": "9.56508000",
+    "native": "سوق الجديد",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 249796,
+    "name": "Souk Lahad",
+    "state_id": 2562,
+    "state_code": "73",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "33.77579000",
+    "longitude": "8.85992000",
+    "native": "سوق الأحد",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 252513,
+    "name": "Aousja",
+    "state_id": 2551,
+    "state_code": "23",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "37.14130000",
+    "longitude": "10.10174000",
+    "native": null,
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "nl": "Aousja",
+      "fa": "عوسجه",
+      "de": "Aousja",
+      "fr": "Aousja",
+      "it": "Aousja",
+      "uk": "Аусджа",
+      "ar": "عوسجة"
+    },
+    "wikiDataId": "Q2737483"
+  },
+  {
+    "id": 252514,
+    "name": "Kalaat es Senam",
+    "state_id": 2561,
+    "state_code": "33",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.76819000",
+    "longitude": "8.34234000",
+    "native": "قلعة سنان",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "fa": "قلعه سنان",
+      "uk": "Каляат-Сенан",
+      "ar": "قلعة سنان"
+    },
+    "wikiDataId": "Q3100254"
+  },
+  {
+    "id": 252515,
+    "name": "Kerker",
+    "state_id": 2568,
+    "state_code": "53",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.48160000",
+    "longitude": "10.64215000",
+    "native": "كركر",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "nl": "Kerker",
+      "fa": "کرکر",
+      "de": "Kerker",
+      "fr": "Kerker",
+      "tr": "Kerker",
+      "uk": "Керкер",
+      "ar": "كركر"
+    },
+    "wikiDataId": "Q2742252"
+  },
+  {
+    "id": 252516,
+    "name": "Messaadine",
+    "state_id": 2571,
+    "state_code": "51",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.76444000",
+    "longitude": "10.59694000",
+    "native": "المسعدين",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "fa": "المسعدین",
+      "fr": "Messaadine",
+      "ja": "メサーディン",
+      "uk": "Мессаадін",
+      "ar": "المسعدين"
+    },
+    "wikiDataId": "Q3306961"
+  },
+  {
+    "id": 252517,
+    "name": "Sidi Ali Ben Aoun",
+    "state_id": 2567,
+    "state_code": "43",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.85261000",
+    "longitude": "9.14391000",
+    "native": "سيدي علي بن عون",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "nl": "Sidi Ali Ben Aoun",
+      "fa": "سیدی علی بن عون",
+      "de": "Sidi Ali Ben Aoun",
+      "fr": "Sidi Ali Ben Aoun",
+      "zh-CN": "西迪阿里本奥恩",
+      "uk": "Сіді-Алі-Бен-Аун",
+      "ar": "سيدي علي بن عون"
+    },
+    "wikiDataId": "Q3108087"
+  },
+  {
+    "id": 252518,
+    "name": "Sidi Amor Bou Hajla",
+    "state_id": 2564,
+    "state_code": "41",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "35.39742000",
+    "longitude": "10.04770000",
+    "native": null,
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 252519,
+    "name": "Zarat",
+    "state_id": 2558,
+    "state_code": "81",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "33.66655000",
+    "longitude": "10.34896000",
+    "native": "الزرات",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "fa": "الزارات",
+      "de": "Zarat",
+      "fr": "Zarat",
+      "uk": "Зарат",
+      "ar": "الزارات"
+    },
+    "wikiDataId": "Q3574841"
+  },
+  {
+    "id": 253091,
+    "name": "Bou Salem",
+    "state_id": 2552,
+    "state_code": "32",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.60732000",
+    "longitude": "8.96981000",
+    "native": "بوسالم",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "nl": "Bou Salem",
+      "fa": "بوسالم",
+      "de": "Bou Salem",
+      "fr": "Bou Salem",
+      "it": "Bou Salem",
+      "ru": "Бу-Салем",
+      "uk": "Бу Салем",
+      "ar": "بوسالم"
+    },
+    "wikiDataId": "Q2911912"
+  },
+  {
+    "id": 253092,
+    "name": "Mégrine",
+    "state_id": 2566,
+    "state_code": "13",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "36.76917000",
+    "longitude": "10.23639000",
+    "native": "مقرين",
+    "timezone": "Africa/Tunis",
+    "translations": {
+      "fa": "مقرین",
+      "de": "Mégrine",
+      "fr": "Mégrine",
+      "it": "Mégrine",
+      "uk": "Мекрін",
+      "ar": "مقرين"
+    },
+    "wikiDataId": "Q3142546"
+  },
+  {
+    "id": 253093,
+    "name": "Sidi Boubaker",
+    "state_id": 2556,
+    "state_code": "71",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.66715000",
+    "longitude": "8.46136000",
+    "native": "سيدي بوبكر",
+    "timezone": "Africa/Tunis",
+    "translations": {}
+  },
+  {
+    "id": 253094,
+    "name": "Zannouch",
+    "state_id": 2556,
+    "state_code": "71",
+    "country_id": 224,
+    "country_code": "TN",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "34.46808000",
+    "longitude": "9.05064000",
+    "native": null,
+    "timezone": "Africa/Tunis",
+    "translations": {}
   }
 ]

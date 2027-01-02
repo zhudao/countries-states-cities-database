@@ -162774,3 +162774,1918 @@ All rows are listed in `.github/fixes-docs/ledgers/more_states_v6x.jsonl`.
 **What is still missing.** This list is not complete. I left out every place I was not sure about.
 
 All rows are listed in `.github/fixes-docs/ledgers/near_towns_v6x.jsonl`.
+
+## Algeria's 11 new provinces (algeria_provinces_v6x)
+
+**Algeria has 11 new provinces from 1 January 2027.** That makes 69. Law 26-06 of 4 April 2026 made them from parts of 10 older provinces, which stay.
+
+| id | Province | Number | Taken from | Towns here |
+|---|---|---|---|---|
+| 5891 | Aflou | 59 | Laghouat (1138) | Aflou |
+| 5892 | Barika | 60 | Batna (1142) | Barika |
+| 5893 | El Kantara | 61 | Biskra (1114) | El Kantara |
+| 5894 | Bir El Ater | 62 | Tébessa (1117) | Bir el Ater |
+| 5895 | El Aricha | 63 | Tlemcen (1107) | El Aricha |
+| 5896 | Ksar Chellala | 64 | Tiaret (1106) | Ksar Chellala |
+| 5897 | Aïn Oussera | 65 | Djelfa (1098) | Aïn Oussera, Birine |
+| 5898 | Messaad | 66 | Djelfa (1098) | Messaad |
+| 5899 | Ksar El Boukhari | 67 | Médéa (1109) | Challalat El Adhaoura, Ksar el Boukhari, ’Aïn Boucif |
+| 5900 | Bou Saâda | 68 | M'Sila (1134) | Bou Saâda, ’Aïn el Melh |
+| 5901 | El Abiodh Sidi Cheikh | 69 | El Bayadh (1129) | El Abiodh Sidi Cheikh |
+
+**11 towns move to a new province.** Their ids stay the same. Only the province changes, so a filter by the old province no longer finds them.
+
+**4 towns are new:** Bou Saâda, Challalat El Adhaoura, El Kantara and El Aricha. They have no population yet, because I only store an official count that I may use.
+
+**The codes are Algeria's own numbers, not ISO codes.** I found no ISO 3166-2 code for these provinces, so `iso3166_2` is empty.
+
+**One spelling differs.** The decree writes Aïn Ouessara. I use Aïn Oussera, the usual English spelling and the one our town already has. The French translation keeps the decree's form.
+
+**What I checked.** The law and the decree name every commune of each new province. I compared all our Algerian towns with those lists. The points of the provinces come from Wikidata and mark the place on the map, not the middle of the area.
+
+All rows are listed in `.github/fixes-docs/ledgers/algeria_provinces_v6x.jsonl`.
+
+## Changes of 1 January 2027 in six countries (new_year_2027_v6x)
+
+These places changed on 1 January 2027, and our rows now follow.
+
+**Denmark has one new region in the east.** The Capital Region and Region Zealand became one region. I added it as Eastern Denmark (5902), and its 170 towns and municipalities now belong to it. Their ids stay the same.
+
+**A search by one of the two old regions no longer finds a town.** Please use 5902 instead of 1530 or 1528, or the code 86 instead of 84 or 85. The two old rows stay until version 7, because I don't remove rows between major versions.
+
+**86 is Denmark's own number, not an ISO code.** I found no ISO 3166-2 code for the region, so `iso3166_2` is empty.
+
+**706 Danish postcodes move with them.** Their ids stay the same too.
+
+**55 Danish towns in the new region had no row.** The biggest are Dalby, Kirke Hyllinge, Glumsø, Mogenstrup and Gadstrup.
+
+**6 municipalities have a new name.** Their ids stay the same.
+
+| Id | Country | Until 31 December 2026 | Now |
+|---|---|---|---|
+| 39597 | France | Audierne | Audierne-Esquibien |
+| 40643 | France | Cerdon | Cerdon-du-Loiret |
+| 41821 | France | Fillé | Fillé-sur-Sarthe |
+| 42978 | France | Lamagistère | La Magistère |
+| 44805 | France | Ouistreham | Ouistreham-Riva-Bella |
+| 206128 | Poland | Chełm (rural municipality) | Pokrówka |
+
+The city of Chełm (86027) keeps its name. I keep a translation only where I know the new name in that language. That takes 97 old translations out and replaces 6. Please fall back to `name` where a language is missing.
+
+**6 municipalities are new here.**
+
+| Id | New row | Where | What it is |
+|---|---|---|---|
+| 231333 | Clairval | Bern, Switzerland | made from Reconvilier and Saules |
+| 231334 | La Vallée de Joux | Vaud, Switzerland | made from L'Abbaye, Le Chenit and Le Lieu |
+| 231335 | Mathod-Suscévaz | Vaud, Switzerland | made from Mathod and Suscévaz |
+| 231336 | Unnergoms | Valais, Switzerland | made from Bellwald, Fiesch and Lax |
+| 231396 | Premierfait | Aube, France | had no row; called Prémierfait until 31 December 2026 |
+| 231397 | Saint-Sylvain-en-Delles | Calvados, France | made from Saint-Sylvain and Le Bû-sur-Rouvres |
+
+The rows of the old municipalities stay until version 7, so Reconvilier and Clairval, for example, stand side by side until then.
+
+**11 Polish villages became towns:** Choceń, Czudec, Kazimierz Biskupi, Milejów, Rzekuń, Wielopole Skrzyńskie, Żołynia, Gorzyce, Mielnik, Filipów and Kobyla Góra. The 11 municipalities around them are now urban-rural ones (gmina miejsko-wiejska). A twelfth new town, Bakałarzewo, has no row yet.
+
+**7 Dutch places now belong to Hilversum:** Kortenhoef, Nieuw-Loosdrecht, 's-Graveland, Ankeveen, Breukeleveen, Loosdrecht and Nederhorst den Berg. Their old municipality Wijdemeren became part of it.
+
+**4 Algerian towns had no row:** Aïn Fekka, Boughezoul, El Hamel and Had Sahary. They lie in the new provinces Aïn Oussera, Bou Saâda and Ksar El Boukhari.
+
+**None of the new rows has a population yet.** This change is only about the list of places.
+
+**What I checked.** Every moved Danish place lies inside one of the two old regions, and every new Danish town inside its municipality. Each merged municipality has its point inside one of the municipalities it was made from. I couldn't open the French decree and order themselves, so those names come from press reports. The small island of Christiansø belongs to no Danish municipality. Statistics Denmark counts it in the new region, so I moved it too.
+
+All rows are listed in `.github/fixes-docs/ledgers/new_year_2027_v6x.jsonl`.
+
+## 738 German towns with their population, 347 links and 12 names (german_towns_v6x)
+
+**738 German towns and municipalities are new.** They are the ones with 1,000 people or more in the official register that had no row here, apart from 20 I am not sure about. Weyhe, Isernhagen and Bad Krozingen are the biggest.
+
+| State | New rows | The biggest |
+|---|---|---|
+| Baden-Württemberg | 98 | Bad Krozingen, Pfinztal, Blaustein, Karlsbad, Kernen, Remshalden |
+| Bavaria | 186 | Eckental, Elchingen, Kösching, Adelsdorf (Erlangen-Höchstadt), Karlstein am Main, Großmehring |
+| Brandenburg | 54 | Panketal, Mühlenbecker Land, Fredersdorf-Vogelsdorf, Oberkrämer, Schwielowsee, Schorfheide |
+| Hessen | 90 | Hainburg, Freigericht, Mühltal, Wettenberg, Schöneck, Dautphetal |
+| Lower Saxony | 61 | Weyhe, Isernhagen, Westoverledingen, Rhauderfehn, Saterland, Rosengarten |
+| Mecklenburg-Vorpommern | 39 | Sanitz, Satow, Stavenhagen, Feldberger Seenlandschaft, Schönberg, Loitz (Vorpommern-Greifswald) |
+| North Rhine-Westphalia | 16 | Neunkirchen-Seelscheid, Windeck, Swisttal, Reichshof, Herzebrock-Clarholz, Borchen |
+| Rhineland-Palatinate | 44 | Herxheim bei Landau/Pfalz, Grafschaft, Römerberg, Saulheim, Neustadt (Wied), Buchholz (Westerwald) |
+| Saarland | 2 | Rehlingen-Siersburg, Mandelbachtal |
+| Saxony | 47 | Lauta, Lichtenau, Sehmatal, Bobritzsch-Hilbersdorf, Bad Gottleuba-Berggießhübel, Arnsdorf |
+| Saxony-Anhalt | 30 | Sülzetal, Elsteraue, Elbe-Parey, Falkenstein, Diesdorf (Altmarkkreis Salzwedel), Am Großen Bruch |
+| Schleswig-Holstein | 38 | Ammersbek, Schönberg (Holstein), Marne, Aumühle, Schwedeneck, Steinburg |
+| Thuringia | 33 | Geratal, Föritztal, Grammetal, Unstrut-Hainich, Wutha-Farnroda, Ilmtal-Weinstraße |
+
+**Each has its official count of 31 December 2025.** It comes from the same register and covers the whole municipality, so `population_year` is 2025. Each town has its own Wikidata item, and together they carry 10,427 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. 72 names carry an addition in brackets, mostly the district, because another place in the same state has the same name or because the official name has it.
+
+**The village and the municipality can now be two rows.** Klingenstein is a part of Blaustein, for example, and both are here. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**34 German villages lose a number that was not theirs.** They share their name and state with one of the new towns, which stands somewhere else. In 33 of them the number fits the town and not the village. The number of Pöhl is higher than that of the whole municipality around it, and I could not find out whose it was. The biggest numbers were Adelsdorf (23481, 7,245), Pöhl (28414, 7,095), Reichertshausen (28548, 5,200), Eckersdorf (24850, 5,064), Loitz (27140, 4,254) and Lichtenau (27077, 3,741). The field is empty now, because an empty field is better than the number of another place. The village itself stays, with its id and its point. 6 more villages with such a name keep their number, because I could not tell whose it is, and Leiferde (27018) keeps its own.
+
+**347 German rows have the right Wikidata link.** 80 of them had none. The others mostly pointed to a copy made in bulk, without an article or a register number. The new link is the entry that carries the municipality's own register number.
+
+**Ten German names are corrected.** Alterhofen is now Aiterhofen (23618). Boll is now Bad Boll (24223). Chostlarn is now Kößlarn (24536). Fraueneuharting is now Frauenneuharting (25228). Goel is now Göhl (25527). Haldensleben I is now Haldensleben (25846). Heinböckel is now Heinbockel (26012). Luftkurort Arendsee is now Arendsee (27168). Ostseebad Zinnowitz is now Zinnowitz (28175). Röhrsen is now Rohrsen (28783). The ids stay the same, so match on the id and not on the old name.
+
+**Two towns added on 30 December now have their present name.** Jalalabad in Shahjahanpur district, India (231271), is now Parashurampuri, as the state notified on 6 July 2026. Soledad in Anzoátegui, Venezuela (231327), is now Ciudad Orinoco, the name in the state law of 2022. India's official directory still had the old name on 24 December 2026.
+
+**How I checked them.** The names, kinds and districts come from the register of 30 September 2026. Every new point lies inside the town's own official border of 1 January 2026. 44 rows we already had lie inside those borders. I looked at each one, and none is the same municipality.
+
+**What is still missing.** Germany has about 3,600 more municipalities with fewer than 1,000 people that have no row. The 20 bigger ones I left out may already be here under another name or at a wrong point.
+
+All rows are listed in `.github/fixes-docs/ledgers/german_towns_v6x.jsonl`.
+
+## 816 Swiss and Austrian towns and two names (alpine_towns_v6x)
+
+**816 Swiss and Austrian towns and municipalities are new**, 517 in Switzerland and 299 in Austria. They are the ones with 1,000 people or more that had no row here, apart from three Austrian ones I am not sure about and two Swiss ones that end on 1 January 2027. Rapperswil-Jona, Martigny and Glarus Nord are the biggest in Switzerland, Wals-Siezenheim, Gratwein-Straßengel and Seiersberg-Pirka in Austria.
+
+Switzerland:
+
+| State | New rows | The biggest |
+|---|---|---|
+| Aargau | 67 | Zurzach; Fislisbach; Möriken-Wildegg; Zufikon; Rudolfstetten-Friedlisberg; Döttingen |
+| Appenzell Ausserrhoden | 3 | Wolfhalden; Stein; Lutzenberg |
+| Appenzell Innerrhoden | 2 | Schwende-Rüte; Schlatt-Haslen |
+| Basel-Land | 8 | Biel-Benken; Niederdorf; Ziefen; Duggingen; Lupsingen; Thürnen |
+| Bern | 54 | Ostermundigen; Ittigen; Schwarzenburg; Urtenen-Schönbühl; Neuenegg; Bremgarten bei Bern |
+| Fribourg | 55 | Estavayer; Gibloux; Belmont-Broye; Wünnewil-Flamatt; Courtepin; Gurmels |
+| Geneva | 12 | Collonge-Bellerive; Cologny; Pregny-Chambésy; Perly-Certoux; Genthod; Bardonnex |
+| Glarus | 2 | Glarus Nord; Glarus Süd |
+| Graubünden | 15 | Klosters; Vaz/Obervaz; Roveredo; Surses; Domleschg; Lumnezia |
+| Jura | 8 | Haute-Sorne; Val Terbi; Develier; Clos du Doubs; Basse-Allaine; La Baroche |
+| Lucerne | 14 | Rothenburg; Escholzmatt-Marbach; Rickenbach; Eschenbach; Rain; Hergiswil bei Willisau |
+| Neuchâtel | 7 | Laténa; Milvignes; La Grande Béroche; Cressier; Rochefort; La Sagne |
+| Nidwalden | 2 | Oberdorf; Ennetmoos |
+| Schaffhausen | 2 | Dörflingen; Gächlingen |
+| Schwyz | 4 | Wangen; Galgenen; Morschach; Lauerz |
+| Solothurn | 35 | Bellach; Dulliken; Kappel; Hofstetten-Flüh; Däniken; Buchegg |
+| St. Gallen | 19 | Rapperswil-Jona; Widnau; Mels; Gaiserwald; Rorschacherberg; Neckertal |
+| Thurgau | 27 | Bischofszell; Kradolf-Schönenberg; Felben-Wellhausen; Bichelsee-Balterswil; Märstetten; Kemmental |
+| Ticino | 38 | Capriasca; Arbedo-Castione; Gambarogno; Collina d'Oro; Paradiso; Monteceneri |
+| Valais | 23 | Martigny; Brig-Glis; Val de Bagnes; Crans-Montana; Nendaz; Noble-Contrée |
+| Vaud | 74 | Blonay – Saint-Légier; Chavannes-près-Renens; Oron; Bourg-en-Lavaux; Saint-Sulpice; Cheseaux-sur-Lausanne |
+| Zug | 3 | Risch-Rotkreuz; Oberägeri; Neuheim |
+| Zürich | 43 | Illnau-Effretikon; Maur; Wangen-Brüttisellen; Zell; Buchs; Lindau |
+
+Austria:
+
+| State | New rows | The biggest |
+|---|---|---|
+| Burgenland | 10 | Großwarasdorf; Draßmarkt; Loipersdorf-Kitzladen; Burgauberg-Neudauberg; Zemendorf-Stöttera; Steinberg-Dörfl |
+| Carinthia | 1 | Afritz am See |
+| Lower Austria | 89 | Zwettl; St. Andrä-Wördern; Fischamend; Wöllersdorf-Steinabrückl; Enzesfeld-Lindabrunn; Ardagger |
+| Salzburg | 7 | Wals-Siezenheim; St. Georgen bei Salzburg; Saalbach-Hinterglemm; Goldegg; Annaberg-Lungötz; Bad Vigaun |
+| Styria | 61 | Gratwein-Straßengel; Seiersberg-Pirka; Premstätten; Sankt Barbara im Mürztal; Raaba-Grambach; Fernitz-Mellach |
+| Tyrol | 8 | Langkampfen; Nußdorf-Debant; Thiersee; Navis; Assling; Sankt Leonhard im Pitztal |
+| Upper Austria | 122 | Wilhering; Lengau; Mauthausen; Helpfau-Uttendorf; Sankt Pantaleon; Aigen-Schlägl |
+| Vorarlberg | 1 | Zwischenwasser |
+
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 9,733 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The village and the municipality can now be two rows.** In 166 of the new municipalities we already had a village or an old part. Rapperswil is a part of Rapperswil-Jona, for example, and both are here. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**The kind follows the place itself.** 9 rows are `city`: the Austrian ones with the title Stadtgemeinde, and the Swiss ones that call themselves Stadt, ville or città. The others are `municipality`, with the local word in `type_local`. The local name is in the language of the municipality.
+
+**Two names are corrected.** Sitten is now Sion (18527), because the capital of Valais speaks French. Sitten stays as its German translation. Puchlkirchen am Trattberg is now Puchkirchen am Trattberg (3094), which was a misspelling. The ids stay the same, so match on the id and not on the old name.
+
+**Three Wikidata items move.** Großlobming (2158), Mitterndorf im Steirischen Salzkammergut (2717) and Schwanberg (3393) are villages. The items they had describe the municipalities around them, Lobmingtal, Bad Mitterndorf and Bad Schwanberg. Those are new rows and have the items now, and the three villages have none.
+
+**How I checked them.** The official names, numbers and districts come from swisstopo and Statistik Austria, and every Wikidata item carries the same official number. Every new point lies inside the municipality's own official border of 1 January 2026.
+
+**What is still missing.** 739 Swiss and Austrian municipalities with fewer than 1,000 people have no row.
+
+All rows are listed in `.github/fixes-docs/ledgers/alpine_towns_v6x.jsonl`.
+
+## 1,792 towns in France, Czechia and Belgium and three names (western_towns_v6x)
+
+**1,792 towns and municipalities in France, Czechia and Belgium are new**, 1,386 in France, 325 in Czechia and 81 in Belgium. In France and Czechia they are the ones with 1,000 people or more that had no row here, apart from five I am not sure about. In Belgium they are all the municipalities that were missing, so each of the 565 now has a row. The biggest are Bonsecours, Plouhinec and Le Vigan in France, Brumov-Bylnice, Chýně and Těrlicko in Czechia, and Beveren-Kruibeke-Zwijndrecht, Evere and Tongeren-Borgloon in Belgium.
+
+Belgium:
+
+| Province or region | New rows | The biggest |
+|---|---|---|
+| Antwerp | 3 | Puurs-Sint-Amands; Laakdal; Malle |
+| Brussels-Capital | 2 | Evere; Woluwe-Saint-Pierre |
+| East Flanders | 13 | Beveren-Kruibeke-Zwijndrecht; Merelbeke-Melle; Lievegem; Nazareth-De Pinte; Erpe-Mere; Kruisem |
+| Flemish Brabant | 7 | Pajottegem; Scherpenheuvel-Zichem; Affligem; Roosdaal; Tielt-Winge; Lennik |
+| Hainaut | 16 | Morlanwelz; Comines-Warneton; Fontaine-l'Évêque; Leuze-en-Hainaut; Ham-sur-Heure-Nalinnes; Frasnes-lez-Anvaing |
+| Limburg | 12 | Tongeren-Borgloon; Bilzen-Hoeselt; Heusden-Zolder; Pelt; Houthalen-Helchteren; Tessenderlo-Ham |
+| Liège | 6 | Flémalle; Grâce-Hollogne; Neupré; Saint-Georges-sur-Meuse; Thimister-Clermont; Burg-Reuland |
+| Luxembourg | 2 | Libramont-Chevigny; Habay |
+| Namur | 7 | Sambreville; Jemeppe-sur-Sambre; La Bruyère, Belgium; Fernelmont; Hastière; Viroinval |
+| Walloon Brabant | 7 | Ottignies-Louvain-la-Neuve; Lasne; Rebecq; Orp-Jauche; Chastre; Walhain |
+| West Flanders | 6 | Langemark-Poelkapelle; Heuvelland; Vleteren; Lo-Reninge; Spiere-Helkijn; Mesen |
+
+Czechia:
+
+| District | New rows | The biggest |
+|---|---|---|
+| Benešov | 5 | Chocerady; Olbramovice; Krhanice |
+| Beroun | 9 | Vysoký Újezd; Hlásná Třebaň; Liteň |
+| Blansko | 2 | Drnovice; Olomučany |
+| Brno-venkov | 22 | Újezd u Brna; Mokrá-Horákov; Syrovice |
+| Bruntál | 1 | Světlá Hora |
+| Břeclav | 4 | Ladná; Uherčice; Popice |
+| Cheb | 2 | Tři Sekery; Drmoul |
+| Chomutov | 4 | Spořice; Strupčice; Vysoká Pec |
+| Chrudim | 2 | Zaječice; Trhová Kamenice |
+| Domažlice | 2 | Zahořany; Koloveč |
+| Děčín | 2 | Krásná Lípa; Malšovice |
+| Frýdek-Místek | 9 | Dolní Domaslavice; Třanovice; Horní Domaslavice |
+| Havlíčkův Brod | 3 | Ždírec nad Doubravou; Herálec; Česká Bělá |
+| Hodonín | 3 | Svatobořice-Mistřín; Blatnice pod Svatým Antonínkem; Žarošice |
+| Hradec Králové | 4 | Vysoká nad Labem; Praskačka; Skřivany |
+| Jablonec nad Nisou | 3 | Rychnov u Jablonce nad Nisou; Jenišovice; Rádlo |
+| Jeseník | 2 | Lipová-lázně; Bělá pod Pradědem |
+| Jihlava | 1 | Stonařov |
+| Karlovy Vary | 2 | Jenišov; Otovice |
+| Karviná | 1 | Těrlicko |
+| Kladno | 7 | Hostouň; Stehelčeves; Braškov |
+| Klatovy | 3 | Hrádek; Mochtín; Nalžovské Hory |
+| Kolín | 8 | Doubravčice; Nová Ves I; Radim |
+| Kroměříž | 3 | Morkovice-Slížany; Přílepy; Břest |
+| Kutná Hora | 3 | Miskovice; Malešov; Svatý Mikuláš |
+| Liberec | 3 | Šimonovice; Bílý Kostel nad Nisou; Chotyně |
+| Litoměřice | 3 | Mšené-lázně; Brozany nad Ohří; Straškov-Vodochody |
+| Louny | 3 | Staňkovice; Cítoliby; Blšany |
+| Mladá Boleslav | 6 | Bradlec; Chotětov; Brodce |
+| Mělník | 11 | Postřižín; Kly; Obříství |
+| Nový Jičín | 10 | Suchdol nad Odrou; Šenov u Nového Jičína; Libhošť |
+| Nymburk | 5 | Kostomlaty nad Labem; Kounice; Semice |
+| Náchod | 3 | Studnice; Kramolna; Bohuslavice |
+| Olomouc | 5 | Bělkovice-Lašťany; Křelov-Břuchotín; Dlouhá Loučka |
+| Opava | 4 | Vřesina; Raduň; Branka u Opavy |
+| Pardubice | 9 | Srch; Mikulovice; Choltice |
+| Pelhřimov | 1 | Červená Řečice |
+| Plzeň-jih | 2 | Příchovice; Dolní Lukavice |
+| Plzeň-město | 3 | Losiná; Kyšice; Tymákov |
+| Plzeň-sever | 4 | Zruč-Senec; Vochov; Chotíkov |
+| Praha-východ | 35 | Bašť; Sulice; Přezletice |
+| Praha-západ | 19 | Chýně; Nučice; Jinočany |
+| Prostějov | 4 | Olšany u Prostějova; Držovice; Brodek u Prostějova |
+| Písek | 3 | Čížová; Dobev; Albrechtice nad Vltavou |
+| Příbram | 6 | Sedlec-Prčice; Nová Ves pod Pleší; Malá Hraštice |
+| Rakovník | 6 | Jesenice; Senomaty; Lubná |
+| Rokycany | 1 | Volduchy |
+| Rychnov nad Kněžnou | 2 | Javornice; Čermná nad Orlicí |
+| Semily | 3 | Mírová pod Kozákovem; Roztoky u Jilemnice; Přepeře |
+| Strakonice | 2 | Sedlice; Bělčice |
+| Svitavy | 5 | Čistá; Borová; Janov |
+| Tachov | 2 | Staré Sedliště; Halže |
+| Teplice | 3 | Háj u Duchcova; Modlany; Hrobčice |
+| Trutnov | 6 | Lánov; Vítězná; Hajnice |
+| Tábor | 1 | Želeč |
+| Třebíč | 1 | Kralice nad Oslavou |
+| Uherské Hradiště | 2 | Huštěnovice; Hradčovice |
+| Vsetín | 8 | Krhová; Huslenky; Hutisko-Solanec |
+| Vyškov | 6 | Holubice; Račice-Pístovice; Velešovice |
+| Zlín | 5 | Brumov-Bylnice; Štítná nad Vláří-Popov; Želechovice nad Dřevnicí |
+| Znojmo | 2 | Nový Šaldorf-Sedlešovice; Strachotice |
+| Ústí nad Labem | 1 | Chuderov |
+| Ústí nad Orlicí | 2 | Rudoltice; Libchavy |
+| Česká Lípa | 3 | Ralsko; Skalice u České Lípy; Stružnice |
+| České Budějovice | 10 | Dobrá Voda u Českých Budějovic; Boršov nad Vltavou; Homole |
+| Český Krumlov | 2 | Dolní Třebonín; Holubov |
+| Šumperk | 3 | Libina; Petrov nad Desnou; Jindřichov |
+| Žďár nad Sázavou | 3 | Hamry nad Sázavou; Velká Losenice; Ostrov nad Oslavou |
+
+France:
+
+| Department | New rows | The biggest |
+|---|---|---|
+| Ain | 38 | Versonnex; Saint-Bernard; Bourg-Saint-Christophe |
+| Aisne | 7 | Grugies; Les Septvallons; Viels-Maisons |
+| Allier | 10 | Le Vernet; Creuzier-le-Neuf; Vaux |
+| Alpes-Maritimes | 2 | Saint-Blaise; Péone |
+| Alpes-de-Haute-Provence | 7 | Aiglun; Corbières-en-Provence; Saint-Étienne-les-Orgues |
+| Ardennes | 6 | Signy-l'Abbaye; Juniville; Asfeld |
+| Ardèche | 21 | Saint-Montan; Saint-Alban-d'Ay; Vinezac |
+| Ariège | 5 | Lorp-Sentaraille; Saint-Jean-de-Verges; Rieux-de-Pelleport |
+| Aube | 9 | Barberey-Saint-Sulpice; Clérey; Traînel |
+| Aude | 14 | Saint-André-de-Roquelongue; Montredon-des-Corbières; Alairac |
+| Aveyron | 14 | Montrozier; Le Bas Ségala; Conques-en-Rouergue |
+| Bas-Rhin | 23 | Mothern; Beinheim; Westhouse |
+| Bouches-du-Rhône | 1 | Vauvenargues |
+| Calvados | 24 | Aurseulles; Le Castelet; Castine-en-Plaine |
+| Cantal | 5 | Vézac; Le Rouget-Pers; Saint-Georges |
+| Charente | 10 | Val-des-Vignes; Val-de-Bonnieure; Bellevigne |
+| Charente-Maritime | 29 | Benon; Ferrières; Saint-Augustin |
+| Cher | 4 | Berry-Bouy; Allogny; Allouis |
+| Corrèze | 7 | Les Trois-Saints; Perpezac-le-Noir; Lagraulière |
+| Creuse | 3 | Fursac; Saint-Dizier-Masbaraud; Saint-Fiel |
+| Côte-d'Or | 14 | Tart; Asnières-lès-Dijon; Rouvres-en-Plaine |
+| Côtes-d'Armor | 20 | Ploulec'h; Plumaudan; Vildé-Guingalan |
+| Deux-Sèvres | 14 | Fressines; Sainte-Néomaye; Germond-Rouvre |
+| Dordogne | 18 | Saint-Pierre-d'Eyraud; Eyraud-Crempse-Maurens; Val de Louyre et Caudeau |
+| Doubs | 17 | Pays-de-Montbenoît; Les Premiers-Sapins; Tarcenay-Foucherans |
+| Drôme | 27 | Albon; Charpey; Saillans |
+| Essonne | 9 | Sermaise; Fontenay-le-Vicomte; D'Huison-Longueville |
+| Eure | 37 | Les Trois Lacs; Frenelles-en-Vexin; Les Monts du Roumois |
+| Eure-et-Loir | 19 | Boutigny-Prouais; Goussainville; La Chaussée-d'Ivry |
+| Finistère | 17 | Saint-Divy; Tréméoc; Baye |
+| Gard | 18 | Le Vigan; Sainte-Anastasie; Fons |
+| Gers | 4 | Ségoufielle; Castelnau-d'Auzan-Labarrère; Saint-Clar |
+| Gironde | 38 | Cubnezais; Roaillan; Fargues |
+| Haut-Rhin | 20 | Willer-sur-Thur; Seppois-le-Bas; Spechbach |
+| Haute-Garonne | 28 | Saint-Paul-sur-Save; Saint-Hilaire; Saint-Clar-de-Rivière |
+| Haute-Loire | 13 | Aiguilhe; Les Villettes; Mazeyrat-d'Allier |
+| Haute-Savoie | 46 | Glières-Val-de-Borne; Vulbens; Nangy |
+| Haute-Saône | 1 | Saint-Barthélemy |
+| Haute-Vienne | 11 | Saint-Pardoux-le-Lac; Eyjeaux; Chaillac-sur-Vienne |
+| Hautes-Alpes | 8 | La Saulce; Val Buëch-Méouge; Châteauroux-les-Alpes |
+| Hautes-Pyrénées | 1 | Louey |
+| Hérault | 22 | Canet; Nézignan-l'Évêque; Plaissan |
+| Ille-et-Vilaine | 41 | Parthenay-de-Bretagne; Mézières-sur-Couesnon; Mouazé |
+| Indre | 1 | Le Magny |
+| Indre-et-Loire | 15 | Coteaux-sur-Loire; Pernay; Francueil |
+| Isère | 47 | Arandon-Passins; Chonas-l'Amballan; Assieu |
+| Jura | 11 | Beaufort-Orbagna; Val-Sonnette; Prémanon |
+| Landes | 23 | Saint-Jean-de-Marsacq; Bretagne-de-Marsan; Gamarde-les-Bains |
+| Loir-et-Cher | 10 | Fossé; Fresnes; Sassay |
+| Loire | 25 | Saint-André-d'Apchon; Craintilleux; Écotay-l'Olme |
+| Loire-Atlantique | 10 | La Marne; La Chevallerais; La Roche-Blanche |
+| Loiret | 17 | Les Bordes; Saint-Martin-d'Abbat; Beaulieu-sur-Loire |
+| Lot | 8 | Sousceyrac-en-Quercy; Labastide-Marnhac; Bellefont-La Rauze |
+| Lot-et-Garonne | 14 | Saint-Hilaire-de-Lusignan; Lédat; Moirax |
+| Maine-et-Loire | 11 | Tuffalun; Huillé-Lézigné; Saint-Augustin-des-Bois |
+| Manche | 22 | Thèreval; Canisy; Juvigny les Vallées |
+| Marne | 12 | Champigny; Saint-Martin-d'Ablois; Bétheniville |
+| Mayenne | 16 | Saint-Denis-d'Anjou; Prée-d'Anjou; Parné-sur-Roc |
+| Meurthe-et-Moselle | 12 | Avril; Mont-sur-Meurthe; Thiaucourt-Regniéville |
+| Morbihan | 21 | Plouhinec; Locmaria-Grand-Champ; Arzal |
+| Moselle | 29 | Ogy-Montoy-Flanville; Lorry-lès-Metz; Roussy-le-Village |
+| Métropole de Lyon | 3 | Poleymieux-au-Mont-d'Or; Saint-Romain-au-Mont-d'Or; Curis-au-Mont-d'Or |
+| Nièvre | 1 | Saint-Père |
+| Nord | 29 | Assevent; Glageon; Moncheaux |
+| Oise | 12 | Marseille-en-Beauvaisis; Montchevreuil; Therdonne |
+| Orne | 13 | Perche en Nocé; Les Monts d'Andaine; Belforêt-en-Perche |
+| Pas-de-Calais | 29 | Verquigneul; Hesdin-l'Abbé; Enquin-lez-Guinegatte |
+| Puy-de-Dôme | 14 | Chambaron-sur-Morge; Beauregard-l'Évêque; Loubeyrat |
+| Pyrénées-Atlantiques | 17 | Biriatou; Lée; Jatxou |
+| Pyrénées-Orientales | 11 | Saint-Jean-Lasseille; Brouilla; Néfiach |
+| Rhône | 20 | Deux-Grosnes; Civrieux-d'Azergues; Brussieu |
+| Sarthe | 17 | Saint-Jean-d'Assé; La Chapelle-d'Aligné; Val-de-la-Hune |
+| Savoie | 12 | Saint-Jeoire-Prieuré; Saint-Jean-d'Arvey; Saint-Julien-Mont-Denis |
+| Saône-et-Loire | 21 | Lux; Verdun-Ciel; Saint-Loup-Géanges |
+| Seine-Maritime | 26 | Bonsecours; Saint Martin de l'If; Ferrières-en-Bray |
+| Seine-et-Marne | 20 | Penchard; Villeneuve-Saint-Denis; Germigny-l'Évêque |
+| Somme | 13 | Fouilloy; Trois-Rivières; Saint-Fuscien |
+| Tarn | 14 | Terre-de-Bancalié; Saint-Lieux-lès-Lavaur; Salvagnac |
+| Tarn-et-Garonne | 22 | Saint-Antonin-Noble-Val; Montbartier; Dieupentale |
+| Territoire de Belfort | 8 | Meroux-Moval; Étueffont; Trévenans |
+| Val-d'Oise | 3 | Villeron; Cormeilles-en-Vexin; Bonneuil-en-France |
+| Var | 8 | La Verdière; Pourcieux; La Môle |
+| Vaucluse | 6 | Cabrières-d'Avignon; Mirabeau; La Motte-d'Aigues |
+| Vendée | 40 | Saint-André-Goule-d'Oie; Doix-lès-Fontaines; Saint-Vincent-sur-Jard |
+| Vienne | 15 | Champigny en Rochereau; Availles-en-Châtellerault; Ingrandes |
+| Vosges | 2 | Provenchères-et-Colroy; Dompaire |
+| Yonne | 13 | Chevannes; Valravillon; Lindry |
+| Yvelines | 11 | Saint-Rémy-l'Honoré; Richebourg; Dammartin-en-Serve |
+
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 22,143 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The village and the municipality can now be two rows.** In 33 of the new Belgian municipalities we already had a village or an old municipality. Tongeren and Borgloon stay, for example, and Tongeren-Borgloon is new. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**The kind follows the official title.** A French commune is `municipality`. In Czechia a město is `city`, a městys is `town` and an obec is `municipality`. In Belgium the places with the title stad or ville are `city`. The local word stands in `type_local`.
+
+**Three names are corrected.** Montreuil is now Montreuil-sur-Mer (44307) and Champdeniers-Saint-Denis is now Champdeniers (40731), which are the official names. Strážná is now Šumvald (23130), because the row always described Šumvald: its point, population and Wikidata item are Šumvald's. The local names and the translations of all three are corrected too, and a language without a translation I trust is left out. The ids stay the same, so match on the id and not on the old name.
+
+**How I checked them.** Names, numbers and kinds come from the official lists of Insee, ČÚZK and Statbel, and every Wikidata item carries the same official number. Every new Belgian and Czech point lies inside the municipality's own official border. Every new French point lies within 6 km of the official centre of its commune.
+
+**What is still missing.** French and Czech municipalities with fewer than 1,000 people that have no row are not in this package.
+
+All rows are listed in `.github/fixes-docs/ledgers/western_towns_v6x.jsonl`.
+
+## 558 towns in Hungary, Sweden, Norway and Finland (northern_towns_v6x)
+
+**558 towns and municipalities in Hungary, Sweden, Norway and Finland are new**, 444 in Hungary, 71 in Sweden, 22 in Norway and 21 in Finland.
+
+**Hungary.** These are 443 places with 1,000 people or more that had no row here, and Hollókő, a World Heritage village with 290 people. The biggest are Tata, Jászfényszaru and Martfű. Each has its official population of 1 January 2026.
+
+| County | New rows | The biggest |
+|---|---|---|
+| Baranya | 14 | Nagykozár; Szederkény; Görcsöny |
+| Borsod-Abaúj-Zemplén | 42 | Forró; Kistokaj; Szendrőlád |
+| Bács-Kiskun | 25 | Jakabszállás; Bócsa; Kunszállás |
+| Békés | 10 | Csabacsűd; Zsadány; Telekgerendás |
+| Csongrád-Csanád County | 9 | Nagymágocs; Újszentiván; Tiszasziget |
+| Fejér County | 30 | Nagyvenyim; Kulcs; Úrhida |
+| Győr-Moson-Sopron County | 46 | Győrzámoly; Hegyeshalom; Gönyű |
+| Hajdú-Bihar County | 16 | Bocskaikert; Nagyhegyes; Berekböszörmény |
+| Heves County | 27 | Kömlő; Noszvaj; Nagyfüged |
+| Jász-Nagykun-Szolnok County | 15 | Jászfényszaru; Martfű; Jászfelsőszentgyörgy |
+| Komárom-Esztergom | 6 | Tata; Tát; Tokod |
+| Nógrád County | 24 | Nógrád; Szendehely; Kálló |
+| Pest County | 36 | Monorierdő; Szigetmonostor; Pócsmegyer |
+| Somogy County | 30 | Ságvár; Balatonkeresztúr; Balatonszemes |
+| Szabolcs-Szatmár-Bereg County | 38 | Gávavencsellő; Piricse; Nyírtura |
+| Tolna County | 13 | Kaposszekcső; Kakasd; Pálfa |
+| Vas County | 15 | Torony; Rábapaty; Csákánydoroszló |
+| Veszprém County | 28 | Balatonfűzfő; Szentgál; Öskü |
+| Zala County | 20 | Zalakaros; Zalaapáti; Gellénháza |
+
+**Sweden.** 33 municipalities and 38 localities.
+
+| County | New rows | Names |
+|---|---|---|
+| Blekinge | 1 | Listerby |
+| Dalarna | 2 | Malung-Sälen; Söderbärke |
+| Gotland | 2 | Romakloster; Slite |
+| Gävleborg | 3 | Nordanstig; Ovanåker; Åbyggeby |
+| Halland | 6 | Bläshammar och Trönningenäs; Hylte; Kvibille; Lilla Tjärby; Tångaberg; Våxtorp |
+| Jämtland | 7 | Funäsdalen; Hammerdal; Härjedalen; Lit; Ragunda; Åre; Åre Municipality |
+| Kronoberg | 2 | Diö och Liatorp; Uppvidinge |
+| Norrbotten | 3 | Antnäs; Hällbacken och Sinksundet; Koskullskulle |
+| Skåne | 7 | Beddingestrand; Burlöv; Flyinge; Grevie; Svarte; Västra Ingelstad; Östra Göinge |
+| Stockholm | 13 | Arninge; Botkyrka; Danderyd; Järfälla; Salem; Sticklinge udde; Svinninge; Tyresö; Täljö och Näs; Upplands-Bro; Värmdö; Älgö; Österåker |
+| Södermanland | 2 | Skiftinge; Sundbyholm |
+| Uppsala | 3 | Håbo; Skölsta; Vänge |
+| Värmland | 2 | Eda; Hammarö |
+| Västernorrland | 1 | Stöde |
+| Västra Götaland | 12 | Ale; Arvidsvik; Dals-Ed; Essunga; Härryda; Mark; Sjövik; Sotenäs; Svaneholm och Bogryd; Tanum; Tidan; Tjörn |
+| Örebro | 3 | Lekeberg; Ljusnarsberg; Norra Bro |
+| Östergötland | 2 | Kinda; Ydre |
+
+**Norway.** 22 municipalities.
+
+| County | New rows | Names |
+|---|---|---|
+| Agder | 8 | Birkenes; Bygland; Bykle; Evje og Hornnes; Froland; Iveland; Vegårshei; Åmli |
+| Akershus | 1 | Nordre Follo |
+| Møre og Romsdal | 2 | Fjord; Hustadvika |
+| Telemark | 1 | Midt-Telemark |
+| Troms | 1 | Senja |
+| Trøndelag | 3 | Heim; Nærøysund; Orkland |
+| Vestland | 5 | Alver; Bjørnafjorden; Kinn; Stad; Sunnfjord |
+| Østfold | 1 | Indre Østfold |
+
+**Finland.** 21 municipalities, 4 of them towns.
+
+| Region | New rows | Names |
+|---|---|---|
+| Finland Proper | 2 | Kimitoön; Koski Tl |
+| Kymenlaakso | 1 | Virolahti |
+| Northern Ostrobothnia | 1 | Siikalatva |
+| Northern Savonia | 14 | Kaavi; Keitele; Kiuruvesi; Lapinlahti; Leppävirta; Pielavesi; Rautalampi; Rautavaara; Sonkajärvi; Suonenjoki; Tervo; Tuusniemi; Vesanto; Vieremä |
+| Ostrobothnia | 1 | Närpes |
+| Pirkanmaa | 1 | Mänttä-Vilppula |
+| Tavastia Proper | 1 | Hattula |
+
+**The Swedish, Norwegian and Finnish places come without a population for now.** Each new row has its own Wikidata item, and together they carry 5,099 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The municipality and its main town can now be two rows.** Tumba stays, for example, and Botkyrka, its municipality, is new. Åre is there twice, as the village Åre and as Åre Municipality. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**The kind follows the official title.** In Hungary a város is `city`, and a nagyközség or község is `village`. In Finland a kaupunki is `city` and a kunta is `municipality`. In Norway and Sweden a kommune or kommun is `municipality`, and a Swedish tätort is `locality`. The local word stands in `type_local`. Finnish municipalities where most people speak Swedish have their Swedish name.
+
+**How I checked them.** Names and numbers come from the official lists of the four statistics offices, and the Wikidata item of every municipality and every Hungarian place carries the same official number. The items of the Swedish localities have an older kind of number, so I compared their name and class, and the item's own point lies inside the official border. Only the one of Bläshammar och Trönningenäs lies on the shore, 90 metres outside it. Every new Hungarian point lies in its own district, every Finnish and Norwegian point in its own municipality, and every new Swedish locality has its point inside its own official border. For 14 Hungarian villages the GeoNames point stood away from the village on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item.
+
+**What is still missing.** Hungarian villages with fewer than 1,000 people that have no row are not in this package, and neither is Remeteszőlős near Budapest, because I found no safe map point for it. Some Swedish localities are missing too, because I could not prove their point. Västra Bodarna, Kortebo and Ultuna are left out too, because Wikidata says they have not been localities of their own since the end of 2025.
+
+All rows are listed in `.github/fixes-docs/ledgers/northern_towns_v6x.jsonl`.
+
+## 1,168 towns in Slovakia, Croatia, the Netherlands, Poland and Bulgaria (eastern_towns_v6x)
+
+**1,168 towns and municipalities in Slovakia, Croatia, the Netherlands, Poland and Bulgaria are new**, 882 in Slovakia, 126 in Croatia, 84 in the Netherlands, 47 in Poland and 29 in Bulgaria. None of them had a row.
+
+**Slovakia.** 16 towns and 866 other municipalities. The towns are Hanušovce nad Topľou, Hnúšťa, Jelšava, Krásno nad Kysucou, Kráľovský Chlmec, Modrý Kameň, Nesvady, Rajecké Teplice, Sliač, Spišská Stará Ves, Spišské Vlachy, Tornaľa, Turany, Veľké Kapušany, Veľký Šariš and Šaštín-Stráže.
+
+| Region | New rows | The biggest |
+|---|---|---|
+| Banská Bystrica | 87 | Tornaľa; Hnúšťa; Sliač; Podbrezová; Valaská |
+| Bratislava | 47 | Bernolákovo; Chorvátsky Grob; Rovinka; Miloslavov; Slovenský Grob |
+| Košice | 120 | Smižany; Veľké Kapušany; Kráľovský Chlmec; Čaňa; Rudňany |
+| Nitra | 144 | Tvrdošovce; Nesvady; Dvory nad Žitavou; Cabaj-Čápor; Močenok |
+| Prešov | 129 | Jarovnice; Veľký Šariš; Lendak; Veľká Lomnica; Ľubotice |
+| Trenčín | 97 | Beluša; Trenčianska Teplá; Bošany; Lednické Rovne; Kanianka |
+| Trnava | 122 | Veľké Úľany; Šaštín-Stráže; Cífer; Šoporňa; Borský Mikuláš |
+| Žilina | 136 | Krásno nad Kysucou; Oščadnica; Zákamenné; Raková; Rabča |
+
+**Croatia.** 6 towns and 120 municipalities.
+
+| County | New rows | Names |
+|---|---|---|
+| Bjelovar-Bilogora | 5 | Nova Rača; Veliko Trojstvo; Štefanje; Berek; Velika Trnovitica |
+| Brod-Posavina | 10 | Staro Petrovo Selo; Nova Kapela; Bebrina; Brodski Stupnik; Podcrkavlje; Gornja Vrba; Klakar; Vrbje; Slavonski Šamac; Dragalić |
+| Dubrovnik-Neretva | 2 | Blato, Korčula; Kula Norinska |
+| Istria | 8 | Kršan; Barban; Svetvinčenat; Tinjan; Pićan; Cerovlje; Gračišće; Sveti Petar u Šumi |
+| Karlovac | 18 | Ogulin; Duga Resa; Ozalj; Slunj; Vojnić; Josipdol; Barilović; Draganić; Netretić; Rakovica; Generalski Stol; Žakanje; Plaški; Cetingrad; Krnjak; Lasinja; Bosiljevo; Tounj |
+| Koprivnica-Križevci | 8 | Sveti Ivan Žabno; Sveti Petar Orehovec; Sokolovac; Kloštar Podravski; Novigrad Podravski; Koprivnički Bregi; Podravske Sesvete; Kalnik |
+| Krapina-Zagorje | 10 | Krapinske Toplice; Gornja Stubica; Hum na Sutli; Veliko Trgovišće; Lobor; Desinić; Petrovsko; Tuhelj; Kraljevec na Sutli; Hrašćina |
+| Lika-Senj | 2 | Donji Lapac; Udbina |
+| Međimurje | 8 | Donji Kraljevec; Selnica; Sveti Martin na Muri; Štrigova; Sveta Marija; Gornji Mihaljevec; Donja Dubrava; Donji Vidovec |
+| Osijek-Baranja | 5 | Drenje; Punitovci; Popovac; Donja Motičina; Trnava |
+| Požega-Slavonia | 1 | Čaglin |
+| Primorje-Gorski Kotar | 5 | Jelenje; Kostrena; Dobrinj; Ravna Gora; Mošćenička Draga |
+| Sisak-Moslavina | 5 | Velika Ludina; Topusko; Jasenovac; Hrvatska Dubica; Donji Kukuruzari |
+| Split-Dalmatia | 5 | Marina; Podbablje; Podgora; Cista Provo; Šestanovac |
+| Varaždin | 10 | Trnovec Bartolovečki; Maruševec; Varaždinske Toplice; Bednja; Sveti Ilija; Martijanec; Donja Voća; Mali Bukovec; Visoko; Veliki Bukovec |
+| Virovitica-Podravina | 1 | Lukač |
+| Vukovar-Syrmia | 2 | Stari Mikanovci; Tompojevci |
+| Zadar | 4 | Zemunik Donji; Pašman; Stankovci; Starigrad |
+| Zagreb | 13 | Ivanić-Grad; Rugvica; Kloštar Ivanić; Klinča Sela; Pisarovina; Krašić; Marija Gorica; Pokupsko; Kravarsko; Orle; Bedenica; Dubravica; Rakovec |
+| Šibenik-Knin | 4 | Bilice; Ružić; Unešić; Biskupija |
+
+**Netherlands.** 84 municipalities. Most of them are named after a group of villages, such as Westland, Land van Cuijk, Hoeksche Waard.
+
+| Province | New rows | Names |
+|---|---|---|
+| Drenthe | 6 | Midden-Drenthe; Noordenveld; Borger-Odoorn; Aa en Hunze; De Wolden; Westerveld |
+| Flevoland | 2 | Almere; Noordoostpolder |
+| Friesland | 10 | Noardeast-Fryslân; Tytsjerksteradiel; Opsterland; Achtkarspelen; Weststellingwerf; Ooststellingwerf; Dantumadiel; Terschelling; Ameland; Vlieland |
+| Gelderland | 8 | Overbetuwe; Lingewaard; Montferland; Bronckhorst; Buren; Maasdriel; Neder-Betuwe; West Maas en Waal |
+| Groningen | 2 | Westerkwartier; Het Hogeland |
+| Limburg | 9 | Peel en Maas; Horst aan de Maas; Leudal; Beekdaelen; Echt-Susteren; Maasgouw; Roerdalen; Bergen; Mook en Middelaar |
+| North Brabant | 18 | Land van Cuijk; Maashorst; Altena; Heusden; Etten-Leur; Geldrop-Mierlo; Deurne; Bernheze; Gemert-Bakel; Halderberge; Drimmelen; Gilze en Rijen; Nuenen, Gerwen en Nederwetten; Laarbeek; Son en Breugel; Heeze-Leende; Reusel-De Mierden; Alphen-Chaam |
+| North Holland | 1 | Dijk en Waard |
+| Overijssel | 8 | Steenwijkerland; Rijssen-Holten; Hellendoorn; Hof van Twente; Twenterand; Dinkelland; Zwartewaterland; Olst-Wijhe |
+| South Holland | 13 | Westland; Hoeksche Waard; Voorne aan Zee; Lansingerland; Pijnacker-Nootdorp; Goeree-Overflakkee; Zuidplas; Molenlanden; Teylingen; Kaag en Braassem; Albrandswaard; Midden-Delfland; Hardinxveld-Giessendam |
+| Utrecht | 3 | Utrechtse Heuvelrug; De Ronde Venen; Eemnes |
+| Zeeland | 4 | Reimerswaal; Borsele; Veere; Noord-Beveland |
+
+**Poland.** 46 rural municipalities, and Głowaczów, a town with the villages around it.
+
+| Province | New rows | Names |
+|---|---|---|
+| Greater Poland | 2 | Brzeziny; Ceków-Kolonia |
+| Holy Cross | 1 | Bodzechów |
+| Kuyavia-Pomerania | 5 | Dobrcz; Ryńsk; Dragacz; Dąbrowa Biskupia; Bądkowo |
+| Lesser Poland | 2 | Bolesław, Dąbrowa County; Szczawa |
+| Lower Silesia | 2 | Borów; Dobromierz |
+| Lublin | 3 | Dzierzkowice; Adamów, Zamość County; Białopole |
+| Lubusz | 1 | Brzeźnica |
+| Mazovia | 7 | Czosnów; Liw; Głowaczów; Belsk Duży; Baranów; Andrzejewo; Bielany, Sokołów County |
+| Podlaskie | 6 | Korycin; Bakałarzewo; Dziadkowice; Czyże; Dubicze Cerkiewne; Grabówka |
+| Pomerania | 1 | Redzikowo |
+| Subcarpathia | 3 | Ostrów, Ropczyce-Sędziszów County; Chłopice; Czarna, Bieszczady County |
+| Warmia-Masuria | 3 | Dubeninki; Budry; Biskupiec, Nowe Miasto County |
+| West Pomerania | 10 | Świeszyno; Będzino; Postomino; Biesiekierz; Malechowo; Manowo; Siemyśl; Brzeżno; Kozielice; Dobra, Police County |
+| Łódź | 1 | Biała |
+
+**Bulgaria.** 26 towns and 3 municipalities.
+
+| Province | New rows | Names |
+|---|---|---|
+| Blagoevgrad | 2 | Melnik; Dobrinishte |
+| Burgas | 2 | Balgarovo; Kableshkovo |
+| Gabrovo | 1 | Plachkovtsi |
+| Haskovo | 1 | Merichleri |
+| Pazardzhik | 2 | Vetren; Kostandovo |
+| Pleven | 1 | Trastenik |
+| Plovdiv | 1 | Banya |
+| Ruse | 2 | Marten; Glodzhevo |
+| Shumen | 10 | Novi Pazar; Kaolinovo; Veliki Preslav; Varbitsa; Kaspichan; Pliska; Venets; Hitrino; Nikola Kozlevo; Smyadovo |
+| Sliven | 1 | Shivachevo |
+| Sofia | 1 | Momin Prohod |
+| Sofia City | 2 | Bankya; Novi Iskar |
+| Stara Zagora | 1 | Kran |
+| Varna | 1 | Ignatievo |
+| Veliko Tarnovo | 1 | Dolna Oryahovitsa |
+
+**The new places come without a population for now.** Each new row has its own Wikidata item, and together they carry 12,318 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The municipality and one of its villages can now be two rows.** Almere Stad stays, for example, and Almere, its municipality, is new. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**The kind follows the official title.** A Slovak mesto, a Croatian grad and a Bulgarian град are `city`. A Slovak obec, a Croatian općina, a Dutch gemeente, a Polish gmina and a Bulgarian община are `municipality`. The local word stands in `type_local`. Slovak and Polish rows are linked to their district, and 19 Bulgarian towns to their municipality through `parent_id`.
+
+**How I checked them.** Names and numbers come from the official lists of the five countries. The Wikidata item of every Slovak and Dutch place, of every Bulgarian town and of 45 Polish municipalities carries the same official number. The item of Głowaczów still has the number from before it became a town, and the one of Szczawa, a new municipality, has none yet, so I compared their county and name. Croatia has no such number there, so I compared the class, the county and the name, and for Drenje the GeoNames record instead of the county. Every new point lies inside the official border of its own municipality.
+
+**What is still missing.** Slovak and Croatian municipalities with fewer than 1,000 people that have no row are not in this package. Neither are the city districts of Bratislava and Košice that we do not have, or about 100 Polish rural municipalities around a town of the same name. In the Bulgarian province of Shumen the towns Kaolinovo, Kaspichan, Novi Pazar, Smyadovo, Varbitsa and Veliki Preslav are new, but the municipalities of the same names still have no row. So these towns and Pliska, which lies in Kaspichan, have no `parent_id` yet.
+
+All rows are listed in `.github/fixes-docs/ledgers/eastern_towns_v6x.jsonl`.
+
+## 308 Japanese cities, towns and villages (japanese_towns_v6x)
+
+**308 Japanese municipalities are new**, 2 cities, 232 towns and 74 villages. None of them had a row. 27 of them have fewer than 1,000 people. **5 rows have their right name**, with the same ids as before.
+
+| Prefecture | New rows | Names |
+|---|---|---|
+| Hokkaidō | 41 | Betsukai; Mori; Higashikagura; Tōyako; Higashikawa; Yūbetsu; Esashi, Hokkaido (Sōya); Esashi, Hokkaido (Hiyama); Nanporo; Takasu; Ashoro; Haboro; Shintotsukawa; Hiroo; Ikeda; Matsumae; Biratori; Rausu; Tsubetsu; Ōmu; Shiriuchi; Samani; Toyoura; Okoppe; Assabu; Hamatonbetsu; Shimokawa; Shinshinotsu; Aibetsu; Takinoue; Minamifurano; Horonobe; Chippubetsu; Rikubetsu; Kimobetsu; Shakotan; Urausu; Hokuryū; Shimamaki; Kamoenai; Otoineppu |
+| Aomori | 14 | Nanbu; Tōhoku; Gonohe; Shichinohe; Hashikami; Rokunohe; Rokkasho; Sannohe; Ajigasawa; Higashidōri; Sotogahama; Yokohama; Shingō; Kazamaura |
+| Iwate | 10 | Shiwa; Iwate; Iwaizumi; Kuzumaki; Kunohe; Nishiwaga; Sumita; Noda; Tanohata; Fudai |
+| Miyagi | 8 | Shibata; Taiwa; Kami; Shichigahama; Yamamoto; Zaō; Ōsato; Shikama |
+| Akita | 3 | Happō; Hachirōgata; Ōgata |
+| Yamagata | 8 | Kawanishi; Nakayama; Mogami; Ōe; Mikawa; Mamurogawa; Tozawa; Ōkura |
+| Fukushima | 28 | Aizubange; Minamiaizu; Tanagura; Kawamata; Kōri; Ono; Ōtama; Asakawa; Hirata; Hirono; Yamatsuri; Shimogō; Nakajima; Furudono; Naraha; Yanaizu; Yugawa; Samegawa; Kitashiobara; Kawauchi; Kaneyama; Mishima; Iitate; Shōwa; Ōkuma; Hinoemata; Katsurao; Futaba |
+| Ibaraki | 2 | Tone; Miho |
+| Tochigi | 3 | Nogi; Ichikai; Shioya |
+| Gunma | 6 | Ōra; Yoshioka; Higashiagatsuma; Shōwa; Naganohara; Katashina |
+| Saitama | 10 | Ina; Miyashiro; Kamisato; Yoshimi; Hatoyama; Kamikawa; Misato, Saitama (town); Tokigawa; Nagatoro; Higashichichibu |
+| Chiba | 2 | Yokoshibahikari; Tōnoshō |
+| Tokyo | 8 | Mizuho; Hinode; Ogasawara; Miyake; Hinohara; To-shima; Mikurajima; Aogashima |
+| Kanagawa | 4 | Samukawa; Aikawa; Ōi; Kiyokawa |
+| Niigata | 3 | Seirō; Tsunan; Awashimaura |
+| Toyama | 1 | Tateyama |
+| Ishikawa | 4 | Uchinada; Noto; Hōdatsushimizu; Kawakita |
+| Fukui | 2 | Takahama; Ikeda |
+| Yamanashi | 6 | Fujikawa; Oshino; Nishikatsura; Dōshi; Kosuge; Tabayama |
+| Nagano | 1 | Koumi |
+| Gifu | 8 | Ikeda; Ibigawa; Anpachi; Yaotsu; Kawabe; Wanouchi; Shirakawa, Gifu (town); Shirakawa, Gifu (village) |
+| Aichi | 6 | Higashiura; Tōgō; Agui; Shitara; Tōei; Toyone |
+| Mie | 9 | Meiwa; Kawagoe; Tamaki; Kihoku; Taki; Asahi; Ōdai; Watarai; Kisosaki |
+| Shiga | 4 | Aishō; Ryūō; Toyosato; Kōra |
+| Kyōto | 5 | Seika; Kumiyama; Ujitawara; Wazuka; Minamiyamashiro |
+| Ōsaka | 4 | Kumatori; Shimamoto; Tadaoka; Kanan |
+| Hyōgo | 4 | Harima; Inagawa; Kami; Kamikawa |
+| Nara | 9 | Ōji; Kawai; Totsukawa; Mitsue; Tenkawa; Shimokitayama; Kurotaki; Kamikitayama; Nosegawa |
+| Wakayama | 4 | Nachikatsuura; Hidaka; Mihama; Kitayama |
+| Tottori | 9 | Kotoura; Yurihama; Iwami; Hōki; Nanbu; Chizu; Misasa; Hiezu; Kōfu |
+| Shimane | 6 | Ōnan; Tsuwano; Yoshika; Misato; Nishinoshima; Chibu |
+| Okayama | 7 | Hayashima; Kagamino; Satoshō; Shōō; Nagi; Nishiawakura; Shinjō |
+| Hiroshima | 4 | Kaita; Kitahiroshima; Sera; Ōsakikamijima |
+| Yamaguchi | 3 | Suō-Ōshima; Hirao; Abu |
+| Tokushima | 8 | Kitajima; Matsushige; Itano; Kamiita; Tsurugi; Naka; Kamiyama; Mugi |
+| Kagawa | 3 | Mannō; Kotohira; Naoshima |
+| Ehime | 2 | Kamijima; Matsuno |
+| Kōchi | 1 | Kami |
+| Fukuoka | 7 | Nakagawa; Kasuya; Shime; Okagaki; Itoda; Kōge; Kotake |
+| Saga | 2 | Kiyama; Genkai |
+| Nagasaki | 2 | Shin-Kamigotō; Saza |
+| Kumamoto | 11 | Kikuyō; Ashikita; Nishiki; Kōsa; Minamiaso; Nagomi; Minamioguni; Yunomae; Yamae; Kuma; Itsuki |
+| Ōita | 1 | Himeshima |
+| Miyazaki | 6 | Takachiho; Misato; Gokase; Shiiba; Morotsuka; Nishimera |
+| Kagoshima | 10 | Satsuma; Nagashima; Yūsui; Kinkō; Kikai; Amagi; Minamitane; Yamato; Toshima; Mishima |
+| Okinawa | 9 | Motobu; Kumejima; Taketomi; Higashi; Zamami; Tokashiki; Aguni; Kitadaitō; Tonaki |
+
+**The corrected names.**
+
+| Row | Was | Is now | Why |
+|---|---|---|---|
+| 63724 Akō | Kariya (刈谷) | Akō (赤穂市) | Kariya is a quarter of the city; the row's people and Wikidata item are those of Akō |
+| 64038 Bihoro | Motomachi (元町) | Bihoro (美幌町) | Motomachi is a quarter of the town; the row's people and Wikidata item are those of Bihoro |
+| 64182 Nagayo | Obita (帯田) | Nagayo (長与町) | Obita is a quarter of the town; the row's people and Wikidata item are those of Nagayo |
+| 64289 Tamba-Sasayama | Sasayama-shi (篠山市) | Tamba-Sasayama (丹波篠山市) | The city took this name on 1 May 2019 |
+| 64310 Shibetsu | Shibetsu (士別市) | Shibetsu (標津町) | The row lies in the town of Shibetsu, but carried the Japanese name of the city of Shibetsu |
+
+In these 5 rows 51 translations are replaced and 26 removed, because they repeated the old name or gave another one. Where a language is missing, please fall back to `name`.
+
+**The new places come without a population for now.** Each new row has its own Wikidata item, and together they carry 4,555 translations. I left out 16 names from Wikidata, old rows included, because they name another place, miss a letter or hold a word for the kind of place.
+
+**The kind follows the official title.** A 市 is `city`, a 町 is `town` and a 村 is `village`, with the Japanese word in `type_local`. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**How I checked them.** Names, numbers and kinds come from the official list of 9 October 2026, and every Wikidata item carries the same official number. Every new point lies inside its own municipality on the census map of 2020.
+
+**What is still missing.** The wards of the big cities that we do not have are not in this package. The municipalities we already have were only compared by name. Bihoro, Nagayo and the town of Shibetsu keep the kind `city` for now, although they are towns. I change that in a later package, together with the other older rows that still have the general kind. Please don't use the population of the town of Shibetsu (64310) yet. Its 21,744 people are a count of the city of the same name (64311), and the town has about 5,500.
+
+All rows are listed in `.github/fixes-docs/ledgers/japanese_towns_v6x.jsonl`.
+
+## 588 Canadian towns, villages and municipalities (canadian_towns_v6x)
+
+**588 Canadian places are new**, and none of them had a row: 388 municipalities, 116 towns, 60 villages and 24 cities.
+
+| Province or territory | New rows | Some of them |
+|---|---|---|
+| Alberta | 19 | Strathcona County; Regional Municipality of Wood Buffalo; Mackenzie County; Innisfail; Drumheller |
+| British Columbia | 25 | Comox; Sidney; View Royal; Coldstream; Qualicum Beach |
+| Manitoba | 8 | Ste. Anne; Winnipeg Beach; St-Pierre-Jolys; Arborg; Powerview-Pine Falls |
+| New Brunswick | 58 | Alnwick; Arcadia; Beaurivage; Beausoleil; Belle-Baie |
+| Newfoundland and Labrador | 31 | Gander; Portugal Cove–St. Philip's; Placentia; Bishop's Falls; Harbour Grace |
+| Northwest Territories | 1 | Fort Simpson |
+| Nova Scotia | 7 | West Hants Regional Municipality; Region of Queens Municipality; Stellarton; Westville; Trenton |
+| Nunavut | 10 | Arviat; Baker Lake; Igloolik; Cambridge Bay; Pond Inlet |
+| Ontario | 69 | Clarington; Whitchurch-Stouffville; Georgina; New Tecumseth; Bradford West Gwillimbury |
+| Prince Edward Island | 2 | Stratford; Three Rivers |
+| Quebec | 337 | Saint-Lambert; Saint-Colomban; Saint-Charles-Borromée; Les Îles-de-la-Madeleine; Stoneham-et-Tewkesbury |
+| Saskatchewan | 21 | Battleford; La Loche; Fort Qu'Appelle; Balgonie; Île-à-la-Crosse |
+
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 4,766 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind follows the official title.** The words in `type_local` are those of the province, such as district municipality, hamlet, paroisse or canton. 412 of them are linked to their county, regional district or MRC. The others stand directly under their province.
+
+**A place with an English and a French name has both.** `name` holds the English form and `native` the French one, as in Grand Falls and Grand-Sault.
+
+**A municipality and its main community can both have a row.** Clarington is new, and Bowmanville, its biggest community, stays. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**How I checked them.** Names and numbers come from Statistics Canada's list of 1 January 2025, and the Wikidata item of every municipality outside New Brunswick carries the same official number. New Brunswick redrew its municipalities in 2023 and most items still have the old number or none, so there I compared the kind, the name and the place. 443 points lie inside the official border of their municipality. For the other 145 I had no border. There I compared the point with the one of the Wikidata item, or took the main village that became part of the new municipality (9 places in New Brunswick).
+
+**What is still missing.** Rural municipalities, townships and counties that have no row are not in this package, and neither are places with 1,000 people or fewer.
+
+All rows are listed in `.github/fixes-docs/ledgers/canadian_towns_v6x.jsonl`.
+
+## 1,240 Peruvian districts (peruvian_districts_v6x)
+
+**1,240 Peruvian districts are new**, and none of them had a row. 27 of them are districts of the city of Lima, such as San Juan de Lurigancho, San Martín de Porres, Ate, Comas and Carabayllo.
+
+| Region | New rows | The biggest |
+|---|---|---|
+| Amazonas | 48 | Imaza; Bagua; Río Santiago; Nieva |
+| Apurímac | 59 | San Jerónimo; Challhuahuacho; Curahuasi; Tamburco |
+| Arequipa | 61 | Cerro Colorado; Paucarpata; Cayma; Socabaya |
+| Ayacucho | 82 | San Juan Bautista; Carmen Alto; Andrés Avelino Cáceres Dorregaray; Jesús Nazareno |
+| Cajamarca | 110 | Los Baños del Inca; Cutervo; Cachachi; Pedro Gálvez |
+| Callao | 5 | Ventanilla; Bellavista; La Perla; Mi Perú |
+| Cusco | 86 | San Sebastián; San Jerónimo; Wanchaq; Pichari |
+| Huancavelica | 63 | Lircay; Ascensión; Yauli; Acoria |
+| Huánuco | 66 | Amarilis; Pillco Marca; José Crespo y Castillo; Santa María del Valle |
+| Ica | 29 | Pueblo Nuevo, Chincha; Parcona; La Tinguiña; Sunampe |
+| Junín | 79 | El Tambo; Pichanaqui; Río Negro; Huancán |
+| La Libertad | 58 | La Esperanza; El Porvenir; Huanchaco; Victor Larco Herrera |
+| Lambayeque | 17 | José Leonardo Ortiz; La Victoria; Tumán; Pomalca |
+| Lima | 38 | Aucallama; Santa Eulalia; Asia; Cerro Azul |
+| Loreto | 32 | San Juan Bautista; Napo; Balsapuerto; Sarayacu |
+| Madre de Dios | 8 | Las Piedras; Inambari; Huepetuhe; Laberinto |
+| Moquegua | 8 | El Algarrobal; Samegua; Omate; Ichuña |
+| Municipalidad Metropolitana de Lima | 27 | San Juan de Lurigancho; San Martín de Porres; Ate; Comas |
+| Pasco | 23 | Yanacancha; Santa Ana de Tusi; Puerto Bermúdez; Constitución |
+| Piura | 42 | Veintiséis de Octubre; Castilla; La Arena; Bellavista |
+| Puno | 92 | San Miguel; Acora; Zepita; Asillo |
+| San Martín | 58 | Morales; Nueva Cajamarca; Elías Soplín Vargas; Campanilla |
+| Tacna | 12 | Coronel Gregorio Albarracín Lanchipa; Alto de la Alianza; Ciudad Nueva; Pocollay |
+| Tumbes | 8 | Corrales; La Cruz; Canoas de Punta Sal; San Jacinto |
+| Ucayali | 14 | Yarinacocha; Manantay; Irazola; Iparia |
+| Áncash | 115 | Nuevo Chimbote; Independencia; Casma; Santa |
+
+**They come without a population for now.** Each has its own Wikidata item. Together they carry 5,797 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind follows the official title.** Each row is a distrito, so its type is `municipality` and it is linked to its province. The districts of Lima and Callao stand directly under their region, as the ones we already had.
+
+**A district and a province can share a name.** Some older rows describe a whole province, such as Casma Province, and they stay. Casma, its main district, is new. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**How I checked them.** Names and numbers come from the official list of INEI. Hardly any Wikidata item of a Peruvian district carries that number. So I took an item only when it is a district of Peru today, has the same name, and either its GeoNames unit has the official number or its own point lies inside the district. Every new point lies inside its own district on the official map. For 24 places the GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. For 17 more places it lay outside the district or farther from the official seat, so those points come from Wikidata too. Three items carry a slightly different name, San Pedro de Saño, Mariscal Gamarra and Unión Asháninca, and I checked those by hand. For Marcapata and Tigre the open sources put the capital 9 and 12 km away from where the statistics office has it, and I kept the open ones.
+
+**What is still missing.** Districts with fewer than 1,000 people that have no row are not in this package. Alto Trujillo, San Antonio in Mariscal Nieto and Santa Rosa de Loreto are not either, because I am not sure how to list them yet.
+
+All rows are listed in `.github/fixes-docs/ledgers/peruvian_districts_v6x.jsonl`.
+
+## 166 municipalities in seven Latin American countries (latin_american_towns_v6x)
+
+**166 municipalities in seven Latin American countries are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Ecuador | 89 | cantón | El Carmen; Salitre; La Joya de los Sachas; Shushufindi; Baba; Mocache |
+| Chile | 32 | comuna | La Florida; Las Condes; Pudahuel; Estación Central; El Bosque; Recoleta |
+| Guatemala | 17 | municipio | La Democracia; La Blanca; Cabañas; El Chal; Fray Bartolomé de las Casas; Huité |
+| Dominican Republic | 14 | municipio | Los Alcarrizos; Villa Hermosa; Pedro Brand; Puñal; Consuelo; Villa La Mata |
+| Cuba | 5 | municipio | Calixto García; Guamá; Imías; Manuel Tames; Niceto Pérez |
+| Panama | 5 | distrito | Jirondai; Tierras Altas; Omar Torrijos Herrera; Santa Catalina o Calovébora; Santa Fe |
+| Nicaragua | 4 | municipio | El Coral; Rosita; San Francisco Libre; San Isidro |
+
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 1,312 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind follows the rows we already have.** In Chile, Guatemala, Cuba and Panama it is `municipality` with the local word. Ecuador, Nicaragua and the Dominican Republic have no such words in their other rows yet, so the new rows are typed like those.
+
+**How I checked them.** I only took a place when its Wikidata item says that it is this municipality today. The points come from GeoNames, and I compared them with the municipality GeoNames files them under and with the point of the item. For 2 places the GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. I had no open border map for these countries.
+
+**What is still missing.** I did not check every small municipality of the seven countries, so some may still have no row.
+
+All rows are listed in `.github/fixes-docs/ledgers/latin_american_towns_v6x.jsonl`.
+
+## 507 American towns and communities (american_towns_v6x)
+
+**507 American towns and communities are new**, and none of them had a row. 156 have their own town government: 63 cities, 58 towns, 32 villages and 3 boroughs. The other 351 are communities without one that people use as the name of their town.
+
+| State or territory | New rows | Some of them |
+|---|---|---|
+| Alabama | 15 | McCalla; Cottondale; Triana; Remlap; Stapleton |
+| Alaska | 2 | Salamatof; Talkeetna |
+| Arizona | 11 | Fort Mohave; Doney Park; Red Rock; Red Lake; Bellemont |
+| Arkansas | 7 | Highfill; Salem, Fulton County; Avilla; Oak Grove Heights; Wooster |
+| California | 31 | French Valley; El Sobrante, Riverside County; Live Oak, Sutter County; Happy Valley; Burbank, Santa Clara County |
+| Colorado | 8 | Timnath; Wiggins; Ridgway; Dotsero; Pierce |
+| Connecticut | 14 | Sandy Hook; Long Hill, Trumbull; Northford; Noroton; Stepney |
+| Delaware | 3 | St. Georges; Millville; Frederica |
+| Florida | 23 | Lakewood Ranch; Nocatee, St. Johns County; Bradfordville; Lake Butler, Orange County; Jupiter Farms |
+| Georgia | 9 | Buckhead; Pendergrass; Cataula; Fairplay; Resaca |
+| Hawaii | 2 | Waimea, Kauai County; Laupahoehoe |
+| Idaho | 2 | Genesee; Franklin |
+| Illinois | 6 | Thomson; Willowbrook, Will County; North Utica; Milledgeville; Cahokia Heights |
+| Indiana | 6 | Highland, Vanderburgh County; Georgetown (town); Ladoga; Memphis; Ashley |
+| Iowa | 8 | Calmar; Sloan; Clarence; Dunlap; Janesville |
+| Kansas | 1 | Lake Quivira |
+| Kentucky | 5 | Rineyville; Thruston; Sorgho; Muldraugh; Elkhorn City |
+| Louisiana | 8 | Bayou Blue; Lafourche Crossing; Bayou L'Ourse; Perry; Buras |
+| Maryland | 8 | Woodlawn, Prince George's County; Delmar; Monrovia; Romancoke; Callaway |
+| Michigan | 5 | Kincheloe; Lamont; Chums Corner; Hesperia; Lake Linden |
+| Minnesota | 5 | Rice Lake; Baldwin; Credit River; Empire; Minnetonka Beach |
+| Mississippi | 3 | Gluckstadt; Oak Grove; Victoria |
+| Missouri | 3 | Reeds Spring; Fremont Hills; Auxvasse |
+| Montana | 5 | Corvallis; Marion; Wheatland; Churchill; Park City |
+| Nebraska | 3 | Fort Calhoun; Bennet; Henderson |
+| Nevada | 4 | Washoe Valley; Genoa; Amargosa Valley; Owyhee |
+| New Hampshire | 1 | Seabrook Beach |
+| New Jersey | 55 | Preakness; Westmont; Pompton Plains; Oak Ridge; Flanders |
+| New Mexico | 10 | Lee Acres, San Juan County; La Plata; Angustura; Gamerco; Barton |
+| New York | 20 | Loudonville; Woodbury, Nassau County; Akwesasne; Highland-on-the-Lake; Fairview, Westchester County |
+| North Carolina | 15 | Anderson Creek; Spout Springs; Porters Neck; Fairview, Union County; Grandy |
+| Ohio | 22 | Northridge, Clark County; Reedurban; Oakwood, Cuyahoga County; Lisbon, Columbiana County; Middlebranch |
+| Oklahoma | 10 | Norwood; Latta; Keys; Briggs; Wickliffe |
+| Oregon | 13 | Santa Clara; River Road; Marlene Village; Crooked River Ranch; Keno |
+| Pennsylvania | 34 | Roslyn; Villanova; Middletown, Northampton County; Elkins Park; Chestnut Hill, Northampton County |
+| Puerto Rico | 17 | San Antonio, Dorado; Palmas del Mar; Piedra Aguza; Alianza; Palomas, Comerío |
+| Rhode Island | 1 | Harmony |
+| South Carolina | 19 | Carolina Forest; Litchfield Beach; Whitney; Springdale, Lancaster County; Ben Avon |
+| Tennessee | 12 | Powell; Halls, Knox County; Karns; Strawberry Plains; Berry Hill |
+| Texas | 37 | Sandy Oaks; Medina, Zapata County; Cedar Creek; Reno, Parker County; Liberty City |
+| Utah | 4 | Emigration Canyon; Mantua; West Wood; Lake Point |
+| Virginia | 6 | Woodlawn, Fairfax County; Manchester; Wakefield; Arcola; Benns Church |
+| Washington | 16 | Fairwood, Spokane County; Lake Goodwin; Moxee; Beacon Hill; Summitview, Yakima County |
+| West Virginia | 4 | Falling Waters; Sprague; Cassville; Arthurdale |
+| Wisconsin | 12 | Fox Crossing; Summit, Waukesha County; Bloomfield (village); Raymond; Yorkville |
+| Wyoming | 2 | Alpine; Ranchester |
+
+**They come without a population for now.** 490 of them have their own Wikidata item, and together they carry 3,256 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind is the legal one.** `type_local` holds the word of the Census Bureau: city, town, village, borough or census designated place. A village or census designated place that lies wholly inside one town or township with its own row is one level lower and names that row in `parent_id`, which is so for 118 places. One that crosses such a border, such as Seabrook Beach or Sardinia, has no parent. Most older rows follow the same rule.
+
+**67 names carry an addition, mostly their county.** Where the state already has a place of the same name, the new row says which one it is, as in Live Oak, Sutter County. `native` always holds the plain name.
+
+**How I checked them.** Names, numbers and kinds come from the Census Bureau's Gazetteer of 2026. 460 Wikidata items carry the same Census number, 21 the same number of the U.S. Geological Survey, and 9 I compared by hand. For 17 places I found no item that proves itself, so they come without one: Aceitunas; Akwesasne; Alianza; Buena Vista, Humacao; Duque; Frontón; Hato Viejo; Jaguas; Lamont; Lone Chimney; Palmarejo, Corozal; Palomas, Comerío; Piedra Aguza; Playita, Yabucoa; Quebrada Prieta; San Antonio, Aguadilla; Yeguada. 438 points are the settlement's own point from the Geographic Names Information System, and 69 are the inner point of the Census Bureau. Every point lies in the right county, and where I had the Census border of a place, its point lies inside it.
+
+**What is still missing.** About 7,200 smaller incorporated towns also seem to have no row. They are not in this package.
+
+All rows are listed in `.github/fixes-docs/ledgers/american_towns_v6x.jsonl`.
+
+## 1,007 Australian towns and suburbs (australian_towns_v6x)
+
+**1,007 Australian towns and suburbs are new**, and none of them had a row. Every one is on the census list of suburbs and localities and still an official locality in August 2026.
+
+| State or territory | New rows | The biggest |
+|---|---|---|
+| Australian Capital Territory | 8 | Moncrieff; City; Denman Prospect; Lawson |
+| New South Wales | 300 | Guildford; North Kellyville; Waterloo; Marsden Park |
+| Northern Territory | 49 | Darwin City; Bayview; Angurugu; Ramingining |
+| Queensland | 228 | Brisbane City; St Lucia; Carina; Redcliffe |
+| South Australia | 108 | Lightsview; St Clair; Kingswood; Bowden |
+| Tasmania | 60 | Prospect; Acton; Carlton; Primrose Sands |
+| Victoria | 194 | Manor Lakes; Lyndhurst; Kalkallo; Riddells Creek |
+| Western Australia | 60 | Lake Coogee; Kensington; Woodlands; Treeby |
+
+**They come without a population for now.** 1,006 of them have their own Wikidata item. For the last one I found none that proves itself, so the link is left out. Together they carry 3,489 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**They use the kinds we already have.** Each row is a `locality` on level 3, and `type_local` holds the state's own word: gazetted locality, locality or suburb. 994 of them are linked to their council. The other 13 lie in the Australian Capital Territory or on land without a council. 776 also point to our row of that council through `parent_id`. The others don't, because a part of the place lies outside that council or because we have no such row yet.
+
+**How I checked them.** Each point lies inside the official border of the locality with the same name, and inside the council the row is linked to. 993 Wikidata items carry the census number of the place. I compared the other 13 by hand. 790 points come from GeoNames and 160 from the Queensland gazetteer. 41 are the middle of the locality. For 63 towns the first point, often the middle of a very large locality, stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the one from the place’s own Wikidata item or from the GeoNames record of the town. 16 points come from Wikidata.
+
+**1 old link is corrected.** Valla Beach (7623) now has its own Wikidata item. It carried the one of its neighbour Valla, which is new.
+
+**What is still missing.** For 24 more places I have no safe point yet, so they are not in this package.
+
+All rows are listed in `.github/fixes-docs/ledgers/australian_towns_v6x.jsonl`.
+
+## 1,123 British towns and villages (british_towns_v6x)
+
+**1,123 British towns and villages are new**, and none of them had a row.
+
+| Nation | New rows | Councils | Some of them |
+|---|---|---|---|
+| England | 959 | 93 | Beeston; Bamber Bridge; Locks Heath; Horndean; Loughton; Sedgley |
+| Northern Ireland | 29 | 9 | Richhill; Bessbrook; Maghaberry; Strathfoyle; Dollingstown; Hilltown |
+| Scotland | 33 | 14 | Wallyford; Liff; Coalsnaughton; North Kessock; Broadford; Innellan |
+| Wales | 102 | 22 | Connah's Quay; Church Village; Porth; Baglan; Pontllanfraith; Rogerstone |
+
+**They come without a population for now.** 1,108 of them have their own Wikidata item. For the other 15 I found none that proves itself, so the link is left out. Together they carry 8,007 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**Each row sits under today's council.** Where a county council has districts, the county is the state and the district is linked in `county_id`, as with the rows we already had. 536 places have such a district. The points agree with the council the Ordnance Survey gives for every place it lists.
+
+**Local names.** 42 places have a Welsh, Gaelic or second local name in `native`, such as Y Blaenau for Blaina.
+
+**Close neighbours stay apart.** Some new places lie right beside one we already had, such as Aiskew beside Bedale and Church Warsop beside Warsop. Both are places of their own.
+
+**How I checked them.** Names, points and councils come from OS Open Names. A Wikidata item counts when it belongs to the same GeoNames record (1063) or has the same name, describes a settlement and lies within 2 km (35). I compared 10 by hand. The 16 places in Northern Ireland have the middle of their settlement area as point, and 13 others take theirs from GeoNames.
+
+**What is still missing.** Villages with fewer than 1,000 people that have no row are not in this package. Neither are those for which no count exists.
+
+All rows are listed in `.github/fixes-docs/ledgers/british_towns_v6x.jsonl`.
+
+## 332 places that were missing or hidden behind another row (hidden_places_v6x)
+
+**332 places that were missing or hidden behind another row are new**, and 38 older rows are corrected.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Nigeria | 84 | settlement | Abigi; Abua; Abudu; Achalla; Adikpo |
+| Pakistan | 66 | Municipal Committee; Town Committee; Municipal Corporation; city and others | Bahrain; Barikot; Bhiria Road; Chachro; Chaklala Cantonment |
+| South Africa | 47 | main place | Bergville; Bizana; Boshof; Burgersfort; Camperdown |
+| Mexico | 36 | municipio; localidad urbana | Acolman; Cuajinicuilapa; Cuichapa; Dzitbalché; Eldorado |
+| Thailand | 19 | เทศบาลตำบล; เทศบาลเมือง | Ban Phraek; Bang Pahan; Bang Pla Ma; Dan Makham Tia; Khok Pip |
+| India | 14 | municipality; municipal council; municipal corporation; municipal board and others | Arambagh; Barpeta; Betul; Bhiwani; Datia |
+| Turks and Caicos Islands | 9 | settlement | Balfour Town; Blue Hills; Bottle Creek; Cockburn Harbour; Cockburn Town |
+| Iran | 7 | city | Abbasabad; Ashtian; Faryab; Heris; Khalkhal |
+| South Korea | 7 | 읍 | Boseong; Cheongyang; Damyang; Hadong; Jangheung |
+| Yemen | 6 | city | Ash Shihr; Hajjah; Jiblah; Rada'; Tarim |
+| United States | 5 | census designated place; village | Bonadelle Ranchos; Broad Brook; Lexington; Madera Ranchos; Salem Lakes |
+| Angola | 5 | city | Cangamba; Capenda Camulemba; Chitado; Cuito Cuanavale; Mucusso |
+| Cambodia | 4 | city | Chhuk; Srae Ambel; Trapeang Prasat; Varin |
+| Mozambique | 3 | city | Alto Molócuè; Boane; Nhamatanda |
+| Uganda | 3 | city | Bukomansimbi; Kibuku; Oyam |
+| Morocco | 3 | جماعة | Driouch; Guelmim; Oulad Ayad |
+| Central African Republic | 2 | city | Berbérati; Mbaïki |
+| Papua New Guinea | 2 | city | Kundiawa; Wabag |
+| Senegal | 2 | city | Thiès; Tivaouane |
+| Bangladesh | 1 | পৌরসভা | Gopalganj |
+| Guinea | 1 | city | Kindia |
+| Tanzania | 1 | Halmashauri ya Mji | Kondoa |
+| Syria | 1 | city | Maarrat al-Nu'man |
+| Russia | 1 | село | Sobolevo |
+| Vietnam | 1 | phường | Sơn Tây |
+| Spain | 1 | municipio | Villaescusa, Cantabria |
+| Peru | 1 | ciudad | Virú |
+
+**They come without a population for now.** 199 of them have their own Wikidata item, and together they carry 1,073 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 33 places I found no local name I trust, so `native` is empty there.
+
+**Why they were missing.** 53 of them were hidden: a row of ours had the name, the point or the Wikidata item of the place, but stood for another one. In Mexico the row is the seat, and the municipality around it was missing. The nine places in the Turks and Caicos Islands are the first towns we list there. 75 towns were only listed as their whole district, such as Dehradun and Thiès. 138 are the seats of districts that we have, mostly in Nigeria and South Africa, and 66 are towns in Pakistan.
+
+**Where they hang.** All Nigerian places are linked to their local government area, and the seven Korean ones to their county. 43 of the 47 South African and 35 of the 66 Pakistani ones are linked to their district, because we have no row for the other districts yet.
+
+**How I checked them.** A Wikidata item counts when it carries the official number of the place (36), or when it is a settlement of that name with the same GeoNames record (77) or with its own point at the place (49). 133 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately. The Mexican points are the ones of the statistics office, the American ones come from the Census Bureau, and all others from GeoNames.
+
+**38 older rows are corrected, and they keep their ids.** 23 get another point, 6 another state, 8 another name and 12 another Wikidata item. East Windsor in Connecticut now has its own 11,190 people instead of the 4,069 of a village inside it, and Calzadas in Mexico has 713 instead of 3,388. Both counts are from 2020. 18 translations are replaced and 131 removed on the renamed rows, because they repeated the old name.
+
+| Id | Row | What changes | Why |
+|---|---|---|---|
+| 153646 | Bula Atumba, Angola | point | The old point lay in Bembe in Uíge. The population is the one of Bula Atumba in Bengo. |
+| 153648 | Muxima, Angola | point, state | The town is the seat of Quiçama in the new province of Icolo e Bengo. The old point was 48 km away. |
+| 157072 | Camucuio, Angola | point, Wikidata item | The old point lay in the municipality of Virei. The new one is in the middle of Camucuio. The old Wikidata item was a hospital in Germany. |
+| 29055 | Schwalmtal, Germany | point | The row is the municipality in Hesse. The old point lay in its neighbour Romrod. |
+| 154479 | Ziegenrück, Germany | point | The old point lay in the neighbouring municipality of Paska. |
+| 146186 | Balidat Ameur, Algeria | state | The town lies in Touggourt, far from Sidi Bel Abbès. Its point already lies there. |
+| 151407 | Guajares Los → Los Guájares, Spain | name | The name was turned round, as in an index. |
+| 43188 | Le Fleix, France | point | The old point lay in Saint-Avit-Saint-Nazaire, in the neighbouring department. |
+| 161838 | Le Controis-en-Sologne, France | point | The old point lay in the neighbouring commune of Fresnes. |
+| 49720 | Great Hanwood → Hanwood, United Kingdom | point, name | The village is called Hanwood. Great Hanwood is the parish around it. |
+| 51900 | Wigston Magna → Wigston, United Kingdom | point, name | The council and the Ordnance Survey call the town Wigston. Wigston Magna is its old name. |
+| 52368 | Tokonou, Guinea | state | Tokounou became a prefecture of its own in September 2026, and Tokonou is its seat. |
+| 57685 | Amreli, India | point | The row is the town. The old point was the one of the whole district, 11 km away. |
+| 133989 | Someshwar, India | point, Wikidata item | The town council of this name lies on the coast south of Mangaluru. The old point was on a village of the same name in Udupi, and so was the Wikidata item. I found no item for the town council. |
+| 134946 | Lamerd, Iran | point | The old point was 20 km from the town, and no place of this name lies there. |
+| 135029 | Saravan, Iran | point | The old point was 24 km from the town, and no place of this name lies there. |
+| 150880 | Shaft, Iran | point | The old point lay in Fuman county. The population is the one of the town of Shaft. |
+| 63468 | Higashiyamato, Japan | point | The old point lay in the neighbouring city of Higashimurayama. |
+| 63603 | Isumi, Japan | point | The old point lay in the sea. |
+| 165111 | Nishihara, Japan | point | The old point was on a place of the same name in Urasoe. |
+| 67187 | Oukaïmedene, Morocco | state | The commune belongs to Al Haouz province. Its point already lies there. |
+| 160080 | Jabor, Marshall Islands | point, Wikidata item | The row has the name of the town, but its point and its Wikidata item were those of the whole Jaluit Atoll, 12 km away. Its kind `adm1` stays for now, as on 14 other Marshallese rows, because a change of kind needs its own migration event. |
+| 68063 | Acolman de Netzahualcóyotl → Acolman de Nezahualcóyotl, Mexico | name, Wikidata item | The official name is spelt Nezahualcóyotl. The row is the seat and now has its own Wikidata item. |
+| 68755 | Calzadas, Mexico | point, population | The point and the population were those of Estero del Pantano, another place in the same municipality. Calzadas had 713 people in 2020. |
+| 70559 | Grajales, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
+| 70816 | Huixcolotla, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
+| 73919 | San Juan Quiahue → San Juan Quiahije, Mexico | name, Wikidata item | The official name is San Juan Quiahije. The row is the seat and now has its own Wikidata item. |
+| 74866 | Santiago → Ixmatlahuacan, Mexico | name, Wikidata item | The official name of the seat is Ixmatlahuacan. It now has its own Wikidata item. |
+| 75032 | Santo Tomás Tamazulapam → Santo Tomás Tamazulapan, Mexico | name, Wikidata item | The official name ends in n. The row is the seat and now has its own Wikidata item. |
+| 75754 | Totoltepec, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
+| 149805 | Melchor Ocampo, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
+| 144224 | Magsaysay, Philippines | point | The old point lay in the neighbouring municipality of Bansalan. |
+| 145299 | San Pablo, Philippines | state | The municipality belongs to Isabela. Its point already lies there. |
+| 145488 | General Tinio, Philippines | point | The old point lay in the neighbouring city of Gapan. |
+| 85335 | Alipur Chatha, Pakistan | point | The old point was on Alipur in Muzaffargarh. Alipur Chatha lies near Wazirabad. |
+| 143005 | Boquerón Cabo Rojo → Boquerón, Puerto Rico | name | The name repeated the municipality Cabo Rojo, in which the place lies. |
+| 148590 | Halat Ammar, Saudi Arabia | state | The border town belongs to the Tabuk region. Its point already lies there. |
+| 115774 | East Windsor, United States | point, Wikidata item, population | The row is the town, but its point, its population and its Wikidata item were those of Broad Brook, a village inside it. The town had 11,190 people in 2020. |
+
+**What stays for version 7.** The rows of the whole districts stay beside the new towns until then, because no row is removed between major versions. For 60 of the 75 towns, both rows have the same name. The kind tells them apart: the older row is mostly a `district`, an `area` or an `adm2`. Three outdated American rows, such as Salem in Wisconsin, stay too.
+
+All rows are listed in `.github/fixes-docs/ledgers/hidden_places_v6x.jsonl`.
+
+## 1,360 towns and municipalities in nine countries (nine_countries_towns_v6x)
+
+**1,360 towns and municipalities in nine countries are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Ireland | 379 | built-up area | Abbeyknockmoy; Achill Sound; Adamstown; Allenwood; Annagassan |
+| New Zealand | 224 | Rural settlement; Small urban area; Medium urban area | Ahaura; Akaroa; Alexandra; Algies Bay; Allanton |
+| Uganda | 200 | city | Kasanje; Namungalwe; Kangulumira; Kasaali; Buwama |
+| Serbia | 150 | naselje | Borča; Kaluđerica; Leštane; Ripanj; Laćarak |
+| Denmark | 144 | by | Lund; Egebjerg; Højslev Stationsby; Stevnstrup; Østbirk |
+| Estonia | 109 | alevik; alev; linn | Adavere; Aegviidu; Ahja; Alu; Ambla |
+| Algeria | 97 | commune | Ahmed Rachedi; Ain Melouk; Attatba; Aïn Ben Khelil; Aïn El Arbaa |
+| Morocco | 35 | جماعة | Benguerir; Sidi Taibi; Sidi Bibi; M'diq; Temsia |
+| Kazakhstan | 22 | кент; қала | Akzhal; Alekseyevka; Alga; Arshaly; Dariya |
+
+**They come without a population for now.** 1,094 of them have their own Wikidata item, and together they carry 6,481 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 8 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** The Irish rows are the built-up areas of the census of 2022, and the New Zealand ones are its small and medium urban areas and rural settlements. 190 New Zealand places name their district, and the Danish towns name their municipality. In Serbia 129 places name their municipality or town. The other 21 lie in Belgrade's city municipalities, for which we have no row of our own yet, so they have no parent. 17 of the 22 Kazakh towns name their district or city.
+
+**How I checked them.** Names and kinds come from the lists of the statistics or mapping offices where those may be reused, and from GeoNames elsewhere. The points come from GeoNames. For 8 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. In Ireland, New Zealand, Estonia, Denmark, Serbia and Kazakhstan I tested every point against the border of its town, municipality or district, and each one lies inside. For Uganda, Algeria and Morocco I had no open border map, so I compared the points with the official list and the unit GeoNames files them under.
+
+**How the Wikidata links are proved.** 388 items carry the same official number. 568 have the same kind, name and GeoNames record, and 97 have the same kind and name and a point at the place itself. 41 I compared by hand. 266 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**Time zones.** Suam in Uganda lies right at the border with Kenya, and on the map its point falls just across it. It gets the time zone of its own country.
+
+**What is left out on purpose.** The Danish towns around Copenhagen are not in this change, because they came in with their new region of 1 January 2027. Rural municipalities in Algeria and Morocco stay out where I found no proof of a town, and so do four towns in the new Algerian provinces: Oued Morra, Seggana, El Outaya and Sidi Djillali.
+
+All rows are listed in `.github/fixes-docs/ledgers/nine_countries_towns_v6x.jsonl`.
+
+## 767 towns in Mexico and India (mexican_indian_towns_v6x)
+
+**767 towns in Mexico and India are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| India | 472 | town panchayat; nagar panchayat; municipality; municipal council and others | Birgaon; Arani; Veerapandi; Sundargarh, Odisha; Nelliyalam |
+| Mexico | 295 | localidad urbana; localidad rural | San Cristóbal Huichochitlán; San Lorenzo Tepaltitlán; Santa Ana Tlapaltitlán; San Luis Mextepec; San Jacinto |
+
+**They come without a population for now.** 261 of them have their own Wikidata item, and together they carry 1,038 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 126 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** The Mexican places are localities, urban or rural as in INEGI's catalogue. All 295 name their municipality in `parent_id`. 20 de Noviembre and Coapinola stand on the same point as their municipality, because a municipality’s row marks its main town. The Indian towns carry the word their state uses for the town government, such as town panchayat or nagar panchayat, and all of them name their district.
+
+**Some Mexican towns share a name.** Our Mexican rows never carry an addition, so two towns called San Antonio are told apart by their municipality.
+
+**Local names in India use the language of the state.** The Hindi name stays under `translations`.
+
+**How I checked them.** Names, numbers and points in Mexico come from INEGI's catalogue. In India names and kinds come from the Local Government Directory and the points from GeoNames, and I compared the district with the area the directory gives for each town.
+
+**How the Wikidata links are proved.** 17 items carry the same official number. 69 have the same kind, name and GeoNames record, and 123 have the same kind and name and a point at the place itself. 52 I compared by hand. 506 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Housing estates around the big Mexican cities are not in this package, and neither are Mexican villages under 2,500 people that are not the seat of a municipality. A few Indian towns stay out until their status is clear.
+
+All rows are listed in `.github/fixes-docs/ledgers/mexican_indian_towns_v6x.jsonl`.
+
+## 671 towns in seven countries of Africa and Asia (thin_countries_towns_v6x)
+
+**671 towns in seven countries of Africa and Asia are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Ethiopia | 288 | town (ከተማ) | Kobo; Dolo Odo; Abiy Addi; Bako; Robe |
+| Bangladesh | 159 | municipality (পৌরসভা) | Sreepur; Kaliakair; Taraba; Ghorashal; Choumuhani |
+| Burkina Faso | 139 | city | Absouya; Andemtenga; Bakata; Bama; Bani |
+| Ivory Coast | 46 | city; commune of Abidjan | Yopougon; Cocody; Port-Bouët; Koumassi; Attécoubé |
+| Senegal | 15 | city | Bembou; Birkelane; Bounkiling; Diagane Barka; Diambati |
+| Burundi | 14 | city | Busoni; Butaganzwa; Gishubi; Kabezi; Kayove |
+| Mozambique | 10 | city | Homoíne; Insaca; Mandlakazi; Marrupa; Metangula |
+
+**They come without a population for now.** 163 of them have their own Wikidata item, and together they carry 625 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 314 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** The Ethiopian rows are the towns of the statistics service's list of July 2023, and the Bangladeshi ones are municipalities. In Burkina Faso and Burundi they are the seats of the communes. 4 Ethiopian towns name their zone. The other rows name no district, because we have no row for it yet.
+
+**How I checked them.** Every place stands on an official list, and every point comes from GeoNames. For 2 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. In Ethiopia and Bangladesh each point lies inside the right region or district, and in Ivory Coast and Mozambique inside the right commune or post. In Burkina Faso each new commune stands alone inside one commune border. For Senegal and Burundi I had no open border map of the communes, so there I compared the points with the official list and the unit GeoNames files them under.
+
+**How the Wikidata links are proved.** 96 items have the same kind, name and GeoNames record, and 52 have the same kind and name and a point at the place itself. 15 I compared by hand. 508 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**Time zones.** Ferfer in Ethiopia lies right at the border with Somalia, and on the time zone map its point falls just across it. It gets the time zone of its own country.
+
+**What is left out on purpose.** Places stay out where the official list gives no safe point or where it is not clear which town is meant. Four Ethiopian towns stay out because I could not prove their region.
+
+All rows are listed in `.github/fixes-docs/ledgers/thin_countries_towns_v6x.jsonl`.
+
+## 1,815 towns in 14 countries of Central Asia, Africa, Cambodia and Haiti (fourteen_countries_towns_v6x)
+
+**1,815 towns in 14 countries of Central Asia, Africa, Cambodia and Haiti are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Uzbekistan | 426 | town; seat of a district | Sultonobod; G‘oliblar; G‘ozg‘on; Eskiarab; Xazratishox |
+| Mali | 346 | town | Monimpébougou; Bankass; Dioro; Dougabougou; Siribala |
+| Ivory Coast | 308 | town | Ahouanou; Dianra; Gbapleu; Guépahouo; Zou |
+| Niger | 170 | town | Mehana; Youri; Guidan Roumdji; Birni N'Gaouré; Abala |
+| Guinea | 155 | town | Kolaboui; Banko; Albadariah; Kamaby; Samoé |
+| Kyrgyzstan | 123 | town; seat of a district | Üch-Korgon; Bokonbayevo; Gülchö; Semetey; Tayan |
+| Cambodia | 97 | district; part of the capital | Tboung Khmum; Baray; Ponhea Kraek; Angk Snuol; Krouch Chhmar |
+| Democratic Republic of the Congo | 66 | town | Moba; Kabeya-Kamwanga; Ango; Bafwasende; Bagata |
+| Haiti | 36 | town | Tabarre; Desdunes; L'Estère; Belladère; Anse-d'Hainault |
+| Turkmenistan | 31 | town | Saparmyrat Türkmenbaşy; Shabat; Dänew; Garabekewül; Kerkiçi |
+| Benin | 20 | town | Cobly; Klouékamey; Adja-Ouèrè; Athiémé; Tori-Bossito |
+| Madagascar | 18 | town | Mandritsara; Mananjary; Nosy Varika; Mandoto; Ifanadiana |
+| Tajikistan | 17 | town; seat of a district | Levakant; Somoniyon; Zafarobod; Ghonchi; Vashgird |
+| Togo | 2 | town | Danyi-Apéyémé; Kévé |
+
+**They come without a population for now.** 1,121 of them have their own Wikidata item, and together they carry 5,166 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 11 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** In Uzbekistan, Kyrgyzstan and Tajikistan the seat of a district has the type `adm2`, and the other towns have `city`. In Cambodia the new rows are the districts themselves and seven parts of Phnom Penh, as in the rows we have. In the other countries they are towns that are the seat of a commune, a territory, a district or a sub-prefecture.
+
+**How I checked them.** Every place stands on an official list or in an open border file of its communes, and every point comes from GeoNames. For 11 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item for 10 and from the other GeoNames record of that name for 1. For every country except Haiti I had borders of the districts or communes and compared each point with them. Some border files are older than the latest reforms or coarse at the edge, so for 31 places I compared the point with the newer law or list by hand. In Tajikistan the list names no district, so there I could only compare the region. For Haiti I had no border file, so I compared the points with the official list and the unit GeoNames files them under. In Cambodia the point is the middle of the district.
+
+**Two rows in Mali get a better point.** Dire (67596) and Baroueli (67590) are towns, but their point stood in the middle of the district, about 10 and 28 km away. Their ids stay the same.
+
+**How the Wikidata links are proved.** 754 items have the same kind, name and GeoNames record, and 302 have the same kind and name and a point at the place itself. 65 I compared by hand. 694 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately. In Mali, Niger and Ivory Coast one item often covers a municipality and its main town. I link it only where its name is the town’s and its map record or point fits the town.
+
+**Time zones.** Gulbahor in Uzbekistan and Gueskerou in Niger lie right at a border, and on the time zone map their points fall just across it. They get the time zone of their own country.
+
+**What is left out on purpose.** Places stay out where the list gives no safe point or where it is not clear which town is meant. In Guinea the places in seven new prefectures wait, because two official texts disagree about their region.
+
+All rows are listed in `.github/fixes-docs/ledgers/fourteen_countries_towns_v6x.jsonl`.
+
+## 1,623 towns and municipalities in Thailand and South Korea (thai_korean_towns_v6x)
+
+**1,623 towns and municipalities in Thailand and South Korea are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Thailand | 1,455 | subdistrict municipality; town municipality; city municipality; village | Aranyik; Na Saton; Hat Lek; Ang Thong; Ao Khanom |
+| South Korea | 168 | town (eup) | Bongdam; Yecheon; Jangseong; Jeungpyeong; Angang |
+
+**They come without a population for now.** 618 of them have their own Wikidata item, and together they carry 766 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind follows the rows we already have.** In Thailand the kind is that of the municipality, for example `town` with `เทศบาลตำบล`, and each row names its district. In South Korea each town is a `town` with `읍`. 165 of the 168 Korean towns name the city or county they belong to. For the other 3 we have no row for that county yet.
+
+**How I checked them.** I compared every Thai municipality with the register of 10 June 2026 for its name, kind, district and province, and every Korean town with the register of 30 November 2026 for its name, kind and city or county. Every point is a place in GeoNames or the point of the municipality's own Wikidata item, and it lies in the right district or town area. For 3 places the first point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. In South Korea 75 of the 168 points are the map label of the town area, so they can stand a little away from the centre. A point inside a district does not prove how far a municipality reaches.
+
+**Pai is now in the right province.** The town of Pai (106608) stood under Chiang Mai. It lies in Mae Hong Son. Its id stays the same.
+
+**Some names stand twice on purpose.** Fourteen Thai towns have the same name as an older row for their whole district. Where a province has two towns of one name, the name carries an addition, for example `Krasang, Mueang Buri Ram`. The town of Mungyeong is called `Mungyeong-eup`, because the city has the same name.
+
+**How the Wikidata links are proved.** 571 items carry the full municipal name in Thai and lie in the right district. 43 items carry the full name of the town in Korean, are of the same kind, and have a point inside the border of the town. One item has the same kind, name and GeoNames record, and three I compared by hand. 1,005 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Thai municipalities stay out where I found no safe point. Rural townships in South Korea stay out too. So does the Korean town of Daesan, because row 65516 already is that town under the name of its seat village. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/thai_korean_towns_v6x.jsonl`.
+
+## 1,896 towns in 31 countries of Africa, Asia, Latin America and the Pacific (thirtyone_countries_towns_v6x)
+
+**1,896 towns in 31 countries of Africa, Asia, Latin America and the Pacific are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Angola | 321 | town | Calumbo; Humbe; Gombe; Mabubas; Cage Mazumbo |
+| Mongolia | 279 | seat of a district; town | Nalaikh; Tosontsengel; Bor-Öndör; Sharyngol; Khongor |
+| Afghanistan | 181 | seat of a district; town | Yangi Qala; Farkhar; Anar Dara; Tagab; 'Aliabad |
+| Bolivia | 173 | town | Mecapaca; Puerto Suárez; San Ignacio de Moxos; Uncía; Desaguadero |
+| Myanmar | 139 | town | Mong Yang; Thanbyuzayat; Tedim; Namtu; Indaw |
+| El Salvador | 105 | town | San Francisco Morazán; Agua Caliente; Apaneca; Arambala; Arcatao |
+| Paraguay | 88 | town | Ñumi; Paso de Patria; Primero de Marzo; Cambyretá; Nueva Londres |
+| North Korea | 74 | town | Kyonghung; Songwon; Samjiyon; Sindo; Changjin |
+| Togo | 66 | town | Blitta-Gare; Guérin-Kouka; Afagnan; Adeta; Tohoun |
+| Venezuela | 48 | seat of a district | Pampán; Libertad; San Antonio; Zea; Abejales |
+| Papua New Guinea | 48 | town | Ambunti; Namatanai; Olsobip; Ihu; Wakunai |
+| Laos | 42 | town | Lak Sao; Muang Nan; Hongsa; Boun Neua; Nambak |
+| Tunisia | 38 | town | Meknassy; El Guetar; Souk Lahad; Mdhila; Enfidha |
+| Sudan | 32 | town | Buram; Kas; Shia'ria; Tulus; Abu Hamad |
+| Somalia | 30 | town | Balanbale; Buuhoodle; Afmadow; Awdheegle; Badhaadhe |
+| Eritrea | 23 | town | Afabet; Debarwa; Areza; Adi Quala; Adi Tekelezan |
+| Ghana | 22 | town | Achiase; Asokore Mampong; Binduri; Bongo; Ejisu |
+| Turkmenistan | 21 | town | Köýtendag; Hazar; Sakar; Etrek; Bagtyýarlyk |
+| Oman | 20 | town | Al Amarat; Al Hamra; Al Mazyunah; Al Mudaybi; Al Sunainah |
+| Mauritania | 18 | town | Maghama; Bassikounou; Oualata; Bababé; Djigueni |
+| South Sudan | 18 | town | Raja; Akobo; Ayod; Baliet; Bunj |
+| Iraq | 18 | seat of a district | Al Hamza; Al Hashimiyah; Al Kahla; Al Khidr; Al Manathera |
+| Zambia | 17 | town | Chirundu; Kazungula; Chilubi; Chembe; Chikankata |
+| Guinea-Bissau | 17 | town | Madina do Boé; Bula; Bambadinca; São Domingos; Mansaba |
+| Central African Republic | 16 | town | Bossemtélé; Mbrès; Bayanga; Bakala; Bakouma |
+| Tanzania | 11 | town | Muleba; Bahi; Chunya; Kayanga; Kharumwa |
+| Jordan | 11 | seat of a sub-district; seat of a district | Al Hasa; Al Husayniyah; Al Muwaqqar; Ar Risha; Ar Ruwayshid |
+| Liberia | 10 | town | Zorzor; Careysburg; Glaro; Juazohn; Klay |
+| Chad | 5 | town | Abou-Deïa; Abdi; Guéréda; Baga Sola; Ngouri |
+| Rwanda | 4 | town | Gacurabwenge; Gikuyu; Kabarore; Ndora |
+| Cameroon | 1 | town | Monatélé |
+
+**They come without a population for now.** 864 of them have their own Wikidata item, and together they carry 4,165 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 132 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** In Venezuela, Iraq and Jordan, and for the seats of districts in Mongolia and Afghanistan, that is `adm2` or `adm3`. In the other countries it is `city`. The new rows name no district, because we have no row for it yet.
+
+**How I checked them.** Every point comes from GeoNames, where it is a town or village. For 51 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item for 49 and from the other GeoNames record of that name for 2. I compared each point with the borders of the districts, municipalities or communes. Some of these borders are older than the latest reforms or coarse at the edge, so for 18 places I compared the point with the newer law, a map or the neighbouring district by hand. For many places the border file and GeoNames show where the town is, but not whether the district office still stands there.
+
+**One row in Bolivia gets its own point.** Concepción (9856) is the town in Ñuflo de Chávez Province, but its point stood on a village of the same name 125 km away. Its id stays the same.
+
+**Some names stand twice on purpose.** In Mongolia three districts have the same name as a provincial capital, so they carry the name of their province: Altai, Tsetserleg and Choibalsan. Namatanai and Talasea in Papua New Guinea, and five towns in Laos, stand next to an older row for the whole district.
+
+**How the Wikidata links are proved.** 614 items have the same kind, name and GeoNames record, and 228 have the same kind and name and a point at the place itself. 22 I compared by hand. 1,032 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. Three towns in South Sudan stay out because we have no state for their area. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/thirtyone_countries_towns_v6x.jsonl`.
+
+## 948 places in 32 countries from Albania to Zimbabwe (thirtytwo_countries_towns_v6x)
+
+**948 places in 32 countries from Albania to Zimbabwe are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Albania | 178 | seat of a municipality or former municipality; town | Rrashbull; Cërrik; Librazhd Qendër; Kutalli; Nikël |
+| Costa Rica | 178 | town; part of a town | Uvita; Florencia; Cahuita; Copey; Venado |
+| Panama | 122 | corregimiento | Las Lajas; Juan Díaz; San Martín; Santa Clara; El Rincón |
+| Sri Lanka | 120 | town | Agalawatta; Akkaraipattu; Akuressa; Alawwa; Anamaduwa |
+| Russia | 55 | village; town | Askarovo; Oktyabrsky; Belorechensky; Bolshaya Murta; Dmitriyevka |
+| Kenya | 35 | town | Khwisero; Banissa; Mogotio; Eldas; Ijara |
+| Argentina | 34 | locality | Tupungato; Villa Tulumaya; Villa Santa Rosa; Villa El Salvador; Lezama |
+| Kazakhstan | 33 | village; settlement; town | Oyyl; Zhangakala; Ulba; Beskaragay; Kokpekty |
+| Saudi Arabia | 31 | town with a municipality; town | Ranyah; Riyadh al-Khabra; Uqlat as-Suqur; Ash Shamli; Al Aridah |
+| Indonesia | 24 | seat of a regency | Aimas; Batang; Bobong; Kolonodale; Langara |
+| Bosnia and Herzegovina | 23 | seat of a municipality | Kiseljak; Prnjavor; Posušje; Bratunac; Han Pijesak |
+| Yemen | 22 | seat of a district | Al Awabil; Al Hazm; Al Husayn; Al Jarrahi; Al Khawkhah |
+| Malaysia | 18 | town | Selama; Matu; Kuala Rompin; Song; Lubok Antu |
+| South Africa | 9 | locality | Dewetsdorp; Tarkastad; Jansenville; Himeville; Creighton |
+| Kyrgyzstan | 9 | town | Kulundu; Samarkandek; Andarak; Katrang; Ak-Suu |
+| Portugal | 7 | locality; town | Zibreira; Alagoa; Alegrete; Castro Laboreiro; Fortios |
+| Angola | 7 | town | Caculo Cabaça; Chiange; Cuangar; Egito Praia; Lucira |
+| Greece | 6 | locality | Lefkada; Myrina; Nikaia; Agios Kirykos; Lipsi |
+| Bhutan | 5 | town | Ura; Laya; Deothang; Kanglung; Sakteng |
+| Iran | 4 | town | Hajiabad; Qir; Yan Cheshmeh; Tazehabad |
+| Morocco | 4 | town | Boumia; Bab Taza; Skoura; Sidi Abdellah Ghiat |
+| India | 4 | locality; town council | Kiphire; Garamur; Mawkyrwat; Reckong Peo |
+| Colombia | 4 | municipality | Buenavista, Córdoba; La Esperanza, Norte de Santander; Olaya Herrera, Nariño; Santacruz, Nariño |
+| Georgia | 3 | town | Tianeti; Chkhorotsqu; Keda |
+| Lebanon | 3 | town | Jdeideh; Joub Jannine; Rashaya |
+| Bangladesh | 2 | municipality | Hazrabari; Tarash |
+| Dominican Republic | 2 | town | Las Lagunas de Nisibón; San Antonio de Guerra |
+| Zimbabwe | 2 | town | Tsholotsho; Wedza |
+| Syria | 1 | town | Maharda |
+| Cambodia | 1 | town | Batheay |
+| Pakistan | 1 | town | Dasu |
+| Uzbekistan | 1 | seat of a district | Langar, Qo‘shtepa |
+
+**They come without a population for now.** 619 of them have their own Wikidata item, and together they carry 2,846 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 79 places I found no local name I trust, so `native` is empty there.
+
+**11 older rows are corrected.** Ten of them mixed two places of one name. Where the row was the real town on the wrong point, the point moves. Where the row is a small village that carried the count of a bigger namesake, the count goes and the bigger place gets its own row. The eleventh stood under the wrong state. Ids stay the same, and nothing is removed.
+
+| Id | Row | What changes | Why |
+|---|---|---|---|
+| 21345 | San Carlos, Colombia | point, Wikidata item | The point and the Wikidata item belonged to a village of the same name in the north of Antioquia. The municipality lies in the east of the department, and its count stands in this row. |
+| 21393 | San Pablo, Colombia | point, Wikidata item | The point and the Wikidata item belonged to a village of the same name in the north of Bolívar. The municipality lies in the south of the department. |
+| 21607 | Villanueva, Colombia | point, Wikidata item | The point and the Wikidata item belonged to a hamlet of the same name. The municipality lies in the south of Casanare. |
+| 56209 | Batang, Indonesia | population | The row is a village in Jepara. The count belonged to the town of the same name farther west, which now has its own row. |
+| 135084 | Aran va Bidgol, Iran | point, Wikidata item | The point stood 39 km east of the city. The row had no Wikidata item. |
+| 67675 | Nyaungshwe, Myanmar | state | The town lies beside Inle Lake in Shan State. Its point already lies there. |
+| 97575 | Aleksandrovskoye, Russia | population | The row is a small village in the south of Tomsk Oblast. The count belonged to the district seat of the same name in the north, which now has its own row. |
+| 99816 | Matveyevka, Russia | point | The Wikidata item and the count belong to the district seat, but the point stood on a village of the same name 238 km away. |
+| 99928 | Mishkino, Russia | population | The row is a small village in Uchalinsky District. The count belonged to the district seat of the same name, which now has its own row. |
+| 101008 | Rostovka, Russia | population | The row is a small village in the west of Omsk Oblast. The count belonged to the place of the same name beside the city of Omsk, which now has its own row. |
+| 102520 | Yazykovo, Russia | population | The row is a small village in Blagoveshchensky District. The count belonged to the district seat of the same name, which now has its own row. |
+
+**The kind follows the rows we already have in each country.** For example, a corregimiento in Panama is a `section`, the seat of a regency in Indonesia is a `town`, and a seat of a municipality in Albania is `adm3`. In Argentina, Indonesia, Russia, Kazakhstan, Greece, South Africa, India and Pakistan a row names its district where I could prove it. 99 of the 122 places in Panama name the district they belong to.
+
+**How I checked them.** Every point comes from GeoNames, where it is a town or village. For 4 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item for 1 and from the other GeoNames record of that name for 3. I compared each point with the borders of the districts, municipalities or communes and with our state. Some of these borders are older than the latest reforms or coarse at the coast, so for 10 places I compared the point with the neighbouring district by hand. For many places the border file and GeoNames show where the town is, but not whether the district office still stands there.
+
+**Some names stand twice on purpose.** Eleven places in Costa Rica and Panama have a namesake in the same province, so they carry the name of their canton or district, for example `San José, Calobre`. Langar in Uzbekistan carries its district, because another Langar stands in the same region. Four municipalities in Colombia carry the name of their department, because we already have a smaller place of the same name there. Eleven other places share their name with an older row that is a different village or the whole district.
+
+**How the Wikidata links are proved.** 308 items have the same kind, name and GeoNames record, and 213 have the same kind and name and a point at the place itself. In Albania, Costa Rica and Panama, 78 more have the same kind and name and a point inside the border of the same district or commune. 20 I compared by hand. 329 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/thirtytwo_countries_towns_v6x.jsonl`.
+
+## 619 places in 28 countries from Armenia to Vanuatu (twentyeight_countries_towns_v6x)
+
+**619 places in 28 countries from Armenia to Vanuatu are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Armenia | 124 | village; town | Ayntap; Nor Kharberd; Zovuni; Parakar; Jrvezh |
+| Nigeria | 121 | settlement; town | Katsina-Ala; Katagum; Igbesa; Abat; Abejukolo |
+| Lithuania | 107 | town or village | Domeikava; Raudondvaris; Rudamina; Nemėžis; Viečiūnai |
+| Belize | 53 | town or village | Ladyville; Bella Vista; Trial Farm; Lord's Bank; Bullet Tree Falls |
+| Botswana | 30 | town or village | Mmadinare; Tati Siding; Gumare; Oodi; Borolong |
+| Namibia | 27 | town or village | Rosh Pinah; Aussenkehr; Oniipa; Tsintsabis; Gibeon |
+| Brunei | 23 | town or village | Kampong Telamba; Kampong Telisai; Kampong Tanah Jambu; Kampong Keriam; Kampong Lambak A |
+| Bosnia and Herzegovina | 16 | locality | Patkovača; Medjugorje; Devetak; Dobrnja; Suho Polje |
+| Latvia | 16 | town or village | Kalnciems; Mērsrags; Ugāle; Vilce; Liezēre |
+| Tonga | 14 | town or village | Ha'ateiho; Nukunuku; Fangaleʻounga; Pea; Lapaha |
+| Cape Verde | 12 | town or village | Achada Fazenda; Palmeira; Ribeira da Barca; Cancelo; Rabil |
+| Suriname | 10 | town or village | Meerzorg; Tamanredjo; Alkmaar; Calcutta; Bigi Poika |
+| Kuwait | 10 | town; part of a town | Mirgab; Abu Halifa; Al Adan; Al Qurain; Jaber Al Ali |
+| North Macedonia | 8 | town or village | Negotino; Gradec; Bansko; Monospitovo; Ognjanci |
+| Burundi | 7 | town or village | Gatumba; Mabanda; Bukinanyana; Gasorwe; Giteranyi |
+| Djibouti | 7 | town or village | As Eyla; Damerjog; Ali Adde; Khôr ʽAngar; Yoboki |
+| Eswatini | 6 | town or village | Ezulwini; Gege; Lubuli; Madlangempisi; Siphofaneni |
+| The Gambia | 5 | town or village | Old Yundum; Garowol; Baja Kunda; Kartung; Bwiam |
+| Maldives | 5 | island town or village; seat of an atoll | Vilufushi; Thulusdhoo; Guraidhoo; Vaadhoo; Madifushi |
+| Equatorial Guinea | 4 | town or village | Aual; Riaba; Niefang; Nkimi |
+| Comoros | 3 | town or village | Iconi; Koimbani; Bazimini |
+| Solomon Islands | 2 | town or village | Noro; Munda |
+| Micronesia | 2 | municipality | Eauripik; Kapingamarangi |
+| Timor-Leste | 2 | seat of an administrative post | Balibo; Maubisse |
+| Vanuatu | 2 | town or village | Eratap; Eton |
+| Guyana | 1 | town or village | Rose Hall |
+| Haiti | 1 | town or village | Sources Chaudes |
+| Palau | 1 | capital | Ngerulmud |
+
+**They come without a population for now.** 436 of them have their own Wikidata item, and together they carry 2,667 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 3 places I found no local name I trust, so `native` is empty there.
+
+**19 older rows are corrected.** Some stood on an abandoned or much smaller village of the same name, some carried the count of another place, and some had the wrong kind or an old local name. In Equatorial Guinea, `capital` moves from Malabo to Ciudad de la Paz. Ids stay the same, and nothing is removed. 13 rows get another kind, and each of them has its entry in `migrations/events.jsonl`.
+
+| Id | Row | What changes | Why |
+|---|---|---|---|
+| 284 | Agarak, Armenia | kind, population | The count of 4,300 belongs to the mining town Agarak near Meghri, which now has its own row. This row is a village. |
+| 290 | Akht’ala, Armenia | kind | The row is the upper village. The town of Akhtala comes in as a new place. |
+| 430 | Kasakh, Armenia | point, state, kind, Wikidata item | The point stood on an abandoned village of the same name in Aragatsotn. The living village lies in Kotayk. |
+| 580 | Yerazgavors, Armenia | point, Wikidata item, population | The point stood on the destroyed old site of the village. The count of 592 does not fit the living village, which had 1,489 people in 2001. |
+| 588 | Zovuni, Armenia | population | The count of 5,479 belongs to the living Zovuni in Kotayk, which now has its own row. |
+| 8155 | Qırmızı Bazar, Azerbaijan | kind | The official kind of this place is a settlement, not a city. |
+| 52387 | Malabo, Equatorial Guinea | kind | The capital moved by decree on 2 January 2026. Malabo stays the seat of its province. |
+| 160040 | Ciudad de la Paz, Equatorial Guinea | kind | The capital since the decree of 2 January 2026. |
+| 57942 | Betul, India | local name | The local name now has the spelling that the district itself uses. |
+| 147014 | Bozchalu, Iran | kind | The place is a small settlement, not the seat of a county. |
+| 147186 | Kord Bolagh, Iran | kind | The place is a small settlement, not a city. |
+| 147216 | Milab, Iran | kind | The place is a village, not a city. |
+| 147307 | Ravand-e Vosta, Iran | kind | The place is a village, not a city. |
+| 63179 | Rehab, Jordan | kind | Rehab is a living village. The row was marked as historical by mistake. |
+| 66646 | Obeliai, Lithuania | point, Wikidata item | The point stood on a much smaller village of the same name. The row describes the town. |
+| 85536 | Khalabat, Pakistan | point, Wikidata item | The point and the Wikidata item belonged to the village that the Tarbela reservoir flooded. The row is the township that replaced it. |
+| 101611 | Staryye Ozinki, Russia | population | The count of 9,733 belongs to the town of Ozinki 4 km away. This row is a small village. |
+| 102593 | Yurga, Russia | district, kind | Yurga is a living city. The row was marked as historical by mistake. |
+| 106235 | Sikhiu, Thailand | name, district, kind, local name, population | The row is the town. The district has its own row. The count fitted neither of them. Its old translations named the district. |
+
+**The kind follows the rows we already have in each country.** For example, a village in Armenia is a `village`, and a town in Nigeria names its local government area as `parent_id`. 74 of the 124 places in Armenia name the municipality they belong to. In the smaller countries `city` stands for towns and villages alike, as in our older rows. In Burundi all new places are `city`, like the 14 places added in #2733.
+
+**How I checked them.** Every point comes from GeoNames, where it is a town or village. One exception is Zovuni in Armenia: GeoNames puts it just inside Yerevan, so its point comes from its own Wikidata item. For one place the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. I compared each point with the borders of the districts or communes, and with our state where a border file exists. Many of these borders are older than the latest reforms, and some are coarse at the coast. 6 places in Armenia lie inside the right district but on the other side of a coarse province border, and I measured each of them.
+
+**Some names stand twice on purpose.** Nine towns in Nigeria share their name with the row of their local government area. Akhtala in Armenia is the town, and our older row is the village above it. Three places carry an addition because the state already has another place of the same name: `Agarak, Meghri`, `Baghramyan (Baghramyan Municipality)` and `Živinice, Derventa`.
+
+**How the Wikidata links are proved.** 307 items have the same kind, name and GeoNames record, and 102 have the same kind and name and a point at the place itself. 27 I compared by hand. 183 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/twentyeight_countries_towns_v6x.jsonl`.
+
+## 216 towns in 34 countries, from El Alto to Fez (missing_towns_2027_01_v6x)
+
+**216 towns in 34 countries, from El Alto to Fez are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Nigeria | 81 | settlement; town | Ikom; Malumfashi; Talata Mafara; Ogoja; Gwaram |
+| Costa Rica | 31 | town | Macacona; Birrisito; Buenos Aires; Candelaria; Carrizal |
+| Portugal | 19 | town | Montijo; Vila Franca de Xira; Montemor-o-Novo; Vendas Novas; Silves |
+| Mozambique | 10 | town | Namaacha; Balama; Chemba; Guro; Jangamo |
+| South Africa | 9 | main place | Motherwell; Hammanskraal; Thokoza; Durbanville; Despatch |
+| Bolivia | 7 | town | Arque; El Alto; San Benito; San Buenaventura; San Julián, Ñuflo de Chávez |
+| Morocco | 6 | commune; town | Fez; Lahraouyine; Drarga; Tamesna; Bouknadel |
+| Tanzania | 5 | town | Mafinga, Mufindi; Dumila; Kisesa; Mkuranga; Mombo |
+| Benin | 4 | town | Godomey; Ekpè; Akpro-Missérété; Tanguiéta |
+| Saudi Arabia | 3 | town | Bareq; Al Muzahimiyah; Majmaah |
+| Ivory Coast | 3 | town; seat of a subprefecture; large village | Fengolo; Galébré; Diapé |
+| Argentina | 3 | locality | Rodeo del Medio; Leandro N. Alem; Saavedra |
+| Cambodia | 3 | town | Snuol; Bakan; Svay Leu |
+| Panama | 3 | town | Las Minas; Chepigana; Pinogana |
+| Ethiopia | 3 | town | Bedeno; Qersa; Sokoru |
+| Central African Republic | 2 | town | Bégoua; Ndélé |
+| Egypt | 2 | town | New Beni Suef; Badr |
+| Ghana | 2 | town | Ahwiaa; Anyinam |
+| Liberia | 2 | town | Foya; Saclepea |
+| Madagascar | 2 | town | Ampefy; Ranohira |
+| Democratic Republic of the Congo | 2 | town | Baraka; Kamituga |
+| El Salvador | 2 | town | San Martín; Tecoluca |
+| Indonesia | 1 | town | Sangkapura |
+| Kenya | 1 | town | Masalani |
+| Chile | 1 | town | Labranza |
+| Ecuador | 1 | town | Pomasqui |
+| Iraq | 1 | town | Al-Alam |
+| Russia | 1 | town | Lesnoy, Sverdlovsk Oblast |
+| Senegal | 1 | town | Somone |
+| Yemen | 1 | town | Abs |
+| Uzbekistan | 1 | town | Bo‘ston |
+| Nepal | 1 | town | Mahottari |
+| Venezuela | 1 | town | Píritu |
+| Kyrgyzstan | 1 | town | Talas, Manas District |
+
+**They come without a population for now.** 55 of them have their own Wikidata item, and together they carry 275 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 4 places I found no local name I trust, so `native` is empty there.
+
+**Most of them are the main town of an area that we only had as the row of the whole area.** In Nigeria 81 seats of local government areas come in, each below the row of its area. In Portugal 19 towns stand below the row of their municipality. Both countries already have such pairs, and the older rows stay as they are. The others are towns we had missed, for example El Alto in Bolivia, Godomey in Benin and Hammanskraal in South Africa.
+
+**101 new towns have the same name as another row in the same state, and that is on purpose.** The older row is the whole area, and the new row is the town inside it. 93 of these towns are in Nigeria and Portugal. Their `parent_id` points to the row of the area, and the two rows have another `type`. If you list cities by name, please show the kind or the parent as well, or the name appears twice. In 2 cases, Ndélé in the Central African Republic and Snuol in Cambodia, both rows are a `city`, and only the point tells them apart.
+
+**The kind follows the rows we already have.** Places in countries where we use local kinds, such as Nigeria, Portugal, South Africa, Argentina and Morocco, take the same ones. In the other countries it is `city`. `level` is empty where the older rows of that country have none.
+
+**How I checked them.** All points come from GeoNames. For 2 places, Azare in Nigeria and Bakan in Cambodia, GeoNames has two records of the same name. I took the one that the official sources support, and the ledger gives the reason. I compared each point with the borders of our states or provinces, except in Liberia, Madagascar and El Salvador, where I have no such borders. I also tested each Nigerian seat against the border of its local government area (GRID3, 2022), and each Portuguese town against the map of the municipalities. Some borders are older than the latest reforms. For many places GeoNames is the only source of the exact point. I found no complete official list of the Nigerian seats that may be reused, so an office may have moved since.
+
+**Some places share a name with another one in the same state.** They carry their canton, province or district as well, for example San Isidro in Grecia, San Isidro in Atenas, San Julián in Ñuflo de Chávez, Mafinga in Mufindi and Talas in Manas District. Fez stands under the prefecture Fès, like the other large cities of Morocco.
+
+**How the Wikidata links are proved.** 23 items have the same kind, name and GeoNames record, and 24 have the same kind and name and a point at the place itself. 8 I compared by hand. 161 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Places stay out where an older row may already be the same town, or where it isn't clear that they are a place of their own. In Angola, Colombia, Costa Rica, the Dominican Republic and Honduras one row usually stands for the municipality and its town. There a town stays out when its municipality already has a row, such as Mompox in Colombia. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/missing_towns_2027_01_v6x.jsonl`.
+
+## 1,075 places in 80 countries from Afghanistan to Zambia (more_towns_2027_01_v6x)
+
+**1,075 places in 80 countries from Afghanistan to Zambia are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Ivory Coast | 234 | large village; town | Marahui; Dokpodon; Walébo; Zégban 1; Adjaméné |
+| South Africa | 178 | main place | Amersfoort; Namakgale; Wolseley; Lenyenye; Hankey |
+| Syria | 80 | seat of a subdistrict; town | Kanaker; Jindires; Kafr Shams; Kafr Buhum; Al-Musayfirah |
+| Morocco | 62 | town; seat of a commune | Sid L'mokhtar; Zemamra; Bouizazarene Ihaddadene; Boufakrane; Sid Zouine |
+| Argentina | 51 | locality | Máximo Paz; Comandante Andresito; San José del Rincón; Lima; San Carlos |
+| Kenya | 40 | town | Msambweni; Mbita Point; Isinya; Kagio; Bura |
+| Iran | 35 | town | Bandar Mahshahr; Marvdasht; Andimeshk; Jiroft; Eslamabad-e Gharb |
+| Russia | 34 | urban-type settlement; village; settlement | Bobrovo; Kamskiye Polyany; Lopatino; Alekseyevka, Kinel; Ust-Kinelsky |
+| Jordan | 27 | town | Al Qatrana; Ain al-Basha; Al Faisaliyah; Al Hashimiyah; Al Khalidiyah |
+| Venezuela | 19 | seat of a municipality; seat of a parish; town | Lobatera; Boca de Uchire; Tocuyo de la Costa; Agua Blanca; Altamira |
+| French Polynesia | 19 | town | Afaʻahiti; Vaitape; Pao Pao; Haapiti; Vairao |
+| South Korea | 17 | city district; county | Buk District; Busanjin District; Daedeok District; Dong District; Ganghwa County |
+| Libya | 16 | town | Abu Zayyan; Sokna; Umm al Aranib; Zella; Martuba |
+| Turkmenistan | 13 | town | Murgap; Bereket; Babaarap; Hurmantgökje; Gökdepe |
+| New Caledonia | 13 | town | Tadine; Canala; Koumac; Ponérihouen; Hienghène |
+| Kazakhstan | 11 | village | Abay; Töretam; Jibek Joly; Aksuat; Qabylanbek |
+| Congo | 11 | town | Ngo; Dongou; Komono; Kellé; Enyellé |
+| Algeria | 11 | seat of a commune; town | Abadla; Ouzera; Ziama Mansouriah; Aziz; Timgad |
+| Azerbaijan | 11 | town | Hindarx; Kür; Aşağı Güzdək; Qalaqayın; Bəhrəmtəpə |
+| Greece | 10 | locality | Giannouli; Karlovasi; Pythagoreio; Ampelonas; Neapoli Voion |
+| Lebanon | 10 | town | Sarafand; Ajaltoun; Qana; Bodai; Hrajel |
+| Philippines | 10 | barangay | Subic Ibaba; Bauan West; Dajay; Polonuling; San Jose |
+| American Samoa | 9 | town | Tafuna; Leone; Faleniu; ʻIliʻili; Aua |
+| Nigeria | 9 | locality | Koguna; Kwal; Maikunkele; Nto Edino; Ode-Ekiti |
+| Saudi Arabia | 8 | town | Al Hayathim; Al Zabyah; King Abdullah Economic City; Al Uyaynah; Al Wadiah |
+| Portugal | 8 | locality; town | Silva Escura; Darque; Mozelos; Cacia; Eirol |
+| Malaysia | 7 | town | Seri Iskandar; Lenggong; Sungai Sumun; Tanjung Kling; Bandar Penawar |
+| Lesotho | 7 | town | Roma; Phamong; Mount Moorosi; Pitseng; Mantsonyane |
+| Tunisia | 7 | town | Messaadine; Sidi Ali Ben Aoun; Kalaat es Senam; Sidi Amor Bou Hajla; Kerker |
+| Yemen | 7 | town | Al-Qatn; Ar Raydah ash Sharqiyah; At Tuhayta; Bani Bakr; Hababah |
+| Mauritania | 5 | town | Bouly; Dar El Barka; Bagodine; Ganki; Bouanze |
+| Colombia | 5 | town | Chicoral; Junín; Coello Cocora; La Chamba; Talaigua Viejo |
+| Cayman Islands | 5 | town | Breakers; Old Man Bay; Savannah; Watering Place; Creek |
+| Senegal | 4 | town | Bakel; Podor; Ngaparou; Goudiry |
+| Kyrgyzstan | 4 | town | Kyzyl-Bel; Boz-Beshik; Kyzyl-Bulak; Ak-Say |
+| Georgia | 4 | town | Martkopi; Sadakhlo; Sartichala; Kazreti |
+| Northern Mariana Islands | 4 | town | Chalan Laulau; Chalan Piao; Fananganan; Garapan |
+| Iraq | 3 | town | Baharka; Haqlaniyah; Qayyarah |
+| Tanzania | 3 | town | Ndungu; Ulenje; Bububu |
+| Zambia | 3 | town | Ibenga; Chalimbana; Mununga |
+| Mozambique | 3 | town | Inhaminga; Chicualacuala; Xinavane |
+| Somalia | 3 | town | Garadag; Agabar; Dhobley |
+| Cambodia | 3 | town | O Smach; Oudong; Ph'av |
+| Albania | 3 | town | Perondi; Velabisht; Kozare |
+| Andorra | 3 | town | Santa Coloma; Vila; Anyós |
+| India | 2 | town | Rajnandgaon; Kullu |
+| Serbia | 2 | settlement | Sremska Kamenica; Kać |
+| Indonesia | 2 | village; part of a town | Nainggolan; Sukasada |
+| Myanmar | 2 | town | Ngapali; Putao |
+| Chile | 2 | town | Huépil; Puerto Cisnes |
+| Fiji Islands | 2 | town | Tavua; Vatukoula |
+| South Sudan | 2 | town | Kodok; Kapoeta |
+| Cuba | 2 | locality | Australia; Guanabo |
+| Sao Tome and Principe | 2 | town | Ribeira Afonso; Santo Amaro |
+| Spain | 2 | locality | Fontscaldes; La Poblachuela |
+| Afghanistan | 2 | town | Khulbisat; Nadir Shah Kot |
+| Guatemala | 1 | town | San Cristóbal Verapaz |
+| Ghana | 1 | town | Sawla |
+| Papua New Guinea | 1 | town | Tabubil |
+| Egypt | 1 | town | Ras el-Barr |
+| Niger | 1 | town | Gothèye |
+| Pakistan | 1 | town | Khar |
+| Chad | 1 | town | Ounianga Kébir |
+| Cameroon | 1 | town | Olamze |
+| Sierra Leone | 1 | town | Mattru Jong |
+| Gabon | 1 | town | Mékambo |
+| Sri Lanka | 1 | town | Wattegama |
+| Madagascar | 1 | town | Sadjoavato |
+| San Marino | 1 | town | Dogana |
+| Belarus | 1 | town | Beshankovichy |
+| Luxembourg | 1 | locality | Howald |
+| Benin | 1 | town | Agoué |
+| Liechtenstein | 1 | town | Nendeln |
+| Antigua and Barbuda | 1 | town | Willikies |
+| Bolivia | 1 | town | Comanche |
+| Maldives | 1 | town | Gadhdhoo |
+| Brazil | 1 | locality | Itingá do Pará |
+| Angola | 1 | town | Jamba Mineira |
+| Virgin Islands (British) | 1 | town | Spanish Town |
+| Faroe Islands | 1 | town | Viðareiði |
+
+**They come without a population for now.** 595 of them have their own Wikidata item, and together they carry 3,043 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 26 places I found no local name I trust, so `native` is empty there.
+
+**Four groups of places come in here.** Most are towns with about 5,000 to 15,000 people that we had missed, and smaller ones in small countries and on islands. The second group are seats of districts, above all in Syria and Jordan. The third are four counties and 13 city districts in South Korea, such as Yeongwol, Hamyang and the new districts of Incheon. The fourth are 36 towns that we only had as the row of the whole district or municipality, such as Bandar Mahshahr, Marvdasht and Andimeshk in Iran, Rajnandgaon in India and San Cristóbal Verapaz in Guatemala. Those older rows stay as they are, so two rows, mostly of one name, stand side by side there on purpose. I did this only where the country lists both. In Angola, Colombia, Costa Rica, the Dominican Republic and Honduras one row stands for the municipality and its town, so 23 such towns stay out.
+
+**26 new towns have the same name as another row in the same state.** The older row stands for the whole area, mostly a county in Iran, and the new row is the town inside it. In 23 cases both rows are a `city` and no field links them, so only the point tells them apart. If you list cities by name, the name appears twice there. The older rows keep their kind for now.
+
+**The kind follows the rows we already have.** Places in countries where we use local kinds, such as South Africa, Argentina, Russia, Morocco and Venezuela, take the same ones. In the other countries it is `city`. `level` is empty where the older rows of that country have none. In Argentina it is 3 in Buenos Aires and San Juan and 4 in the other provinces, like most of the older rows there. Four Argentine places carry the word `Entidad`, because the official register lists them that way. In Russia the official place code says whether a place lies directly under its district (3) or in a smaller unit (4).
+
+**Two cases look uneven on purpose.** The four South Korean counties are `county` with `군` and level 2. The 40 older `county` rows there have neither field yet, but both are right, so I keep them on the new rows. Khar in Pakistan has level 5 like the other towns of Khyber Pakhtunkhwa. I found no official list that names its kind of council, so it has no `type_local`. It has no district either, because we have no row for Bajaur yet.
+
+**How I checked them.** The points come from GeoNames, and for Comanche in Bolivia from Wikidata. For 6 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item for 4 and from the other GeoNames record of that name for 2. For 7 more places, GeoNames has more than one record of the name as well. The ledger says which one I took and why. The South Korean names come from the register of the Ministry of the Interior and Safety. Geomdan and Yeongjong are so new that their points are neighbourhoods inside them. I compared each point with the borders of our states or provinces, and looked for an older row under another name or spelling nearby. Some of these borders are older than the latest reforms. For many places GeoNames is the only source of the exact point.
+
+**Six places share a name with another one in the same state.** They carry their district as well: Galugah in Babol, Camacha on Porto Santo, Pervomayskoye in Kayakentsky District, Alekseyevka in Kinel, Moronou in Toumodi and Ananguié in Adzopé.
+
+**How the Wikidata links are proved.** 396 items have the same kind, name and GeoNames record, and 165 have the same kind and name and a point at the place itself. 34 I compared by hand. 480 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**Time zones.** Ak-Say in Kyrgyzstan lies right at the border with Tajikistan, and on the time zone map its point falls just across it. It gets the time zone of its own country.
+
+**What is left out on purpose.** Places stay out where it isn't clear that they are a place of their own, where an older row may already be the same place, or where I found no safe point. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/more_towns_2027_01_v6x.jsonl`.
+
+## 100 districts that were missing (new_districts_2027_01_v6x)
+
+**100 districts that we didn't have are new**: 50 in Kazakhstan, 44 in Pakistan, 5 in Indonesia, 1 in South Africa. Among them are Lahore District, Gujranwala District and Hyderabad District in Pakistan.
+
+| Country | State or province | New districts |
+|---|---|---|
+| Kazakhstan | Abai | Abai District; Aksuat District; Makanshi District |
+| Kazakhstan | Akmola | Astrakhan District; Birzhan sal District; Burabay District; Esil District; Yereymentau District |
+| Kazakhstan | Almaty | Kegen District; Zhambyl District |
+| Kazakhstan | East Kazakhstan | Altai District; Marqakol District; Samar District; Ulken Naryn District |
+| Kazakhstan | Jambyl | Jambyl District; Jualy District; Turar Ryskulov District |
+| Kazakhstan | Jetisu | Aksu District; Eskeldi District; Sarkand District |
+| Kazakhstan | Karaganda | Abay District; Aktogay District |
+| Kazakhstan | Kostanay | Beimbet Mailin District; Fyodorov District; Kostanay District; Zhangeldi District |
+| Kazakhstan | Kyzylorda | Karmakshy District; Syrdariya District |
+| Kazakhstan | Mangystau | Mangystau District; Munaily District |
+| Kazakhstan | North Kazakhstan | Akkayin District; Esil District; Gabit Musirepov District; Magzhan Zhumabayev District; Shal akyn District; Zhambyl District |
+| Kazakhstan | Pavlodar | Akkuly District; Aqtogai District; Sharbakty District; Terengkol District |
+| Kazakhstan | Turkistan | Baydibek District; Keles District; Sauran District; Shardara District; Tulkibas District; Zhetysay District |
+| Kazakhstan | West Kazakhstan | Bayterek District; Bokey Orda District; Zhanakala District; Zhanybek District |
+| Pakistan | Balochistan | Awaran District; Barkhan District; Harnai District; Jafarabad District; Jhal Magsi District; Kachhi District; Kalat District; Kharan District; Killa Saifullah District; Kohlu District; Lasbela District; Loralai District; Mastung District; Musakhel District; Nasirabad District; Nushki District; Panjgur District; Sohbatpur District; Zhob District |
+| Pakistan | Khyber Pakhtunkhwa | Battagram District; Buner District; Hangu District; Lower Dir District; Lower Kohistan District; Malakand District; Shangla District; Torghar District; Upper Dir District |
+| Pakistan | Punjab | Bahawalpur District; Chakwal District; Dera Ghazi Khan District; Gujranwala District; Gujrat District; Jhang District; Lahore District; Muzaffargarh District; Rajanpur District; Vehari District |
+| Pakistan | Sindh | Hyderabad District; Karachi Central District; Karachi East District; Karachi South District; Korangi District; Malir District |
+| Indonesia | DKI Jakarta | Kabupaten Kepulauan Seribu |
+| Indonesia | Maluku | Kota Tual |
+| Indonesia | Nusa Tenggara Timur | Kabupaten Timor Tengah Selatan |
+| Indonesia | Sulawesi Tenggara | Kabupaten Konawe Selatan |
+| Indonesia | Sulawesi Utara | Kabupaten Minahasa Selatan |
+| South Africa | Limpopo | Sekhukhune District Municipality |
+
+**What they carry.** Each district has its local name, kind, level, point and time zone. 89 of them have their own Wikidata item. The items of the other 11 stand on an older city row of ours, so I left the link out. They have no population for now.
+
+**No town is filed under them yet.** A search for the towns of one of these districts stays empty until I link them, which is a separate step.
+
+**How I checked them.** Every name stands in an official list: the statistics classification of Kazakhstan, the interior ministry's codes in Indonesia, the government's list of municipalities in South Africa, and provincial lists and the official boundary set in Pakistan. Each point is the one GeoNames gives for the district. I compared it with the borders I have. For 31 districts in Kazakhstan the border map is older than the last reform or the present name, so there I could only check the region. 5 districts in Pakistan are too new for one of the two border maps and lie inside their own border in the other.
+
+**What is left out on purpose.** Pakistan has no signed national list, so districts I couldn't prove stay out. So do districts in disputed areas and districts without a safe point.
+
+All rows are listed in `.github/fixes-docs/ledgers/new_districts_2027_01_v6x.jsonl`.
+
+## 50 places at their right point, January 2027 (map_points_2027_01_v6x)
+
+**50 places in 20 countries had their point in the wrong place.** The biggest are Bologna (Italy), Pabna (Bangladesh), Isiala-Ngwa South (Nigeria) and Rigan (Iran). The furthest is Manyana in Botswana, 422 km away. 27 stood more than 10 km from their place.
+
+| Id | Place | Country | Km |
+|---|---|---|---|
+| 157067 | Jaghatu | Afghanistan | 28.3 |
+| 157071 | Virei | Angola | 144.2 |
+| 153893 | Pabna | Bangladesh | 21.9 |
+| 10020 | San Ramón | Bolivia | 6.6 |
+| 15735 | Gaborone | Botswana | 16.3 |
+| 15759 | Manyana | Botswana | 422.1 |
+| 21754 | San Josecito | Costa Rica | 1.4 |
+| 54009 | Goascorán | Honduras | 9.0 |
+| 54113 | Macuelizo | Honduras | 13.4 |
+| 54265 | San Luis | Honduras | 9.3 |
+| 131514 | Chemmumiahpet | India | 168.7 |
+| 132388 | Kanuru | India | 64.6 |
+| 147848 | Niphad | India | 32.3 |
+| 134283 | Uniara | India | 85.2 |
+| 134797 | Ashkezar | Iran | 35.9 |
+| 150348 | Banak | Iran | 2.8 |
+| 150255 | Barzok | Iran | 2.9 |
+| 150582 | Dandi | Iran | 2.6 |
+| 134858 | Eshtehard | Iran | 4.3 |
+| 134875 | Firuzkuh | Iran | 4.1 |
+| 150610 | Gosht | Iran | 2.8 |
+| 150118 | Hadishahr | Iran | 4.1 |
+| 150218 | Harand | Iran | 3.6 |
+| 134927 | Khusf | Iran | 67.5 |
+| 134976 | Namin | Iran | 5.6 |
+| 150642 | Qotbabad | Iran | 2.8 |
+| 134760 | Rigan | Iran | 27.5 |
+| 150812 | Rijab | Iran | 1.7 |
+| 150668 | Sheshdeh | Iran | 3.9 |
+| 150501 | Titkanlu | Iran | 5.8 |
+| 136107 | Bologna | Italy | 7.9 |
+| 142885 | Santa María de los Ángeles | Mexico | 20.0 |
+| 76027 | Villa Luvianos | Mexico | 10.7 |
+| 218174 | Bhimdatta | Nepal | 19.2 |
+| 218145 | Lekbeshi | Nepal | 16.8 |
+| 218063 | Madhav Narayan | Nepal | 16.4 |
+| 174475 | Isiala-Ngwa South | Nigeria | 11.6 |
+| 89767 | Fram | Paraguay | 18.2 |
+| 97797 | Barsovo | Russia | 9.6 |
+| 98205 | Chitinsky District | Russia | 6.2 |
+| 99633 | Lipetsky District | Russia | 12.8 |
+| 100258 | Novokuznetsky District | Russia | 40.2 |
+| 100303 | Novosibirsky District | Russia | 19.7 |
+| 100860 | Prokopyevsky District | Russia | 6.0 |
+| 101044 | Ryazansky District | Russia | 7.2 |
+| 103596 | Nykvarn | Sweden | 84.1 |
+| 160125 | Passabe | Timor-Leste | 11.1 |
+| 130015 | Uychi | Uzbekistan | 8.4 |
+| 130115 | Libertador Municipality | Venezuela | 17.3 |
+| 130998 | Wald Rabi' | Yemen | 17.5 |
+
+**2 of them also get the right district.** Gaborone (15735) moves from South-East to Gaborone. Manyana (15759) moves from Kgalagadi to Southern. Gaborone is now `capital` instead of `locality`.
+
+**4 rows also get their own Wikidata item.** Pabna (153893) gets Q1004048, because the old one described Pabna District. Macuelizo (54113) gets Q2395223, because the old one described the old, wrong point. Villa Luvianos (76027) gets Q20292696, because the old one described the old, wrong point. Nykvarn (103596) gets Q610146, because the old one described a small place of the same name near Norrtälje.
+
+**A row that stands for a town gets the point of the town, and a row that stands for a whole area stays in the middle of it.** That is 28 towns and villages and 22 municipalities, counties or districts.
+
+**Every id stays the same, and no place is added or removed.** No name and no population changes.
+
+**What I checked.** The points are GeoNames' own records, except for Isiala-Ngwa South in Nigeria, where I took a point well inside its official border. I tested each point against the state borders I have and against the time zone of the row, and looked for another row of the same place nearby. Some of those borders are a few years old, and for Botswana, Paraguay and Timor-Leste I have none. For Jaghatu in Afghanistan one coarse province map draws the border differently, but GeoNames and a district map both have the new point in Wardak. For many places GeoNames is the only source of the exact point. I read the 4 new Wikidata items: each has the name of its row and either the GeoNames number of the new point or a point less than 1 km from it. No other row uses them.
+
+All rows are listed in `.github/fixes-docs/ledgers/map_points_2027_01_v6x.jsonl`.
+
+## Rows with a wrong state, point or name, January 2027 (corrections_2027_01_v6x)
+
+Some of our rows named a real place but had its state, its point or its name wrong, or left its district out. This puts them right.
+
+**37 places in 20 countries stood in the wrong state or at the wrong point.** 29 change their state, and 9 get a new point. In 3 rows the Wikidata link changes too: Ubalá; Amaigbo and Chernaya Rechka. The biggest are Sinfra (Sassandra-Marahoué); Amaigbo (Imo); Svetlanovskiy (Saint Petersburg); Finlyandskiy (Saint Petersburg) and Chernaya Rechka (Saint Petersburg).
+
+| Id | Place | Country | State until now | Right state | New point |
+|---|---|---|---|---|---|
+| 21565 | Ubalá | Colombia | Cundinamarca | stays | yes |
+| 53629 | Playa Grande | Guatemala | Quiché | stays | yes |
+| 54109 | Los Naranjos | Honduras | Cortés | stays | yes |
+| 147497 | Kausani | India | Uttar Pradesh | Uttarakhand |  |
+| 132596 | Kotaparh | India | Chhattisgarh | Odisha |  |
+| 147818 | Mastiholi | India | Maharashtra | Karnataka |  |
+| 150417 | Mohammad Shahr | Iran | South Khorasan | stays | yes |
+| 150498 | Ziarat | Iran | North Khorasan | stays | yes |
+| 18930 | Sinfra | Ivory Coast | Zanzan | Sassandra-Marahoué |  |
+| 65749 | Priisk Boko | Kazakhstan | East Kazakhstan | Abai |  |
+| 65753 | Qaraūyl | Kazakhstan | East Kazakhstan | Abai |  |
+| 72129 | Miguel Hidalgo | Mexico | Puebla | Veracruz de Ignacio de la Llave |  |
+| 142806 | Puente de Camotlán | Mexico | Jalisco | Nayarit |  |
+| 76184 | Xocotepéc | Mexico | Puebla | Veracruz de Ignacio de la Llave |  |
+| 76766 | Alapa | Nigeria | Oyo | Kwara |  |
+| 76769 | Amaigbo | Nigeria | Abia | Imo | yes |
+| 76794 | Bara | Nigeria | Gombe | Bauchi |  |
+| 76819 | Burumburum | Nigeria | Kaduna | Kano |  |
+| 144492 | Sawata | Philippines | Bulacan | Davao del Norte |  |
+| 98165 | Chernaya Rechka | Russia | Leningrad | Saint Petersburg |  |
+| 98428 | Finlyandskiy | Russia | Leningrad | Saint Petersburg |  |
+| 99390 | Krestovskiy ostrov | Russia | Leningrad | Saint Petersburg |  |
+| 101091 | Sampsonievskiy | Russia | Leningrad | Saint Petersburg |  |
+| 101699 | Svetlanovskiy | Russia | Leningrad | Saint Petersburg |  |
+| 102020 | Udel’naya | Russia | Leningrad | Saint Petersburg |  |
+| 157027 | Habona | Saudi Arabia | Najran | stays | yes |
+| 157029 | Yadamah | Saudi Arabia | Najran | stays | yes |
+| 104750 | Polel Diaoubé | Senegal | Saint-Louis | Matam |  |
+| 131276 | Thulamahashi | South Africa | Limpopo | Mpumalanga |  |
+| 146141 | Menikdiwela | Sri Lanka | Kandy | stays | yes |
+| 109053 | Bukonyo | Tanzania | Mara | Mwanza |  |
+| 109236 | Nakatunguru | Tanzania | Mara | Mwanza |  |
+| 106384 | Ban Bang Kadi Pathum Thani | Thailand | Phra Nakhon Si Ayutthaya | Pathum Thani |  |
+| 149465 | Nyvky | Ukraine | Poltavska | Zhytomyrska |  |
+| 49653 | Glazebury | United Kingdom | Trafford | Warrington |  |
+| 50682 | Netherton | United Kingdom | Sandwell | Dudley |  |
+| 131502 | Shangani | Zimbabwe | Midlands | Matabeleland South |  |
+
+**36 communes around Lyon now belong to the Métropole de Lyon.** They stood under the department of Rhône, but the Métropole has been a unit of its own since 2015. The biggest are Oullins-Pierre-Bénite; Sainte-Foy-lès-Lyon; Craponne; Pierre-Bénite and Feyzin. The 12 postcodes tied to them move along.
+
+**A search for Rhône (`69`) no longer finds them.** Please use the Métropole de Lyon (5038, `69M`) for these communes.
+
+**192 places in 27 countries get their right local name.** Until now `native` was misspelt or held the name of another place. The biggest are Nashik Division (नाशिक विभाग); Thane (ठाणे); Bhayandar (भाईंदर); Kegalle District (කෑගල්ල දිස්ත්‍රික්කය) and Nuwara Eliya District (නුවරඑළිය දිස්ත්‍රික්කය). In 12 more Iranian rows only the Persian translation was misspelt.
+
+**41 places carry their present name now.** They were renamed officially, and our rows still had the old name. The ids stay the same.
+
+| Id | Country | Until now | Now |
+|---|---|---|---|
+| 6382 | Australia | Moreland | Merri-bek |
+| 6516 | Australia | Nambucca Shire | Nambucca Valley |
+| 3369 | Austria | Schiefling am See | Schiefling am Wörthersee |
+| 8156 | Azerbaijan | Qırmızı Samux | Qaraağaclı |
+| 26848 | Germany | Kötzting | Bad Kötzting |
+| 132303 | India | Jyotiba Phule Nagar | Amroha District |
+| 82270 | Philippines | Compostela Valley | Davao de Oro |
+| 144492 | Philippines | San Isidro | Sawata |
+| 98901 | Russia | Kaspiyskiy | Lagan |
+| 131055 | South Africa | Cacadu | Sarah Baartman District Municipality |
+| 131258 | South Africa | Siyanda | ZF Mgcawu District Municipality |
+| 109329 | Ukraine | Artemivs’k | Kypuche |
+| 109504 | Ukraine | Chervonyy Oskil | Oskil |
+| 109515 | Ukraine | Chornukhyne | Chornushyne |
+| 109749 | Ukraine | Kirove | Kuchakiv |
+| 109895 | Ukraine | Kuybysheve | Kamianka |
+| 110114 | Ukraine | Novhorodka | Kamianets |
+| 110132 | Ukraine | Novomoskovs’k | Samar |
+| 110226 | Ukraine | Partyzans’ke | Orilske |
+| 110239 | Ukraine | Pereiaslav-Khmelnytskyi | Pereiaslav |
+| 110242 | Ukraine | Peresichna | Peresichne |
+| 110252 | Ukraine | Pervomays’kyy | Zlatopil |
+| 110391 | Ukraine | Rudne | Rudno |
+| 110460 | Ukraine | Simeykyne | Simeichyne |
+| 110634 | Ukraine | Tsyurupyns’k | Oleshky |
+| 110734 | Ukraine | Volodymyr-Volynskyi | Volodymyr |
+| 110793 | Ukraine | Yelyzavethradka | Haidamatske |
+| 110865 | Ukraine | Zorya | Kamchyk |
+| 128147 | United States | Vandenberg Air Force Base | Vandenberg Space Force Base |
+
+For 12 more places only the local name was old: Aitmatov District (Айтматов району); Bessarabske (Бессарабське); Budzhak (Буджак); Buston (Бӯстон); Bäherden (Bäherden); Istiqlol (Истиқлол); Mukachevo (Мукачево); Popova Balka (Попова Балка); Portselianove (Порцелянове); Shakhtarske (Шахтарське); Sloboda (Слобода) and Soborne (Соборне).
+
+**26 rows in South Korea are put right.** 22 get the spelling South Korea uses today or the name of the place that is really there, and 11 get the right kind.
+
+| Id | Until now | Now | Kind |
+|---|---|---|---|
+| 65317 | Gaigeturi | Aewol-ri | 리 |
+| 65267 | Beolgyo | Beolgyo | 읍 |
+| 65471 | Puan | Buan | 읍 |
+| 65472 | Pubal | Bubal | 읍 |
+| 65516 | Taesal-li | Daesan | 읍 |
+| 65517 | Tangjin | Dangjin | 시 |
+| 65427 | Kinzan | Geumsan | 읍 |
+| 65428 | Koch'ang | Gochang | 읍 |
+| 65429 | Koesan | Goesan | 읍 |
+| 65431 | Kunwi | Gunwi | 읍 |
+| 65432 | Kurye | Gurye | 읍 |
+| 65434 | Kwangyang | Gwangyang | 읍 |
+| 65382 | Heunghae | Heunghae | 읍 |
+| 65385 | Hongch’ŏn | Hongcheon | 읍 |
+| 65394 | Hwawŏn | Hwawon | 읍 |
+| 65283 | Changsu | Jangsu | 읍 |
+| 65295 | Chinch'ŏn | Jincheon | 읍 |
+| 65449 | Naesŏ | Naeseo | 읍 |
+| 65493 | Seonghwan | Seonghwan | 읍 |
+| 65408 | Jenzan | Seonsan | 읍 |
+| 65503 | Sintansin | Sintanjin-dong | 동 |
+| 65506 | Songgangdong | Songgang-dong | 동 |
+| 65540 | Yangp'yŏng | Yangpyeong | 읍 |
+| 65459 | Neietsu | Yeongwol | 읍 |
+| 65559 | Yeonil | Yeonil | 읍 |
+| 65568 | Yŏnmu | Yeonmu | 읍 |
+
+**48 towns stood far from their real point.** The old points were 5 to 711 km away. The biggest are Maragheh (Iran); Bam (Iran); Meybod (Iran); Bandar Imam Khomeini (Iran) and Kahnuj (Iran). Their names and states stay the same. Mohammadabad (150771) also gets the Wikidata item of the town, because the old one described a village about 7 km away. Near Mohammadabad (150771) another row stays. Row 134760 Rigan, about 1 km away, stands for Rigan County. This row is its seat town, so both stay.
+
+| Id | Place | Country | Km |
+|---|---|---|---|
+| 157070 | Bibala | Angola | 40 |
+| 15772 | Moijabana | Botswana | 22 |
+| 19155 | Belo | Cameroon | 12 |
+| 134791 | Anar | Iran | 8 |
+| 135089 | Azarshahr | Iran | 13 |
+| 150250 | Baharan Shahr | Iran | 23 |
+| 134801 | Bajestan | Iran | 9 |
+| 134575 | Bam | Iran | 13 |
+| 150528 | Bandar Imam Khomeini | Iran | 9 |
+| 134808 | Behbahan | Iran | 5 |
+| 150656 | Beyza | Iran | 5 |
+| 150494 | Chenaran Shahr | Iran | 12 |
+| 150270 | Fooladshahr | Iran | 10 |
+| 150912 | Garab | Iran | 116 |
+| 134882 | Germi | Iran | 12 |
+| 150669 | Ghare Bolagh | Iran | 8 |
+| 134890 | Gilan Gharb | Iran | 7 |
+| 134893 | Hendijan | Iran | 15 |
+| 150256 | Josheqaneqali | Iran | 8 |
+| 134903 | Kahnuj | Iran | 9 |
+| 150489 | Kharv | Iran | 6 |
+| 134938 | Kuhbanan | Iran | 6 |
+| 150598 | Mahdi Shahr | Iran | 9 |
+| 134953 | Manujan | Iran | 13 |
+| 134954 | Maragheh | Iran | 14 |
+| 134969 | Masal | Iran | 13 |
+| 150414 | Menj | Iran | 24 |
+| 134964 | Meshgin Shahr | Iran | 7 |
+| 134701 | Meybod | Iran | 9 |
+| 150771 | Mohammadabad | Iran | 6 |
+| 134980 | Nehbandan | Iran | 21 |
+| 134995 | Parsian | Iran | 23 |
+| 150612 | Pishin | Iran | 7 |
+| 135012 | Rabor | Iran | 8 |
+| 135016 | Ramian | Iran | 10 |
+| 150773 | Reyhan | Iran | 23 |
+| 150227 | Rezvanshahr | Iran | 9 |
+| 135017 | Rudbar | Iran | 16 |
+| 135018 | Rudbar | Iran | 48 |
+| 135023 | Sarbaz | Iran | 31 |
+| 135027 | Sarvabad | Iran | 8 |
+| 150440 | Shahrabad | Iran | 711 |
+| 134783 | Shahrekord | Iran | 6 |
+| 135054 | Sirik | Iran | 8 |
+| 161568 | Broga | Malaysia | 11 |
+| 160069 | Ponari | Montenegro | 12 |
+| 160099 | San San Drui | Panama | 15 |
+| 119669 | Klahanie | United States | 36 |
+
+**18 rows that have a second row or another place of the same name nearby are put right.** 7 towns stood in the neighbouring state: Colônia Leopoldina (Alagoas); Port Erroll (Aberdeenshire); Parlakimidi (Odisha); Castronuovo di Sicilia (Palermo); San Martín Peras (Oaxaca); Tupambae (Cerro Largo) and Jose Batlle y Ordoñez (Lavalleja). In 11 rows the Wikidata link goes to the row it describes, or comes off the other one.
+
+**8 names in other languages are taken out.** They named another place or carried a word too many.
+
+| Id | Place | Why |
+|---|---|---|
+| 231445 | Bad Schönborn | The Japanese name was that of Mingolsheim, a part of the municipality. |
+| 233453 | Baye | The Persian name had the department of Finistère added. |
+| 231550 | Ehra-Lessien | The Japanese name was that of the car test track beside it. |
+| 231744 | Kuhfelde | The Japanese name was that of Neuhof. |
+| 231751 | Königshain-Wiederau | The Japanese name was that of Wiederau alone. |
+| 231900 | Pfinztal | The Japanese name was that of Söllingen, a part of the municipality. |
+| 232374 | St. Andrä-Wördern | The Japanese name was that of Altenberg. |
+| 232402 | Thannhausen | The Persian name had the state of Styria added. |
+
+**Sơn Tây (241687) in Vietnam gets the time zone of its own country**, `Asia/Ho_Chi_Minh` instead of `Asia/Bangkok`.
+
+**605 places in 18 countries name their district now.** `county_id` was empty for them, although the district is in our data. The biggest are Rawalpindi; Faisalabad; Multan; Jamshedpur and Córdoba.
+
+| Country | Places |
+|---|---|
+| Argentina | 253 |
+| Chile | 133 |
+| India | 83 |
+| United States | 44 |
+| Indonesia | 18 |
+| Belgium | 10 |
+| Germany | 10 |
+| Pakistan | 10 |
+| Slovakia | 8 |
+| Switzerland | 8 |
+| Canada | 5 |
+| Poland | 5 |
+| France | 4 |
+| Russia | 4 |
+| Australia | 3 |
+| Austria | 3 |
+| South Africa | 3 |
+| Thailand | 1 |
+
+**Translations.** I keep a translation only where it still fits the name. That takes 929 old ones out and replaces 248. Please fall back to `name` where a language is missing.
+
+**Every id stays the same, and no place is added or removed.** No population changes.
+
+**What I checked.** Each state comes from an official source or a second witness that doesn't use our point, and I looked for a second row of the same place in the new state. The communes come from Insee's list of 1 January 2026. Some local names rest on GeoNames or Wikidata alone, because I found no official list in that language. The new names come from the laws and notices listed in the ledger. I couldn't open every law itself, so some rest on a printed or reposted copy. Each new town point is GeoNames' own record of that town. I tested it against the state borders I have, and looked for another row nearby. For most of them GeoNames is the only source of the point. Each district is the one GeoNames gives, and a border map agrees. I kept only the places where the country's own register of places or districts names it too. The Korean names follow the register of the Ministry of the Interior and Safety.
+
+All rows are listed in `.github/fixes-docs/ledgers/corrections_2027_01_v6x.jsonl`.
+
+## 33 old rows corrected, January 2027 (old_rows_2027_01_v6x)
+
+**33 rows in 11 countries had a wrong name, point, kind or number.** 8 get their right name, 12 their right point and 7 their right kind.
+
+| Id | Place | Country | What changes | Why |
+|---|---|---|---|---|
+| 2499 | Krummnußbaum (until now Krumnussbaum) | Austria | name, Wikidata item | The name had lost an m; the government of Lower Austria writes Krummnußbaum. |
+| 20523 | Anolaima | Colombia | point | The old point lay in the next municipality, Guayabal de Síquima. |
+| 20582 | Belén | Colombia | point | The old point lay 4 km from the town. |
+| 21225 | Pueblo Nuevo | Colombia | kind | This Pueblo Nuevo is a village in the municipality of Ayapel, not the municipality of that name. |
+| 21230 | Puerres | Colombia | kind | This Puerres is a village in the municipality of Pasto, not the municipality of that name. |
+| 21350 | San Cristóbal | Colombia | kind | This San Cristóbal is a village in the municipality of San Jacinto, not the municipality of that name. |
+| 21355 | San Fernando | Colombia | point | The old point lay 25 km from the town. |
+| 21597 | Villa Rica | Colombia | point | The old point lay 85 km from the town, in another part of Cauca. |
+| 21787 | Tejar | Costa Rica | kind, number emptied | This Tejar is a village in the canton of Acosta. The number belonged to El Tejar in the province of Cartago. |
+| 24380 | Buch am Ahorn | Germany | number emptied | The number fits the municipality of Ahorn as a whole, not this village. |
+| 25574 | Gramkow | Germany | number emptied | The number fits the former municipality of Gramkow as a whole, not this village. |
+| 26414 | Isernhagen Farster Bauerschaft | Germany | number emptied | The number fits the town of Isernhagen as a whole, not this village. |
+| 26665 | Klein Schwülper | Germany | number emptied | The number fits the municipality of Schwülper as a whole, not this village. |
+| 26688 | Klingenstein | Germany | number emptied | The number fits the town of Blaustein as a whole, not this village. |
+| 27961 | Ober-Saulheim | Germany | number emptied | The number fits the municipality of Saulheim as a whole, not this village. |
+| 28875 | Sankt Leonhard am Wonneberg | Germany | number emptied | The number fits the municipality of Wonneberg as a whole, not this village. |
+| 29791 | Urbach-Überdorf | Germany | number emptied | The number fits the municipality of Urbach as a whole, not this village. |
+| 55090 | Delmas (until now Delmas 73) | Haiti | name, Wikidata item | The number is the one of the city of Delmas. Delmas 73 is only a street in it. |
+| 151015 | Abarkuh (until now Abarkooh) | Iran | name, point | The row stands for the town of Abarkuh. Its old point lay 6 km west of it. |
+| 147078 | Firuzan | Iran | point | The old point lay in another village, 15 km from the town of Firuzan. |
+| 135020 | Rudan | Iran | number emptied | The row stands for the county. The number was the one of its seat town. |
+| 150353 | Salehiyeh (until now salehie) | Iran | name, kind, point, Wikidata item | Salehiyeh is a town south-west of Tehran. The row had its name in another form, a local name that is not its own, the kind of a city section and a point 14 km away. |
+| 135024 | Sarbisheh | Iran | number emptied | The row stands for the county. The number was the one of the town, which has its own row (150426). |
+| 150426 | Sarbisheh (until now Sarbishe) | Iran | name, point | The row stands for the town of Sarbisheh. Its old point lay 31 km away. |
+| 135068 | Varzaqan | Iran | number emptied | The row stands for the county. The number was the one of the town, which has its own row (150148). |
+| 150774 | Yazdan Shahr | Iran | point | The old point lay 3 km from the town. |
+| 74515 | Santa Lucía (until now Sanata Lucía) | Mexico | name | The name was misspelt; Mexico's ministry of culture writes Santa Lucía. The other Santa Lucía, 5 km north-west of it (243829), is another place with its own number in the register of the national statistics office. |
+| 79865 | Pukekohe East | New Zealand | kind, number emptied | Pukekohe East is a small locality. The number belonged to the town of Pukekohe, 4 km west of it. |
+| 99596 | Lesnoy | Russia | number emptied | The number belonged to the city of Lesnoy, 226 km away in the same region. |
+| 97995 | Ozyorny (until now Bologoye-4) | Russia | name, kind, point | Ozyorny is the town's own name; Bologoye-4 is its former name. The old point was rounded and lay 4 km north of the town. |
+| 102797 | Muhanga (until now Gitarama) | Rwanda | name | The town is called Muhanga today; Gitarama is its former name. |
+| 106940 | Nefza | Tunisia | point, Wikidata item | The old point lay 42 km from the town. |
+| 107035 | Testour | Tunisia | point | The old point lay 21 km from the town. |
+
+**14 numbers are emptied, and no new number goes in.** Each of them belongs to a larger place with the same or a similar name. 8 of them are German villages that carried the number of their whole municipality.
+
+**Every id stays the same, and no place is added or removed.**
+
+**The 8 renamed rows had the old name in other languages too.** I replaced 44 translations with the name from the place's own Wikidata entry and took 72 out where I found no name I trust. Please fall back to `name` there. I only looked at the translations of these 8 rows.
+
+**What I checked.** I tested each new point against the state borders I have and against the time zone of the row, and looked for another row of the same place nearby. Some of those borders are a few years old. For the German villages the number fits the whole municipality, but I found no document that says where the old number came from. For the three Colombian villages I could not prove what their number counts, so it stays as it was.
+
+All rows are listed in `.github/fixes-docs/ledgers/old_rows_2027_01_v6x.jsonl`.
+
+## 371 official places in 36 countries and territories, from Nouakchott to Macau (official_places_2027_01_v6x)
+
+**371 official places in 36 countries and territories, from Nouakchott to Macau are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| El Salvador | 57 | town or village | Turín; Alegría; Azacualpa; Bolívar; Caluco |
+| Panama | 50 | corregimiento, a part of a district | Las Margaritas; Santo Domingo; Guarumal; La Colorada; La Palma, Las Tablas |
+| Costa Rica | 37 | town or village | Capellades; Jiménez; Laguna; Biolley; Cangrejal |
+| Mozambique | 35 | town or village | Chimbonila; Chitima; Chitobe; Chongoene; Derre |
+| Cook Islands | 32 | town or village | Matavera; Amuri; Omoka; Areora, Mauke; Arutanga |
+| Albania | 28 | seat of an administrative unit | Xhafzotaj; Thumanë; Hoçisht; Zerqan; Lumas |
+| Montserrat | 14 | town or village | Brades; Lookout; Davy Hill; St John's; Salem |
+| Niue | 13 | town or village; capital | Alofi; Hakupu; Tamakautoga; Avatele; Tuapa |
+| Bolivia | 13 | town or village | Carangas; Charazani; Cocapata; Ingavi; Las Carreras |
+| Sri Lanka | 11 | town or village | Hambantota; Bamunakotuwa; Biyagama; Eheliyagoda; Kandawalai |
+| Colombia | 10 | municipality | Cachipay, Cundinamarca; Concordia, Magdalena; Granada, Cundinamarca; La Cumbre, Valle del Cauca; Nuevo Belén de Bajirá |
+| Argentina | 9 | locality | Iglesia; Choya; Conhelo; Cushamen Centro; Mar Chiquita |
+| Angola | 7 | town or village | Hoji Ya Henda; Rangel; Ingombota; Barra do Dande; Alfândega |
+| Curaçao | 6 | town or village | Tera Korá; Barber; Soto; Westpunt; Sint Willibrordus |
+| Greece | 6 | locality | Elafónisos; Zitsa; Emmanouil Pappas; Oichalía; Plataniás |
+| Virgin Islands (British) | 6 | town or village | The Settlement; Cane Garden Bay; Carrot Bay; East End; North Sound |
+| Saint-Martin (French part) | 5 | town or village | Grand Case; Sandy Ground; Quartier d'Orléans; Colombier; Cul-de-Sac |
+| Saint Helena | 5 | town or village | Half Tree Hollow; Longwood; Levelwood; Sandy Bay; Two Boats |
+| Tunisia | 4 | town or village | Mégrine; Bou Salem; Sidi Boubaker; Zannouch |
+| Tokelau | 4 | town or village | Nukunonu; Atafu; Fale; Fenuafala |
+| Macau S.A.R. | 2 | capital; town or village | Macau; Coloane |
+| Svalbard and Jan Mayen Islands | 2 | town or village | Barentsburg; Ny-Ålesund |
+| Democratic Republic of the Congo | 2 | town or village | Dingila; Tshimbulu |
+| Mauritania | 1 | capital | Nouakchott |
+| North Korea | 1 | town or village | Ŏrang |
+| Nigeria | 1 | town | Akwanga |
+| South Africa | 1 | main place | Ngcobo |
+| Falkland Islands | 1 | capital | Stanley |
+| Norfolk Island | 1 | town or village | Burnt Pine |
+| Suriname | 1 | town or village | Domburg |
+| Kenya | 1 | town or village | Kacheliba |
+| The Gambia | 1 | town or village | Lamin |
+| Papua New Guinea | 1 | town or village | Maprik |
+| South Sudan | 1 | town or village | Old Fangak |
+| Indonesia | 1 | village | Pangandaran |
+| Chile | 1 | town or village | San Fernando |
+
+**They come without a population for now.** 270 of them have their own Wikidata item, and together they carry 1,286 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 10 places I found no local name I trust, so `native` is empty there.
+
+**Most of them are small, but each has an official standing.** I compared the official units of these countries with our rows and looked for the ones without a row of their own. In El Salvador and Panama these are districts and corregimientos, in Albania administrative units and in Costa Rica districts. In Mozambique they are mostly the seats of districts, and in the small territories the villages. A row stands for the place at its map point, not for the whole unit.
+
+**Four capitals had no row: Nouakchott, Macau, Stanley and Alofi.** Nouakchott spans three regions. It stands under Nouakchott-Ouest, because each row in a country with states needs exactly one.
+
+**5 new towns have the same name as another row in the same state.** The older row is the whole area, and the new row is the town inside it: Akwanga in Nigeria, San Fernando in Chile, Tiraque in Bolivia, Hambantota in Sri Lanka and Finiq in Albania. Their `type` differs from the older row, and Akwanga also points to it through `parent_id`.
+
+**Places that share a name with another place carry an addition.** Nine municipalities in Colombia carry their department, for example `Puerres, Nariño`, because we already have a smaller place of that name there. Five places in Panama carry their district, for example `La Arena, Los Pozos`. Areora and Ngatiarua each exist twice in the Cook Islands, so they carry the name of their island. Eleven places in Costa Rica carry their canton or province, for example `San Pedro, Turrubares`.
+
+**Districts and parents.** 49 of the 50 places in Panama stand below the row of their district. At least two of three sources name the same one: the official code, the district borders of 2012 and GeoNames. Where they don't, `parent_id` stays empty. 18 places in Argentina, Greece, Chile, Indonesia and South Africa have their district in `county_id`.
+
+**54 places have no state**, because we have no states for the Cook Islands, Curaçao, the Falkland Islands, Macau, Norfolk Island, Svalbard and Jan Mayen, Tokelau and the British Virgin Islands.
+
+**How I checked them.** 64 points come from the place's own Wikidata item and the others from GeoNames. For 15 places the number in my list belongs to another GeoNames record, mostly the one named after the district. The ledger says which record I took and why. I compared the points with the borders of our states where I have such borders. For many places GeoNames is the only source of the exact point, some borders are older than the latest reforms, and I could not open every official site. For 16 of the 36 I have no such borders, among them El Salvador, Suriname, North Korea, South Sudan and the small territories.
+
+**How the Wikidata links are proved.** 161 items have the same kind, name and GeoNames record, and 86 have the same kind and name and a point at the place itself. 23 I compared by hand. 101 places come without a link. For Macau, twelve villages of Niue and four of Saint Helena the row of the state already carries the item. For the others I found none that proves itself. Where an item of that name describes only the district around the place, I left it out.
+
+**What is left out on purpose.** Places stay out where an older row may already be the same place, or where I found no safe map point. Nuevo Belén de Bajirá in Colombia stands under Chocó, as the statistics office and a national decree of June 2026 have it. The rows only say where a place is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/official_places_2027_01_v6x.jsonl`.

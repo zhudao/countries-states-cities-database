@@ -1541,7 +1541,10 @@
       "fr": "Aplahoué",
       "ja": "アプラウエ"
     },
-    "wikiDataId": "Q21787737"
+    "wikiDataId": "Q21787737",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230533,
@@ -1568,7 +1571,10 @@
       "ru": "Авранку",
       "pl": "Avrankou"
     },
-    "wikiDataId": "Q2375902"
+    "wikiDataId": "Q2375902",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230534,
@@ -1595,7 +1601,10 @@
       "zh-CN": "邦泰",
       "pl": "Bantè"
     },
-    "wikiDataId": "Q1133694"
+    "wikiDataId": "Q1133694",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230535,
@@ -1611,7 +1620,10 @@
     "longitude": "1.54231000",
     "native": "Copargo",
     "timezone": "Africa/Porto-Novo",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230536,
@@ -1627,7 +1639,10 @@
     "longitude": "1.93447000",
     "native": "Djidja",
     "timezone": "Africa/Porto-Novo",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230537,
@@ -1653,7 +1668,10 @@
       "zh-CN": "格拉祖埃",
       "pl": "Glazoué"
     },
-    "wikiDataId": "Q2449849"
+    "wikiDataId": "Q2449849",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230538,
@@ -1680,7 +1698,10 @@
       "ru": "Калале",
       "pl": "Kalalé"
     },
-    "wikiDataId": "Q3192088"
+    "wikiDataId": "Q3192088",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230539,
@@ -1696,7 +1717,10 @@
     "longitude": "2.10479000",
     "native": "Kérou",
     "timezone": "Africa/Porto-Novo",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230540,
@@ -1722,7 +1746,10 @@
       "zh-CN": "马泰里",
       "pl": "Matéri"
     },
-    "wikiDataId": "Q3300020"
+    "wikiDataId": "Q3300020",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230541,
@@ -1750,7 +1777,10 @@
       "pl": "Ndali",
       "ar": "اندالي"
     },
-    "wikiDataId": "Q1115202"
+    "wikiDataId": "Q1115202",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230542,
@@ -1766,7 +1796,10 @@
     "longitude": "1.38472000",
     "native": "Ouaké",
     "timezone": "Africa/Porto-Novo",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230543,
@@ -1782,7 +1815,10 @@
     "longitude": "2.48343000",
     "native": "Ouinhi",
     "timezone": "Africa/Porto-Novo",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230544,
@@ -1809,7 +1845,10 @@
       "uk": "Уессе",
       "pl": "Ouèssè"
     },
-    "wikiDataId": "Q1133661"
+    "wikiDataId": "Q1133661",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230545,
@@ -1835,7 +1874,10 @@
       "ru": "Перере",
       "pl": "Pèrèrè"
     },
-    "wikiDataId": "Q2716795"
+    "wikiDataId": "Q2716795",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230546,
@@ -1851,7 +1893,10 @@
     "longitude": "2.37906000",
     "native": "Sinendé",
     "timezone": "Africa/Porto-Novo",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230547,
@@ -1879,7 +1924,10 @@
       "ru": "Сегбана",
       "pl": "Ségbana"
     },
-    "wikiDataId": "Q2202003"
+    "wikiDataId": "Q2202003",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230548,
@@ -1895,7 +1943,10 @@
     "longitude": "1.37437000",
     "native": "Toucountouna",
     "timezone": "Africa/Porto-Novo",
-    "translations": {}
+    "translations": {},
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230549,
@@ -1920,7 +1971,10 @@
       "zh-CN": "托维克林",
       "pl": "Toviklin"
     },
-    "wikiDataId": "Q2647400"
+    "wikiDataId": "Q2647400",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
   },
   {
     "id": 230550,
@@ -1945,6 +1999,430 @@
       "it": "Zè",
       "pl": "Zè"
     },
-    "wikiDataId": "Q2256918"
+    "wikiDataId": "Q2256918",
+    "created_at": "2026-12-30T14:31:17",
+    "updated_at": "2026-12-30T14:31:17",
+    "flag": 1
+  },
+  {
+    "id": 244539,
+    "name": "Adja-Ouèrè",
+    "state_id": 3074,
+    "state_code": "PL",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "7.00228000",
+    "longitude": "2.60591000",
+    "native": "Adja-Ouèrè",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244540,
+    "name": "Adjohoun",
+    "state_id": 3080,
+    "state_code": "OU",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.71853000",
+    "longitude": "2.47759000",
+    "native": "Adjohoun",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244541,
+    "name": "Agbangnizoun",
+    "state_id": 3073,
+    "state_code": "ZO",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "7.06764000",
+    "longitude": "1.97373000",
+    "native": "Agbangnizoun",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244542,
+    "name": "Athiémé",
+    "state_id": 3075,
+    "state_code": "MO",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.58080000",
+    "longitude": "1.66960000",
+    "native": "Athiémé",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244543,
+    "name": "Bonou",
+    "state_id": 3080,
+    "state_code": "OU",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.90683000",
+    "longitude": "2.44528000",
+    "native": "Bonou",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244544,
+    "name": "Bopa",
+    "state_id": 3075,
+    "state_code": "MO",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.58740000",
+    "longitude": "1.96539000",
+    "native": "Bopa",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244545,
+    "name": "Cobly",
+    "state_id": 3076,
+    "state_code": "AK",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "10.49222000",
+    "longitude": "0.99972000",
+    "native": "Cobly",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244546,
+    "name": "Dangbo",
+    "state_id": 3080,
+    "state_code": "OU",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.58470000",
+    "longitude": "2.54990000",
+    "native": "Dangbo",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244547,
+    "name": "Gogounou",
+    "state_id": 3077,
+    "state_code": "AL",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "10.83990000",
+    "longitude": "2.83174000",
+    "native": "Gogounou",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244548,
+    "name": "Grand-Popo",
+    "state_id": 3075,
+    "state_code": "MO",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.28036000",
+    "longitude": "1.82251000",
+    "native": "Grand-Popo",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244549,
+    "name": "Karimama",
+    "state_id": 3077,
+    "state_code": "AL",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "12.06911000",
+    "longitude": "3.18405000",
+    "native": "Karimama",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244550,
+    "name": "Klouékamey",
+    "state_id": 3071,
+    "state_code": "KO",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.98028000",
+    "longitude": "1.84222000",
+    "native": "Klouékamey",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244551,
+    "name": "Kouandé",
+    "state_id": 3076,
+    "state_code": "AK",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "10.34168000",
+    "longitude": "1.68924000",
+    "native": "Kouandé",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244552,
+    "name": "Kpomassè",
+    "state_id": 3079,
+    "state_code": "AQ",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.46216000",
+    "longitude": "1.99362000",
+    "native": "Kpomassè",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244553,
+    "name": "Lalo",
+    "state_id": 3071,
+    "state_code": "KO",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.92869000",
+    "longitude": "1.88994000",
+    "native": "Lalo",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244554,
+    "name": "Sèmè-Podji",
+    "state_id": 3080,
+    "state_code": "OU",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.36667000",
+    "longitude": "2.61667000",
+    "native": "Sèmè-Podji",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244555,
+    "name": "Sô-Ava",
+    "state_id": 3079,
+    "state_code": "AQ",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.49245000",
+    "longitude": "2.40193000",
+    "native": "Sô-Ava",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244556,
+    "name": "Toffo",
+    "state_id": 3079,
+    "state_code": "AQ",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.85000000",
+    "longitude": "2.08333000",
+    "native": "Toffo",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244557,
+    "name": "Tori-Bossito",
+    "state_id": 3079,
+    "state_code": "AQ",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.50302000",
+    "longitude": "2.14410000",
+    "native": "Tori-Bossito",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 244558,
+    "name": "Zagnanado",
+    "state_id": 3073,
+    "state_code": "ZO",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "7.22097000",
+    "longitude": "2.38335000",
+    "native": "Zagnanado",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 251443,
+    "name": "Akpro-Missérété",
+    "state_id": 3080,
+    "state_code": "OU",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.55872000",
+    "longitude": "2.59063000",
+    "native": "Akpro-Missérété",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {
+      "nl": "Akpro-Missérété",
+      "hr": "Akpro-Missérété",
+      "fa": "اکپرو-میسرته",
+      "de": "Akpro-Missérété",
+      "es": "Akpro-Missérété",
+      "fr": "Akpro-Missérété",
+      "it": "Akpro-Missérété",
+      "pl": "Akpro-Missérété"
+    },
+    "wikiDataId": "Q2274435"
+  },
+  {
+    "id": 251444,
+    "name": "Ekpè",
+    "state_id": 3080,
+    "state_code": "OU",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.39209000",
+    "longitude": "2.53725000",
+    "native": "Ekpè",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 251445,
+    "name": "Godomey",
+    "state_id": 3079,
+    "state_code": "AQ",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.38948000",
+    "longitude": "2.34581000",
+    "native": "Godomey",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {
+      "nl": "Godomey",
+      "de": "Godomey",
+      "fr": "Godomey",
+      "ja": "ゴドメ",
+      "it": "Godomey",
+      "zh-CN": "戈多梅",
+      "pl": "Godomey",
+      "hi": "गोडोमे",
+      "ar": "غودومي"
+    },
+    "wikiDataId": "Q2757920"
+  },
+  {
+    "id": 251446,
+    "name": "Tanguiéta",
+    "state_id": 3076,
+    "state_code": "AK",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "10.62118000",
+    "longitude": "1.26651000",
+    "native": "Tanguiéta",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
+  },
+  {
+    "id": 251737,
+    "name": "Agoué",
+    "state_id": 3075,
+    "state_code": "MO",
+    "country_id": 24,
+    "country_code": "BJ",
+    "type": "city",
+    "level": null,
+    "parent_id": null,
+    "latitude": "6.24630000",
+    "longitude": "1.67624000",
+    "native": "Agoué",
+    "timezone": "Africa/Porto-Novo",
+    "translations": {}
   }
 ]
